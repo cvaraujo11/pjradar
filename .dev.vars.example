@@ -1,0 +1,10 @@
+# Copie para .dev.vars (não versionado) e preencha só o que for usar.
+
+# Acesso à API em desenvolvimento: use um token OU libere sem autenticação.
+PJRADAR_API_TOKEN=troque-por-um-token-local
+# PERMITIR_SEM_AUTH=true
+
+# Provedores de LLM (opcionais; sem nenhum, o chat usa o Workers AI)
+# GEMINI_API_KEY=
+# DEEPSEEK_API_KEY=
+# DASHSCOPE_API_KEY=

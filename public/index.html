@@ -212,24 +212,33 @@
   table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 0.8rem; }
   th, td { border: 1px solid var(--border); padding: 6px 8px; text-align: left; }
   th { background: #f1f5f9; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .turno { margin-bottom: 12px; }
+  .turno .quem { font-size: 0.74rem; font-weight: 700; color: var(--muted); text-transform: uppercase; margin-bottom: 2px; }
+  .turno.user .corpo { background: #e0f2fe; border-radius: 8px; padding: 8px 10px; }
+  .turno.assistant .corpo { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; }
+  .turno.erro .corpo { background: var(--red-soft); color: var(--red); border-radius: 8px; padding: 8px 10px; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
     <div>
-      <h1>PJRadar — Assistente de Editais &amp; Propostas (Cloudflare + Gemini)</h1>
-      <p class="sub">Base .json no D1/R2 · Busca FTS5 de editais semelhantes · Geração de propostas · Radar semanal automático</p>
+      <h1>PJRadar — Assistente de Editais &amp; Propostas</h1>
+      <p class="sub">Base .json no D1/R2 · Busca FTS5 de editais semelhantes · Gemini, DeepSeek, Qwen e Workers AI · Radar semanal automático</p>
     </div>
     <div class="key-box">
-      <input id="geminiKey" type="password" placeholder="Cole sua GEMINI_API_KEY (AI Studio)..." style="width:240px;" />
-      <select id="geminiModel" style="width:185px;">
-        <option value="gemini-3.8-flash">gemini-3.8-flash</option>
-        <option value="gemini-3.8-flash-lite">gemini-3.8-flash-lite</option>
-        <option value="gemini-3.8-pro">gemini-3.8-pro</option>
-        <option value="gemini-2.5-pro">gemini-2.5-pro</option>
-      </select>
-      <button class="btn" id="btnSaveKey" style="padding:6px 10px;">Salvar Key</button>
+      <label class="sr" for="llmProvider">Provedor</label>
+      <select id="llmProvider" style="width:170px;" title="Provedor de LLM"></select>
+      <label class="sr" for="llmModel">Modelo</label>
+      <select id="llmModel" style="width:200px;" title="Modelo"></select>
+      <label class="sr" for="llmKey">Chave própria</label>
+      <input id="llmKey" type="password" autocomplete="off" placeholder="Chave própria (opcional)" style="width:190px;" />
+      <label style="font-size:0.78rem; color:#e2e8f0; display:flex; gap:4px; align-items:center;" title="Raciocínio estendido (DeepSeek e Qwen): mais lento, melhor para propostas longas">
+        <input type="checkbox" id="llmThinking" /> Raciocínio
+      </label>
+      <button class="btn" id="btnSaveKey" style="padding:6px 10px;">Salvar</button>
+      <button class="btn" id="btnToken" style="padding:6px 10px;" title="Token de acesso da API (quando não estiver usando o Cloudflare Access)">Token</button>
     </div>
   </header>
 
@@ -272,7 +281,7 @@
           <button class="btn" data-prompt="Adapte meus projetos (Mosaico, APDA Framework, Terra Solta, PIBIC Raso da Catarina e curso e-SUS APS UFMG) para um Plano de Trabalho e carta de apresentação sob medida para este edital.">Carta + Plano de Trabalho</button>
         </div>
 
-        <div class="chat-output" id="chatOutput">Selecione um edital à esquerda para carregar automaticamente seu .json completo e os editais semelhantes do D1, cole sua Gemini API Key no topo (ou use o fallback Workers AI integrado) e clique em um dos botões rápidos acima.</div>
+        <div class="chat-output" id="chatOutput" aria-live="polite">Selecione um edital à esquerda para carregar o .json completo e os editais semelhantes do D1, escolha o provedor no topo e clique em um dos botões rápidos acima. A conversa mantém o histórico até você clicar em "Nova conversa".</div>
 
         <textarea id="chatInput" rows="3" placeholder="Escreva seu pedido para gerar proposta, adaptar entregas, revisar requisitos ou comparar editais..."></textarea>
         <div style="display:flex; justify-content:space-between; align-items:center; margin-top:8px; flex-wrap:wrap; gap:8px;">
@@ -280,6 +289,7 @@
             <input type="checkbox" id="chkSaveProposal" checked /> Salvar resposta na aba "Propostas Salvas" (D1)
           </label>
           <div style="display:flex; gap:8px;">
+            <button class="btn" id="btnNewChat">Nova conversa</button>
             <button class="btn" id="btnCopyReply">Copiar Markdown</button>
             <button class="btn btn-primary" id="btnSendChat">Enviar ao Assistente</button>
           </div>
@@ -353,38 +363,46 @@
 
 <script>
 (function() {
-  const KEY_STORAGE = "pjradar_gemini_api_key";
-  const MODEL_STORAGE = "pjradar_gemini_model";
-  const geminiKeyInput = document.getElementById("geminiKey");
-  const geminiModelSelect = document.getElementById("geminiModel");
+  // Preferências ficam só neste navegador. Chaves próprias são opcionais: com Access ou token,
+  // o servidor usa as chaves configuradas como segredo do Worker.
+  const PREF = "pjradar_prefs_v2";
+  const TOKEN = "pjradar_api_token";
+  const chavePorProvedor = (p) => `pjradar_key_${p}`;
 
-  geminiKeyInput.value = localStorage.getItem(KEY_STORAGE) || "";
-  const savedModel = localStorage.getItem(MODEL_STORAGE);
-  if (savedModel === "gemini-2.5-flash" || savedModel === "gemini-2.0-flash") {
-    localStorage.setItem(MODEL_STORAGE, "gemini-3.8-flash");
-    geminiModelSelect.value = "gemini-3.8-flash";
-  } else if (savedModel) {
-    geminiModelSelect.value = savedModel;
+  const selProvider = document.getElementById("llmProvider");
+  const selModel = document.getElementById("llmModel");
+  const inpKey = document.getElementById("llmKey");
+  const chkThinking = document.getElementById("llmThinking");
+
+  function lerLocal(k, padrao = "") {
+    try { return localStorage.getItem(k) ?? padrao; } catch { return padrao; }
   }
+  function gravarLocal(k, v) {
+    try { if (v) localStorage.setItem(k, v); else localStorage.removeItem(k); } catch { /* modo privado */ }
+  }
+  // Migra a chave Gemini da versão anterior.
+  const antiga = lerLocal("pjradar_gemini_api_key");
+  if (antiga && !lerLocal(chavePorProvedor("gemini"))) gravarLocal(chavePorProvedor("gemini"), antiga);
 
-  document.getElementById("btnSaveKey").addEventListener("click", () => {
-    localStorage.setItem(KEY_STORAGE, geminiKeyInput.value.trim());
-    localStorage.setItem(MODEL_STORAGE, geminiModelSelect.value);
-    alert("Chave e modelo salvos no navegador!");
-  });
+  let prefs = {};
+  try { prefs = JSON.parse(lerLocal(PREF, "{}")); } catch { prefs = {}; }
 
   let state = {
+    provedores: [],
     editais: [],
     selectedEdital: null,
     similarIds: new Set(),
+    historico: [],
     lastReply: "",
   };
 
   function esc(s) {
-    return String(s || "")
+    return String(s ?? "")
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;");
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
   }
 
   function axisBadge(ax) {
@@ -393,38 +411,119 @@
     return '<span class="badge b-env">Ambiental</span>';
   }
 
-  async function apiGet(path) {
-    const r = await fetch(path);
-    const data = await r.json();
-    if (!r.ok) throw new Error(data.error || `HTTP ${r.status}`);
-    return data;
+  function janelaBadge(w) {
+    if (w === "NOVO_RADAR") return '<span class="badge b-open">Novo no radar</span>';
+    if (w === "ABERTO_OU_PRAZO_NOV_DEZ_2026") return '<span class="badge b-open">Prazo aberto</span>';
+    return "";
   }
 
-  async function loadHealth() {
+  function cabecalhos(extra = {}) {
+    const h = { ...extra };
+    const t = lerLocal(TOKEN);
+    if (t) h.Authorization = `Bearer ${t}`;
+    return h;
+  }
+
+  async function api(path, opts = {}) {
+    const r = await fetch(path, { ...opts, headers: cabecalhos(opts.headers || {}) });
+    let data = {};
+    try { data = await r.json(); } catch { /* sem corpo */ }
+    if (r.status === 401 || r.status === 503) {
+      const e = new Error((data.error || `HTTP ${r.status}`) + " Use o botão \"Token\" ou entre pelo Cloudflare Access.");
+      e.status = r.status;
+      throw e;
+    }
+    if (!r.ok) {
+      const e = new Error(data.error || `HTTP ${r.status}`);
+      e.data = data;
+      throw e;
+    }
+    return data;
+  }
+  const apiGet = (p) => api(p);
+
+  // ---- Provedores ----
+  function preencherModelos() {
+    const p = state.provedores.find((x) => x.id === selProvider.value);
+    selModel.innerHTML = (p?.modelos || [])
+      .map((m) => `<option value="${esc(m)}">${esc(m)}${m === p.modeloPadrao ? " (padrão)" : ""}</option>`)
+      .join("");
+    const salvo = prefs.modelos?.[selProvider.value];
+    selModel.value = salvo && p?.modelos.includes(salvo) ? salvo : p?.modeloPadrao || "";
+    inpKey.value = lerLocal(chavePorProvedor(selProvider.value));
+    inpKey.placeholder = p && !p.exigeChave ? "Não precisa de chave" : p?.configuradoNoServidor ? "Chave do servidor ativa (opcional)" : "Cole sua chave deste provedor";
+    inpKey.disabled = Boolean(p && !p.exigeChave);
+  }
+
+  function preencherProvedores(lista) {
+    state.provedores = lista;
+    selProvider.innerHTML = lista
+      .map((p) => {
+        const marca = !p.exigeChave ? " · sem chave" : p.configuradoNoServidor ? " · servidor" : "";
+        return `<option value="${esc(p.id)}">${esc(p.nome)}${marca}</option>`;
+      })
+      .join("");
+    const prefer = prefs.provedor && lista.some((p) => p.id === prefs.provedor)
+      ? prefs.provedor
+      : (lista.find((p) => p.configuradoNoServidor && p.exigeChave) || lista[0])?.id;
+    selProvider.value = prefer || "";
+    preencherModelos();
+  }
+
+  selProvider.addEventListener("change", preencherModelos);
+  chkThinking.checked = Boolean(prefs.raciocinio);
+
+  document.getElementById("btnSaveKey").addEventListener("click", () => {
+    prefs.provedor = selProvider.value;
+    prefs.modelos = { ...(prefs.modelos || {}), [selProvider.value]: selModel.value };
+    prefs.raciocinio = chkThinking.checked;
+    gravarLocal(PREF, JSON.stringify(prefs));
+    gravarLocal(chavePorProvedor(selProvider.value), inpKey.value.trim());
+    alert("Preferências salvas neste navegador.");
+  });
+
+  document.getElementById("btnToken").addEventListener("click", () => {
+    const atual = lerLocal(TOKEN);
+    const novo = prompt("Token de acesso da API (PJRADAR_API_TOKEN). Deixe vazio para apagar.", atual ? "••••••" : "");
+    if (novo === null || novo === "••••••") return;
+    gravarLocal(TOKEN, novo.trim());
+    iniciar();
+  });
+
+  async function loadStatus() {
+    const strip = document.getElementById("statusStrip");
     try {
-      const h = await apiGet("/api/health");
-      document.getElementById("statusStrip").innerHTML = `
-        <span class="pill">D1 Editais: ${h.d1_editais_count}</span>
-        <span class="pill">R2 Bucket: ${h.r2_index_present ? "Sincronizado" : "Ativo"}</span>
-        <span class="pill">LLM: ${h.gemini_server_key_configured ? "Gemini Server Key ativa" : (geminiKeyInput.value ? "Gemini Browser Key ativa" : "Workers AI Fallback (cole sua Key Gemini)")}</span>
-        <span class="pill">Último Radar: ${h.last_newsletter ? esc(h.last_newsletter.week_label) : "Inicial"}</span>
+      const h = await apiGet("/api/status");
+      preencherProvedores(h.provedores || []);
+      const ativos = (h.provedores || []).filter((p) => p.configuradoNoServidor).map((p) => p.nome);
+      const quem = h.identidade?.tipo === "access" ? h.identidade.email : h.identidade?.tipo;
+      strip.innerHTML = `
+        <span class="pill">D1 Editais: ${Number(h.d1_editais_count) || 0}</span>
+        <span class="pill">R2: ${h.r2_index_present ? "índice sincronizado" : "ativo"}</span>
+        <span class="pill">LLM no servidor: ${esc(ativos.join(", ") || "nenhum")}</span>
+        <span class="pill">Último radar: ${h.last_newsletter ? esc(h.last_newsletter.week_label) : "nenhum"}</span>
+        <span class="pill">Acesso: ${esc(quem || "")}</span>
       `;
+      return true;
     } catch (e) {
-      document.getElementById("statusStrip").innerHTML = `<span class="pill" style="color:var(--red);">Erro API: ${esc(e.message)}</span>`;
+      strip.innerHTML = `<span class="pill" style="color:var(--red);">${esc(e.message)}</span>`;
+      return false;
     }
   }
 
+  // ---- Chat ----
   async function loadChatEditais(q = "") {
     const res = await apiGet(`/api/editais?limit=80&q=${encodeURIComponent(q)}`);
     state.editais = res.items || [];
     const el = document.getElementById("chatEditalList");
     el.innerHTML = state.editais.map(it => `
-      <div class="edital-item ${state.selectedEdital?.id === it.id ? "selected" : ""}" data-eid="${it.id}">
+      <div class="edital-item ${state.selectedEdital?.id === it.id ? "selected" : ""}" data-eid="${Number(it.id)}" tabindex="0" role="button">
         <div>
           <span class="badge b-ent">${esc(it.entity)}</span>
           <span class="badge b-ent">${esc(it.year)}</span>
           ${axisBadge(it.axis)}
           <span class="badge b-pj">${esc(it.modality)}</span>
+          ${janelaBadge(it.status_window)}
           ${it.max_value_str ? `<span class="badge b-val">${esc(it.max_value_str)}</span>` : ""}
         </div>
         <div style="font-weight:600; margin-top:4px;">${esc(it.title)}</div>
@@ -432,12 +531,33 @@
     `).join("") || "<p style='color:var(--muted)'>Nenhum edital encontrado.</p>";
 
     el.querySelectorAll("[data-eid]").forEach(node => {
-      node.addEventListener("click", () => selectChatEdital(Number(node.dataset.eid)));
+      const abrir = () => selectChatEdital(Number(node.dataset.eid));
+      node.addEventListener("click", abrir);
+      node.addEventListener("keydown", (ev) => { if (ev.key === "Enter") abrir(); });
     });
+  }
+
+  function novaConversa() {
+    state.historico = [];
+    state.lastReply = "";
+    renderConversa();
+  }
+
+  function renderConversa(pendente) {
+    const out = document.getElementById("chatOutput");
+    const turnos = state.historico.map((t) => `
+      <div class="turno ${t.erro ? "erro" : t.role}">
+        <div class="quem">${t.role === "user" ? "Você" : t.erro ? "Erro" : esc(t.modelo || "Assistente")}</div>
+        <div class="corpo">${esc(t.content)}</div>
+      </div>`);
+    if (pendente) turnos.push(`<div class="turno assistant"><div class="quem">Assistente</div><div class="corpo">${esc(pendente)}</div></div>`);
+    out.innerHTML = turnos.join("") || "Nenhuma mensagem ainda.";
+    out.scrollTop = out.scrollHeight;
   }
 
   async function selectChatEdital(id) {
     const data = await apiGet(`/api/editais/${id}`);
+    if (state.selectedEdital?.id !== data.edital.id) novaConversa();
     state.selectedEdital = data.edital;
     state.similarIds = new Set((data.similar || []).map(s => s.id));
 
@@ -445,7 +565,8 @@
     document.getElementById("selectedMeta").innerHTML =
       `Eixo: <strong>${esc(data.edital.axis)}</strong> | Modalidade: <strong>${esc(data.edital.modality)}</strong>` +
       (data.edital.max_value_str ? ` | Valor: <strong>${esc(data.edital.max_value_str)}</strong>` : "") +
-      (data.edital.deadline_hint ? ` | Prazo/Data: <strong>${esc(data.edital.deadline_hint)}</strong>` : "");
+      (data.edital.deadline_hint ? ` | Prazo/Data: <strong>${esc(data.edital.deadline_hint)}</strong>` : "") +
+      (data.edital.source_url ? ` | <a href="${esc(data.edital.source_url)}" target="_blank" rel="noopener noreferrer">fonte original</a>` : "");
 
     const simBox = document.getElementById("similarBox");
     const simList = document.getElementById("similarList");
@@ -453,7 +574,7 @@
       simBox.style.display = "block";
       simList.innerHTML = data.similar.map(s => `
         <label class="sim-check">
-          <input type="checkbox" class="sim-chk" value="${s.id}" checked />
+          <input type="checkbox" class="sim-chk" value="${Number(s.id)}" checked />
           <div>
             <strong>[${esc(s.entity)} · ${esc(s.year)}]</strong> ${esc(s.title)}
             ${s.max_value_str ? `<span class="badge b-val">${esc(s.max_value_str)}</span>` : ""}
@@ -478,32 +599,39 @@
     if (!msg) return;
     if (!customMsg) input.value = "";
 
-    const out = document.getElementById("chatOutput");
     const btn = document.getElementById("btnSendChat");
+    const badge = document.getElementById("modelBadge");
     btn.disabled = true;
-    out.textContent = "Gerando resposta com o contexto dos .json no D1...";
+    const historicoAnterior = state.historico.filter((t) => !t.erro).map(({ role, content }) => ({ role, content }));
+    state.historico.push({ role: "user", content: msg });
+    renderConversa("Gerando resposta com o contexto dos .json no D1...");
 
+    const chave = inpKey.disabled ? "" : inpKey.value.trim();
     try {
-      const resp = await fetch("/api/chat", {
+      const data = await api("/api/chat", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: { "Content-Type": "application/json", ...(chave ? { "x-llm-api-key": chave } : {}) },
         body: JSON.stringify({
           message: msg,
+          historico: historicoAnterior,
           targetEditalId: state.selectedEdital ? state.selectedEdital.id : null,
           similarEditalIds: Array.from(state.similarIds),
-          geminiApiKey: geminiKeyInput.value.trim(),
-          geminiModel: geminiModelSelect.value,
+          provedor: selProvider.value,
+          modelo: selModel.value,
+          raciocinio: chkThinking.checked,
           saveAsProposal: document.getElementById("chkSaveProposal").checked,
         }),
       });
-      const data = await resp.json();
-      if (!resp.ok) throw new Error(data.error || `HTTP ${resp.status}`);
       state.lastReply = data.reply;
-      out.textContent = data.reply;
-      document.getElementById("modelBadge").textContent = `${data.modelUsed}${data.proposalId ? " · Salvo #" + data.proposalId : ""}`;
+      state.historico.push({ role: "assistant", content: data.reply, modelo: data.modelUsed });
+      const desvio = (data.tentativas || []).filter((t) => !t.ok);
+      badge.textContent = `${data.modelUsed}${desvio.length ? ` (após ${desvio.length} falha(s))` : ""}${data.proposalId ? " · Salvo #" + data.proposalId : ""}`;
+      badge.title = (data.tentativas || []).map((t) => `${t.provedor}: ${t.ok ? "ok" : t.erro} (${t.ms} ms)`).join("\n");
     } catch (e) {
-      out.textContent = "Erro: " + e.message;
+      const detalhes = (e.data?.tentativas || []).map((t) => `- ${t.provedor}: ${t.erro}`).join("\n");
+      state.historico.push({ role: "assistant", erro: true, content: e.message + (detalhes ? "\n" + detalhes : "") });
     } finally {
+      renderConversa();
       btn.disabled = false;
     }
   }
@@ -512,6 +640,10 @@
     b.addEventListener("click", () => sendChat(b.dataset.prompt));
   });
   document.getElementById("btnSendChat").addEventListener("click", () => sendChat());
+  document.getElementById("chatInput").addEventListener("keydown", (ev) => {
+    if (ev.key === "Enter" && (ev.ctrlKey || ev.metaKey)) sendChat();
+  });
+  document.getElementById("btnNewChat").addEventListener("click", novaConversa);
   document.getElementById("btnCopyReply").addEventListener("click", () => {
     if (state.lastReply) navigator.clipboard.writeText(state.lastReply);
   });
@@ -522,7 +654,7 @@
     searchTimer = setTimeout(() => loadChatEditais(e.target.value), 250);
   });
 
-  // ABA 2: KB JSON
+  // ---- Base JSON ----
   async function loadKb() {
     const q = document.getElementById("kbSearch").value.trim();
     const axis = document.getElementById("kbAxis").value;
@@ -534,11 +666,12 @@
     document.getElementById("kbCount").textContent = `${items.length} editais estruturados retornados do D1`;
     const listEl = document.getElementById("kbList");
     listEl.innerHTML = items.map(it => `
-      <div class="edital-item" data-kbid="${it.id}">
+      <div class="edital-item" data-kbid="${Number(it.id)}" tabindex="0" role="button">
         <div>
           <span class="badge b-ent">${esc(it.entity)} ${esc(it.year)}</span>
           ${axisBadge(it.axis)}
           <span class="badge b-pj">${esc(it.modality)}</span>
+          ${janelaBadge(it.status_window)}
           ${it.max_value_str ? `<span class="badge b-val">${esc(it.max_value_str)}</span>` : ""}
         </div>
         <div style="font-weight:600; margin-top:4px;">${esc(it.title)}</div>
@@ -552,7 +685,8 @@
         const det = document.getElementById("kbDetail");
         det.innerHTML = `
           <h3>[${esc(ed.entity)} · ${esc(ed.year)}] ${esc(ed.title)}</h3>
-          <p style="font-size:0.83rem;"><strong>Arquivo:</strong> <code>${esc(ed.filename)}</code> · <strong>Valor:</strong> ${esc(ed.max_value_str || "N/I")} · <strong>Prazo:</strong> ${esc(ed.deadline_hint || "N/I")}</p>
+          <p style="font-size:0.83rem;"><strong>Arquivo:</strong> <code>${esc(ed.filename)}</code> · <strong>Valor:</strong> ${esc(ed.max_value_str || "N/I")} · <strong>Prazo:</strong> ${esc(ed.deadline_hint || "N/I")}
+          ${ed.source_url ? ` · <a href="${esc(ed.source_url)}" target="_blank" rel="noopener noreferrer">fonte original</a>` : ""}</p>
           <div style="display:flex; gap:8px; margin-bottom:10px;">
             <button class="btn btn-primary" id="btnDlJson">Baixar .json</button>
             <button class="btn" id="btnSendToChat">Abrir no Chat de Propostas</button>
@@ -582,19 +716,26 @@
   }
   document.getElementById("btnKbSearch").addEventListener("click", loadKb);
 
-  // ABA 3: NEWSLETTER
+  // ---- Newsletter ----
   async function loadNewsletters() {
     const res = await apiGet("/api/newsletter");
     const items = res.items || [];
-    document.getElementById("newsletterList").innerHTML = items.map(nl => `
+    document.getElementById("newsletterList").innerHTML = items.map(nl => {
+      let fontes = [];
+      try { fontes = JSON.parse(nl.sources_json || "[]"); } catch { fontes = []; }
+      const fontesHtml = fontes.length
+        ? `<div style="margin-bottom:6px;">${fontes.map((f) => `<span class="badge ${f.ok ? "b-env" : "b-open"}" title="${esc(f.erro || `${f.itens} itens em ${f.ms} ms`)}">${esc(f.entidade)} ${f.ok ? "✓" : "✗"}</span>`).join("")}</div>`
+        : "";
+      return `
       <div class="panel" style="margin-bottom:12px; background:#f8fafc;">
-        <div style="display:flex; justify-content:space-between; margin-bottom:6px;">
+        <div style="display:flex; justify-content:space-between; margin-bottom:6px; flex-wrap:wrap; gap:6px;">
           <strong>Edição: ${esc(nl.week_label)}</strong>
-          <span class="badge b-ent">Novidades: ${nl.new_count} · ${esc((nl.created_at || "").slice(0, 16))}</span>
+          <span class="badge b-ent">Novidades: ${Number(nl.new_count) || 0} · ${esc((nl.created_at || "").slice(0, 16))}</span>
         </div>
+        ${fontesHtml}
         <div style="white-space:pre-wrap; font-size:0.86rem;">${esc(nl.digest_markdown)}</div>
-      </div>
-    `).join("") || "<p>Nenhuma edição gerada ainda.</p>";
+      </div>`;
+    }).join("") || "<p>Nenhuma edição gerada ainda.</p>";
   }
 
   document.getElementById("btnRunRadar").addEventListener("click", async () => {
@@ -602,12 +743,10 @@
     btn.disabled = true;
     btn.textContent = "Varrendo portais...";
     try {
-      const r = await fetch("/api/newsletter/run", { method: "POST" });
-      const d = await r.json();
-      if (!r.ok) throw new Error(d.error || "Falha no radar");
+      const d = await api("/api/newsletter/run", { method: "POST" });
       await loadNewsletters();
-      await loadHealth();
-      alert(`Varredura concluída: ${d.discoveredRelevant} relevantes encontrados, ${d.newlyInserted} inéditos adicionados.`);
+      await loadStatus();
+      alert(`Varredura concluída: ${d.relevantes} relevantes, ${d.inseridos} inéditos adicionados, ${d.fontesComFalha} fonte(s) com falha${d.emailEnviado ? ", boletim enviado por e-mail" : ""}.`);
     } catch (e) {
       alert("Erro: " + e.message);
     } finally {
@@ -616,23 +755,37 @@
     }
   });
 
-  // ABA 4: PROPOSTAS
+  // ---- Propostas ----
   async function loadProposals() {
     const res = await apiGet("/api/proposals");
     const items = res.items || [];
-    document.getElementById("proposalsList").innerHTML = items.map(p => `
+    const el = document.getElementById("proposalsList");
+    el.innerHTML = items.map(p => `
       <div class="panel" style="margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:6px;">
-          <strong>#${p.id} — ${esc(p.title)}</strong>
-          <span class="badge b-ent">${esc(p.model_used)} · ${esc((p.created_at || "").slice(0, 16))}</span>
+          <strong>#${Number(p.id)} — ${esc(p.title)}</strong>
+          <span>
+            <span class="badge b-ent">${esc(p.model_used)} · ${esc((p.created_at || "").slice(0, 16))}${p.tokens_out ? ` · ${Number(p.tokens_in) || 0}/${Number(p.tokens_out)} tokens` : ""}</span>
+            <button class="btn" data-copiar="${Number(p.id)}" style="padding:3px 8px;">Copiar</button>
+            <button class="btn" data-apagar="${Number(p.id)}" style="padding:3px 8px;">Apagar</button>
+          </span>
         </div>
         <div style="white-space:pre-wrap; font-size:0.85rem; background:#f8fafc; padding:10px; border-radius:8px; max-height:320px; overflow:auto;">${esc(p.proposal_markdown)}</div>
       </div>
     `).join("") || "<p style='color:var(--muted)'>Nenhuma proposta salva ainda.</p>";
+    el.querySelectorAll("[data-copiar]").forEach((b) => b.addEventListener("click", () => {
+      const p = items.find((x) => x.id === Number(b.dataset.copiar));
+      if (p) navigator.clipboard.writeText(p.proposal_markdown);
+    }));
+    el.querySelectorAll("[data-apagar]").forEach((b) => b.addEventListener("click", async () => {
+      if (!confirm(`Apagar a proposta #${b.dataset.apagar}?`)) return;
+      await api(`/api/proposals/${b.dataset.apagar}`, { method: "DELETE" });
+      loadProposals();
+    }));
   }
   document.getElementById("btnRefreshProposals").addEventListener("click", loadProposals);
 
-  // TABS
+  // ---- Abas ----
   document.querySelectorAll(".tab-btn").forEach(btn => {
     btn.addEventListener("click", () => {
       document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
@@ -641,14 +794,17 @@
       ["chat", "kb", "newsletter", "proposals"].forEach(t => {
         document.getElementById("tab-" + t).style.display = t === target ? "block" : "none";
       });
-      if (target === "kb") loadKb();
-      if (target === "newsletter") loadNewsletters();
-      if (target === "proposals") loadProposals();
+      const erro = (e) => console.error(e);
+      if (target === "kb") loadKb().catch(erro);
+      if (target === "newsletter") loadNewsletters().catch(erro);
+      if (target === "proposals") loadProposals().catch(erro);
     });
   });
 
-  loadHealth();
-  loadChatEditais();
+  async function iniciar() {
+    if (await loadStatus()) loadChatEditais().catch((e) => console.error(e));
+  }
+  iniciar();
 })();
 </script>
 </body>
