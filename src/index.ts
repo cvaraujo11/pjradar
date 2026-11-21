@@ -136,43 +136,175 @@ async function findSimilarEditais(db: D1Database, target: EditalRow, limit = 5):
   return fallback.results ?? [];
 }
 
+const LEGACY_GEMINI_MODEL_MAP: Record<string, string> = {
+  "gemini-2.5-flash": "gemini-3.8-flash",
+  "gemini-2.0-flash": "gemini-3.8-flash",
+  "gemini-1.5-flash": "gemini-3.8-flash",
+};
+
+function normalizeGeminiModel(model: string): string {
+  const clean = model.replace(/^models\//, "").trim();
+  return LEGACY_GEMINI_MODEL_MAP[clean] || clean || "gemini-3.8-flash";
+}
+
+async function invokeGeminiOnce(
+  apiKey: string,
+  cleanModel: string,
+  systemPrompt: string,
+  userPrompt: string
+): Promise<{ ok: boolean; status: number; text?: string; errorMsg?: string }> {
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(cleanModel)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+  try {
+    const resp = await fetch(endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      signal: AbortSignal.timeout(15000),
+      body: JSON.stringify({
+        systemInstruction: { parts: [{ text: systemPrompt }] },
+        contents: [{ role: "user", parts: [{ text: userPrompt }] }],
+        generationConfig: {
+          temperature: 0.35,
+          maxOutputTokens: 4096,
+        },
+      }),
+    });
+
+    const payload = (await resp.json()) as {
+      candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>;
+      error?: { message?: string; status?: string };
+    };
+
+    if (!resp.ok || payload.error) {
+      return {
+        ok: false,
+        status: resp.status,
+        errorMsg: payload.error?.message || `HTTP ${resp.status}`,
+      };
+    }
+
+    const parts = payload.candidates?.[0]?.content?.parts || [];
+    const text = parts.map((p) => p.text || "").join("\n").trim();
+    if (!text) {
+      return { ok: false, status: resp.status, errorMsg: "Gemini API retornou resposta vazia." };
+    }
+    return { ok: true, status: resp.status, text };
+  } catch (err) {
+    return {
+      ok: false,
+      status: 504,
+      errorMsg: err instanceof Error ? err.message : String(err),
+    };
+  }
+}
+
+const PREFERRED_MODEL_ORDER = [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash-lite",
+  "gemini-3.8-pro",
+  "gemini-2.5-pro",
+];
+
+function sleepMs(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function isTransientOrModelError(status: number, errorMsg: string): boolean {
+  return (
+    status === 404 ||
+    status === 429 ||
+    status === 500 ||
+    status === 503 ||
+    /high demand|overloaded|try again later|no longer available|not found|not supported|quota|rate/i.test(errorMsg)
+  );
+}
+
+async function discoverActiveGeminiModels(apiKey: string): Promise<string[]> {
+  try {
+    const r = await fetch(
+      `https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(apiKey)}`,
+      { signal: AbortSignal.timeout(5000) }
+    );
+    if (!r.ok) return [];
+    const data = (await r.json()) as {
+      models?: Array<{ name?: string; supportedGenerationMethods?: string[] }>;
+    };
+    const raw = (data.models || [])
+      .filter((m) => (m.supportedGenerationMethods || []).includes("generateContent"))
+      .map((m) => (m.name || "").replace(/^models\//, ""))
+      .filter(
+        (n) =>
+          Boolean(n) &&
+          /gemini/i.test(n) &&
+          !/tts|image|embedding|aqa|audio|robotics|computer-use|gemini-2\.5-flash$|gemini-2\.0-flash/i.test(n)
+      );
+
+    // Ordena priorizando os modelos flash rápidos para responder dentro do SLA HTTP
+    const rank = (name: string): number => {
+      const idx = PREFERRED_MODEL_ORDER.indexOf(name);
+      if (idx !== -1) return idx;
+      if (/3\.8.*flash/i.test(name)) return 10;
+      if (/3\..*flash/i.test(name)) return 15;
+      if (/flash/i.test(name)) return 20;
+      if (/pro/i.test(name)) return 30;
+      return 50;
+    };
+    return Array.from(new Set(raw)).sort((a, b) => rank(a) - rank(b));
+  } catch {
+    return [];
+  }
+}
+
 async function callGemini(
   apiKey: string,
   model: string,
   systemPrompt: string,
   userPrompt: string
 ): Promise<{ text: string; modelUsed: string }> {
-  const cleanModel = model.replace(/^models\//, "");
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(cleanModel)}:generateContent?key=${encodeURIComponent(apiKey)}`;
-  const resp = await fetch(endpoint, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      systemInstruction: { parts: [{ text: systemPrompt }] },
-      contents: [{ role: "user", parts: [{ text: userPrompt }] }],
-      generationConfig: {
-        temperature: 0.35,
-        maxOutputTokens: 4096,
-      },
-    }),
-  });
+  const initialModel = normalizeGeminiModel(model);
+  const tried = new Set<string>();
 
-  const payload = (await resp.json()) as {
-    candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>;
-    error?: { message?: string; status?: string };
+  const attempt = async (m: string) => {
+    tried.add(m);
+    return invokeGeminiOnce(apiKey, m, systemPrompt, userPrompt);
   };
 
-  if (!resp.ok || payload.error) {
-    const errMsg = payload.error?.message || `HTTP ${resp.status}`;
-    throw new Error(`Gemini API erro (${cleanModel}): ${errMsg}`);
+  let res = await attempt(initialModel);
+  if (res.ok && res.text) {
+    return { text: res.text, modelUsed: `gemini:${initialModel}` };
   }
 
-  const parts = payload.candidates?.[0]?.content?.parts || [];
-  const text = parts.map((p) => p.text || "").join("\n").trim();
-  if (!text) {
-    throw new Error("Gemini API retornou resposta vazia.");
+  // 1. Em pico temporário (503 / high demand / overloaded), aguarda 600ms e tenta 1 retry rápido no mesmo modelo
+  if (res.status === 503 || /high demand|overloaded/i.test(res.errorMsg || "")) {
+    await sleepMs(600);
+    res = await invokeGeminiOnce(apiKey, initialModel, systemPrompt, userPrompt);
+    if (res.ok && res.text) {
+      return { text: res.text, modelUsed: `gemini:${initialModel}` };
+    }
   }
-  return { text, modelUsed: `gemini:${cleanModel}` };
+
+  // 2. Se a API recomendou explicitamente outro modelo ("use models/X"), tenta X
+  const recMatch = (res.errorMsg || "").match(/use\s+models\/([a-zA-Z0-9._-]+)/i);
+  if (recMatch && recMatch[1] && !tried.has(recMatch[1])) {
+    const rec = recMatch[1];
+    res = await attempt(rec);
+    if (res.ok && res.text) {
+      return { text: res.text, modelUsed: `gemini:${rec}` };
+    }
+  }
+
+  // 3. Cascata dinâmica usando modelos ativos de /v1beta/models (máximo 2 alternativas rápidas antes de cair no Workers AI)
+  if (isTransientOrModelError(res.status, res.errorMsg || "")) {
+    const discovered = await discoverActiveGeminiModels(apiKey);
+    const alternatives = discovered.filter((m) => !tried.has(m)).slice(0, 2);
+    for (const alt of alternatives) {
+      res = await attempt(alt);
+      if (res.ok && res.text) {
+        return { text: res.text, modelUsed: `gemini:${alt}` };
+      }
+    }
+  }
+
+  throw new Error(`Gemini API erro (${initialModel}): ${res.errorMsg || "Falha desconhecida"}`);
 }
 
 async function callWorkersAI(
@@ -494,7 +626,7 @@ async function runWeeklyRadar(env: RuntimeEnv, ctx: ExecutionContext): Promise<{
     try {
       const llm = await callGemini(
         env.GEMINI_API_KEY,
-        env.GEMINI_MODEL || "gemini-2.5-flash",
+        env.GEMINI_MODEL || "gemini-3.8-flash",
         "Você gera boletins semanais objetivos de editais e termos de referência para uma consultoria de TI/Dados e Gestão Ambiental na Caatinga.",
         `Resuma os editais abaixo em tópicos claros com recomendação de prioridade (Alta/Média) para o perfil do usuário:\n\n${digestMarkdown}`
       );
@@ -543,7 +675,7 @@ export default {
           d1_editais_count: countRow?.total ?? 0,
           r2_index_present: Boolean(r2Head),
           gemini_server_key_configured: Boolean(env.GEMINI_API_KEY),
-          gemini_default_model: env.GEMINI_MODEL || "gemini-2.5-flash",
+          gemini_default_model: normalizeGeminiModel(env.GEMINI_MODEL || "gemini-3.8-flash"),
           last_newsletter: nlRow || null,
         });
       }
@@ -747,11 +879,24 @@ export default {
 
         const headerKey = request.headers.get("x-gemini-api-key") || "";
         const apiKey = (body.geminiApiKey || headerKey || env.GEMINI_API_KEY || "").trim();
-        const preferredModel = (body.geminiModel || env.GEMINI_MODEL || "gemini-2.5-flash").trim();
+        const preferredModel = normalizeGeminiModel(body.geminiModel || env.GEMINI_MODEL || "gemini-3.8-flash");
 
         let reply: { text: string; modelUsed: string };
         if (apiKey) {
-          reply = await callGemini(apiKey, preferredModel, systemPrompt, userMessage);
+          try {
+            reply = await callGemini(apiKey, preferredModel, systemPrompt, userMessage);
+          } catch (gemErr) {
+            const gemMsg = gemErr instanceof Error ? gemErr.message : String(gemErr);
+            if (/API key|invalid|permission|unauthorized/i.test(gemMsg)) {
+              throw gemErr;
+            }
+            console.error(JSON.stringify({ message: "gemini_cascade_fallback_to_workers_ai", error: gemMsg }));
+            const fb = await callWorkersAI(env.AI, systemPrompt, userMessage);
+            reply = {
+              text: fb.text,
+              modelUsed: "workers-ai:llama-3.3-70b (fallback de pico Gemini)",
+            };
+          }
         } else {
           reply = await callWorkersAI(env.AI, systemPrompt, userMessage);
         }

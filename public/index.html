@@ -223,10 +223,11 @@
     </div>
     <div class="key-box">
       <input id="geminiKey" type="password" placeholder="Cole sua GEMINI_API_KEY (AI Studio)..." style="width:240px;" />
-      <select id="geminiModel" style="width:165px;">
-        <option value="gemini-2.5-flash">gemini-2.5-flash</option>
+      <select id="geminiModel" style="width:185px;">
+        <option value="gemini-3.8-flash">gemini-3.8-flash</option>
+        <option value="gemini-3.8-flash-lite">gemini-3.8-flash-lite</option>
+        <option value="gemini-3.8-pro">gemini-3.8-pro</option>
         <option value="gemini-2.5-pro">gemini-2.5-pro</option>
-        <option value="gemini-2.0-flash">gemini-2.0-flash</option>
       </select>
       <button class="btn" id="btnSaveKey" style="padding:6px 10px;">Salvar Key</button>
     </div>
@@ -358,8 +359,12 @@
   const geminiModelSelect = document.getElementById("geminiModel");
 
   geminiKeyInput.value = localStorage.getItem(KEY_STORAGE) || "";
-  if (localStorage.getItem(MODEL_STORAGE)) {
-    geminiModelSelect.value = localStorage.getItem(MODEL_STORAGE);
+  const savedModel = localStorage.getItem(MODEL_STORAGE);
+  if (savedModel === "gemini-2.5-flash" || savedModel === "gemini-2.0-flash") {
+    localStorage.setItem(MODEL_STORAGE, "gemini-3.8-flash");
+    geminiModelSelect.value = "gemini-3.8-flash";
+  } else if (savedModel) {
+    geminiModelSelect.value = savedModel;
   }
 
   document.getElementById("btnSaveKey").addEventListener("click", () => {
