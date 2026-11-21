@@ -4,6 +4,10 @@
   "main": "src/index.ts",
   "compatibility_date": "2026-11-21",
   "compatibility_flags": ["nodejs_compat"],
+  // Só o domínio próprio atende: o endereço *.workers.dev e as URLs de prévia ficariam fora do
+  // Cloudflare Access e abririam a API (ver src/auth.ts).
+  "workers_dev": false,
+  "preview_urls": false,
   "observability": {
     "enabled": true,
     "logs": {
@@ -35,6 +39,19 @@
   "ai": {
     "binding": "AI"
   },
+  // Limite de chamadas ao LLM e ao radar por pessoa (e-mail do Access) ou IP: 20 por minuto.
+  "ratelimits": [
+    {
+      "name": "LIMITE_LLM",
+      "namespace_id": "4101",
+      "simple": { "limit": 20, "period": 60 }
+    }
+  ],
+  // Boletim por e-mail: descomente depois de verificar NEWSLETTER_RECIPIENT como endereço de destino
+  // no Email Routing de terrasolta.eco.br (envio para endereço verificado é gratuito).
+  // "send_email": [
+  //   { "name": "EMAIL", "destination_address": "claudiovinicius.unilab@gmail.com" }
+  // ],
   "triggers": {
     "crons": ["0 11 * * 1"]
   },
@@ -47,6 +64,12 @@
   ],
   "vars": {
     "GEMINI_MODEL": "gemini-3.8-flash",
+    "DEEPSEEK_MODEL": "deepseek-flash",
+    "QWEN_MODEL": "qwen3.7-plus",
+    "DASHSCOPE_BASE_URL": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+    // Ordem de fallback quando o provedor escolhido falha (os sem chave são pulados).
+    "LLM_ORDEM": "gemini,deepseek,qwen,workers-ai",
+    "NEWSLETTER_REMETENTE": "radar@terrasolta.eco.br",
     "NEWSLETTER_RECIPIENT": "claudiovinicius.unilab@gmail.com"
   }
 }
