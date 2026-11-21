@@ -6,14 +6,24 @@ import type { AppEnv } from "../env";
 import { classificarStatus, ErroLlm, semSegredos, type ContextoLlm, type PedidoLlm, type Provedor, type RespostaLlm } from "./tipos";
 
 /** Sugestões iniciais; a lista real vem de ListModels (listarModelosGemini). */
-const MODELOS_GEMINI = ["gemini-3.8-flash", "gemini-3.8-pro", "gemini-2.5-pro"];
+const MODELOS_GEMINI = ["gemini-3.8-flash", "gemini-flash-latest", "gemini-pro-latest", "gemini-2.5-pro"];
 
-const NAO_TEXTO = /tts|image|embedding|aqa|audio|robotics|computer-use|live|native|veo|imagen|learnlm|gemma/i;
+const NAO_TEXTO = /tts|image|embedding|aqa|audio|robotics|computer-use|live|native|veo|imagen|learnlm|gemma|banana|transcribe|customtools/i;
 
 /** Ordem de preferência para reserva: flash (rápido) antes de pro. */
 export function ordenarModelosGemini(nomes: string[]): string[] {
-  const peso = (n: string) => (/flash-lite/i.test(n) ? 1 : /flash/i.test(n) ? 0 : /pro/i.test(n) ? 2 : 3);
+  const peso = (n: string) => {
+    let p = /flash-lite/i.test(n) ? 1 : /flash/i.test(n) ? 0 : /pro/i.test(n) ? 2 : 3;
+    if (/-latest$/i.test(n)) p -= 0.5; // alias estável mantido pelo Google
+    if (/preview|exp|omni|-(neon|argon|carbon|hydrogen)\b/i.test(n)) p += 4; // prévias e codinomes por último
+    return p;
+  };
   return [...new Set(nomes)].sort((a, b) => peso(a) - peso(b) || b.localeCompare(a, "en", { numeric: true }));
+}
+
+/** Gemini 3 e 4 (e os aliases -latest) aceitam thinkingLevel; o 2.5 usa thinkingBudget e fica no padrão. */
+export function aceitaThinkingLevel(modelo: string): boolean {
+  return /^gemini-(3|4)|^gemini-(flash|pro|flash-lite)-latest$/i.test(modelo);
 }
 
 let cacheModelos: { chave: string; nomes: string[]; expiraEm: number } | null = null;
@@ -63,21 +73,44 @@ interface RespostaGemini {
   error?: { message?: string; status?: string };
 }
 
-export function montarCorpoGemini(pedido: PedidoLlm): Record<string, unknown> {
+export function montarCorpoGemini(pedido: PedidoLlm, modelo = "", comThinking = true): Record<string, unknown> {
+  const generationConfig: Record<string, unknown> = {
+    temperature: pedido.temperatura ?? 0.35,
+    maxOutputTokens: pedido.maxTokens ?? 8192,
+  };
+  // O padrão desses modelos é pensar em nível "medium", o que levava ~60 s até para responder "ok".
+  if (comThinking && aceitaThinkingLevel(modelo)) {
+    generationConfig.thinkingConfig = { thinkingLevel: pedido.raciocinio ? "high" : "low" };
+  }
   return {
     systemInstruction: { parts: [{ text: pedido.system }] },
     contents: pedido.mensagens.map((m) => ({
       role: m.role === "assistant" ? "model" : "user",
       parts: [{ text: m.content }],
     })),
-    generationConfig: {
-      temperature: pedido.temperatura ?? 0.35,
-      maxOutputTokens: pedido.maxTokens ?? 8192,
-    },
+    generationConfig,
   };
 }
 
 async function chamarUmaVez(pedido: PedidoLlm, modelo: string, chave: string, ctx: ContextoLlm): Promise<RespostaLlm> {
+  try {
+    return await chamarComCorpo(pedido, modelo, chave, ctx, true);
+  } catch (err) {
+    // Modelo que não aceita thinkingLevel responde 400 citando o campo: repete sem ele.
+    if (err instanceof ErroLlm && err.status === 400 && /thinking/i.test(err.message)) {
+      return chamarComCorpo(pedido, modelo, chave, ctx, false);
+    }
+    throw err;
+  }
+}
+
+async function chamarComCorpo(
+  pedido: PedidoLlm,
+  modelo: string,
+  chave: string,
+  ctx: ContextoLlm,
+  comThinking: boolean
+): Promise<RespostaLlm> {
   const url = `${baseGemini(ctx.env)}/models/${encodeURIComponent(modelo)}:generateContent`;
   const headers: Record<string, string> = { "Content-Type": "application/json", "x-goog-api-key": chave };
   if (ctx.env.CF_AIG_TOKEN && url.startsWith("https://gateway.ai.cloudflare.com/")) {
@@ -89,7 +122,7 @@ async function chamarUmaVez(pedido: PedidoLlm, modelo: string, chave: string, ct
     resp = await ctx.buscar(url, {
       method: "POST",
       headers,
-      body: JSON.stringify(montarCorpoGemini(pedido)),
+      body: JSON.stringify(montarCorpoGemini(pedido, modelo, comThinking)),
       signal: AbortSignal.timeout(ctx.timeoutMs),
     });
   } catch (err) {

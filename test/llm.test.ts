@@ -114,12 +114,29 @@ describe("Gemini", () => {
     expect(chamadas).toHaveLength(3);
   });
 
-  it("ordena flash antes de pro e filtra modelos que não são de texto", () => {
-    expect(ordenarModelosGemini(["gemini-9-pro", "gemini-9-flash-lite", "gemini-9-flash"])).toEqual([
-      "gemini-9-flash",
-      "gemini-9-flash-lite",
-      "gemini-9-pro",
+  it("ordena flash antes de pro, alias -latest primeiro e prévias por último", () => {
+    expect(
+      ordenarModelosGemini(["gemini-9-pro", "gemini-omni-flash-preview", "gemini-9-flash-lite", "gemini-9-flash", "gemini-flash-latest"])
+    ).toEqual(["gemini-flash-latest", "gemini-9-flash", "gemini-9-flash-lite", "gemini-9-pro", "gemini-omni-flash-preview"]);
+  });
+
+  it("pede pensamento baixo nos Gemini 3/4 (alto com raciocínio) e nada no 2.5", () => {
+    const cfg = (modelo: string, raciocinio = false) =>
+      (montarCorpoGemini({ ...pedido, raciocinio }, modelo).generationConfig as Record<string, unknown>).thinkingConfig;
+    expect(cfg("gemini-3.8-flash")).toEqual({ thinkingLevel: "low" });
+    expect(cfg("gemini-3.8-flash", true)).toEqual({ thinkingLevel: "high" });
+    expect(cfg("gemini-flash-latest")).toEqual({ thinkingLevel: "low" });
+    expect(cfg("gemini-2.5-pro")).toBeUndefined();
+  });
+
+  it("se a API recusar thinkingLevel (400), repete sem o campo", async () => {
+    const { buscar, chamadas } = buscarFalso([
+      { status: 400, corpo: { error: { message: "Thinking level is not supported for this model." } } },
+      { status: 200, corpo: { candidates: [{ content: { parts: [{ text: "ok" }] } }] } },
     ]);
+    const r = await provedorGemini.gerar({ ...pedido, modelo: "gemini-3.8-flash" }, { env: { GEMINI_API_KEY: "k" } as AppEnv, buscar, timeoutMs: 1000 });
+    expect(r.texto).toBe("ok");
+    expect(JSON.parse(String(chamadas[1]!.init.body)).generationConfig.thinkingConfig).toBeUndefined();
   });
 
   it("normaliza modelos antigos e o corpo leva systemInstruction", () => {
