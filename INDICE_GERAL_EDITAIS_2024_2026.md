@@ -1,0 +1,130 @@
+# Índice Geral de Editais, Termos de Referência e Chamadas (2024–2026)
+
+- **Gerado em:** 2026-11-21T14:26:51
+- **Período coberto:** 01/01/2024 a 21/11/2026
+- **Entidades organizadas:** 28
+- **Total de itens em disco:** 15068 (9964 documentos binários PDF/ZIP/DOCX/XLSX + 5104 fichas `.md`)
+- **Volume total:** 6239.24 MB
+- **Arquivos inválidos/corrompidos removidos na auditoria:** 0
+
+## Resumo por Entidade e Ano
+
+| Entidade | 2024 | 2025 | 2026 | Total | Binários | Fichas `.md` | Tamanho (MB) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [ASSOCIACAO-CAATINGA](file:///home/eu/Área de trabalho/pjneles/ASSOCIACAO-CAATINGA/RESUMO_EDITAIS.md) | 44 | 8 | 6 | **58** | 18 | 40 | 125.21 |
+| [ASTEF](file:///home/eu/Área de trabalho/pjneles/ASTEF/RESUMO_EDITAIS.md) | 0 | 0 | 0 | **0** | 0 | 0 | 0.00 |
+| [CI-BRASIL](file:///home/eu/Área de trabalho/pjneles/CI-BRASIL/RESUMO_EDITAIS.md) | 12 | 12 | 19 | **43** | 2 | 41 | 0.59 |
+| [FADE-UFPE](file:///home/eu/Área de trabalho/pjneles/FADE-UFPE/RESUMO_EDITAIS.md) | 449 | 733 | 700 | **1882** | 1882 | 0 | 748.78 |
+| [FADESA](file:///home/eu/Área de trabalho/pjneles/FADESA/RESUMO_EDITAIS.md) | 0 | 0 | 13 | **13** | 0 | 13 | 0.07 |
+| [FADESP](file:///home/eu/Área de trabalho/pjneles/FADESP/RESUMO_EDITAIS.md) | 282 | 267 | 133 | **682** | 682 | 0 | 333.11 |
+| [FADEX](file:///home/eu/Área de trabalho/pjneles/FADEX/RESUMO_EDITAIS.md) | 52 | 51 | 166 | **269** | 112 | 157 | 70.28 |
+| [FADURPE](file:///home/eu/Área de trabalho/pjneles/FADURPE/RESUMO_EDITAIS.md) | 3 | 38 | 162 | **203** | 203 | 0 | 247.94 |
+| [FAIFCE](file:///home/eu/Área de trabalho/pjneles/FAIFCE/RESUMO_EDITAIS.md) | 11 | 86 | 110 | **207** | 4 | 203 | 8.75 |
+| [FAPESE](file:///home/eu/Área de trabalho/pjneles/FAPESE/RESUMO_EDITAIS.md) | 2 | 0 | 100 | **102** | 95 | 7 | 63.80 |
+| [FAPEX](file:///home/eu/Área de trabalho/pjneles/FAPEX/RESUMO_EDITAIS.md) | 84 | 92 | 154 | **330** | 312 | 18 | 130.40 |
+| [FBDS](file:///home/eu/Área de trabalho/pjneles/FBDS/RESUMO_EDITAIS.md) | 0 | 0 | 7 | **7** | 1 | 6 | 1.68 |
+| [FCPC](file:///home/eu/Área de trabalho/pjneles/FCPC/RESUMO_EDITAIS.md) | 20 | 15 | 14 | **49** | 48 | 1 | 45.86 |
+| [FEP](file:///home/eu/Área de trabalho/pjneles/FEP/RESUMO_EDITAIS.md) | 172 | 135 | 102 | **409** | 392 | 17 | 172.27 |
+| [FEST](file:///home/eu/Área de trabalho/pjneles/FEST/RESUMO_EDITAIS.md) | 97 | 125 | 166 | **388** | 388 | 0 | 242.51 |
+| [FGD](file:///home/eu/Área de trabalho/pjneles/FGD/RESUMO_EDITAIS.md) | 186 | 240 | 274 | **700** | 567 | 133 | 252.66 |
+| [FINATEC](file:///home/eu/Área de trabalho/pjneles/FINATEC/RESUMO_EDITAIS.md) | 598 | 427 | 380 | **1405** | 1389 | 16 | 425.63 |
+| [FSADU](file:///home/eu/Área de trabalho/pjneles/FSADU/RESUMO_EDITAIS.md) | 0 | 0 | 0 | **0** | 0 | 0 | 0.00 |
+| [FUNBIO](file:///home/eu/Área de trabalho/pjneles/FUNBIO/RESUMO_EDITAIS.md) | 299 | 126 | 399 | **824** | 592 | 232 | 548.61 |
+| [FUNDEPES](file:///home/eu/Área de trabalho/pjneles/FUNDEPES/RESUMO_EDITAIS.md) | 388 | 182 | 180 | **750** | 735 | 15 | 459.28 |
+| [FUNETEC-PB](file:///home/eu/Área de trabalho/pjneles/FUNETEC-PB/RESUMO_EDITAIS.md) | 233 | 201 | 238 | **672** | 672 | 0 | 302.17 |
+| [FUNPEC](file:///home/eu/Área de trabalho/pjneles/FUNPEC/RESUMO_EDITAIS.md) | 466 | 891 | 4002 | **5359** | 1500 | 3859 | 1168.76 |
+| [ICMBIO-MMA](file:///home/eu/Área de trabalho/pjneles/ICMBIO-MMA/RESUMO_EDITAIS.md) | 1 | 1 | 1 | **3** | 0 | 3 | 0.02 |
+| [IEB](file:///home/eu/Área de trabalho/pjneles/IEB/RESUMO_EDITAIS.md) | 89 | 52 | 23 | **164** | 124 | 40 | 406.95 |
+| [IPE](file:///home/eu/Área de trabalho/pjneles/IPE/RESUMO_EDITAIS.md) | 71 | 18 | 46 | **135** | 95 | 40 | 60.81 |
+| [ISPN](file:///home/eu/Área de trabalho/pjneles/ISPN/RESUMO_EDITAIS.md) | 67 | 85 | 61 | **213** | 148 | 65 | 421.58 |
+| [PaqTcPB](file:///home/eu/Área de trabalho/pjneles/PaqTcPB/RESUMO_EDITAIS.md) | 0 | 1 | 156 | **157** | 0 | 157 | 0.67 |
+| [WWF-BRASIL](file:///home/eu/Área de trabalho/pjneles/WWF-BRASIL/RESUMO_EDITAIS.md) | 0 | 0 | 44 | **44** | 3 | 41 | 0.85 |
+| **TOTAL GERAL** | **3626** | **3786** | **7656** | **15068** | **9964** | **5104** | **6239.24** |
+
+## Amostra de Destaques 2026 (TI, Dados, PJ, Caatinga e Gestão Ambiental)
+
+- **[ASSOCIACAO-CAATINGA]** `3-Edital-Programa-de-Voluntariado-associacao-caatinga.pdf` — 3 Edital – Programa de Voluntariado associacao caatinga ([origem](https://www.acaatinga.org.br/wp-content/uploads/3-Edital-Programa-de-Voluntariado-associacao-caatinga.pdf))
+- **[ASSOCIACAO-CAATINGA]** `Cartilha-Sistemas-Agroflorestais-na-Caatinga-no-clima-da-caatinga.pdf` — Cartilha Sistemas Agroflorestais na Caatinga- no clima da caatinga ([origem](https://www.acaatinga.org.br/wp-content/uploads/Cartilha-Sistemas-Agroflorestais-na-Caatinga-no-clima-da-caatinga.pdf))
+- **[ASSOCIACAO-CAATINGA]** `Lidiamarefeitodopastoreio2019.pdf` — Dia Nacional da Conservação do Solo: conheça os principais solos da Caatinga e sua importância para o Semiárido - Pastoreio contro ([origem](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1117177/1/Lidiamarefeitodopastoreio2019.pdf))
+- **[ASSOCIACAO-CAATINGA]** `TDR-PF-Coordenacao-de-Restauracao-Florestal.pdf` — TDR PF – Coordenação de Restauração Florestal ([origem](https://www.acaatinga.org.br/wp-content/uploads/TDR-PF-Coordenacao-de-Restauracao-Florestal.pdf))
+- **[ASSOCIACAO-CAATINGA]** `TDR-vagas-consultores-Observatorio-da-Carnauba.pdf` — TDR vagas consultores Observatorio da Carnauba ([origem](https://www.acaatinga.org.br/wp-content/uploads/TDR-vagas-consultores-Observatorio-da-Carnauba.pdf))
+- **[ASSOCIACAO-CAATINGA]** `ficha_tolypeutes_tricinctus.pdf` — Ações de conservação do tatu-bola: o retrospecto da Associação Caatinga - tatu-bola ([origem](https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_xenathra/cingulata/ficha_tolypeutes_tricinctus.pdf))
+- **[CI-BRASIL]** `TDR_56936-FY27_Preferencial_Asses._imprensa_e_gestÃ£o_de_crise.pdf` — Cadastro de fornecedores preferenciais de empresas especializadas na prestação de serviços de assessoria de comunicação, imprensa  ([origem](https://cdn.sanity.io/files/71jmx9y3/production/51506b0cd87a19a773fb5227fd390ab4dad26e5c.pdf))
+- **[CI-BRASIL]** `TdR_52387_FY26_ElaboraÃ§Ã£o_de_Projeto_ao_FA_(1).pdf` — Consultoria para elaboração de proposta de projeto ao Fundo Amazônia, visando o fortalecimento de organizações, negócios e ecossis ([origem](https://cdn.sanity.io/files/71jmx9y3/production/8487fd488c0d4334fb82c800f99ce6f7a1342cf3.pdf))
+- **[CI-BRASIL]** `ci-brasil-no-organic-festival-vitoria-regia-inspira-reflexao-sobre-cultura-territorio-e-conservacao-.md` — ci-brasil-no-organic-festival-vitoria-regia-inspira-reflexao-sobre-cultura-territorio-e-conservacao-.md
+- **[CI-BRASIL]** `conservacao-internacional-promove-eventos-de-conservacao-de-ecossistemas-costeiros-e-marinhos-na-new-york-climate-week.md` — conservacao-internacional-promove-eventos-de-conservacao-de-ecossistemas-costeiros-e-marinhos-na-new-york-climate-week.md
+- **[CI-BRASIL]** `declaracao-sobre-as-eleicoes-brasileiras-conservacao-internacional-ci-brasil-reafirma-seu-compromisso-com-a-conservacao-da-natureza-para-o-b.md` — declaracao-sobre-as-eleicoes-brasileiras-conservacao-internacional-ci-brasil-reafirma-seu-compromisso-com-a-conservacao-da-naturez
+- **[CI-BRASIL]** `modelo-para-financiar-a-conservacao-do-cerrado-e-debatido-na-cop31.md` — modelo-para-financiar-a-conservacao-do-cerrado-e-debatido-na-cop31.md
+- **[CI-BRASIL]** `movida-a-energia-humana.md` — movida-a-energia-humana.md
+- **[CI-BRASIL]** `na-cop31-conservacao-internacional-e-parceiros-entregam-cartas-a-lula-pela-criacao-de-areas-marinhas-e-costeiras-protegidas.md` — na-cop31-conservacao-internacional-e-parceiros-entregam-cartas-a-lula-pela-criacao-de-areas-marinhas-e-costeiras-protegidas.md
+- **[CI-BRASIL]** `noticiasci-brasil-participa-de-simposio-internacional-sobre-biodiversidade-em-alto-mar-e-implementacao-do-tratado-do-alto-mar-bbnj.md` — noticiasci-brasil-participa-de-simposio-internacional-sobre-biodiversidade-em-alto-mar-e-implementacao-do-tratado-do-alto-mar-bbnj
+- **[CI-BRASIL]** `oficina-reune-governo-federal-para-debater-solucoes-de-infraestrutura-verde-cinza-como-adaptacao-climatica-frente-a-elevacao-do-nivel-do-mar.md` — oficina-reune-governo-federal-para-debater-solucoes-de-infraestrutura-verde-cinza-como-adaptacao-climatica-frente-a-elevacao-do-ni
+- **[CI-BRASIL]** `programa-mulheres-indigenas-da-amazonia-abre-inscricoes-para-edicao-especial-com-foco-em-bioeconomia.md` — programa-mulheres-indigenas-da-amazonia-abre-inscricoes-para-edicao-especial-com-foco-em-bioeconomia.md
+- **[CI-BRASIL]** `restauracao-produtiva-no-centro-de-endemismo-belem.md` — restauracao-produtiva-no-centro-de-endemismo-belem.md
+- **[FADE-UFPE]** `1ª_CONVOCATÓRIA-2.pdf` — 1ª_CONVOCATÓRIA-2.pdf
+- **[FADE-UFPE]** `EDITAL_PACTO_56_2026_SISTEMATIZADOR_INSCRIÇÃO_PRELIMINAR.pdf` — EDITAL_PACTO_56_2026_SISTEMATIZADOR_INSCRIÇÃO_PRELIMINAR.pdf
+- **[FADE-UFPE]** `EDITAL_PACTO_56_2026_SISTEMATIZADOR_RESULTADO_FINAL.pdf` — EDITAL_PACTO_56_2026_SISTEMATIZADOR_RESULTADO_FINAL.pdf
+- **[FADE-UFPE]** `EDITAL_PACTO_56_2026_SISTEMATIZADOR_RESULTADO_FINAL_PRELIMINAR.pdf` — EDITAL_PACTO_56_2026_SISTEMATIZADOR_RESULTADO_FINAL_PRELIMINAR.pdf
+- **[FADESA]** `OrientaçõesDocumentos_e_acompanhamento_organize_seu_envioOrientações_para_preparar_arquivos,_proteger_dados_pessoais_e_manter_o_histórico_de._de_2026.md` — OrientaçõesDocumentos e acompanhamento: organize seu envioOrientações para preparar arquivos, proteger dados pessoais e manter o h ([origem](https://fadesa.org.br/documentos/guia-de-documentos-e-acompanhamento))
+- **[FADESP]** `ANEXO_VII_TERMO_DE_ANUÊNCIA.docx` — Edital nacional vai investir R$ 2,3 milhões na valorização das culturas da pesca artesanal ([origem](https://www.ineaf.ufpa.br/PDFs/noticias/2026_02_11/ANEXO%20VII_TERMO%20DE%20ANU%C3%8ANCIA.docx))
+- **[FADESP]** `ANEXO_VI_-DECLARAÇÃO_DE_RESIDÊNCIA.docx` — Edital nacional vai investir R$ 2,3 milhões na valorização das culturas da pesca artesanal ([origem](https://www.ineaf.ufpa.br/PDFs/noticias/2026_02_11/ANEXO%20VI%20-DECLARA%C3%87%C3%83O%20DE%20RESID%C3%8ANCIA.docx))
+- **[FADESP]** `AVISO-DE-EDITAL-DE-ABERTURA-DE-CONCURSO-PUBLICO-Diario-Oficial-dos-Municipios-do-Estado-do-Para.pdf` — AVISO DE EDITAL DE ABERTURA DE CONCURSO PÚBLICO – Diário Oficial dos Municípios do Estado do Pará ([origem](https://portalfadesp.org.br/wp-content/uploads/2026/11/AVISO-DE-EDITAL-DE-ABERTURA-DE-CONCURSO-PUBLICO-Diario-Oficial-dos-Municipios-do-Estado-do-Para.pdf))
+- **[FADESP]** `AVISO_09_2026_RETIFICADO_SEPLAD_SEFA-_Resultado-Final-Preliminar-do-Concurso_Candidato-Sub-Judice_Robson-Alves-Demoni-de-Sousa-Copia.pdf` — AVISO_09_2026_RETIFICADO_SEPLAD_SEFA _Resultado Final Preliminar do Concurso_Candidato Sub Judice_Robson Alves Demoni de Sousa – C ([origem](https://portalfadesp.org.br/wp-content/uploads/2026/08/AVISO_09_2026_RETIFICADO_SEPLAD_SEFA-_Resultado-Final-Preliminar-do-Concurso_Candidato-Sub-Judice_Robson-Alves-Demoni-de-Sousa-Copia.pdf))
+- **[FADESP]** `EDITAL-No-109-DE-18.06.2026-DOE-No-36.665-DE-19.06.2026-RESULTADO-FINAL-E-HOMOLOGACAO-DO-CONCURSO-ALESONIA.pdf` — EDITAL Nº 109 DE 18.06.2026 – DOE Nº 36.665 DE 19.06.2026 – RESULTADO FINAL E HOMOLOGAÇÃO DO CONCURSO – ALESÔNIA ([origem](https://portalfadesp.org.br/wp-content/uploads/2026/06/EDITAL-No-109-DE-18.06.2026-DOE-No-36.665-DE-19.06.2026-RESULTADO-FINAL-E-HOMOLOGACAO-DO-CONCURSO-ALESONIA.pdf))
+- **[FADESP]** `EDITAL-No-26-DE-08.06.2026-DOE-No-36.653-DE-09.06.2026-Resultado-Final-Definitivo-dos-Candidatos-com-Deficiencia-Classificados-e-Aprovados-n.pdf` — EDITAL Nº 26 DE 08.06.2026 – DOE Nº 36.653 DE 09.06.2026 – Resultado Final Definitivo dos Candidatos com Deficiência Classificados ([origem](https://portalfadesp.org.br/wp-content/uploads/2026/06/EDITAL-No-26-DE-08.06.2026-DOE-No-36.653-DE-09.06.2026-Resultado-Final-Definitivo-dos-Candidatos-com-Deficiencia-Classificados-e-Aprovados-no-Concurso-Publico.pdf))
+- **[FADESP]** `EDITAL_03_2026_SEPLAD_SEFA_-Retificacao-Conteudo-Programatico-Area-Fim_Publicado-no-DOE-No-36.497-DE-15.01.2026.pdf` — EDITAL_03_2026_SEPLAD_SEFA_ Retificação Conteúdo Programático Área Fim_Publicado no DOE Nº 36.497 DE 15.01.2026 ([origem](https://portalfadesp.org.br/wp-content/uploads/2026/01/EDITAL_03_2026_SEPLAD_SEFA_-Retificacao-Conteudo-Programatico-Area-Fim_Publicado-no-DOE-No-36.497-DE-15.01.2026.pdf))
+- **[FADESP]** `EDITAL_03_2026_SEPLAD_SEFA_-Retificacao-Conteudo-Programatico-Area-Fim_Publicado-no-DOE-No-36.497-DE-15.01.2026_ACESSIVEL_para_leitor_de_tel.pdf` — EDITAL_03_2026_SEPLAD_SEFA_ Retificação Conteúdo Programático Área Fim_Publicado no DOE Nº 36.497 DE 15.01.2026_ACESSIVEL_par ([origem](https://portalfadesp.org.br/wp-content/uploads/2026/02/EDITAL_03_2026_SEPLAD_SEFA_-Retificacao-Conteudo-Programatico-Area-Fim_Publicado-no-DOE-No-36.497-DE-15.01.2026_ACESSIVEL_para_leitor_de_tela_.pdf))
+- **[FADESP]** `PORTARIA-N°-17-2026_-RETIFICADA_COMISSAO-DE-HETEROIDENTIFICACAO_ITAITUBA.pdf` — PORTARIA N° 17-2026_ RETIFICADA_COMISSÃO DE HETEROIDENTIFICAÇÃO_ITAITUBA ([origem](https://portalfadesp.org.br/wp-content/uploads/2026/05/PORTARIA-N°-17-2026_-RETIFICADA_COMISSAO-DE-HETEROIDENTIFICACAO_ITAITUBA.pdf))
+- **[FADEX]** `FADEX_2026_EDITAL_DE_SELEÇÃO_DE_PARTICIPANTES_DO_PROJETO_“JUNTAS_POR_MAIS”.pdf` — EDITAL DE SELEÇÃO DE PARTICIPANTES DO PROJETO “JUNTAS POR MAIS” ([origem](https://storage.googleapis.com/fadex_institucional/publico/editais/antigos/f1a631ef763d58fbfc4eec2a674fa5465e0667896eca0228c71338303ae22b14.pdf))
+- **[FADEX]** `FADEX_2026_EDITAL_DE_SELEÇÃO_DE_PARTICIPANTES_DO_PROJETO_“QUEBRADEIRAS_DE_COCO”.pdf` — EDITAL DE SELEÇÃO DE PARTICIPANTES DO PROJETO “QUEBRADEIRAS DE COCO” ([origem](https://storage.googleapis.com/fadex_institucional/publico/editais/antigos/a9901a02a5bc2e1e439fc13b83c9755426bb5e7f0324cfaba30771d867b2d5b8.pdf))
+- **[FADEX]** `FADEX_2026_EDITAL_DE_SELEÇÃO_DE_PARTICIPANTES_PARA_O_PROGRAMA_“ACREDITA_NO_PRIMEI.pdf` — EDITAL DE SELEÇÃO DE PARTICIPANTES PARA O PROGRAMA “ACREDITA NO PRIMEIRO PASSO – QUALIFICA PIAUÍ” ([origem](https://storage.googleapis.com/fadex_institucional/publico/editais/antigos/88f8ead18afd21344d8247b62bbb7c074c670dbd98906db487874c068f4d0b5c.pdf))
+- **[FADEX]** `FADEX_2026_LISTA_DE_APROVADOS_-_GASTRONOMIA.pdf` — LISTA DE APROVADOS - GASTRONOMIA ([origem](https://storage.googleapis.com/fadex_institucional/publico/editais/antigos/542795aaab512c9407e1d7d7624ef2de2ebe04ae2def4027c9c3f02957e1a433.pdf))
+- **[FADEX]** `FADEX_2026_LISTA_DE_APROVADOS_-_GASTRONOMIA_f45b00.pdf` — LISTA DE APROVADOS - GASTRONOMIA ([origem](https://storage.googleapis.com/fadex_institucional/publico/editais/antigos/f45b0072b385170f44fdd63615b4a0fbd1110160c3f1c51142dc3b03524ebd5b.pdf))
+- **[FADEX]** `FADEX_2026_LISTA_DE_APROVADOS_-_INFORMÁTICA.pdf` — LISTA DE APROVADOS - INFORMÁTICA ([origem](https://storage.googleapis.com/fadex_institucional/publico/editais/antigos/b9881677f67d58dfa4c0d5de9898ad969410b5e65ca1b4c796d82f4605d0d5be.pdf))
+- **[FADEX]** `FADEX_2026_LISTA_DE_APROVADOS_-_INFORMÁTICA_1f10cf.pdf` — LISTA DE APROVADOS - INFORMÁTICA ([origem](https://storage.googleapis.com/fadex_institucional/publico/editais/antigos/1f10cf0f550c423ec9f8a6dcbf6300af4fa606f2e8158ca60b1f0fdf2c8744bb.pdf))
+- **[FADEX]** `editais_002-2026-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-meta-1.md` — editais_002-2026-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-meta-1.md
+- **[FADEX]** `editais_006-2026-processo-seletivo-simplificado-para-concessao-de-bolsas-bolsista-gastronomia-novo-oriente.md` — editais_006-2026-processo-seletivo-simplificado-para-concessao-de-bolsas-bolsista-gastronomia-novo-oriente.md
+- **[FADEX]** `editais_008-2026-processo-seletivo-simplificado-para-concessao-de-bolsas-bolsista-gastronomia-barras.md` — editais_008-2026-processo-seletivo-simplificado-para-concessao-de-bolsas-bolsista-gastronomia-barras.md
+- **[FADEX]** `editais_009-2026-processo-seletivo-simplificado-para-concessao-de-bolsas-bolsista-gastronomia-sao-pedro-do-piaui.md` — editais_009-2026-processo-seletivo-simplificado-para-concessao-de-bolsas-bolsista-gastronomia-sao-pedro-do-piaui.md
+- **[FADEX]** `editais_013-2026-edital-de-selecao-de-participantes-do-projeto-juntas-por-mais.md` — editais_013-2026-edital-de-selecao-de-participantes-do-projeto-juntas-por-mais.md
+- **[FADEX]** `editais_014-2026-edital-de-selecao-de-participantes-do-projeto-acredita-no-primeiro-passo-leites-do-piaui-desenvolvimento-e-consolidacao-da.md` — editais_014-2026-edital-de-selecao-de-participantes-do-projeto-acredita-no-primeiro-passo-leites-do-piaui-desenvolvimento-e-consol
+- **[FADEX]** `editais_015-2026-edital-de-selecao-de-participantes-do-projeto-juntas-por-mais.md` — editais_015-2026-edital-de-selecao-de-participantes-do-projeto-juntas-por-mais.md
+- **[FADEX]** `editais_017-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda.md` — editais_017-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda.md
+- **[FADEX]** `editais_16-2026-selecao-de-participantes-do-projeto-juntas-por-mais.md` — editais_16-2026-selecao-de-participantes-do-projeto-juntas-por-mais.md
+- **[FADEX]** `editais_18-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-baixa-gran.md` — editais_18-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-
+- **[FADEX]** `editais_19-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-miguel-alv.md` — editais_19-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-
+- **[FADEX]** `editais_22-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-parnaiba-p.md` — editais_22-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-
+- **[FADEX]** `editais_23-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-pedro-ii-p.md` — editais_23-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-
+- **[FADEX]** `editais_24-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-picos-pi.md` — editais_24-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-
+- **[FADEX]** `editais_25-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-teresina-p.md` — editais_25-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-
+- **[FADEX]** `editais_26-2026-edital-de-selecao-de-participantes-do-projeto-juntas-por-mais.md` — editais_26-2026-edital-de-selecao-de-participantes-do-projeto-juntas-por-mais.md
+- **[FADEX]** `editais_27-2026-edital-de-selecao-de-participantes-do-projeto-quebradeiras-de-coco.md` — editais_27-2026-edital-de-selecao-de-participantes-do-projeto-quebradeiras-de-coco.md
+- **[FADEX]** `editais_28-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-delta-mulher-protagonismo-feminino-incl.md` — editais_28-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-delta-mulher-protagonismo-fem
+- **[FADEX]** `editais_29-2026-edital-de-selecao-de-participantes-para-o-programa-acredita-no-primeiro-passo-qualifica-piaui.md` — editais_29-2026-edital-de-selecao-de-participantes-para-o-programa-acredita-no-primeiro-passo-qualifica-piaui.md
+- **[FADURPE]** `618_26_08_20_ufrpe_mpa_tilapia_em_tanques_aquisição_mat_lab.pdf` — 618_26_08_20_ufrpe_mpa_tilapia_em_tanques_aquisição_mat_lab.pdf
+- **[FADURPE]** `Edital_0092026_projeto_programa_de_melhoramento_genetico_eecac_TA_e_TR_vf.pdf` — Edital_0092026_projeto_programa_de_melhoramento_genetico_eecac_TA_e_TR_vf.pdf
+- **[FADURPE]** `Edital_0092026_projeto_programa_de_melhoramento_genetico_eecac_TA_e_TR_vf_errataI.pdf` — Edital_0092026_projeto_programa_de_melhoramento_genetico_eecac_TA_e_TR_vf_errataI.pdf
+- **[FADURPE]** `Edital_023_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_analista_com_errata_I.pdf` — Edital_023_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_analista_com_errata_I.pdf
+- **[FADURPE]** `Edital_023_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_analista_com_errata_II.pdf` — Edital_023_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_analista_com_errata_II.pdf
+- **[FADURPE]** `Edital_023_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_analista_vf.pdf` — Edital_023_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_analista_vf.pdf
+- **[FADURPE]** `Edital_024_2026_Univasf_Normatizacao-e-Implementacao-da-Regularizacao-Ambiental_mateiro_vf_com-errata-III.pdf` — Edital_024_2026_Univasf_Normatizacao-e-Implementacao-da-Regularizacao-Ambiental_mateiro_vf_com-errata-III.pdf
+- **[FADURPE]** `Edital_024_2026_Univasf_Normatizacao_e_Implementaca_da_Regularizacao_Ambiental_mateiro_com_errata_IV.pdf` — Edital_024_2026_Univasf_Normatizacao_e_Implementaca_da_Regularizacao_Ambiental_mateiro_com_errata_IV.pdf
+- **[FADURPE]** `Edital_024_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_mateiro_vf.pdf` — Edital_024_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_mateiro_vf.pdf
+- **[FADURPE]** `Edital_024_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_mateiro_vf_com_errata_I.pdf` — Edital_024_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_mateiro_vf_com_errata_I.pdf
+- **[FADURPE]** `Edital_024_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_mateiro_vf_com_errata_II.pdf` — Edital_024_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_mateiro_vf_com_errata_II.pdf
+- **[FADURPE]** `Edital_024_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_mateiro_vf_com_errata_III.pdf` — Edital_024_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_mateiro_vf_com_errata_III.pdf
+- **[FAPESE]** `2.7Portaria-No-14-2026-Dispoe-sobre-a-adocao-do-Decreto-no-8.241-de-21-de-maio-de-2014-como-regime-juridico-aplicavel-as-contratacoes-e-aqui.pdf` — 2.7Portaria Nº 14-2026 Dispõe sobre a adoção do Decreto no 8.241, de 21 de maio de 2014, como regime jurídico aplicável às contrat ([origem](https://www.fapese.org.br/wp-content/uploads/2026/10/2.7Portaria-No-14-2026-Dispoe-sobre-a-adocao-do-Decreto-no-8.241-de-21-de-maio-de-2014-como-regime-juridico-aplicavel-as-contratacoes-e-aquisicoes-da-FAPESE-e-da-outras-providencias.pdf))
+- **[FAPESE]** `679c5c99369bcef2d7e9e232c4cf80da.pdf` — Com atuação da Fapese, Programa Primeiro Emprego amplia acesso à qualificação em Sergipe - edital completo ([origem](https://www.se.gov.br/anexos/uploads/download/filename_novo/18066/679c5c99369bcef2d7e9e232c4cf80da.pdf))
+- **[FAPESE]** `ESTADOS-Relatorio-Tecnico-do-Ranking-de-Competitividade-dos-Estados.pdf` — Projeto apoiado pela Fapese utiliza a IA para monitoramento das condições das rodovias de Sergipe - Ranking de Competitividade dos ([origem](https://clp.org.br/wp-content/uploads/2026/08/ESTADOS-Relatorio-Tecnico-do-Ranking-de-Competitividade-dos-Estados.pdf))
+- **[FAPESE]** `Fapese_promove_palestra_sobre_o_Bolsa_Família_com_participação_da_secretária_nacional_Eliane_Aquino_Evento_acontece_no_dia_23_de_novembro,_à._a_fundação.md` — Fapese promove palestra sobre o Bolsa Família com participação da secretária nacional Eliane Aquino Evento acontece no dia 23 de n ([origem](https://www.fapese.org.br/fapese-promove-palestra-sobre-o-bolsa-familia-com-participacao-da-secretaria-nacional-eliane-aquino/))
+- **[FAPESE]** `Guia-do-Coordenador-de-Projetos-Fapese-v1.0-1.pdf` — Guia do Coordenador de Projetos Fapese v1.0 ([origem](https://www.fapese.org.br/wp-content/uploads/2026/03/Guia-do-Coordenador-de-Projetos-Fapese-v1.0-1.pdf))
+- **[FAPESE]** `Guia-do-Coordenador-de-Projetos-Fapese-v1.0.pdf` — Guia do Coordenador de Projetos Fapese v1.0 ([origem](https://www.fapese.org.br/wp-content/uploads/2026/03/Guia-do-Coordenador-de-Projetos-Fapese-v1.0.pdf))
+- **[FAPESE]** `Guia-do-Coordenador-de-Projetos-Fapese-v2.1.pdf` — Guia do Coordenador de Projetos Fapese (v2.1) ([origem](https://www.fapese.org.br/wp-content/uploads/2026/05/Guia-do-Coordenador-de-Projetos-Fapese-v2.1.pdf))
+- **[FAPESE]** `Portal_da_transparência.md` — Portal da transparência ([origem](https://fapese.conveniar.com.br/portaltransparencia/#processocompra))
+- **[FAPESE]** `Portaria-12-FAPESE-substituicao-coordenacao-de-projetos.docx-1.pdf` — Portaria 12 – FAPESE substituição coordenação de projetos.docx ([origem](https://www.fapese.org.br/wp-content/uploads/2026/08/Portaria-12-FAPESE-substituicao-coordenacao-de-projetos.docx-1.pdf))
+- **[FAPESE]** `RESULTADO_05-2026_assinado.pdf` — RESULTADO PRELIMINAR DO EDITAL 05 DE APOIO À PARTICIPAÇÃO EM EVENTOS ([origem](https://www.fapese.org.br/wp-content/uploads/2026/07/RESULTADO_05-2026__assinado.pdf))
+
+## Entidades sem arquivos publicados ou inacessíveis na origem
+
+- **ASTEF**: Domínio inacessível na checagem inicial (astef.ufc.br): DNS error ou HTTP 521. Tentadas alternativas sem sucesso. Pastas 2024/2025/2026 criadas vazias conforme diretrizes.
+- **FSADU**: Domínio inacessível na checagem inicial (fsadu.org.br): DNS error ou HTTP 521. Tentadas alternativas sem sucesso. Pastas 2024/2025/2026 criadas vazias conforme diretrizes.

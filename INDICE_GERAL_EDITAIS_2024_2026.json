@@ -1,0 +1,967 @@
+{
+  "generated_at": "2026-11-21T14:26:51",
+  "period": "2024-01-01 to 2026-11-21",
+  "total_entities": 28,
+  "totals": {
+    "2024": 3626,
+    "2025": 3786,
+    "2026": 7656,
+    "total_items": 15068,
+    "binary_documents": 9964,
+    "markdown_sheets": 5104,
+    "total_size_mb": 6239.24,
+    "corrupt_removed": 0
+  },
+  "entities": [
+    {
+      "entity": "ASSOCIACAO-CAATINGA",
+      "2024": 44,
+      "2025": 8,
+      "2026": 6,
+      "total": 58,
+      "binary_docs": 18,
+      "md_sheets": 40,
+      "size_mb": 125.21,
+      "notes": "Manifesto de editais 2024-2026 para ASSOCIACAO-CAATINGA | Coleta complementar concluída"
+    },
+    {
+      "entity": "ASTEF",
+      "2024": 0,
+      "2025": 0,
+      "2026": 0,
+      "total": 0,
+      "binary_docs": 0,
+      "md_sheets": 0,
+      "size_mb": 0.0,
+      "notes": "Domínio inacessível na checagem inicial (astef.ufc.br): DNS error ou HTTP 521. Tentadas alternativas sem sucesso. Pastas 2024/2025/2026 criadas vazias conforme diretrizes."
+    },
+    {
+      "entity": "CI-BRASIL",
+      "2024": 12,
+      "2025": 12,
+      "2026": 19,
+      "total": 43,
+      "binary_docs": 2,
+      "md_sheets": 41,
+      "size_mb": 0.59,
+      "notes": "Manifesto de editais 2024-2026 para CI-BRASIL | Coleta complementar concluída"
+    },
+    {
+      "entity": "FADE-UFPE",
+      "2024": 449,
+      "2025": 733,
+      "2026": 700,
+      "total": 1882,
+      "binary_docs": 1882,
+      "md_sheets": 0,
+      "size_mb": 748.78,
+      "notes": ""
+    },
+    {
+      "entity": "FADESA",
+      "2024": 0,
+      "2025": 0,
+      "2026": 13,
+      "total": 13,
+      "binary_docs": 0,
+      "md_sheets": 13,
+      "size_mb": 0.07,
+      "notes": "Coleta automatizada para FADESA (2024-2026)"
+    },
+    {
+      "entity": "FADESP",
+      "2024": 282,
+      "2025": 267,
+      "2026": 133,
+      "total": 682,
+      "binary_docs": 682,
+      "md_sheets": 0,
+      "size_mb": 333.11,
+      "notes": "Automated extraction for FADESP 2024-2026 | Coleta complementar concluída"
+    },
+    {
+      "entity": "FADEX",
+      "2024": 52,
+      "2025": 51,
+      "2026": 166,
+      "total": 269,
+      "binary_docs": 112,
+      "md_sheets": 157,
+      "size_mb": 70.28,
+      "notes": "Manifesto gerado a partir dos arquivos baixados. | Coleta complementar concluída"
+    },
+    {
+      "entity": "FADURPE",
+      "2024": 3,
+      "2025": 38,
+      "2026": 162,
+      "total": 203,
+      "binary_docs": 203,
+      "md_sheets": 0,
+      "size_mb": 247.94,
+      "notes": "Extração FADURPE WP Media (2024-2026)."
+    },
+    {
+      "entity": "FAIFCE",
+      "2024": 11,
+      "2025": 86,
+      "2026": 110,
+      "total": 207,
+      "binary_docs": 4,
+      "md_sheets": 203,
+      "size_mb": 8.75,
+      "notes": ""
+    },
+    {
+      "entity": "FAPESE",
+      "2024": 2,
+      "2025": 0,
+      "2026": 100,
+      "total": 102,
+      "binary_docs": 95,
+      "md_sheets": 7,
+      "size_mb": 63.8,
+      "notes": "Coleta completa para FAPESE (2024-2026) | Coleta complementar concluída"
+    },
+    {
+      "entity": "FAPEX",
+      "2024": 84,
+      "2025": 92,
+      "2026": 154,
+      "total": 330,
+      "binary_docs": 312,
+      "md_sheets": 18,
+      "size_mb": 130.4,
+      "notes": "Coleta automatizada para FAPEX (2024-2026) | Coleta complementar concluída"
+    },
+    {
+      "entity": "FBDS",
+      "2024": 0,
+      "2025": 0,
+      "2026": 7,
+      "total": 7,
+      "binary_docs": 1,
+      "md_sheets": 6,
+      "size_mb": 1.68,
+      "notes": "Manifesto de editais 2024-2026 para FBDS | Coleta complementar concluída"
+    },
+    {
+      "entity": "FCPC",
+      "2024": 20,
+      "2025": 15,
+      "2026": 14,
+      "total": 49,
+      "binary_docs": 48,
+      "md_sheets": 1,
+      "size_mb": 45.86,
+      "notes": ""
+    },
+    {
+      "entity": "FEP",
+      "2024": 172,
+      "2025": 135,
+      "2026": 102,
+      "total": 409,
+      "binary_docs": 392,
+      "md_sheets": 17,
+      "size_mb": 172.27,
+      "notes": "Coleta automatizada para FEP (2024-2026) | Coleta complementar concluída"
+    },
+    {
+      "entity": "FEST",
+      "2024": 97,
+      "2025": 125,
+      "2026": 166,
+      "total": 388,
+      "binary_docs": 388,
+      "md_sheets": 0,
+      "size_mb": 242.51,
+      "notes": "Automated extraction for FEST 2024-2026"
+    },
+    {
+      "entity": "FGD",
+      "2024": 186,
+      "2025": 240,
+      "2026": 274,
+      "total": 700,
+      "binary_docs": 567,
+      "md_sheets": 133,
+      "size_mb": 252.66,
+      "notes": "Coleta complementar concluída"
+    },
+    {
+      "entity": "FINATEC",
+      "2024": 598,
+      "2025": 427,
+      "2026": 380,
+      "total": 1405,
+      "binary_docs": 1389,
+      "md_sheets": 16,
+      "size_mb": 425.63,
+      "notes": "Automated extraction for FINATEC 2024-2026 | Coleta complementar concluída"
+    },
+    {
+      "entity": "FSADU",
+      "2024": 0,
+      "2025": 0,
+      "2026": 0,
+      "total": 0,
+      "binary_docs": 0,
+      "md_sheets": 0,
+      "size_mb": 0.0,
+      "notes": "Domínio inacessível na checagem inicial (fsadu.org.br): DNS error ou HTTP 521. Tentadas alternativas sem sucesso. Pastas 2024/2025/2026 criadas vazias conforme diretrizes."
+    },
+    {
+      "entity": "FUNBIO",
+      "2024": 299,
+      "2025": 126,
+      "2026": 399,
+      "total": 824,
+      "binary_docs": 592,
+      "md_sheets": 232,
+      "size_mb": 548.61,
+      "notes": "Downloaded 0 files and saved 0 edital sheets across 2024-2026."
+    },
+    {
+      "entity": "FUNDEPES",
+      "2024": 388,
+      "2025": 182,
+      "2026": 180,
+      "total": 750,
+      "binary_docs": 735,
+      "md_sheets": 15,
+      "size_mb": 459.28,
+      "notes": "Coleta completa para FUNDEPES (2024-2026) | Coleta complementar concluída"
+    },
+    {
+      "entity": "FUNETEC-PB",
+      "2024": 233,
+      "2025": 201,
+      "2026": 238,
+      "total": 672,
+      "binary_docs": 672,
+      "md_sheets": 0,
+      "size_mb": 302.17,
+      "notes": "Extração abrangente (WP REST, sitemaps, mídias e HTML sheets) para FUNETEC-PB (2024-2026). | Coleta complementar concluída"
+    },
+    {
+      "entity": "FUNPEC",
+      "2024": 466,
+      "2025": 891,
+      "2026": 4002,
+      "total": 5359,
+      "binary_docs": 1500,
+      "md_sheets": 3859,
+      "size_mb": 1168.76,
+      "notes": "Automated extraction for FUNPEC 2024-2026"
+    },
+    {
+      "entity": "ICMBIO-MMA",
+      "2024": 1,
+      "2025": 1,
+      "2026": 1,
+      "total": 3,
+      "binary_docs": 0,
+      "md_sheets": 3,
+      "size_mb": 0.02,
+      "notes": "Manifesto de editais 2024-2026 para ICMBIO-MMA | Coleta complementar concluída"
+    },
+    {
+      "entity": "IEB",
+      "2024": 89,
+      "2025": 52,
+      "2026": 23,
+      "total": 164,
+      "binary_docs": 124,
+      "md_sheets": 40,
+      "size_mb": 406.95,
+      "notes": "Manifesto de editais 2024-2026 para IEB | Coleta complementar concluída"
+    },
+    {
+      "entity": "IPE",
+      "2024": 71,
+      "2025": 18,
+      "2026": 46,
+      "total": 135,
+      "binary_docs": 95,
+      "md_sheets": 40,
+      "size_mb": 60.81,
+      "notes": "Manifesto de editais 2024-2026 para IPE | Coleta complementar concluída"
+    },
+    {
+      "entity": "ISPN",
+      "2024": 67,
+      "2025": 85,
+      "2026": 61,
+      "total": 213,
+      "binary_docs": 148,
+      "md_sheets": 65,
+      "size_mb": 421.58,
+      "notes": "Manifesto de editais 2024-2026 para ISPN | Coleta complementar concluída"
+    },
+    {
+      "entity": "PaqTcPB",
+      "2024": 0,
+      "2025": 1,
+      "2026": 156,
+      "total": 157,
+      "binary_docs": 0,
+      "md_sheets": 157,
+      "size_mb": 0.67,
+      "notes": "Extração abrangente (WP REST, sitemaps, mídias e HTML sheets) para PaqTcPB (2024-2026). | Coleta complementar concluída"
+    },
+    {
+      "entity": "WWF-BRASIL",
+      "2024": 0,
+      "2025": 0,
+      "2026": 44,
+      "total": 44,
+      "binary_docs": 3,
+      "md_sheets": 41,
+      "size_mb": 0.85,
+      "notes": "Manifesto de editais 2024-2026 para WWF-BRASIL | Coleta complementar concluída"
+    }
+  ],
+  "highlights_2026_sample": [
+    {
+      "entity": "ASSOCIACAO-CAATINGA",
+      "year": "2026",
+      "file": "3-Edital-Programa-de-Voluntariado-associacao-caatinga.pdf",
+      "title": "3 Edital – Programa de Voluntariado associacao caatinga",
+      "path": "/home/eu/Área de trabalho/pjneles/ASSOCIACAO-CAATINGA/2026/3-Edital-Programa-de-Voluntariado-associacao-caatinga.pdf",
+      "url": "https://www.acaatinga.org.br/wp-content/uploads/3-Edital-Programa-de-Voluntariado-associacao-caatinga.pdf"
+    },
+    {
+      "entity": "ASSOCIACAO-CAATINGA",
+      "year": "2026",
+      "file": "Cartilha-Sistemas-Agroflorestais-na-Caatinga-no-clima-da-caatinga.pdf",
+      "title": "Cartilha Sistemas Agroflorestais na Caatinga- no clima da caatinga",
+      "path": "/home/eu/Área de trabalho/pjneles/ASSOCIACAO-CAATINGA/2026/Cartilha-Sistemas-Agroflorestais-na-Caatinga-no-clima-da-caatinga.pdf",
+      "url": "https://www.acaatinga.org.br/wp-content/uploads/Cartilha-Sistemas-Agroflorestais-na-Caatinga-no-clima-da-caatinga.pdf"
+    },
+    {
+      "entity": "ASSOCIACAO-CAATINGA",
+      "year": "2026",
+      "file": "Lidiamarefeitodopastoreio2019.pdf",
+      "title": "Dia Nacional da Conservação do Solo: conheça os principais solos da Caatinga e sua importância para o Semiárido - Pastoreio contro",
+      "path": "/home/eu/Área de trabalho/pjneles/ASSOCIACAO-CAATINGA/2026/Lidiamarefeitodopastoreio2019.pdf",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1117177/1/Lidiamarefeitodopastoreio2019.pdf"
+    },
+    {
+      "entity": "ASSOCIACAO-CAATINGA",
+      "year": "2026",
+      "file": "TDR-PF-Coordenacao-de-Restauracao-Florestal.pdf",
+      "title": "TDR PF – Coordenação de Restauração Florestal",
+      "path": "/home/eu/Área de trabalho/pjneles/ASSOCIACAO-CAATINGA/2026/TDR-PF-Coordenacao-de-Restauracao-Florestal.pdf",
+      "url": "https://www.acaatinga.org.br/wp-content/uploads/TDR-PF-Coordenacao-de-Restauracao-Florestal.pdf"
+    },
+    {
+      "entity": "ASSOCIACAO-CAATINGA",
+      "year": "2026",
+      "file": "TDR-vagas-consultores-Observatorio-da-Carnauba.pdf",
+      "title": "TDR vagas consultores Observatorio da Carnauba",
+      "path": "/home/eu/Área de trabalho/pjneles/ASSOCIACAO-CAATINGA/2026/TDR-vagas-consultores-Observatorio-da-Carnauba.pdf",
+      "url": "https://www.acaatinga.org.br/wp-content/uploads/TDR-vagas-consultores-Observatorio-da-Carnauba.pdf"
+    },
+    {
+      "entity": "ASSOCIACAO-CAATINGA",
+      "year": "2026",
+      "file": "ficha_tolypeutes_tricinctus.pdf",
+      "title": "Ações de conservação do tatu-bola: o retrospecto da Associação Caatinga - tatu-bola",
+      "path": "/home/eu/Área de trabalho/pjneles/ASSOCIACAO-CAATINGA/2026/ficha_tolypeutes_tricinctus.pdf",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_xenathra/cingulata/ficha_tolypeutes_tricinctus.pdf"
+    },
+    {
+      "entity": "CI-BRASIL",
+      "year": "2026",
+      "file": "TDR_56936-FY27_Preferencial_Asses._imprensa_e_gestÃ£o_de_crise.pdf",
+      "title": "Cadastro de fornecedores preferenciais de empresas especializadas na prestação de serviços de assessoria de comunicação, imprensa ",
+      "path": "/home/eu/Área de trabalho/pjneles/CI-BRASIL/2026/TDR_56936-FY27_Preferencial_Asses._imprensa_e_gestÃ£o_de_crise.pdf",
+      "url": "https://cdn.sanity.io/files/71jmx9y3/production/51506b0cd87a19a773fb5227fd390ab4dad26e5c.pdf"
+    },
+    {
+      "entity": "CI-BRASIL",
+      "year": "2026",
+      "file": "TdR_52387_FY26_ElaboraÃ§Ã£o_de_Projeto_ao_FA_(1).pdf",
+      "title": "Consultoria para elaboração de proposta de projeto ao Fundo Amazônia, visando o fortalecimento de organizações, negócios e ecossis",
+      "path": "/home/eu/Área de trabalho/pjneles/CI-BRASIL/2026/TdR_52387_FY26_ElaboraÃ§Ã£o_de_Projeto_ao_FA_(1).pdf",
+      "url": "https://cdn.sanity.io/files/71jmx9y3/production/8487fd488c0d4334fb82c800f99ce6f7a1342cf3.pdf"
+    },
+    {
+      "entity": "CI-BRASIL",
+      "year": "2026",
+      "file": "ci-brasil-no-organic-festival-vitoria-regia-inspira-reflexao-sobre-cultura-territorio-e-conservacao-.md",
+      "title": "ci-brasil-no-organic-festival-vitoria-regia-inspira-reflexao-sobre-cultura-territorio-e-conservacao-.md",
+      "path": "/home/eu/Área de trabalho/pjneles/CI-BRASIL/2026/ci-brasil-no-organic-festival-vitoria-regia-inspira-reflexao-sobre-cultura-territorio-e-conservacao-.md",
+      "url": ""
+    },
+    {
+      "entity": "CI-BRASIL",
+      "year": "2026",
+      "file": "conservacao-internacional-promove-eventos-de-conservacao-de-ecossistemas-costeiros-e-marinhos-na-new-york-climate-week.md",
+      "title": "conservacao-internacional-promove-eventos-de-conservacao-de-ecossistemas-costeiros-e-marinhos-na-new-york-climate-week.md",
+      "path": "/home/eu/Área de trabalho/pjneles/CI-BRASIL/2026/conservacao-internacional-promove-eventos-de-conservacao-de-ecossistemas-costeiros-e-marinhos-na-new-york-climate-week.md",
+      "url": ""
+    },
+    {
+      "entity": "CI-BRASIL",
+      "year": "2026",
+      "file": "declaracao-sobre-as-eleicoes-brasileiras-conservacao-internacional-ci-brasil-reafirma-seu-compromisso-com-a-conservacao-da-natureza-para-o-b.md",
+      "title": "declaracao-sobre-as-eleicoes-brasileiras-conservacao-internacional-ci-brasil-reafirma-seu-compromisso-com-a-conservacao-da-naturez",
+      "path": "/home/eu/Área de trabalho/pjneles/CI-BRASIL/2026/declaracao-sobre-as-eleicoes-brasileiras-conservacao-internacional-ci-brasil-reafirma-seu-compromisso-com-a-conservacao-da-natureza-para-o-b.md",
+      "url": ""
+    },
+    {
+      "entity": "CI-BRASIL",
+      "year": "2026",
+      "file": "modelo-para-financiar-a-conservacao-do-cerrado-e-debatido-na-cop31.md",
+      "title": "modelo-para-financiar-a-conservacao-do-cerrado-e-debatido-na-cop31.md",
+      "path": "/home/eu/Área de trabalho/pjneles/CI-BRASIL/2026/modelo-para-financiar-a-conservacao-do-cerrado-e-debatido-na-cop31.md",
+      "url": ""
+    },
+    {
+      "entity": "CI-BRASIL",
+      "year": "2026",
+      "file": "movida-a-energia-humana.md",
+      "title": "movida-a-energia-humana.md",
+      "path": "/home/eu/Área de trabalho/pjneles/CI-BRASIL/2026/movida-a-energia-humana.md",
+      "url": ""
+    },
+    {
+      "entity": "CI-BRASIL",
+      "year": "2026",
+      "file": "na-cop31-conservacao-internacional-e-parceiros-entregam-cartas-a-lula-pela-criacao-de-areas-marinhas-e-costeiras-protegidas.md",
+      "title": "na-cop31-conservacao-internacional-e-parceiros-entregam-cartas-a-lula-pela-criacao-de-areas-marinhas-e-costeiras-protegidas.md",
+      "path": "/home/eu/Área de trabalho/pjneles/CI-BRASIL/2026/na-cop31-conservacao-internacional-e-parceiros-entregam-cartas-a-lula-pela-criacao-de-areas-marinhas-e-costeiras-protegidas.md",
+      "url": ""
+    },
+    {
+      "entity": "CI-BRASIL",
+      "year": "2026",
+      "file": "noticiasci-brasil-participa-de-simposio-internacional-sobre-biodiversidade-em-alto-mar-e-implementacao-do-tratado-do-alto-mar-bbnj.md",
+      "title": "noticiasci-brasil-participa-de-simposio-internacional-sobre-biodiversidade-em-alto-mar-e-implementacao-do-tratado-do-alto-mar-bbnj",
+      "path": "/home/eu/Área de trabalho/pjneles/CI-BRASIL/2026/noticiasci-brasil-participa-de-simposio-internacional-sobre-biodiversidade-em-alto-mar-e-implementacao-do-tratado-do-alto-mar-bbnj.md",
+      "url": ""
+    },
+    {
+      "entity": "CI-BRASIL",
+      "year": "2026",
+      "file": "oficina-reune-governo-federal-para-debater-solucoes-de-infraestrutura-verde-cinza-como-adaptacao-climatica-frente-a-elevacao-do-nivel-do-mar.md",
+      "title": "oficina-reune-governo-federal-para-debater-solucoes-de-infraestrutura-verde-cinza-como-adaptacao-climatica-frente-a-elevacao-do-ni",
+      "path": "/home/eu/Área de trabalho/pjneles/CI-BRASIL/2026/oficina-reune-governo-federal-para-debater-solucoes-de-infraestrutura-verde-cinza-como-adaptacao-climatica-frente-a-elevacao-do-nivel-do-mar.md",
+      "url": ""
+    },
+    {
+      "entity": "CI-BRASIL",
+      "year": "2026",
+      "file": "programa-mulheres-indigenas-da-amazonia-abre-inscricoes-para-edicao-especial-com-foco-em-bioeconomia.md",
+      "title": "programa-mulheres-indigenas-da-amazonia-abre-inscricoes-para-edicao-especial-com-foco-em-bioeconomia.md",
+      "path": "/home/eu/Área de trabalho/pjneles/CI-BRASIL/2026/programa-mulheres-indigenas-da-amazonia-abre-inscricoes-para-edicao-especial-com-foco-em-bioeconomia.md",
+      "url": ""
+    },
+    {
+      "entity": "CI-BRASIL",
+      "year": "2026",
+      "file": "restauracao-produtiva-no-centro-de-endemismo-belem.md",
+      "title": "restauracao-produtiva-no-centro-de-endemismo-belem.md",
+      "path": "/home/eu/Área de trabalho/pjneles/CI-BRASIL/2026/restauracao-produtiva-no-centro-de-endemismo-belem.md",
+      "url": ""
+    },
+    {
+      "entity": "FADE-UFPE",
+      "year": "2026",
+      "file": "1ª_CONVOCATÓRIA-2.pdf",
+      "title": "1ª_CONVOCATÓRIA-2.pdf",
+      "path": "/home/eu/Área de trabalho/pjneles/FADE-UFPE/2026/1ª_CONVOCATÓRIA-2.pdf",
+      "url": ""
+    },
+    {
+      "entity": "FADE-UFPE",
+      "year": "2026",
+      "file": "EDITAL_PACTO_56_2026_SISTEMATIZADOR_INSCRIÇÃO_PRELIMINAR.pdf",
+      "title": "EDITAL_PACTO_56_2026_SISTEMATIZADOR_INSCRIÇÃO_PRELIMINAR.pdf",
+      "path": "/home/eu/Área de trabalho/pjneles/FADE-UFPE/2026/EDITAL_PACTO_56_2026_SISTEMATIZADOR_INSCRIÇÃO_PRELIMINAR.pdf",
+      "url": ""
+    },
+    {
+      "entity": "FADE-UFPE",
+      "year": "2026",
+      "file": "EDITAL_PACTO_56_2026_SISTEMATIZADOR_RESULTADO_FINAL.pdf",
+      "title": "EDITAL_PACTO_56_2026_SISTEMATIZADOR_RESULTADO_FINAL.pdf",
+      "path": "/home/eu/Área de trabalho/pjneles/FADE-UFPE/2026/EDITAL_PACTO_56_2026_SISTEMATIZADOR_RESULTADO_FINAL.pdf",
+      "url": ""
+    },
+    {
+      "entity": "FADE-UFPE",
+      "year": "2026",
+      "file": "EDITAL_PACTO_56_2026_SISTEMATIZADOR_RESULTADO_FINAL_PRELIMINAR.pdf",
+      "title": "EDITAL_PACTO_56_2026_SISTEMATIZADOR_RESULTADO_FINAL_PRELIMINAR.pdf",
+      "path": "/home/eu/Área de trabalho/pjneles/FADE-UFPE/2026/EDITAL_PACTO_56_2026_SISTEMATIZADOR_RESULTADO_FINAL_PRELIMINAR.pdf",
+      "url": ""
+    },
+    {
+      "entity": "FADESA",
+      "year": "2026",
+      "file": "OrientaçõesDocumentos_e_acompanhamento_organize_seu_envioOrientações_para_preparar_arquivos,_proteger_dados_pessoais_e_manter_o_histórico_de._de_2026.md",
+      "title": "OrientaçõesDocumentos e acompanhamento: organize seu envioOrientações para preparar arquivos, proteger dados pessoais e manter o h",
+      "path": "/home/eu/Área de trabalho/pjneles/FADESA/2026/OrientaçõesDocumentos_e_acompanhamento_organize_seu_envioOrientações_para_preparar_arquivos,_proteger_dados_pessoais_e_manter_o_histórico_de._de_2026.md",
+      "url": "https://fadesa.org.br/documentos/guia-de-documentos-e-acompanhamento"
+    },
+    {
+      "entity": "FADESP",
+      "year": "2026",
+      "file": "ANEXO_VII_TERMO_DE_ANUÊNCIA.docx",
+      "title": "Edital nacional vai investir R$ 2,3 milhões na valorização das culturas da pesca artesanal",
+      "path": "/home/eu/Área de trabalho/pjneles/FADESP/2026/ANEXO_VII_TERMO_DE_ANUÊNCIA.docx",
+      "url": "https://www.ineaf.ufpa.br/PDFs/noticias/2026_02_11/ANEXO%20VII_TERMO%20DE%20ANU%C3%8ANCIA.docx"
+    },
+    {
+      "entity": "FADESP",
+      "year": "2026",
+      "file": "ANEXO_VI_-DECLARAÇÃO_DE_RESIDÊNCIA.docx",
+      "title": "Edital nacional vai investir R$ 2,3 milhões na valorização das culturas da pesca artesanal",
+      "path": "/home/eu/Área de trabalho/pjneles/FADESP/2026/ANEXO_VI_-DECLARAÇÃO_DE_RESIDÊNCIA.docx",
+      "url": "https://www.ineaf.ufpa.br/PDFs/noticias/2026_02_11/ANEXO%20VI%20-DECLARA%C3%87%C3%83O%20DE%20RESID%C3%8ANCIA.docx"
+    },
+    {
+      "entity": "FADESP",
+      "year": "2026",
+      "file": "AVISO-DE-EDITAL-DE-ABERTURA-DE-CONCURSO-PUBLICO-Diario-Oficial-dos-Municipios-do-Estado-do-Para.pdf",
+      "title": "AVISO DE EDITAL DE ABERTURA DE CONCURSO PÚBLICO – Diário Oficial dos Municípios do Estado do Pará",
+      "path": "/home/eu/Área de trabalho/pjneles/FADESP/2026/AVISO-DE-EDITAL-DE-ABERTURA-DE-CONCURSO-PUBLICO-Diario-Oficial-dos-Municipios-do-Estado-do-Para.pdf",
+      "url": "https://portalfadesp.org.br/wp-content/uploads/2026/11/AVISO-DE-EDITAL-DE-ABERTURA-DE-CONCURSO-PUBLICO-Diario-Oficial-dos-Municipios-do-Estado-do-Para.pdf"
+    },
+    {
+      "entity": "FADESP",
+      "year": "2026",
+      "file": "AVISO_09_2026_RETIFICADO_SEPLAD_SEFA-_Resultado-Final-Preliminar-do-Concurso_Candidato-Sub-Judice_Robson-Alves-Demoni-de-Sousa-Copia.pdf",
+      "title": "AVISO_09_2026_RETIFICADO_SEPLAD_SEFA _Resultado Final Preliminar do Concurso_Candidato Sub Judice_Robson Alves Demoni de Sousa – C",
+      "path": "/home/eu/Área de trabalho/pjneles/FADESP/2026/AVISO_09_2026_RETIFICADO_SEPLAD_SEFA-_Resultado-Final-Preliminar-do-Concurso_Candidato-Sub-Judice_Robson-Alves-Demoni-de-Sousa-Copia.pdf",
+      "url": "https://portalfadesp.org.br/wp-content/uploads/2026/08/AVISO_09_2026_RETIFICADO_SEPLAD_SEFA-_Resultado-Final-Preliminar-do-Concurso_Candidato-Sub-Judice_Robson-Alves-Demoni-de-Sousa-Copia.pdf"
+    },
+    {
+      "entity": "FADESP",
+      "year": "2026",
+      "file": "EDITAL-No-109-DE-18.06.2026-DOE-No-36.665-DE-19.06.2026-RESULTADO-FINAL-E-HOMOLOGACAO-DO-CONCURSO-ALESONIA.pdf",
+      "title": "EDITAL Nº 109 DE 18.06.2026 – DOE Nº 36.665 DE 19.06.2026 – RESULTADO FINAL E HOMOLOGAÇÃO DO CONCURSO – ALESÔNIA",
+      "path": "/home/eu/Área de trabalho/pjneles/FADESP/2026/EDITAL-No-109-DE-18.06.2026-DOE-No-36.665-DE-19.06.2026-RESULTADO-FINAL-E-HOMOLOGACAO-DO-CONCURSO-ALESONIA.pdf",
+      "url": "https://portalfadesp.org.br/wp-content/uploads/2026/06/EDITAL-No-109-DE-18.06.2026-DOE-No-36.665-DE-19.06.2026-RESULTADO-FINAL-E-HOMOLOGACAO-DO-CONCURSO-ALESONIA.pdf"
+    },
+    {
+      "entity": "FADESP",
+      "year": "2026",
+      "file": "EDITAL-No-26-DE-08.06.2026-DOE-No-36.653-DE-09.06.2026-Resultado-Final-Definitivo-dos-Candidatos-com-Deficiencia-Classificados-e-Aprovados-n.pdf",
+      "title": "EDITAL Nº 26 DE 08.06.2026 – DOE Nº 36.653 DE 09.06.2026 – Resultado Final Definitivo dos Candidatos com Deficiência Classificados",
+      "path": "/home/eu/Área de trabalho/pjneles/FADESP/2026/EDITAL-No-26-DE-08.06.2026-DOE-No-36.653-DE-09.06.2026-Resultado-Final-Definitivo-dos-Candidatos-com-Deficiencia-Classificados-e-Aprovados-n.pdf",
+      "url": "https://portalfadesp.org.br/wp-content/uploads/2026/06/EDITAL-No-26-DE-08.06.2026-DOE-No-36.653-DE-09.06.2026-Resultado-Final-Definitivo-dos-Candidatos-com-Deficiencia-Classificados-e-Aprovados-no-Concurso-Publico.pdf"
+    },
+    {
+      "entity": "FADESP",
+      "year": "2026",
+      "file": "EDITAL_03_2026_SEPLAD_SEFA_-Retificacao-Conteudo-Programatico-Area-Fim_Publicado-no-DOE-No-36.497-DE-15.01.2026.pdf",
+      "title": "EDITAL_03_2026_SEPLAD_SEFA_ Retificação Conteúdo Programático Área Fim_Publicado no DOE Nº 36.497 DE 15.01.2026",
+      "path": "/home/eu/Área de trabalho/pjneles/FADESP/2026/EDITAL_03_2026_SEPLAD_SEFA_-Retificacao-Conteudo-Programatico-Area-Fim_Publicado-no-DOE-No-36.497-DE-15.01.2026.pdf",
+      "url": "https://portalfadesp.org.br/wp-content/uploads/2026/01/EDITAL_03_2026_SEPLAD_SEFA_-Retificacao-Conteudo-Programatico-Area-Fim_Publicado-no-DOE-No-36.497-DE-15.01.2026.pdf"
+    },
+    {
+      "entity": "FADESP",
+      "year": "2026",
+      "file": "EDITAL_03_2026_SEPLAD_SEFA_-Retificacao-Conteudo-Programatico-Area-Fim_Publicado-no-DOE-No-36.497-DE-15.01.2026_ACESSIVEL_para_leitor_de_tel.pdf",
+      "title": "EDITAL_03_2026_SEPLAD_SEFA_ Retificação Conteúdo Programático Área Fim_Publicado no DOE Nº 36.497 DE 15.01.2026_ACESSIVEL_par",
+      "path": "/home/eu/Área de trabalho/pjneles/FADESP/2026/EDITAL_03_2026_SEPLAD_SEFA_-Retificacao-Conteudo-Programatico-Area-Fim_Publicado-no-DOE-No-36.497-DE-15.01.2026_ACESSIVEL_para_leitor_de_tel.pdf",
+      "url": "https://portalfadesp.org.br/wp-content/uploads/2026/02/EDITAL_03_2026_SEPLAD_SEFA_-Retificacao-Conteudo-Programatico-Area-Fim_Publicado-no-DOE-No-36.497-DE-15.01.2026_ACESSIVEL_para_leitor_de_tela_.pdf"
+    },
+    {
+      "entity": "FADESP",
+      "year": "2026",
+      "file": "PORTARIA-N°-17-2026_-RETIFICADA_COMISSAO-DE-HETEROIDENTIFICACAO_ITAITUBA.pdf",
+      "title": "PORTARIA N° 17-2026_ RETIFICADA_COMISSÃO DE HETEROIDENTIFICAÇÃO_ITAITUBA",
+      "path": "/home/eu/Área de trabalho/pjneles/FADESP/2026/PORTARIA-N°-17-2026_-RETIFICADA_COMISSAO-DE-HETEROIDENTIFICACAO_ITAITUBA.pdf",
+      "url": "https://portalfadesp.org.br/wp-content/uploads/2026/05/PORTARIA-N°-17-2026_-RETIFICADA_COMISSAO-DE-HETEROIDENTIFICACAO_ITAITUBA.pdf"
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "FADEX_2026_EDITAL_DE_SELEÇÃO_DE_PARTICIPANTES_DO_PROJETO_“JUNTAS_POR_MAIS”.pdf",
+      "title": "EDITAL DE SELEÇÃO DE PARTICIPANTES DO PROJETO “JUNTAS POR MAIS”",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/FADEX_2026_EDITAL_DE_SELEÇÃO_DE_PARTICIPANTES_DO_PROJETO_“JUNTAS_POR_MAIS”.pdf",
+      "url": "https://storage.googleapis.com/fadex_institucional/publico/editais/antigos/f1a631ef763d58fbfc4eec2a674fa5465e0667896eca0228c71338303ae22b14.pdf"
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "FADEX_2026_EDITAL_DE_SELEÇÃO_DE_PARTICIPANTES_DO_PROJETO_“QUEBRADEIRAS_DE_COCO”.pdf",
+      "title": "EDITAL DE SELEÇÃO DE PARTICIPANTES DO PROJETO “QUEBRADEIRAS DE COCO”",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/FADEX_2026_EDITAL_DE_SELEÇÃO_DE_PARTICIPANTES_DO_PROJETO_“QUEBRADEIRAS_DE_COCO”.pdf",
+      "url": "https://storage.googleapis.com/fadex_institucional/publico/editais/antigos/a9901a02a5bc2e1e439fc13b83c9755426bb5e7f0324cfaba30771d867b2d5b8.pdf"
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "FADEX_2026_EDITAL_DE_SELEÇÃO_DE_PARTICIPANTES_PARA_O_PROGRAMA_“ACREDITA_NO_PRIMEI.pdf",
+      "title": "EDITAL DE SELEÇÃO DE PARTICIPANTES PARA O PROGRAMA “ACREDITA NO PRIMEIRO PASSO – QUALIFICA PIAUÍ”",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/FADEX_2026_EDITAL_DE_SELEÇÃO_DE_PARTICIPANTES_PARA_O_PROGRAMA_“ACREDITA_NO_PRIMEI.pdf",
+      "url": "https://storage.googleapis.com/fadex_institucional/publico/editais/antigos/88f8ead18afd21344d8247b62bbb7c074c670dbd98906db487874c068f4d0b5c.pdf"
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "FADEX_2026_LISTA_DE_APROVADOS_-_GASTRONOMIA.pdf",
+      "title": "LISTA DE APROVADOS - GASTRONOMIA",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/FADEX_2026_LISTA_DE_APROVADOS_-_GASTRONOMIA.pdf",
+      "url": "https://storage.googleapis.com/fadex_institucional/publico/editais/antigos/542795aaab512c9407e1d7d7624ef2de2ebe04ae2def4027c9c3f02957e1a433.pdf"
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "FADEX_2026_LISTA_DE_APROVADOS_-_GASTRONOMIA_f45b00.pdf",
+      "title": "LISTA DE APROVADOS - GASTRONOMIA",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/FADEX_2026_LISTA_DE_APROVADOS_-_GASTRONOMIA_f45b00.pdf",
+      "url": "https://storage.googleapis.com/fadex_institucional/publico/editais/antigos/f45b0072b385170f44fdd63615b4a0fbd1110160c3f1c51142dc3b03524ebd5b.pdf"
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "FADEX_2026_LISTA_DE_APROVADOS_-_INFORMÁTICA.pdf",
+      "title": "LISTA DE APROVADOS - INFORMÁTICA",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/FADEX_2026_LISTA_DE_APROVADOS_-_INFORMÁTICA.pdf",
+      "url": "https://storage.googleapis.com/fadex_institucional/publico/editais/antigos/b9881677f67d58dfa4c0d5de9898ad969410b5e65ca1b4c796d82f4605d0d5be.pdf"
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "FADEX_2026_LISTA_DE_APROVADOS_-_INFORMÁTICA_1f10cf.pdf",
+      "title": "LISTA DE APROVADOS - INFORMÁTICA",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/FADEX_2026_LISTA_DE_APROVADOS_-_INFORMÁTICA_1f10cf.pdf",
+      "url": "https://storage.googleapis.com/fadex_institucional/publico/editais/antigos/1f10cf0f550c423ec9f8a6dcbf6300af4fa606f2e8158ca60b1f0fdf2c8744bb.pdf"
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "editais_002-2026-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-meta-1.md",
+      "title": "editais_002-2026-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-meta-1.md",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/editais_002-2026-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-meta-1.md",
+      "url": ""
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "editais_006-2026-processo-seletivo-simplificado-para-concessao-de-bolsas-bolsista-gastronomia-novo-oriente.md",
+      "title": "editais_006-2026-processo-seletivo-simplificado-para-concessao-de-bolsas-bolsista-gastronomia-novo-oriente.md",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/editais_006-2026-processo-seletivo-simplificado-para-concessao-de-bolsas-bolsista-gastronomia-novo-oriente.md",
+      "url": ""
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "editais_008-2026-processo-seletivo-simplificado-para-concessao-de-bolsas-bolsista-gastronomia-barras.md",
+      "title": "editais_008-2026-processo-seletivo-simplificado-para-concessao-de-bolsas-bolsista-gastronomia-barras.md",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/editais_008-2026-processo-seletivo-simplificado-para-concessao-de-bolsas-bolsista-gastronomia-barras.md",
+      "url": ""
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "editais_009-2026-processo-seletivo-simplificado-para-concessao-de-bolsas-bolsista-gastronomia-sao-pedro-do-piaui.md",
+      "title": "editais_009-2026-processo-seletivo-simplificado-para-concessao-de-bolsas-bolsista-gastronomia-sao-pedro-do-piaui.md",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/editais_009-2026-processo-seletivo-simplificado-para-concessao-de-bolsas-bolsista-gastronomia-sao-pedro-do-piaui.md",
+      "url": ""
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "editais_013-2026-edital-de-selecao-de-participantes-do-projeto-juntas-por-mais.md",
+      "title": "editais_013-2026-edital-de-selecao-de-participantes-do-projeto-juntas-por-mais.md",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/editais_013-2026-edital-de-selecao-de-participantes-do-projeto-juntas-por-mais.md",
+      "url": ""
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "editais_014-2026-edital-de-selecao-de-participantes-do-projeto-acredita-no-primeiro-passo-leites-do-piaui-desenvolvimento-e-consolidacao-da.md",
+      "title": "editais_014-2026-edital-de-selecao-de-participantes-do-projeto-acredita-no-primeiro-passo-leites-do-piaui-desenvolvimento-e-consol",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/editais_014-2026-edital-de-selecao-de-participantes-do-projeto-acredita-no-primeiro-passo-leites-do-piaui-desenvolvimento-e-consolidacao-da.md",
+      "url": ""
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "editais_015-2026-edital-de-selecao-de-participantes-do-projeto-juntas-por-mais.md",
+      "title": "editais_015-2026-edital-de-selecao-de-participantes-do-projeto-juntas-por-mais.md",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/editais_015-2026-edital-de-selecao-de-participantes-do-projeto-juntas-por-mais.md",
+      "url": ""
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "editais_017-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda.md",
+      "title": "editais_017-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda.md",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/editais_017-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda.md",
+      "url": ""
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "editais_16-2026-selecao-de-participantes-do-projeto-juntas-por-mais.md",
+      "title": "editais_16-2026-selecao-de-participantes-do-projeto-juntas-por-mais.md",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/editais_16-2026-selecao-de-participantes-do-projeto-juntas-por-mais.md",
+      "url": ""
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "editais_18-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-baixa-gran.md",
+      "title": "editais_18-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/editais_18-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-baixa-gran.md",
+      "url": ""
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "editais_19-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-miguel-alv.md",
+      "title": "editais_19-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/editais_19-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-miguel-alv.md",
+      "url": ""
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "editais_22-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-parnaiba-p.md",
+      "title": "editais_22-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/editais_22-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-parnaiba-p.md",
+      "url": ""
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "editais_23-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-pedro-ii-p.md",
+      "title": "editais_23-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/editais_23-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-pedro-ii-p.md",
+      "url": ""
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "editais_24-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-picos-pi.md",
+      "title": "editais_24-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/editais_24-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-picos-pi.md",
+      "url": ""
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "editais_25-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-teresina-p.md",
+      "title": "editais_25-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/editais_25-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-qualifique-se-e-empreenda-em-teresina-p.md",
+      "url": ""
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "editais_26-2026-edital-de-selecao-de-participantes-do-projeto-juntas-por-mais.md",
+      "title": "editais_26-2026-edital-de-selecao-de-participantes-do-projeto-juntas-por-mais.md",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/editais_26-2026-edital-de-selecao-de-participantes-do-projeto-juntas-por-mais.md",
+      "url": ""
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "editais_27-2026-edital-de-selecao-de-participantes-do-projeto-quebradeiras-de-coco.md",
+      "title": "editais_27-2026-edital-de-selecao-de-participantes-do-projeto-quebradeiras-de-coco.md",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/editais_27-2026-edital-de-selecao-de-participantes-do-projeto-quebradeiras-de-coco.md",
+      "url": ""
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "editais_28-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-delta-mulher-protagonismo-feminino-incl.md",
+      "title": "editais_28-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-delta-mulher-protagonismo-fem",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/editais_28-2026-edital-de-selecao-de-participantes-do-projeto-de-extensao-acredita-no-primeiro-passo-delta-mulher-protagonismo-feminino-incl.md",
+      "url": ""
+    },
+    {
+      "entity": "FADEX",
+      "year": "2026",
+      "file": "editais_29-2026-edital-de-selecao-de-participantes-para-o-programa-acredita-no-primeiro-passo-qualifica-piaui.md",
+      "title": "editais_29-2026-edital-de-selecao-de-participantes-para-o-programa-acredita-no-primeiro-passo-qualifica-piaui.md",
+      "path": "/home/eu/Área de trabalho/pjneles/FADEX/2026/editais_29-2026-edital-de-selecao-de-participantes-para-o-programa-acredita-no-primeiro-passo-qualifica-piaui.md",
+      "url": ""
+    },
+    {
+      "entity": "FADURPE",
+      "year": "2026",
+      "file": "618_26_08_20_ufrpe_mpa_tilapia_em_tanques_aquisição_mat_lab.pdf",
+      "title": "618_26_08_20_ufrpe_mpa_tilapia_em_tanques_aquisição_mat_lab.pdf",
+      "path": "/home/eu/Área de trabalho/pjneles/FADURPE/2026/618_26_08_20_ufrpe_mpa_tilapia_em_tanques_aquisição_mat_lab.pdf",
+      "url": ""
+    },
+    {
+      "entity": "FADURPE",
+      "year": "2026",
+      "file": "Edital_0092026_projeto_programa_de_melhoramento_genetico_eecac_TA_e_TR_vf.pdf",
+      "title": "Edital_0092026_projeto_programa_de_melhoramento_genetico_eecac_TA_e_TR_vf.pdf",
+      "path": "/home/eu/Área de trabalho/pjneles/FADURPE/2026/Edital_0092026_projeto_programa_de_melhoramento_genetico_eecac_TA_e_TR_vf.pdf",
+      "url": ""
+    },
+    {
+      "entity": "FADURPE",
+      "year": "2026",
+      "file": "Edital_0092026_projeto_programa_de_melhoramento_genetico_eecac_TA_e_TR_vf_errataI.pdf",
+      "title": "Edital_0092026_projeto_programa_de_melhoramento_genetico_eecac_TA_e_TR_vf_errataI.pdf",
+      "path": "/home/eu/Área de trabalho/pjneles/FADURPE/2026/Edital_0092026_projeto_programa_de_melhoramento_genetico_eecac_TA_e_TR_vf_errataI.pdf",
+      "url": ""
+    },
+    {
+      "entity": "FADURPE",
+      "year": "2026",
+      "file": "Edital_023_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_analista_com_errata_I.pdf",
+      "title": "Edital_023_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_analista_com_errata_I.pdf",
+      "path": "/home/eu/Área de trabalho/pjneles/FADURPE/2026/Edital_023_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_analista_com_errata_I.pdf",
+      "url": ""
+    },
+    {
+      "entity": "FADURPE",
+      "year": "2026",
+      "file": "Edital_023_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_analista_com_errata_II.pdf",
+      "title": "Edital_023_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_analista_com_errata_II.pdf",
+      "path": "/home/eu/Área de trabalho/pjneles/FADURPE/2026/Edital_023_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_analista_com_errata_II.pdf",
+      "url": ""
+    },
+    {
+      "entity": "FADURPE",
+      "year": "2026",
+      "file": "Edital_023_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_analista_vf.pdf",
+      "title": "Edital_023_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_analista_vf.pdf",
+      "path": "/home/eu/Área de trabalho/pjneles/FADURPE/2026/Edital_023_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_analista_vf.pdf",
+      "url": ""
+    },
+    {
+      "entity": "FADURPE",
+      "year": "2026",
+      "file": "Edital_024_2026_Univasf_Normatizacao-e-Implementacao-da-Regularizacao-Ambiental_mateiro_vf_com-errata-III.pdf",
+      "title": "Edital_024_2026_Univasf_Normatizacao-e-Implementacao-da-Regularizacao-Ambiental_mateiro_vf_com-errata-III.pdf",
+      "path": "/home/eu/Área de trabalho/pjneles/FADURPE/2026/Edital_024_2026_Univasf_Normatizacao-e-Implementacao-da-Regularizacao-Ambiental_mateiro_vf_com-errata-III.pdf",
+      "url": ""
+    },
+    {
+      "entity": "FADURPE",
+      "year": "2026",
+      "file": "Edital_024_2026_Univasf_Normatizacao_e_Implementaca_da_Regularizacao_Ambiental_mateiro_com_errata_IV.pdf",
+      "title": "Edital_024_2026_Univasf_Normatizacao_e_Implementaca_da_Regularizacao_Ambiental_mateiro_com_errata_IV.pdf",
+      "path": "/home/eu/Área de trabalho/pjneles/FADURPE/2026/Edital_024_2026_Univasf_Normatizacao_e_Implementaca_da_Regularizacao_Ambiental_mateiro_com_errata_IV.pdf",
+      "url": ""
+    },
+    {
+      "entity": "FADURPE",
+      "year": "2026",
+      "file": "Edital_024_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_mateiro_vf.pdf",
+      "title": "Edital_024_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_mateiro_vf.pdf",
+      "path": "/home/eu/Área de trabalho/pjneles/FADURPE/2026/Edital_024_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_mateiro_vf.pdf",
+      "url": ""
+    },
+    {
+      "entity": "FADURPE",
+      "year": "2026",
+      "file": "Edital_024_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_mateiro_vf_com_errata_I.pdf",
+      "title": "Edital_024_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_mateiro_vf_com_errata_I.pdf",
+      "path": "/home/eu/Área de trabalho/pjneles/FADURPE/2026/Edital_024_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_mateiro_vf_com_errata_I.pdf",
+      "url": ""
+    },
+    {
+      "entity": "FADURPE",
+      "year": "2026",
+      "file": "Edital_024_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_mateiro_vf_com_errata_II.pdf",
+      "title": "Edital_024_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_mateiro_vf_com_errata_II.pdf",
+      "path": "/home/eu/Área de trabalho/pjneles/FADURPE/2026/Edital_024_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_mateiro_vf_com_errata_II.pdf",
+      "url": ""
+    },
+    {
+      "entity": "FADURPE",
+      "year": "2026",
+      "file": "Edital_024_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_mateiro_vf_com_errata_III.pdf",
+      "title": "Edital_024_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_mateiro_vf_com_errata_III.pdf",
+      "path": "/home/eu/Área de trabalho/pjneles/FADURPE/2026/Edital_024_2026_Univasf_Normatização_e_Implementação_da_Regularização_Ambiental_mateiro_vf_com_errata_III.pdf",
+      "url": ""
+    },
+    {
+      "entity": "FAPESE",
+      "year": "2026",
+      "file": "2.7Portaria-No-14-2026-Dispoe-sobre-a-adocao-do-Decreto-no-8.241-de-21-de-maio-de-2014-como-regime-juridico-aplicavel-as-contratacoes-e-aqui.pdf",
+      "title": "2.7Portaria Nº 14-2026 Dispõe sobre a adoção do Decreto no 8.241, de 21 de maio de 2014, como regime jurídico aplicável às contrat",
+      "path": "/home/eu/Área de trabalho/pjneles/FAPESE/2026/2.7Portaria-No-14-2026-Dispoe-sobre-a-adocao-do-Decreto-no-8.241-de-21-de-maio-de-2014-como-regime-juridico-aplicavel-as-contratacoes-e-aqui.pdf",
+      "url": "https://www.fapese.org.br/wp-content/uploads/2026/10/2.7Portaria-No-14-2026-Dispoe-sobre-a-adocao-do-Decreto-no-8.241-de-21-de-maio-de-2014-como-regime-juridico-aplicavel-as-contratacoes-e-aquisicoes-da-FAPESE-e-da-outras-providencias.pdf"
+    },
+    {
+      "entity": "FAPESE",
+      "year": "2026",
+      "file": "679c5c99369bcef2d7e9e232c4cf80da.pdf",
+      "title": "Com atuação da Fapese, Programa Primeiro Emprego amplia acesso à qualificação em Sergipe - edital completo",
+      "path": "/home/eu/Área de trabalho/pjneles/FAPESE/2026/679c5c99369bcef2d7e9e232c4cf80da.pdf",
+      "url": "https://www.se.gov.br/anexos/uploads/download/filename_novo/18066/679c5c99369bcef2d7e9e232c4cf80da.pdf"
+    },
+    {
+      "entity": "FAPESE",
+      "year": "2026",
+      "file": "ESTADOS-Relatorio-Tecnico-do-Ranking-de-Competitividade-dos-Estados.pdf",
+      "title": "Projeto apoiado pela Fapese utiliza a IA para monitoramento das condições das rodovias de Sergipe - Ranking de Competitividade dos",
+      "path": "/home/eu/Área de trabalho/pjneles/FAPESE/2026/ESTADOS-Relatorio-Tecnico-do-Ranking-de-Competitividade-dos-Estados.pdf",
+      "url": "https://clp.org.br/wp-content/uploads/2026/08/ESTADOS-Relatorio-Tecnico-do-Ranking-de-Competitividade-dos-Estados.pdf"
+    },
+    {
+      "entity": "FAPESE",
+      "year": "2026",
+      "file": "Fapese_promove_palestra_sobre_o_Bolsa_Família_com_participação_da_secretária_nacional_Eliane_Aquino_Evento_acontece_no_dia_23_de_novembro,_à._a_fundação.md",
+      "title": "Fapese promove palestra sobre o Bolsa Família com participação da secretária nacional Eliane Aquino Evento acontece no dia 23 de n",
+      "path": "/home/eu/Área de trabalho/pjneles/FAPESE/2026/Fapese_promove_palestra_sobre_o_Bolsa_Família_com_participação_da_secretária_nacional_Eliane_Aquino_Evento_acontece_no_dia_23_de_novembro,_à._a_fundação.md",
+      "url": "https://www.fapese.org.br/fapese-promove-palestra-sobre-o-bolsa-familia-com-participacao-da-secretaria-nacional-eliane-aquino/"
+    },
+    {
+      "entity": "FAPESE",
+      "year": "2026",
+      "file": "Guia-do-Coordenador-de-Projetos-Fapese-v1.0-1.pdf",
+      "title": "Guia do Coordenador de Projetos Fapese v1.0",
+      "path": "/home/eu/Área de trabalho/pjneles/FAPESE/2026/Guia-do-Coordenador-de-Projetos-Fapese-v1.0-1.pdf",
+      "url": "https://www.fapese.org.br/wp-content/uploads/2026/03/Guia-do-Coordenador-de-Projetos-Fapese-v1.0-1.pdf"
+    },
+    {
+      "entity": "FAPESE",
+      "year": "2026",
+      "file": "Guia-do-Coordenador-de-Projetos-Fapese-v1.0.pdf",
+      "title": "Guia do Coordenador de Projetos Fapese v1.0",
+      "path": "/home/eu/Área de trabalho/pjneles/FAPESE/2026/Guia-do-Coordenador-de-Projetos-Fapese-v1.0.pdf",
+      "url": "https://www.fapese.org.br/wp-content/uploads/2026/03/Guia-do-Coordenador-de-Projetos-Fapese-v1.0.pdf"
+    },
+    {
+      "entity": "FAPESE",
+      "year": "2026",
+      "file": "Guia-do-Coordenador-de-Projetos-Fapese-v2.1.pdf",
+      "title": "Guia do Coordenador de Projetos Fapese (v2.1)",
+      "path": "/home/eu/Área de trabalho/pjneles/FAPESE/2026/Guia-do-Coordenador-de-Projetos-Fapese-v2.1.pdf",
+      "url": "https://www.fapese.org.br/wp-content/uploads/2026/05/Guia-do-Coordenador-de-Projetos-Fapese-v2.1.pdf"
+    },
+    {
+      "entity": "FAPESE",
+      "year": "2026",
+      "file": "Portal_da_transparência.md",
+      "title": "Portal da transparência",
+      "path": "/home/eu/Área de trabalho/pjneles/FAPESE/2026/Portal_da_transparência.md",
+      "url": "https://fapese.conveniar.com.br/portaltransparencia/#processocompra"
+    },
+    {
+      "entity": "FAPESE",
+      "year": "2026",
+      "file": "Portaria-12-FAPESE-substituicao-coordenacao-de-projetos.docx-1.pdf",
+      "title": "Portaria 12 – FAPESE substituição coordenação de projetos.docx",
+      "path": "/home/eu/Área de trabalho/pjneles/FAPESE/2026/Portaria-12-FAPESE-substituicao-coordenacao-de-projetos.docx-1.pdf",
+      "url": "https://www.fapese.org.br/wp-content/uploads/2026/08/Portaria-12-FAPESE-substituicao-coordenacao-de-projetos.docx-1.pdf"
+    },
+    {
+      "entity": "FAPESE",
+      "year": "2026",
+      "file": "RESULTADO_05-2026_assinado.pdf",
+      "title": "RESULTADO PRELIMINAR DO EDITAL 05 DE APOIO À PARTICIPAÇÃO EM EVENTOS",
+      "path": "/home/eu/Área de trabalho/pjneles/FAPESE/2026/RESULTADO_05-2026_assinado.pdf",
+      "url": "https://www.fapese.org.br/wp-content/uploads/2026/07/RESULTADO_05-2026__assinado.pdf"
+    }
+  ]
+}

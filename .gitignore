@@ -1,0 +1,45 @@
+# Pastas de acervos brutos das 28 entidades (6,24 GB locais)
+ASSOCIACAO-CAATINGA/
+ASTEF/
+CI-BRASIL/
+FADE-UFPE/
+FADESA/
+FADESP/
+FADEX/
+FADURPE/
+FAIFCE/
+FAPESE/
+FAPEX/
+FBDS/
+FCPC/
+FEP/
+FEST/
+FGD/
+FINATEC/
+FSADU/
+FUNBIO/
+FUNDEPES/
+FUNETEC-PB/
+FUNPEC/
+ICMBIO-MMA/
+IEB/
+IPE/
+ISPN/
+PaqTcPB/
+WWF-BRASIL/
+
+# Bancos e arquivos temporários/pessoais
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+__pycache__/
+*.pyc
+.env
+.dev.vars
+node_modules/
+.wrangler/
+dist/
+
+# Documentos pessoais locais
+Curriculum Vitae — Cláudio Vinícius Araújo de Souza-1.pdf
+Consulta de Certificados.md
