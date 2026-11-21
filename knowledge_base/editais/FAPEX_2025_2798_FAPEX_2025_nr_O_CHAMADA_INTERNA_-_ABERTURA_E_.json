@@ -1,0 +1,776 @@
+{
+  "id": 2798,
+  "entity": "FAPEX",
+  "year": "2025",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PF_BOLSA_DTI",
+  "status_window": "HISTORICO_2025",
+  "score": 30.0,
+  "title": "FAPEX_2025_nr_O_CHAMADA_INTERNA_-_ABERTURA_E_INSCRIÇÕES_.pdf",
+  "filename": "FAPEX_2025_nr_O_CHAMADA_INTERNA_-_ABERTURA_E_INSCRIÇÕES_.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FAPEX/2025/FAPEX_2025_nr_O_CHAMADA_INTERNA_-_ABERTURA_E_INSCRIÇÕES_.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:22",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 5000.0,
+    "max_value_formatted": "R$ 5.000,00",
+    "all_values_mentioned": [
+      "R$ 5.000,00",
+      "R$ 4.500,00"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "2025",
+    "all_dates_mentioned": [
+      "01/09/2025",
+      "01/10/2025",
+      "02/09/2025",
+      "03/09/2025",
+      "15/08/2025",
+      "21/08/2025",
+      "22/08/2025",
+      "25/08/2025",
+      "26/08/2025",
+      "27/08/2025",
+      "28/08/2025",
+      "29/08/2025"
+    ]
+  },
+  "sections": {
+    "objeto": "[Página 1]\nPROCESSO SELETIVO SIMPLIFICADO INTERNO PARA RECADASTRAMENTO E SELEÇÃO DE \nPESQUISADORES(AS) NO ÂMBITO DO PROJETO DE PESQUISA INOVADORA EM GESTÃO DO \nPROGRAMA NACIONAL DA REFORMA AGRÁRIA \n \nO Projeto de Pesquisa Inovadora em Gestão do Programa Nacional da Reforma Agrária (PINOVARA) da Escola \nde Administração da Universidade Federal da Bahia (EAUFBA), por intermédio da Fundação de Apoio à Pesquisa \ne à Extensão (FAPEX), em apoio ao Projeto nº 220082.01, mediado pelo instrumento UFBA/FAPEX nº 106/2023, \nSIPAC nº 367/2022, torna público Processo Seletivo Simplificado para recadastramento e seleção de DOCENTES \nDA UFBA para atuar como BOLSISTA no referido projeto. \n \n1. DO OBJETIVO \n1.1. Convocar docentes vinculados ao projeto que atuam na condição de bolsista para recredenciamento com a \ncomprovação atual de vínculo na UFBA. \n1.2. Selecionar docentes da Universidade Federal da Bahia para pesquisa, por meio do exercício de atividades \ncorrelatas à sua formação e área de atuação por meio da inter-relação entre conhecimentos teóricos e práticas \ninerentes ao Projeto PINOVARA. \n \n2. DA NATUREZA, DA VIGÊNCIA E DA REMUNERAÇÃO \n \n2.1. DA NATUREZA \n2.1.1. Recadastramento de Pesquis",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "DO OBJETIVO"
+        ],
+        [
+          "Convocar docentes vinculados ao projeto que atuam na condição de bolsista para recredenciamento com a"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "continuidade de vínculo junto ao projeto.",
+          ""
+        ],
+        [
+          "2.1.2.",
+          "Seleção de docentes da UFBA para atendimento às atividades do Projeto conforme vagas distribuídas a"
+        ],
+        [
+          "seguir:",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Vaga",
+          "Bolsa",
+          "Formação Mínima Requerida",
+          "",
+          "Experiências/ Conhecimentos Mínimos Requeridos",
+          "",
+          "",
+          "Cadastro de Reserva (quantidade)",
+          "Orientação/ Supervisão"
+        ],
+        [
+          "1.",
+          "Pesquisador Sênior",
+          "Docente da EAUFBA com Graduação em Administração e Mestrado em Administração, Doutorado em Ciências Sociais, Sociologia, Antropologia.",
+          "",
+          "",
+          "Atividades de Pesquisa, ensino e",
+          "",
+          "1",
+          "Prof. Dr. Olivan da Silva Rabêlo"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "extensão em Economia Solidária e",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Autogestão, voltada para incubação de",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "empreendimento econômicos solidários,",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "associativismo, cooperativismo,",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "empreendimento coletivos familiares.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Desejável experiencia em coordenação e",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "/ou atividades voltadas para Incubadora",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Tecnológica de Economia Solidária (ITES)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "e desenvolvimento de metodologias de",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "incubação de empreendimentos",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "coletivos e Autogestão. Também",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "desejável atuação em projetos na área",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "rural ou territórios periurbanos. Membro",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "do Corpo Docente (Permanente ou",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Colaborador) em Programa de Pós-",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Graduação em Administração na UFBA.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2.",
+          "Pesquisador Sênior",
+          "",
+          "Docente da EAUFBA",
+          "",
+          "Atividades de Pesquisa, ensino e",
+          "",
+          "1",
+          "Prof. Dr. Olivan da Silva Rabêlo"
+        ],
+        [
+          "",
+          "",
+          "",
+          "com Graduação em",
+          "",
+          "extensão em Metodologias Participativas",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "Administração ou",
+          "",
+          "à Sustentabilidade, Comunicação",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "Comunicação Social",
+          "",
+          "Científica / e Tecnológica e Institucional",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "Relações Públicas,",
+          "",
+          "(Relações Públicas). Desejável ter",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "com Mestrado em",
+          "",
+          "atuação em projetos voltados para",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "Administração,",
+          "",
+          "Inovação, Inovação Sustentável,",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Orientação/"
+        ],
+        [
+          "Supervisão"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Docente da EAUFBA"
+        ],
+        [
+          "com Graduação em"
+        ],
+        [
+          "Administração e"
+        ],
+        [
+          "Mestrado em"
+        ],
+        [
+          "Administração,"
+        ],
+        [
+          "Doutorado em"
+        ],
+        [
+          "Ciências Sociais,"
+        ],
+        [
+          "Sociologia,"
+        ],
+        [
+          "Antropologia."
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Pesquisador"
+        ],
+        [
+          "Sênior"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Pesquisador"
+        ],
+        [
+          "Sênior"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "",
+          "",
+          "Doutorado em Administração ou Educação.",
+          "",
+          "Inovação Verde, Economia de Baixo",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Carbono, Mudanças / Emergências",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Climáticas, Sistemas Produtivos",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Sustentáveis como Agroecologia, dentre",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "outros projetos afins. Também desejável",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "atuação em projetos na área rural ou",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "territórios periurbanos. Membro do",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Corpo Docente (Permanente ou",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Colaborador) em Programa em Pós-",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Graduação em Administração na UFBA.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3.",
+          "Pesquisador Sênior",
+          "Docente da UFBA graduação em Engenharia de Agrimensura / Engenharia Cartográfica / Tecnologia em Geoprocessamento ; Doutorado com tese na área de Georreferenciamen to e/ou Cadastro",
+          "Atividades de pesquisa, ensino e extensão na área de georreferenciamento, cadastro territorial, regularização fundiária, modelagem de sistemas cadastrais e banco de dados geoespaci",
+          "Atividades de pesquisa, ensino e",
+          "",
+          "1",
+          "Prof. Dr. Artur Caldas Brandão"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "extensão na área de",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "georreferenciamento, cadastro",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "territorial, regularização fundiária,",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "modelagem de sistemas cadastrais e",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "banco de dados geoespaciais e",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "territoriais.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "4.",
+          "Pesquisador Sênior",
+          "Docente da UFBA com Graduação em Engenharia de Agrimensura / Engenharia Cartográfica / Tecnologia em Geoprocessamento ; Doutorado com tese em Ciências Geodésicas e Cartográficas",
+          "Atividades de pesquisa, ensino e extensão na área de agrimensura, cartografia, geodésia, fotogrametria, geoprocessamento, programação e banco de dados geoespaciais.",
+          "",
+          "",
+          "1",
+          "Prof. Dr. Artur Caldas Brandão"
+        ],
+        [
+          "5.",
+          "Pesquisador Júnior",
+          "Docente da UFBA com Graduação em Engenharia, Computação, Geociências; mestrado ou doutorado com dissertação ou tese em Geotecnologias",
+          "Atividades de ensino, pesquisa e extensão na área de geotecnologias",
+          "",
+          "",
+          "1",
+          "Prof. Dr. Artur Caldas Brandão"
+        ],
+        [
+          "6.",
+          "Pesquisador Júnior",
+          "Docente da EAUFBA com Graduação em Psicologia, Administração e áreas afins, com Mestrado e Doutorado em Administração",
+          "",
+          "Atividades de Pesquisa, ensino e",
+          "",
+          "1",
+          "Prof. Dr. Olivan da Silva Rabêlo"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "extensão em Metodologias",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Participativas; Aspectos",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Comportamentais do Mundo do",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Trabalho; Empreendedorismo;",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Sustentabilidade. Desejável ter atuação",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "em projetos em Metodologias voltadas",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "para o Desenvolvimento de Lideranças,",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Empoderamento Cidadão e",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Comunitário/Coletivo; Estratégias de",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Doutorado em"
+        ],
+        [
+          "Administração ou"
+        ],
+        [
+          "Educação."
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Pesquisador"
+        ],
+        [
+          "Sênior"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Docente da UFBA"
+        ],
+        [
+          "com"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Atividades de pesquisa, ensino e"
+        ],
+        [
+          "extensão na área de agrimensura,"
+        ],
+        [
+          "cartografia, geodésia, fotogrametria,"
+        ],
+        [
+          "geoprocessamento, programação e"
+        ],
+        [
+          "banco de dados geoespaciais."
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nPROCESSO SELETIVO SIMPLIFICADO INTERNO PARA RECADASTRAMENTO E SELEÇÃO DE \nPESQUISADORES(AS) NO ÂMBITO DO PROJETO DE PESQUISA INOVADORA EM GESTÃO DO \nPROGRAMA NACIONAL DA REFORMA AGRÁRIA \n \nO Projeto de Pesquisa Inovadora em Gestão do Programa Nacional da Reforma Agrária (PINOVARA) da Escola \nde Administração da Universidade Federal da Bahia (EAUFBA), por intermédio da Fundação de Apoio à Pesquisa \ne à Extensão (FAPEX), em apoio ao Projeto nº 220082.01, mediado pelo instrumento UFBA/FAPEX nº 106/2023, \nSIPAC nº 367/2022, torna público Processo Seletivo Simplificado para recadastramento e seleção de DOCENTES \nDA UFBA para atuar como BOLSISTA no referido projeto. \n \n1. DO OBJETIVO \n1.1. Convocar docentes vinculados ao projeto que atuam na condição de bolsista para recredenciamento com a \ncomprovação atual de vínculo na UFBA. \n1.2. Selecionar docentes da Universidade Federal da Bahia para pesquisa, por meio do exercício de atividades \ncorrelatas à sua formação e área de atuação por meio da inter-relação entre conhecimentos teóricos e práticas \ninerentes ao Projeto PINOVARA. \n \n2. DA NATUREZA, DA VIGÊNCIA E DA REMUNERAÇÃO \n \n2.1. DA NATUREZA \n2.1.1. Recadastramento de Pesquisadores do PINOVARA vinculados por meio de Carta-Convite para a \ncontinuidade de vínculo junto ao projeto. \n2.1.2. Seleção de docentes da UFBA para atendimento às atividades do Projeto conforme vagas distribuídas a \nseguir: \n \nVaga \nBolsa \nFormação Mínima \nRequerida \nExperiências/ \nConhecimentos Mínimos Requeridos \nCadastro de \nReserva \n(quantidade) \nOrientação/\nSupervisão \n1. \nPesquisador \nSênior \nDocente da EAUFBA \ncom Graduação em \nAdministração \ne \nMestrado \nem \nAdministração, \nDoutorado \nem \nCiências \nSociais, \nSociologia, \nAntropologia. \nAtividades \nde \nPesquisa, \nensino \ne \nextensão em Economia Solidária e \nAutogestão, voltada para incubação de \nempreendimento econômicos solidários, \nassociativismo, \ncooperativismo, \nempreendimento coletivos familiares. \nDesejável experiencia em coordenação e \n/ou atividades voltadas para Incubadora \nTecnológica de Economia Solidária (ITES) \ne desenvolvimento de metodologias de \nincubação \nde \nempreendimentos \ncoletivos \ne \nAutogestão. \nTambém \ndesejável atuação em projetos na área \nrural ou territórios periurbanos. Membro \ndo Corpo Docente (Permanente ou \nColaborador) em Programa de Pós-\nGraduação em Administração na UFBA. \n1 \nProf. Dr. \nOlivan da \nSilva Rabêlo \n2. \nPesquisador \nSênior \nDocente da EAUFBA \ncom Graduação em \nAdministração \nou \nComunicação Social \nRelações Públicas, \ncom Mestrado em \nAdministração, \nAtividades \nde \nPesquisa, \nensino \ne \nextensão em Metodologias Participativas \nà \nSustentabilidade, \nComunicação \nCientífica / e Tecnológica e Institucional \n(Relações \nPúblicas). \nDesejável \nter \natuação em projetos voltados para \nInovação, \nInovação \nSustentável, \n1 \nProf. Dr. \nOlivan da \nSilva Rabêlo\n\n[Página 2]\nDoutorado \nem \nAdministração \nou \nEducação. \nInovação Verde, Economia de Baixo \nCarbono, \nMudanças \n/ \nEmergências \nClimáticas, \nSistemas \nProdutivos \nSustentáveis como Agroecologia, dentre \noutros projetos afins. Também desejável \natuação em projetos na área rural ou \nterritórios periurbanos. Membro do \nCorpo \nDocente \n(Permanente \nou \nColaborador) em Programa em Pós-\nGraduação em Administração na UFBA. \n3. \nPesquisador \nSênior \nDocente da UFBA \ngraduação \nem \nEngenharia \nde \nAgrimensura \n/ \nEngenharia \nCartográfica \n/ \nTecnologia \nem \nGeoprocessamento\n; Doutorado com \ntese na área de \nGeorreferenciamen\nto e/ou Cadastro \nTerritorial. \nAtividades \nde \npesquisa, \nensino \ne \nextensão \nna \nárea \nde \ngeorreferenciamento, \ncadastro \nterritorial, \nregularização \nfundiária, \nmodelagem de sistemas cadastrais e \nbanco \nde \ndados \ngeoespaciais \ne \nterritoriais. \n1 \nProf. Dr. \nArtur Caldas \nBrandão \n4. \nPesquisador \nSênior \nDocente da UFBA \ncom Graduação em \nEngenharia \nde \nAgrimensura \n/ \nEngenharia \nCartográfica \n/ \nTecnologia \nem \nGeoprocessamento\n; Doutorado com \ntese em Ciências \nGeodésicas \ne \nCartográficas \nAtividades \nde \npesquisa, \nensino \ne \nextensão na área de agrimensura, \ncartografia, \ngeodésia, \nfotogrametria, \ngeoprocessamento, \nprogramação \ne \nbanco de dados geoespaciais. \n1 \nProf. Dr. \nArtur Caldas \nBrandão \n5. \nPesquisador \nJúnior \nDocente da UFBA \ncom Graduação em \nEngenharia, \nComputação, \nGeociências; \nmestrado ou \ndoutorado com \ndissertação ou tese \nem Geotecnologias \nAtividades \nde \nensino, \npesquisa \ne \nextensão na área de geotecnologias \n1 \nProf. Dr. \nArtur Caldas \nBrandão \n \n6. \nPesquisador \nJúnior \nDocente da \nEAUFBA com \nGraduação em \nPsicologia, \nAdministração e \náreas afins, com \nMestrado e \nDoutorado em \nAdministração \nAtividades \nde \nPesquisa, \nensino \ne \nextensão \nem \nMetodologias \nParticipativas; \nAspectos \nComportamentais \ndo \nMundo \ndo \nTrabalho; \nEmpreendedorismo; \nSustentabilidade. Desejável ter atuação \nem projetos em Metodologias voltadas \npara o Desenvolvimento de Lideranças, \nEmpoderamento \nCidadão \ne \nComunitário/Coletivo; \nEstratégias \nde \n1 \nProf. Dr. \nOlivan da \nSilva Rabêlo\n\n[Página 3]\nvínculos \nterritoriais \ne \nfixação \nem \nterritórios (pertencimento); Inovação, \nInovação Sustentável, Inovação Verde, \nEconomia de Baixo Carbono, Mudanças / \nEmergências \nClimáticas, \nSistemas \nProdutivos \nSustentáveis \ncomo \nAgroecologia, \nEmpreendimentos \nColetivos, Autogestão dentre outros. \nTambém desejável atuação em projetos \nna área rural ou territórios periurbanos. \nMembro do Corpo Docente (Permanente \nou Colaborador) em Programa em Pós-\nGraduação em Administração na UFBA. \n7. \nPesquisador \nJúnior \nDocente da UFBA \ncom Graduação em \nAdministração, \nNutrição e afins \ncom Mestrado e \nDoutorado em \nAdministração ou \nCiências da Saúde. \nAtividades \nde \nPesquisa, \nensino \ne \nextensão em projetos voltados para \nModelagens \nQuantitativas \ne/ou \nQualitativas voltados para Segurança \nAlimentar e Nutricional (SAN); Territórios \nQuilombolas; Mudanças / Emergências \nClimáticas, \nSistemas \nProdutivos \nAgroalimentares \nSustentáveis \ncomo \nAgroecologia, \nCadeias \nProdutivas \nAlimentares, Programa de Aquisição de \nAlimentos (PAA), Programa Nacional de \nAlimentação \nEscolar \n(PNAE) \ndentre \noutros projetos afins. Também desejável \natuação em projetos na área rural ou \nterritórios periurbanos. Membro do \nCorpo \nDocente \n(Permanente \nou \nColaborador) em Programa em Pós-\nGraduação \nem \nAdministração \ne/ou \nNutrição na UFBA. \n1 \nProf. Dr. \nOlivan da \nSilva Rabêlo \n \n2.1.3. As vagas que serão preenchidas através deste edital têm como fonte pagadora o Projeto nº 220082.01, \nContrato nº 106/2023, SIPAC nº 367/2022, com execução orçamentária lotada junto à FAPEX. \n \n2.2. DA VIGÊNCIA \n2.2.1. O presente processo seletivo terá vigência até abril de 2026, prorrogável até 12 (doze) meses, caso a \nvigência do projeto seja prorrogada, com início das atividades sob demanda da coordenação do projeto em \nepígrafe. \n \n2.3. DA REMUNERAÇÃO \n2.3.1. O docente selecionado para a Bolsa de Pesquisador Sênior receberá bolsa no valor de R$5.000,00 (cinco \nmil reais), equivalente à carga horária de 2 horas semanais; \n2.3.2. O docente selecionado para a Bolsa de Pesquisador Júnior receberá bolsa no valor de R$4.500,00 (quatro \nmil e quinhentos reais), equivalente à carga horária de 1,5 horas semanais. \n \n3. DOS REQUISITOS PARA SELEÇÃO DO(S) BOLSISTA(AS) \n \n3.1. São requisitos gerais para a participação no presente Edital: \n3.1.1. Ser servidor (Docente) permanente do Regime Jurídico Único (RJU) da UFBA; \n3.1.2. Estar ativo e não estar de licença médica, afastamento ou cedido;\n\n[Página 4]\n3.1.3. Poderá participar docente aposentado desde que esteja cadastrado no PROPAP; \n3.1.4. Cumprir a carga horária exigida de acordo com a modalidade da bolsa ofertada; \n3.1.5. Comprovar a experiência/conhecimento mínimos requeridos para cada vaga \n \n3.2. \nPor força do que dispõe a Lei Federal nº 8.958/94 e a Instrução Normativa FAPEX nº 0001/2018, é vedada \na participação neste certame de: \n3.2.1. Cônjuge, companheiro ou parente, em linha reta ou colateral, por consanguinidade ou afinidade, até o \nterceiro grau, de servidor da UFBA que atue na direção desta Fundação de Apoio e ocupantes de cargo de \ndireção superior daquela instituição apoiada; \n3.2.2. Cônjuge, companheiro ou parente em linha reta ou colateral, por consanguinidade ou afinidade, até o \nterceiro grau do dirigente desta Fundação de Apoio ou de seus empregados; \n3.2.3. Prestadores - pessoas físicas - com contrato ainda vigente ou que se encontrem no período de \nquarentena, nos termos do artigo 6º da Instrução Normativa FAPEX nº 0001/2018, beneficiários de bolsa ou \nfuncionário celetista desta Fundação de Apoio. \n \n3.3. O(A) candidato(a) que possuir vínculo com órgão da Administração Pública de qualquer ente federativo, \nestará sujeito à análise da possibilidade jurídica de contratação com a FAPEX, em razão da fonte do recurso ser \nde origem pública bem como a liberação da carga horária pelo departamento/unidade que está vinculado para \ninclusão na equipe executora do projeto. \n \n4. DAS ATRIBUIÇÕES DO(A) BOLSISTA \n \nOs bolsistas selecionados realizarão atividades relacionadas ao Plano de Trabalho do Projeto PINOVARA, em que \nos bolsistas terão planos de trabalhos específicos para desenvolver as suas atividades elaboradas pelo \norientador em conjunto com o bolsista. \n \n4.1 Não divulgar quaisquer informações, dados ou trabalhos reservados ou confidenciais de que tiver \nconhecimento em decorrência da pesquisa, conforme termo de sigilo e confidencialidade do PINOVARA. \n \n4.2 Se comprometer a divulgar os resultados em eventos científicos da área, sob análise e autorização da \nCoordenação do PINOVARA. \n \n4.3 Manter assiduidade nas atividades de pesquisa. \n \n4.4 O não cumprimento dos deveres do bolsista implica na rescisão automática do termo de compromisso. \n \n4.5 Respeitar o Código de Conduta da Fundação, mantendo conduta irrepreensível no ambiente de \ndesenvolvimento das atividades, seguir criteriosamente os procedimentos de segurança no trabalho, bem como \nutilizar os Equipamentos de Proteção Individual (EPI) e os Equipamentos de Proteção Coletiva, quando for \nnecessário, constituindo-se em falta grave a inobservância do quanto aqui estabelecido, bem como nas \nlegislações aplicáveis. \n \nParágrafo único. No ato da assinatura do Termo de Concessão de Pesquisa, o(a) BOLSISTA receberá o Código \nde Conduta, cujo conteúdo integrará a relação jurídica com a Fundação, e a sua violação implicará em sansão, \ncuja graduação dependerá da gravidade, culminando com a rescisão do contrato. \n \n5. DAS FASES DO PROCESSO SELETIVO \n \n5.1. Para recadastramento\n\n[Página 5]\n• Análise documental \n5.2. Para novos(as) Pesquisadores(as), a seleção constará de duas etapas classificatórias: \n• Etapa I - constará de análise dos documentos de comprovação de vínculo e do currículo Lattes, conforme \nBarema (Anexo I); \n• Etapa II- constará de entrevista individual, conforme critérios estabelecidos em Barema (Anexo II), a ser \nrealizada presencialmente ou on-line (será enviado anteriormente o link e a plataforma de acesso com \nindicação da data e horário agendados). \n5.2.1. o não comparecimento na data e horário determinado para a entrevista implicará na eliminação do(a) \ncandidato(a); \n \n5.3. O candidato classificado será convocado respeitando a ordem decrescente de classificação resultante da \nsoma das notas da Etapa I e II, definidos no Cadastro de Reserva deste Edital. \n \n5.4. Em caso de empate em qualquer das hipóteses, a nota de avaliação do currículo será utilizada como \nmétodo de desempate. Persistindo empate, será analisado a maior nota da entrevista e mantendo-se o empate, \nserá aplicado o critério de maior idade. \n \n6. PROCEDIMENTOS PARA INSCRIÇÃO \n \n6.1. Os docentes interessados em participar do processo seletivo deverão inscrever-se no período indicado no \nCronograma através do envio dos documentos digitalizados e anexado em arquivo único “.pdf” para o e-mail \narturcoelhoadmfin@gmail.com na seguinte ordem: \n \n(i) \nFicha de Inscrição; \n(ii) \nComprovante de vínculo institucional com a UFBA atualizado (se aposentado, anexar publicação no \nDOU e PROPAP) \n(iii) \nDiploma comprovando a formação mínima requerida para a vaga; \n(iv) \nCurrículo Lattes atualizado, contendo também o link da Plataforma do Currículo Lattes; \n \n7. DA HOMOLOGAÇÃO DAS INSCRIÇÕES \n \n7.1. O resultado da homologação das inscrições será divulgado pela FAPEX no endereço eletrônico \nwww.fapex.org.br, conforme cronograma, constando a relação nominal dos candidatos homologados. \n \n7.2. As inscrições com documentação incompleta ou que não atendam aos requisitos mínimos para ocupação \ndas vagas serão indeferidas ainda no ato de homologação. \n \n8. DOS RECURSOS \n \n8.1 Caberá recurso contra o resultado da seleção, em até (01) dia útil, após a divulgação dos resultados parciais, \nconforme cronograma do Edital, somente no caso de irregularidades legais e de inobservância das normas \npertinentes ao processo de seleção constantes deste Edital, através do e-mail arturcoelhoadmfin@gmail.com. \n \n8.2 Os recursos ao resultado parcial serão apreciados pela Coordenação do Projeto, que decidirá, \nsoberanamente, pelo seu deferimento ou indeferimento. \n \n8.3 Em hipótese alguma, será aceito pedido de revisão de recurso e/ou recurso de recurso.\n\n[Página 6]\n9. DO CRONOGRAMA \n \nDATA \nATIVIDADE \n15/08/2025 \nPublicação do Edital \n18 a 21/08/2025 \nInscrição dos candidatos \n22/08/2025 \nHomologação das inscrições \n25/08/2025 \nEtapa I – Análise do Currículo \n26/08/2025 \nDivulgação do resultado preliminar \n27/08/2025 \nFase Recursal \n28/08/2025 \nDivulgação do resultado Etapa I definitivo \n29/08/2025 \n(Turno Vespertino) \nEtapa II – Entrevistas Individuais \n01/09/2025 \nDivulgação do resultado Etapa II e Final preliminar \n02/09/2025 \nFase Recursal \n03/09/2025 \nDivulgação do resultado Final definitivo \n01/10/2025 \nPrevisão de Início das Atividades (Conforme necessidade do fluxo de atividade do PINOVARA) \n \nO edital, resultados parciais e definitivo serão publicados no site da FAPEX, www.fapex.org.br, no link Editais. \n \n9.1 \nComissão de Seleção \n \n• Prof. Dr. Olivan da Silva Rabelo \n• Prof. Dr. Artur Caldas Brandão \n• Prof. Dra. Neila de Paula Pereira \n \n10. DAS DISPOSIÇÕES GERAIS \n \n10.1 \nO início das atividades de pesquisa estará condicionado à emissão do TERMO DE COMPROMISSO DE \nBOLSA PESQUISA devidamente assinado e demais providências de admissão com a entrega da documentação \nabaixo relacionada: \n• \nRG e CPF; \n• \nComprovante de residência (atual, mínimo 3 meses); \n• \nComprovante de dados bancários (atual, mínimo 3 meses); \n• \nDiploma (frente e verso) de maior titulação; \n• \nComprovação de vínculo com a UFBA; \n• \nDeclarações de teto e de cara horária; \n• \nQualificação cadastral junto ao eSocial; \n• \nLiberação da carga horária pelo departamento/unidade do docente selecionado. \n \n10.2 \nAs atividades de pesquisa poderão ser suspensas a qualquer tempo, bem como poderá ser rescindido o \nTermo de Concessão de Pesquisa, mediante comprovação do não cumprimento das normas previstas neste \nEdital e/ou legislação vigente, além de: \n10.2.1 Automaticamente, ao término do projeto e/ ou função de restrições financeiras e orçamentárias; \n10.2.2 A qualquer tempo no interesse e conveniência do setor; \n10.2.3 A pedido do bolsista; \n10.2.4 Em decorrência do descumprimento de compromisso assumido com a UFBA; \n10.2.5 Pelo não comparecimento, sem motivo justificado, por mais de cinco dias, consecutivos ou não, no \nperíodo de um mês, ou por trinta dias durante todo o período da pesquisa; \n10.2.6 Pela interrupção do vínculo com a UFBA; \n10.2.7 Por conduta incompatível com a exigida pela UFBA e FAPEX;\n\n[Página 7]\n10.3 Esclarecimentos sobre este Edital e informações adicionais sobre o Projeto, poderão ser obtidas através do \ne-mail olivanrabelo@ufba.br com cópia para olivanrabelo@gmail.com. \n \n10.4 Os casos omissos neste edital serão analisados e resolvidos pela Coordenação/Comissão desta Seleção, no \nque couber. \n \nSalvador-BA, 15 de agosto de 2025. \n \n \n \nProf. Dr. Olivan da Silva Rabêlo \nCoordenador do Projeto\n\n[Página 8]\nFICHA DE INSCRIÇÃO \n \n1. DADOS PESSOAIS (legível) \nNome: \nSexo: ( ) Masculino ( ) Feminino \nTelefone Contato com DDD, Ex.: (XX) XXXXX-XXXX: \n \nE-mail: \n2. DADOS ACADÊMICOS \nUnidade da UFBA: \nMaior titulação: \nÁrea de atuação/Pesquisa: \nSIAPE: \n3. VAGA QUE PRETENDE ATUAR \nVAGA 1 ( ) \nPesquisador Sênior \nVAGA 2 ( ) \nPesquisador Sênior \nVAGA 3 ( ) \nPesquisador Sênior \nVAGA 4 ( ) \nPesquisador Sênior \nVAGA 5 ( ) \nPesquisador Júnior \nVAGA 6 ( ) \nPesquisador Júnior \nVAGA 7 ( ) \nPesquisador Júnior \n \n____________________, _____ de ______________ de 2025. \nLocal e data. \n \n \n \n \n________________________________ \nAssinatura do (a) Canditato(a)\n\n[Página 9]\nANEXO I – BAREMA ETAPA I - Análise curricular \n \nCRITÉRIO \nPONTUAÇÃO \nPONTUAÇÃO \nMÁXIMA \nPONTUAÇÃO OBTIDA \nPELO(A) CANDIDATO \nMestrado e /ou Doutorado no Perfil da vaga \nofertada \n5 \n5 \n \nExperiência em Pesquisas e/ou Ensino \ne/ou Extensão alinhado ao Perfil da vaga \nofertada. \nAté 10 pontos (2 pontos por \nsemestre para para cada \npesquisa e/ou ensino e/ou \nextensão comprovada) \n10 \n \nPublicações científicas e/ou tecnológicas \nfocadas em pesquisa realizadas pelo(a) \npesquisador(a) candidato (a) \n• \nArtigos completos publicados em \nperiódicos \n• \nArtigos aceitos para publicação \n• \nLivros e capítulos \n• \nTrabalhos publicados em anais de \neventos \nAté 10 pontos (2 pontos \npara para cada publicação \nou aceita para publicação \ncomprovada no período de \n2022 à 2025) \n10 \n \nVivências em campo de atividades de \nextensão/pesquisa similares às atividades \nda bolsa, comprovadas com certificados, \natestados ou outro documento que conste \na experiência e tempo da mesma para \ncontagem objetiva do tempo por semestre. \nAté 10 pontos (2 pontos por \nsemestre para para cada \npesquisa ou extensão \nvivenciada em campo \ncomprovada) \n10 \n \nProduções \ntécnicas \nrealizadas \nem \natividades correlatas à pesquisa / extensão \ncomprovadas no período de 2022 à 2025: \n• Assessoria e consultoria \n• Extensão tecnológica \n• Programa de computador sem registro \n• Produtos \n• Processos ou técnicas \n• Trabalhos técnicos \n• Cartas, mapas ou similares \n• Curso de curta duração ministrado \n• Desenvolvimento de material didático ou \ninstrucional \n• Editoração \n• Manutenção de obra artística \n• Maquete \n• Entrevistas, mesas redondas, programas \ne comentários na mídia \n• Relatório de pesquisa \n• Outra produção técnica \nAté 10 pontos (2 pontos por \nsemestre para para cada \nprodução técnica \ncomprovada) \n10 \n \nDocente credenciado em Programa de Pós-\nGraduação ligado ao perfil da vaga \nofertada comprovação por semestre. \nAté 5 pontos (2,5 pontos por \nsemestre comprovado) \n5 \n \nPontuação máxima \n--- \n50 pontos\n\n[Página 10]\nANEXO II – BAREMA ETAPA II - Entrevista \n \nCRITÉRIO \nPONTUAÇÃO \nPONTUAÇÃO OBTIDA \nPELO(A) CANDIDATO \nCapacidade de comunicação e argumentação \nAté 10 pontos \n \nExperiências e atividades realizadas (profissionais, pesquisa, ensino e \nextensão) \nAté 25 pontos \n \nDisponibilidade de cumprimento da carga horário e viagens de campo \nAté 05 pontos \n \nApresentação pessoal, postura e capacidade de trabalho em equipe \nAté 10 pontos \n \nPontuação máxima \n50 pontos"
+}

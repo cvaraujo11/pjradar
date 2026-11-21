@@ -1,0 +1,397 @@
+{
+  "id": 5049,
+  "entity": "FUNBIO",
+  "year": "2025",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PF_CONSULTORIA",
+  "status_window": "HISTORICO_2025",
+  "score": 50.6,
+  "title": "Carta-Convite-163_2025-e-anexos.zip",
+  "filename": "Carta-Convite-163_2025-e-anexos.zip",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNBIO/2025/Carta-Convite-163_2025-e-anexos.zip",
+  "source_url": "",
+  "parser_engine": "zip+pymupdf+docx+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:18",
+  "contained_files": [
+    "Anexo IV - Preço por produto.docx",
+    "Anexo V - Declaração Negativa de Vínculo Empregatício.doc",
+    "Anexo VI - Declaração de Desimpedimento.doc",
+    "Anexo VII - Modelo de Currículo.docx",
+    "Carta Convite nº 163_2025 - SEPF.pdf",
+    "Anexo I - TdR 2025.0414.00092-5.pdf",
+    "Anexo II - Critérios de Avaliação.pdf",
+    "Anexo III - Ficha de Cadastro.doc"
+  ],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "26/01/2026",
+    "all_dates_mentioned": [
+      "09/01/2026",
+      "16/01/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "1. OBJETIVO \nContratação de serviços de consultoria pessoa física para subsidiar a elaboração e execução \ndo Plano de Educação Ambiental da RDS Nascentes Geraizeiras (PEA RDSNG).",
+    "escopo_e_entregaveis": "Especificação Técnica/ TdR nº 2025.0414.00092-5 \nAnexo I \nCritérios de Avaliação \nAnexo II \nFicha de Cadastro \nAnexo III \nPlanilha de Preço por Produto \nAnexo IV \nDeclaração Negativa de Vínculo Empregatício \nAnexo V \nDeclaração de Desimpedimento \nAnexo VI \nModelo de Currículo \nAnexo VII \n \nEsta Carta Convite e seus anexos estão disponíveis dentro da linha do item, no campo \n“Anexos do item da cotação”. \n \n4. Pedidos de esclarecimentos complementares \nPedidos de Esclarecimentos complementares poderão ser solicitados até a data de \n09/01/2026. As perguntas deverão ser direcionadas exclusivamente por e-mail para \nluiza.lima@funbio.org.br com cópia para servicosespecializados@funbio.org.br. O título do e-\nmail deve ser obrigatoriamente “Questionamentos – COPAÍBAS – RDS Nascentes Geraizeiras - \nContratação de serviços especializado pessoa física (PF) para subsidiar a elaboração e \nexecução do Plano de Educação Ambiental da RDS Nascentes Geraizeiras - Carta Convite nº \n163/2025 – 0054-12/25 - NOME DA EMPRESA”. \nObs: E-mails com pedido de questionamentos, deverão obrigatoriamente ser identificados \nconforme acima. Caso não estejam, poderão ser desconsiderados. \nO Funbio prestará os esclarecimentos até a data limite de 16/01/2026, disponibilizando as \nrespostas no campo “Fórum” do Processo de Cotação, e no Anexos da cotação sem identificar \nsua origem, cabendo aos potenciais proponentes acessá-los para obtê-los.\n\n[Página 4]\nCarta Convite nº 163/2025 \nRio de Janeiro, 17 de dezembro de 2025 \nReferência: COPAÍBAS \nAssunto: Contratação de serviço especializado pessoa física para subsidiar a elaboração e \nexecução do Plano de Educação Ambiental da RDS Nascentes Geraizeiras (PEA RDSNG). \n.......................................................................................................................................................... \n \n4 de 7 \nFundo Brasileiro para a Biodiversidade Rua Voluntários da Pátria, 286 5º andar 22270-014 Rio de Janeiro RJ Brasil \nTel: (55 21) 2123 5300 Fax: (55 21) 2123 5354 funbio@funbio.org.br www.funbio.org.br",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Documento",
+          "Anexo"
+        ],
+        [
+          "Especificação Técnica/ TdR nº 2025.0414.00092-5",
+          "Anexo I"
+        ],
+        [
+          "Critérios de Avaliação",
+          "Anexo II"
+        ],
+        [
+          "Ficha de Cadastro",
+          "Anexo III"
+        ],
+        [
+          "Planilha de Preço por Produto",
+          "Anexo IV"
+        ],
+        [
+          "Declaração Negativa de Vínculo Empregatício",
+          "Anexo V"
+        ],
+        [
+          "Declaração de Desimpedimento",
+          "Anexo VI"
+        ],
+        [
+          "Modelo de Currículo",
+          "Anexo VII"
+        ]
+      ],
+      "inner_file": "Carta Convite nº 163_2025 - SEPF.pdf"
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "A sua proposta de preço e técnica para o TdR, deverão ser enviadas de forma detalhada:"
+        ],
+        [
+          "Informando a forma como abordará as questões, confirmando as atividades e produtos a serem"
+        ],
+        [
+          "entregues, bem como sua estimativa de dias e horas para as atividades, valor de seus"
+        ],
+        [
+          "honorários, o valor total e também o seu de acordo para a proposição de prazos de entrega e"
+        ],
+        [
+          "percentuais de pagamento dos produtos previstos no TdR."
+        ],
+        [
+          "O valor global da proposta deve ser apresentado em reais (R$) e nele deverão estar inclusos"
+        ],
+        [
+          "todos os custos necessários à plena execução do serviço demandados, informando que estão"
+        ],
+        [
+          "inclusos todos os impostos previstos, inclusive os impostos que serão descontados das parcelas"
+        ],
+        [
+          "de pagamento (IRPF e INSS do contratado), exceto aqueles custos previstos como contrapartida"
+        ],
+        [
+          "do Projeto."
+        ]
+      ],
+      "inner_file": "Carta Convite nº 163_2025 - SEPF.pdf"
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "a) Proposta Financeira (valor de seus honorários (valor por hora), valor por produto,"
+        ],
+        [
+          "valor total e também o seu de acordo para a proposição de prazos de entrega e"
+        ],
+        [
+          "percentuais de pagamento dos produtos previstos no TdR)."
+        ]
+      ],
+      "inner_file": "Carta Convite nº 163_2025 - SEPF.pdf"
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Qualificação - Formação e Experiência",
+          "",
+          "Pontuação Máxima"
+        ],
+        [
+          "- Experiência com diálogo com comunidades (2,5 pontos por experiência).",
+          "10",
+          ""
+        ],
+        [
+          "- Experiência de trabalho no Alto Rio Pardo e conhecimento das condições locais (5 pontos por experiência);",
+          "20",
+          ""
+        ],
+        [
+          "- Formação na área de Ciências Agrárias, Geografia, Geociências, Licenciatura em Educação do Campo ou áreas correlatas às Ciências Ambientais",
+          "40",
+          ""
+        ],
+        [
+          "- Experiência de trabalho em Territórios Tradicionais (2,5 pontos por experiência);",
+          "10",
+          ""
+        ],
+        [
+          "- Experiência e/ou conhecimento com práticas agroecológicas e de conservação do solo e da água (2,5 pontos por experiência/curso na temática);",
+          "10",
+          ""
+        ],
+        [
+          "- Experiência e/ou conhecimento técnico para implementação de tecnologias sociais voltadas para o semiárido como bacias de contenção das águas pluviais, caixas de reuso de água, ca",
+          "10",
+          ""
+        ],
+        [
+          "Metodologia",
+          "",
+          ""
+        ],
+        [
+          "O Plano de trabalho é realista e consistente com a abordagem técnica, os prazos do projeto são considerados (Até 5 pontos).",
+          "20",
+          ""
+        ],
+        [
+          "A abordagem técnica e/ou a metodologia para realizar as principais atividades indicadas no TDR indicam que o candidato compreendeu aspectos importantes do escopo do trabalho. (Até ",
+          "60",
+          ""
+        ],
+        [
+          "A metodologia considera impactos sociais, ambientais, de gênero e éticos (até 5 pontos)",
+          "20",
+          ""
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação.pdf"
+    },
+    {
+      "inner_file": "Anexo IV - Preço por produto.docx",
+      "rows": [
+        [
+          "Nº",
+          "Produto",
+          "%",
+          "R$"
+        ],
+        [
+          "1",
+          "Produto 1: ● Plano de Trabalho",
+          "0%",
+          ""
+        ],
+        [
+          "2",
+          "Produto 2: ● Diagnóstico Preliminar das demandas de ações de Educação Ambiental da RDS Nascentes Geraizeiras",
+          "5%",
+          ""
+        ],
+        [
+          "3",
+          "Produto 3: ● Diagnóstico Consolidado das demandas de ações de Educação Ambiental da RDS Nascentes Geraizeiras.",
+          "10%",
+          ""
+        ],
+        [
+          "4",
+          "Produto 4: ● Relatório das oficinas comunitárias participativas de apresentação do Diagnóstico Consolidado das demandas de ações de Educação Ambiental da RDS Nascentes Geraizeiras",
+          "12%",
+          ""
+        ],
+        [
+          "5",
+          "Produto 5: ● Plano Comunitário de Educação Ambiental do Município de Vargem Grande do Rio Pardo/MG",
+          "5%",
+          ""
+        ],
+        [
+          "6",
+          "Produto 6: ● Plano comunitário de Educação Ambiental do Município de Montezuma/MG",
+          "5%",
+          ""
+        ],
+        [
+          "7",
+          "Produto 7: ● Plano comunitário de Educação Ambiental do Município de Rio Pardo de Minas/MG",
+          "5%",
+          ""
+        ],
+        [
+          "8",
+          "Produto 8: ● Relatório da intervenção proposta no PCEA Vargem Grande do Rio Pardo/MG",
+          "10%",
+          ""
+        ],
+        [
+          "9",
+          "Produto 9: ● Relatório da intervenção proposta no PCEA de Montezuma",
+          "10%",
+          ""
+        ],
+        [
+          "10",
+          "Produto 10: ● Relatório da intervenção proposta no PCEA de Rio Pardo de Minas",
+          "10%",
+          ""
+        ],
+        [
+          "11",
+          "Produto 11: ● Relatório de execução e continuidade dos PCEAs",
+          "5%",
+          ""
+        ],
+        [
+          "12",
+          "Produto 12: ● Relatório de monitoramento",
+          "18%",
+          ""
+        ],
+        [
+          "13",
+          "Produto 13: ● Relatório Final de construção, implementação e monitoramento dos PCEAs da RDS Nascentes Geraizeiras",
+          "5%",
+          ""
+        ],
+        [
+          "",
+          "Total",
+          "100%",
+          ""
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo VII - Modelo de Currículo.docx",
+      "rows": [
+        [
+          "Nome",
+          ""
+        ],
+        [
+          "Data de Nascimento",
+          ""
+        ],
+        [
+          "Endereço residencial",
+          ""
+        ],
+        [
+          "Telefone fixo com DDD",
+          ""
+        ],
+        [
+          "Celular com DDD",
+          ""
+        ],
+        [
+          "E-mails",
+          ""
+        ],
+        [
+          "nº cédula identidade, órgão expedidor e data de expedição",
+          ""
+        ],
+        [
+          "CPF",
+          ""
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo VII - Modelo de Currículo.docx",
+      "rows": [
+        [
+          "Instituição",
+          ""
+        ],
+        [
+          "Nome do curso",
+          ""
+        ],
+        [
+          "Título (informando a linha de atuação de monografia, especialização, mestrado ou doutorado)",
+          ""
+        ],
+        [
+          "Data de graduação",
+          ""
+        ],
+        [
+          "(acrescente linhas em acordo à sua formação)",
+          ""
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo VII - Modelo de Currículo.docx",
+      "rows": [
+        [
+          "Nome do Projeto / Contrato / Serviço: Período: início (mês/ano) / fim (mês /ano) Cliente: Breve descrição objetiva do projeto / contrato / serviço: Atividades realizadas: Produtos entregues: Contato com telefone para verificação:"
+        ],
+        [
+          "(acrescente linhas em acordo à sua experiência)"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo VII - Modelo de Currículo.docx",
+      "rows": [
+        [
+          "(acrescente linhas se necessário)"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo VII - Modelo de Currículo.docx",
+      "rows": [
+        [
+          "",
+          "Lê",
+          "Fala",
+          "Escreve"
+        ],
+        [
+          "Português",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Inglês",
+          "",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "full_text": "=== ARQUIVO INTERNO: Anexo I - TdR 2025.0414.00092-5.pdf ===\n[Página 1]\nTERMO DE REFERÊNCIA nº 2025.0414.00092-5 \n \n \nTERMO DE REFERÊNCIA PARA CONTRATAÇÃO DE CONSULTORIA PESSOA FÍSICA \nESPECIALIZADA QUE IRÁ SUBSIDIAR A ELABORAÇÃO E EXECUÇÃO DO PLANO DE EDUCAÇÃO \nAMBIENTAL DA RDS NASCENTES GERAIZEIRAS. \n \n \nSetor/Órgão/UC RDS Nascentes Geraizeiras: \nRio Pardo de Minas/MG \n \n1. OBJETIVO \nContratação de serviços de consultoria pessoa física para subsidiar a elaboração e execução \ndo Plano de Educação Ambiental da RDS Nascentes Geraizeiras (PEA RDSNG). \n2. ANTECEDENTES E CONTEXTO \nA Reserva de Desenvolvimento Sustentável Nascentes Geraizeiras foi criada pelo Decreto \nFederal s/nº de 13 de outubro de 2014. Esta unidade é fruto da luta das comunidades \nGeraizeiras da região que vinham enfrentando ameaças à integridade de seu território \ntradicional. Depois de aproximadamente 12 anos reivindicando a criação da unidade, a RDS \nfoi decretada para garantir a sustentabilidade dessas comunidades e proteger os recursos \nhídricos e a sociobiodiversidade. O território tradicional protege importantes chapadas de \nrecarga hídrica e nascentes que abastecem as comunidades Geraizeiras. Além disso, a RDS \ntambém protege áreas de extrativismo do Cerrado, de solta de gado e também de moradias \ne roças familiares. Um dos principais objetivos de gestão da unidade é o envolvimento com \nas comunidades Geraizeiras e a busca por melhorias na qualidade de vida dessas famílias. Por \nisso, desde a criação da unidade o ICMBio se esforça para dialogar com os Geraizeiros e \nlevantar demandas para atingir esse objetivo. Dessa forma, a consultoria deste TdR visa \ncontribuir com a elaboração de Planos Comunitários de Educação Ambiental (PCEA), sendo \num por grupo de comunidades de cada município abrangido pela RDS (Vargem Grande do Rio \nPardo, Montezuma e Rio Pardo de Minas). As comunidades contempladas por município \nserão as seguintes: \n• PCEA do Município de Vargem Grande do Rio Pardo: Comunidades de Furnas, \nBarreiro, Sítio Novo, Catanduva, Buracos e Água Fria. \n• PCEA do Município de Montezuma: Comunidades de Areinha, Mandacaru, Brejo, \nVargem de Salinas, Roça do Mato, Cabaças e São Modesto.\n\n[Página 2]\n• PCEA do Município de Rio Pardo de Minas: Comunidades de Água Boa I, Água Boa II, \nMuquém, Riacho de Areia, Jaqueira e Bernarda. \nTambém compõe o escopo deste trabalho a execução de parte desses planos com a realização \nde oficinas, mutirões e o monitoramento das experiências comunitárias implementadas. As \ndiversas atividades de campo e diálogos contínuos com o conselho e equipe do ICMBio \n(reuniões presenciais semanais), ocorrerão durante todo o período da consultoria (24 meses). \nA Educação Ambiental tratada aqui se refere a perspectiva crítica e emancipatória, com \nenraizamento nas dinâmicas e contextos comunitários. Dessa forma, com essa consultoria, \nbusca-se uma construção participativa dialógica numa perspectiva Freiriana com foco na \npráxis, em que a teoria e ação se modificam mutuamente. Esse deve ser o olhar que orientará \nas atividades e produtos desta consultoria. \n \n \n 3. ESCOPO DO TRABALHO/ATIVIDADES/PRODUTOS - \n \nAtividade 1: Metodologia/reunião para elaboração do Plano de Trabalho \nO Consultor deverá participar de uma reunião com a Equipe da RDS Nascentes Geraizeiras \npara construção do Plano de Trabalho de acordo com o TdR. Nesta reunião também serão \nentregues pelo ICMBio os insumos para a realização do trabalho (banco de dados, bibliografia, \netc.). \nImportante destacar que, apesar do ICMBio ainda não possuir roteiro metodológico para \nconstrução de planos de educação ambiental, as diretrizes institucionais indicam que esses \nplanos deem conta da leitura de realidade, foque nos atores locais mais vulneráveis e com \nconfluência com a gestão da UC. Esses atores locais deverão ser os sujeitos da ação educativa \ne intervenções propostas. As diretrizes institucionais elencam princípios da Educação \nAmbiental crítica, emancipatória e transformadora. Dessa forma, este plano de trabalho e as \ndemais atividades desta consultoria devem seguir essas diretrizes, princípios e orientações. \nA reunião para elaboração do Plano de Trabalho será realizada na Sede do ICMBio em Rio \nPardo de Minas/MG e terá duração de um dia. Os deslocamentos para reuniões na sede do \nescritório da RDS serão por conta do próprio consultor. \nO Plano de Trabalho deverá ser entregue até 30 dias após a assinatura do contrato. \nProduto 1: Plano de Trabalho adequado \n \nAtividade 2: A partir das informações levantadas na atividade anterior (informações \nrepassadas pela Equipe da RDS, banco de dados e bibliografia), o consultor irá produzir \nDiagnóstico Preliminar das demandas de ações de Educação Ambiental da Unidade. Esse \ndiagnóstico preliminar deve compilar todas essas propostas de intervenções com mapas e \ndetalhamento das informações necessárias para que ela ocorra: local/comunidade, insumos \nnecessários, informações que precisam ser complementadas, formas de mobilização social,\n\n[Página 3]\netc. Ou seja, o diagnóstico preliminar será a base a elaboração do Plano Comunitário de \nEducação Ambiental e deve ter as informações organizadas por grupos de comunidades por \nmunicípio. \nProduto 2: Diagnóstico Preliminar das demandas de ações de Educação Ambiental da RDS \nNascentes Geraizeiras \n \nAtividade 3: Com o diagnóstico preliminar em mãos, o consultor irá realizar 12 dias de campo \n(quatro em cada município da RDS, cada dia serão 8 horas de dedicação) juntamente com \nlideranças comunitárias com objetivo de validar e aprofundar esse documento. A partir das \nobservações de campo e em diálogo com as lideranças, o consultor irá levantar demandas de \nações em Educação Ambiental ainda não diagnosticadas, complementar informações e definir \nestratégias de mobilização comunitária. O diagnóstico consolidado por município deverá \nconter mapas que georreferenciam o diagnóstico. A consolidação do diagnóstico é uma etapa \nde amadurecimento da construção do Plano Comunitário de Educação Ambiental. Todos os \ncustos com o deslocamento e alimentação do consultor (do escritório para o campo) e das \nlideranças serão custeadas pelo ICMBio. \nProduto 3: Diagnóstico Consolidado das demandas de ações de Educação Ambiental da RDS \nNascentes Geraizeiras. \n \nAtividade 4: Realizar 3 oficinas comunitárias participativas (uma em cada município \nabrangido pela RDS) com o objetivo de apresentar o diagnóstico preliminar das demandas de \nações de Educação Ambiental da RDS Nascentes Geraizeiras por município produzido. As \noficinas serão realizadas em 3 comunidades da RDS Nascentes Geraizeiras e serão definidas \ndurante o processo de construção do diagnóstico com duração prevista para cada oficina de \num dia (8 horas). A organização do local para a oficina, definição de data e combinação com \nas lideranças é de responsabilidade do consultor. A mobilização dos moradores das \ncomunidades será solicitada às lideranças de cada comunidade. A estimativa de participantes \né de 40 pessoas por oficina a ser refinada mais próximo do evento. A alimentação será \ncusteada pela Unidade, mas deverá ser solicitada pelo consultor com no mínimo 30 dias de \nantecedência. Da mesma forma, a logística de transporte dos comunitários será realizada em \nparceria com as comunidades e a Unidade e deverá ser planejada com antecedência. \nConsiderando que as oficinas serão realizadas nas comunidades (centros comunitários), os \nacessos são todas por estradas de chão em estado precário de conservação, demandando a \nutilização de veículos 4 x4. A maioria das reuniões ocorrerão nos finais de semana por conta \nda agenda das comunidades. O deslocamento do consultor da sede do ICMBio até o local da \noficina será por conta do ICMBio. \nNesta apresentação o consultor utilizará mapas e fotos para demonstrar a situação que o \ndiagnóstico apontou que se encontra o território tradicional comunitário e as propostas de \nação identificadas. Neste espaço, que deve ser dialógico, os participantes moradores das \ncomunidades irão contribuir com o diagnóstico e propostas de ação de acordo com suas \nperspectivas. O consultor deve compilar essas informações que irão compor os Planos \nComunitários de Educação Ambiental.\n\n[Página 4]\nProduto 4: Relatório das oficinas comunitárias participativas de apresentação do \nDiagnóstico Consolidado das demandas de ações de Educação Ambiental da RDS Nascentes \nGeraizeiras \n \nAtividade 5: Fazer compilado de informações levantadas para produção do Plano \nComunitário de Educação Ambiental do Município de Vargem Grande do Rio Pardo/MG. Este \ncompilado deve conter mapas e fotos para identificar as propostas de ação. Será produzido \ninicialmente um plano para o conjunto de comunidades beneficiárias da RDS inseridas no \nmunicípio de Vargem Grande do Rio Pardo (Comunidades de Furnas, Barreiro, Sítio Novo, \nCatanduva, Buracos e Água Fria). Este plano deve conter o contexto territorial de abrangência, \nquais objetivos que se pretende atingir e as informações e proposições levantadas referentes \nao conjunto dessas comunidades em todas as etapas da consultoria até aqui. Também deve \nhaver um cronograma de execução de atividades de intervenção (essas atividades de \nintervenção devem buscar o envolvimento ao máximo das comunidades do território através \nde mutirões e acompanhamentos). \nProduto 5: Plano Comunitário de Educação Ambiental do Município de Vargem Grande do \nRio Pardo/MG \n \nAtividade 6: Fazer compilado de informações levantadas para produção do Plano \nComunitário de Educação Ambiental do Município de Montezuma/MG. Este compilado deve \nconter mapas e fotos para identificar as propostas de ação. Será produzido inicialmente um \nplano para o conjunto de comunidades beneficiárias da RDS inseridas no município de \nMontezuma (Comunidades de Areinha, Mandacaru, Brejo, Vargem de Salinas, Roça do Mato, \nCabaças e São Modesto). Deve conter neste plano o contexto territorial de abrangência, quais \nobjetivos que se pretende atingir e as informações e proposições levantadas referentes ao \nconjunto dessas comunidades em todas as etapas da consultoria até aqui. Também deve \nhaver um cronograma de execução de atividades de intervenção (essas atividades de \nintervenção devem buscar o envolvimento ao máximo das comunidades do território através \nde mutirões e acompanhamentos). \nProduto 6: Plano comunitário de Educação Ambiental do Município de Montezuma/MG \n \nAtividade 7: Fazer compilado de informações levantadas para produção do Plano \nComunitário de Educação Ambiental do Município de Rio Pardo de Minas/MG. Este \ncompilado deve conter mapas e fotos para identificar as propostas de ação. Será produzido \ninicialmente um plano para o conjunto de comunidades beneficiárias da RDS inseridas no \nmunicípio de Rio Pardo de Minas (Comunidades de Água Boa I, Água Boa II, Muquém, Riacho \nde Areia, Jaqueira e Bernarda). Deve conter neste plano o contexto territorial de abrangência, \nquais objetivos que se pretende atingir e as informações e proposições levantadas referentes \nao conjunto dessas comunidades em todas as etapas da consultoria até aqui. Também deve \nhaver um cronograma de execução de atividades de intervenção (essas atividades de\n\n[Página 5]\nintervenção devem buscar o envolvimento ao máximo das comunidades do território através \nde mutirões e acompanhamentos). \nProduto 7: Plano comunitário de Educação Ambiental do Município de Rio Pardo de \nMinas/MG \n \nAtividade 8: Para a gestão da RDS Nascentes Geraizeiras é importante que os Planos \nComunitários de Educação Ambiental sejam implementados na prática das comunidades, que \ntragam vivências, experimentações, resultados e monitoramento do que for realizado. Dessa \nforma, o consultor deverá organizar, mobilizar e executar algumas intervenções propostas no \nPCEA de Vargem Grande do Rio Pardo em conjunto com as comunidades. As atividades \npropostas devem ocorrer em forma de mutirão, oficina ou com acompanhamento das \nfamílias do território abrangido pelo plano. Considerando que não é possível definir quais \natividades serão estabelecidas no PCEA Vargem Grande do Rio Pardo e quais serão \ninicialmente implementadas, o consultor realizará intervenções que contemplem o universo \nde 80 horas de seu trabalho. O relatório de registro desta atividade deve conter mapas e fotos \npara registro e localização das intervenções. Os custos com logística e com a implementação \ndas intervenções serem do ICMBio. \nProduto 8: Relatório da intervenção proposta no PCEA Vargem Grande do Rio Pardo/MG \n \nAtividade 9: Para a gestão da RDS Nascentes Geraizeiras é importante que os Planos \nComunitários de Educação Ambiental sejam implementados na prática das comunidades, que \ntragam vivências, experimentações, resultados e monitoramento do que for realizado. Dessa \nforma, o consultor deverá organizar, mobilizar e executar algumas intervenções propostas no \nPCEA de Montezuma em conjunto com as comunidades. As atividades propostas devem \nocorrer em forma de mutirão, oficina ou com acompanhamento das famílias do território \nabrangido pelo plano. Considerando que não é possível definir quais atividades serão \nestabelecidas nos PCEA de Montezuma e quais serão inicialmente implementadas, o \nconsultor realizará intervenções que contemplem o universo de 80 horas de seu trabalho. O \nrelatório de registro desta atividade deve conter mapas e fotos para registro e localização das \nintervenções. Os custos com logística e com a implementação das intervenções serão do \nICMBio. \nProduto 9: Relatório da intervenção proposta no PCEA de Montezuma \n \nAtividade 10: Para a gestão da RDS Nascentes Geraizeiras é importante que os Planos \nComunitários de Educação Ambiental sejam implementados na prática das comunidades, que \ntragam vivências, experimentações, resultados e monitoramento do que for realizado. Dessa \nforma, o consultor deverá organizar, mobilizar e executar algumas intervenções propostas no \nPCEA de Rio Pardo de Minas em conjunto com as comunidades. As atividades propostas \ndevem ocorrer em forma de mutirão, oficina ou com acompanhamento das famílias do\n\n[Página 6]\nterritório abrangido pelo plano. Considerando que não é possível definir quais atividades \nserão estabelecidas nos PCEA de Rio Pardo de Minas e quais serão inicialmente \nimplementadas, o consultor realizará intervenções que contemplem o universo de 80 horas \nde seu trabalho. O relatório de registro desta atividade deve conter mapas e fotos para \nregistro e localização das intervenções. Os custos com logística e com a implementação das \nintervenções serão do ICMBio. \nProduto 10: Relatório da intervenção proposta no PCEA de Rio Pardo de Minas \n \nAtividade 11: Elaborar relatório que abordará o processo de execução das intervenções com \nfoco nos aprendizados e na avaliação. Este relatório deverá ter uma abrangência de toda a \nRDS, conectando os PCEAs e os territórios. Também deve haver um indicativo da continuidade \nde execução dos planos a partir de sugestões estratégicas adequadas para tal. Este relatório \ndeve possuir mapas e fotos para ilustrar as atividades. \nProduto 11: Relatório de execução e continuidade dos PCEAs \n \nAtividade 12: Realizar 21 dias de campo para monitorar as intervenções que foram feitas nos \nPCEAs (7 dias para cada município). Esses dias de campo serão realizados juntamente com \nlideranças comunitárias. Os custos com logística e com a implementação das intervenções \nserão do ICMBio. \nProduto 12: Relatório de monitoramento. \n \nAtividade 13: Construir documento final do trabalho da consultoria contendo todo o processo \nde construção, implementação e monitoramento dos planos e das intervenções realizadas. \nProduto 13: Relatório Final de construção, implementação e monitoramento dos PCEAs da \nRDS Nascentes Geraizeiras \n \n \n \n4. RESULTADOS, PAGAMENTO E CRONOGRAMA \nO consultor/empresa de consultoria deverá cumprir as atividades listadas e realizar as \natividades descritas, apresentando como resultado os produtos especificados nos prazos \nrelacionados, conforme exemplo a seguir:\n\n[Página 7]\nN° \nProduto \nPrazo de entrega (dias a \npartir da assinatura do \ncontrato) \n% do valor do \ncontrato \n1 \nPlano de trabalho adequado \n15 \n0% \n2 \nDiagnóstico Preliminar das \ndemandas de ações de Educação \nAmbiental da RDS Nascentes \nGeraizeiras \n40 \n5% \n3 \nDiagnóstico Consolidado das \ndemandas de ações de Educação \nAmbiental da RDS Nascentes \nGeraizeiras. \n105 \n10% \n4 \nRelatório das oficinas comunitárias \nparticipativas de apresentação do \nDiagnóstico Consolidado das \ndemandas de ações de Educação \nAmbiental da RDS Nascentes \nGeraizeiras \n190 \n12% \n5 \nPlano Comunitário de Educação \nAmbiental do Município de \nVargem Grande do Rio Pardo/MG \n215 \n5% \n6 \nPlano comunitário de Educação \nAmbiental do Município de \nMontezuma/MG \n240 \n5% \n7 \nPlano comunitário de Educação \nAmbiental do Município de Rio \nPardo de Minas/MG \n265 \n5% \n8 \nRelatório da intervenção proposta \nno PCEA Vargem Grande do Rio \nPardo/MG \n325 \n10% \n9 \nRelatório da intervenção proposta \nno PCEA de Montezuma \n380 \n10% \n10 \nRelatório da intervenção proposta \nno PCEA de Rio Pardo de Minas \n435 \n10% \n11 \nRelatório de execução e \ncontinuidade dos PCEAs \n450 \n5% \n12 \nRelatório de monitoramento. \n520 \n18% \n13 \nRelatório Final de construção, \nimplementação e monitoramento \ndos PCEAs da RDS Nascentes \nGeraizeiras \n540 \n5%\n\n[Página 8]\nAs atividades descritas neste TdR serão desempenhadas no prazo de 18 meses, de acordo \ncom o cronograma de entrega dos produtos. \nSerão deduzidos, no ato dos pagamentos os descontos estipulados por lei. \nO consultor deverá encaminhar uma cópia de todos os produtos para o Funbio, em meio \ndigital (por e-mail, para contratos@funbio.org.br e copaíbas@funbio.org.br), devidamente \naprovados pela equipe de gestão da UC. \nO pagamento será feito em até 10 (dez) dias úteis, contados a partir do recebimento, no \nFunbio, do documento de cobrança (quando empresa: nota fiscal/fatura) e do Termo de \nRecebimento e Aceite - TRA (documento emitido pelo beneficiário, responsável pelo \nrecebimento e aceite, atestando que os serviços foram prestados em conformidade com as \nespecificações solicitadas, quantidades e etapas, se for o caso). \n \n5. FORMA DE APRESENTAÇÃO \nOs Produtos devem ser entregues em formato digital. Os textos devem ser em .docx e os \nmapas devem ser em imagem com seu arquivo georreferenciado em .kml ou shape file. \n \n6. INSUMOS NECESSÁRIOS \nPara deslocamento do consultor até as comunidades foco da consultoria será disponibilizado, \npela gestão da unidade, alimentação e transporte partindo de Rio Pardo de Minas. Todos os \ncustos logísticos (incluindo alimentação e hospedagem, se necessário) até Rio Pardo de Minas \nserão de responsabilidade do contratado. Endereço: Praça Benedito Valadares, 29 - Centro, \nRio Pardo de Minas / MG. \nOs recursos para realização de reuniões, oficinas, mobilizações comunitárias e mutirões serão \nfornecidos pela gestão da Unidade. Todo o trabalho de mobilização comunitária também será \ncoordenado pelo consultor sendo que os recursos necessários para sua realização serão \ndisponibilizados pela Unidade como relatado anteriormente. A equipe da Unidade apoiará o \ntrabalho do consultor. \n \n7. QUALIFICAÇÃO PF \nOs serviços acima descritos serão desempenhados por pessoa física com formação de nível \nsuperior. \nSerão considerados os seguintes critérios para avaliação dos candidatos (as comprovações \nserão por meio de diplomas, declarações, certificados, contratos de trabalho e/ou atestados \nde capacidade técnica como indicado em cada critério): \n- Formação na área de Ciências Agrárias, Geografia, Geociências, Licenciatura em Educação \ndo Campo ou áreas correlatas às Ciências Ambientais (diploma);\n\n[Página 9]\n- Experiência de trabalho no Alto Rio Pardo e conhecimento das condições locais (declaração \ndo contratante e/ou contrato); \n- Experiência de trabalho em Territórios Tradicionais (declaração do contratante e/ou \ncontrato); \n- Experiência e conhecimento com práticas agroecológicas e de conservação do solo e da água \n(diploma, certificado, declaração do contratante e/ou contrato); \n- Experiência e conhecimento técnico para implementação de tecnologias sociais voltadas \npara o semi árido como bacias de contenção das águas pluviais, caixas de reuso de água, \ncanteiros econômicos, cisternas de captação de águas pluviais e etc (diploma, certificado, \ndeclaração do contratante e/ou contrato). \n- Experiência com diálogos com comunidades (declaração do contratante e/ou contrato). \n \nQualificação mínima: Graduação na área de Ciências Agrárias, Geografia, Geociências, \nLicenciatura em Educação do Campo ou áreas correlatas às Ciências Ambientais; \n \n8. RESPONSABILIDADE TÉCNICA \nO responsável técnico pela análise e aprovação dos produtos entregues pelo contratado para \nexecução do serviço a que se refere este Termo de Referência será o servidor Mauro Braga \nCosta Pereira, que terá pleno acesso a todas as informações e atividades realizadas para a \nexecução dos serviços deste termo de referência. \nA equipe técnica da RDS Nascentes Geraizeiras terá 10 dias úteis para avaliar cada produto, \napós a entrega pela contratante. Casa aja alguma indicação de ajuste do produto, o consultor \nterá 10 dias úteis para faze-lo. É recomendável que a equipe técnica realize no máximo duas \nrevisões para aprovar determinado produto. \n \n9. ANEXOS \n9.1. ANEXO 1 – MODELO DE CURRÍCULO SUGERIDO (PARA PF) - Sugestão \nVisando a qualidade da análise comparativa dos currículos, sugerimos que o currículo não \nultrapasse 03 páginas, fonte Time News Roman 10. Não pode ser currículo lattes. \nAbaixo um Modelo de apresentação de currículo. \n• Dados pessoais (nome completo, data de nascimento, endereço, telefones de contato e \nemail). \n• Atividade atual. \n• Formação acadêmica (começar a partir da mais recente).\n\n[Página 10]\n• Pós-graduação (instituição, ano, título da monografia/dissertação/tese e orientador). \n • Graduação (instituição e ano). \n• Atuação profissional (começar a partir da mais recente) Instituição, local, cargo, ano e \ntempo de trabalho, vínculo institucional e atividades desenvolvidas. \n • Projetos de pesquisa (se for o caso), ano, título, local onde se desenvolveu o trabalho, \ncoordenador e instituições envolvidas. \n• Produção científica. \n• Dados complementares que não se enquadram em nenhum item anterior e que tenham \nrelação com as qualificações exigidas no edital de contratação.\n\n=== ARQUIVO INTERNO: Carta Convite nº 163_2025 - SEPF.pdf ===\n[Página 1]\nCarta Convite nº 163/2025 \nRio de Janeiro, 17 de dezembro de 2025 \nReferência: COPAÍBAS \nAssunto: Contratação de serviço especializado pessoa física para subsidiar a elaboração e \nexecução do Plano de Educação Ambiental da RDS Nascentes Geraizeiras (PEA RDSNG). \n.......................................................................................................................................................... \n \n1 de 7 \nFundo Brasileiro para a Biodiversidade Rua Voluntários da Pátria, 286 5º andar 22270-014 Rio de Janeiro RJ Brasil \nTel: (55 21) 2123 5300 Fax: (55 21) 2123 5354 funbio@funbio.org.br www.funbio.org.br \n \nPrezados, \n \nO Projeto COPAÍBAS tem como objetivo principal reduzir a taxa de desmatamento nos biomas \nAmazônia e Cerrado. Para isto, o projeto visa a atender a quatro metas, a saber: 1. Fortalecer \no sistema de áreas protegidas do Cerrado; 2. Fortalecer a gestão territorial dos povos \nindígenas; 3. Promover e disseminar de modo efetivo informação atualizada e qualificada \nsobre conservação da biodiversidade e mudanças climáticas a públicos-alvo e, por fim; 4. \nMelhorar a eficiência econômica das cadeias de valor e dos arranjos produtivos locais dos \nprodutos da sociobiodiversidade. \nComo gestor financeiro do programa, gostaríamos de convidá-los a apresentar proposta para \na prestação de serviços de consultoria pessoa jurídica, conforme orientações do Termo de \nReferência (TdR), Anexo I. \n \n \n1. Objeto \n \nContratação de serviços especializado pessoa física (consultoria PF) para subsidiar a \nelaboração e execução do Plano de Educação Ambiental da RDS Nascentes Geraizeiras (PEA \nRDSNG). \n \n \n2. Cadastro e Documentação \nCaso a empresa/instituição ou Pessoa Física não esteja cadastrada no Funbio e desejar \napresentar proposta para a realização dos serviços, deve inicialmente cadastrar-se na \nPlataforma \nde \nCompras \ndo \nFunbio, \n \nno \nendereço \neletrônico \nhttps://compras.cerebro.org.br/Default.aspx, \nou \natravés \ndo \n \nlink \nhttps://compras.cerebro.org.br/Empresa/CadastroExterno/ApresentacaoCadastro, clicando em \n“Cadastro”. \nAo cadastrar-se na plataforma, o participante deve incluir os documentos abaixo informados no \ncampo denominado “Documentos”, a saber: \n• \nRG e CPF\n\n[Página 2]\nCarta Convite nº 163/2025 \nRio de Janeiro, 17 de dezembro de 2025 \nReferência: COPAÍBAS \nAssunto: Contratação de serviço especializado pessoa física para subsidiar a elaboração e \nexecução do Plano de Educação Ambiental da RDS Nascentes Geraizeiras (PEA RDSNG). \n.......................................................................................................................................................... \n \n2 de 7 \nFundo Brasileiro para a Biodiversidade Rua Voluntários da Pátria, 286 5º andar 22270-014 Rio de Janeiro RJ Brasil \nTel: (55 21) 2123 5300 Fax: (55 21) 2123 5354 funbio@funbio.org.br www.funbio.org.br \n \nA empresa/instituição/Pessoa Física, deve também cadastrar-se no campo denominado \n“Categorias de Produto”, identificada como “ESTUDOS ESPECIALIZADOS”. \nApós \nrealizar \no \ncadastro, \né \nnecessário \nencaminhar \ne-mail \npara \no \nendereço \nluiza.lima@funbio.org.br com cópia para servicosespecializados@funbio.org.br informando a \nrealização do cadastro para que haja a homologação e o direcionamento para a negociação, \npermitindo o acesso da empresa/instituição/Pessoa Física ao Processo de Cotação, através do \nseu Login e Senha. No assunto do e-mail informar COPAÍBAS - RDS Nascentes Geraizeiras, Nº \nDA CARTA CONVITE 163/2025, Processo de cotação 0054-12/25 – HOMOLOGAÇÃO \nNo corpo do e-mail, deverá informar o código que foi gerado e o NOME DO CANDIDATO E CPF. \nEm seguida, após a homologação, o proponente será incluído no processo de cotação para \ninclusão da sua proposta e acesso às demais informações sobre a especificação/TdR. \nOs proponentes terão login de identificação e senha de acesso exclusivos para acessar a \nPlataforma de Compras. \n \nAtenção: As empresas/instituições/Pessoa Física que já estiverem cadastradas e \nhomologadas nas “categorias de produto” “ESTUDOS ESPECIALIZADOS” na Plataforma de \nCompras do Funbio, poderão identificar esse processo, como segue: \n \nCotação 0054-12/25 - Contratação de serviços especializado pessoa física (PF) para subsidiar a \nelaboração e execução do Plano de Educação Ambiental da RDS Nascentes Geraizeiras - RDS \nNascentes Geraizeiras - COPAÍBAS. \n \nSugerimos que o acesso seja realizado através do navegador Google Chrome.\n\n[Página 3]\nCarta Convite nº 163/2025 \nRio de Janeiro, 17 de dezembro de 2025 \nReferência: COPAÍBAS \nAssunto: Contratação de serviço especializado pessoa física para subsidiar a elaboração e \nexecução do Plano de Educação Ambiental da RDS Nascentes Geraizeiras (PEA RDSNG). \n.......................................................................................................................................................... \n \n3 de 7 \nFundo Brasileiro para a Biodiversidade Rua Voluntários da Pátria, 286 5º andar 22270-014 Rio de Janeiro RJ Brasil \nTel: (55 21) 2123 5300 Fax: (55 21) 2123 5354 funbio@funbio.org.br www.funbio.org.br \n \n \n3. Documentação que disponibilizamos \nDocumento \nAnexo \nEspecificação Técnica/ TdR nº 2025.0414.00092-5 \nAnexo I \nCritérios de Avaliação \nAnexo II \nFicha de Cadastro \nAnexo III \nPlanilha de Preço por Produto \nAnexo IV \nDeclaração Negativa de Vínculo Empregatício \nAnexo V \nDeclaração de Desimpedimento \nAnexo VI \nModelo de Currículo \nAnexo VII \n \nEsta Carta Convite e seus anexos estão disponíveis dentro da linha do item, no campo \n“Anexos do item da cotação”. \n \n4. Pedidos de esclarecimentos complementares \nPedidos de Esclarecimentos complementares poderão ser solicitados até a data de \n09/01/2026. As perguntas deverão ser direcionadas exclusivamente por e-mail para \nluiza.lima@funbio.org.br com cópia para servicosespecializados@funbio.org.br. O título do e-\nmail deve ser obrigatoriamente “Questionamentos – COPAÍBAS – RDS Nascentes Geraizeiras - \nContratação de serviços especializado pessoa física (PF) para subsidiar a elaboração e \nexecução do Plano de Educação Ambiental da RDS Nascentes Geraizeiras - Carta Convite nº \n163/2025 – 0054-12/25 - NOME DA EMPRESA”. \nObs: E-mails com pedido de questionamentos, deverão obrigatoriamente ser identificados \nconforme acima. Caso não estejam, poderão ser desconsiderados. \nO Funbio prestará os esclarecimentos até a data limite de 16/01/2026, disponibilizando as \nrespostas no campo “Fórum” do Processo de Cotação, e no Anexos da cotação sem identificar \nsua origem, cabendo aos potenciais proponentes acessá-los para obtê-los.\n\n[Página 4]\nCarta Convite nº 163/2025 \nRio de Janeiro, 17 de dezembro de 2025 \nReferência: COPAÍBAS \nAssunto: Contratação de serviço especializado pessoa física para subsidiar a elaboração e \nexecução do Plano de Educação Ambiental da RDS Nascentes Geraizeiras (PEA RDSNG). \n.......................................................................................................................................................... \n \n4 de 7 \nFundo Brasileiro para a Biodiversidade Rua Voluntários da Pátria, 286 5º andar 22270-014 Rio de Janeiro RJ Brasil \nTel: (55 21) 2123 5300 Fax: (55 21) 2123 5354 funbio@funbio.org.br www.funbio.org.br \n \n \n5. Apresentação da proposta: Formato e data \nO conteúdo da proposta deverá ser anexado dentro do item, no campo “Anexo(s) da proposta”, \nna Plataforma de Compras do Funbio. \nPara apresentar proposta na Plataforma, além de preencher o valor, deverá ser anexado um \narquivo no formato .pdf , descrevendo o serviço que será realizado a cada produto/entregue \ncom a informação de que estão inclusos no valor da proposta, todos os impostos previstos \n(INSS e IRPF), o Valor Total para realização do serviço e o aceite da proposição do cronograma \nde pagamento. \nA sua proposta de preço e técnica para o TdR, deverão ser enviadas de forma detalhada: \nInformando a forma como abordará as questões, confirmando as atividades e produtos a serem \nentregues, bem como sua estimativa de dias e horas para as atividades, valor de seus \nhonorários, o valor total e também o seu de acordo para a proposição de prazos de entrega e \npercentuais de pagamento dos produtos previstos no TdR. \nO valor global da proposta deve ser apresentado em reais (R$) e nele deverão estar inclusos \ntodos os custos necessários à plena execução do serviço demandados, informando que estão \ninclusos todos os impostos previstos, inclusive os impostos que serão descontados das parcelas \nde pagamento (IRPF e INSS do contratado), exceto aqueles custos previstos como contrapartida \ndo Projeto. \nA interessada em apresentar a proposta, deverá anexar na Plataforma de Compras do Funbio \na Proposta, as declarações (disponíveis no campo anexos da cotação na Plataforma) \ndevidamente preenchidas, e demais documentos informados abaixo: \n \n5.1. \nConteúdo da proposta para Serviço Especializado PF \na) Proposta Financeira (valor de seus honorários (valor por hora), valor por produto, \nvalor total e também o seu de acordo para a proposição de prazos de entrega e \npercentuais de pagamento dos produtos previstos no TdR). \nb) Proposta Técnica (a forma como abordará as questões, metodologia a ser aplicada, \nconfirmando as atividades e produtos a serem entregues, bem como sua estimativa \nde dias e quantidade de horas para cada uma das atividades/produtos). \nc) Ficha de Cadastro PF – Anexo III \nd) Preço por Produto – Anexo IV \ne) Declaração Negativa de Vínculo Empregatício - Anexo V \nf) Declaração de Desimpedimento – Anexo VI \ng) Comprovante de Residência\n\n[Página 5]\nCarta Convite nº 163/2025 \nRio de Janeiro, 17 de dezembro de 2025 \nReferência: COPAÍBAS \nAssunto: Contratação de serviço especializado pessoa física para subsidiar a elaboração e \nexecução do Plano de Educação Ambiental da RDS Nascentes Geraizeiras (PEA RDSNG). \n.......................................................................................................................................................... \n \n5 de 7 \nFundo Brasileiro para a Biodiversidade Rua Voluntários da Pátria, 286 5º andar 22270-014 Rio de Janeiro RJ Brasil \nTel: (55 21) 2123 5300 Fax: (55 21) 2123 5354 funbio@funbio.org.br www.funbio.org.br \n \nh) RG e CPF \ni) Comprovante de Situação Cadastral no CPF \nj) Currículo (e suas comprovações – formação e experiência profissional) \n \n \nObs: Não há limite para o número de arquivos a serem anexados, desde que cada um deles \nesteja limitado ao tamanho máximo de 50mb. Também não há restrição de tipo de arquivo. \nNOTA IMPORTANTE: Favor inserir no campo “Observação” da proposta na plataforma de \ncompras o objeto da Contratação, a seguir: \n \n“Contratação de serviços especializado pessoa física (PF) para subsidiar a elaboração e \nexecução do Plano de Educação Ambiental da RDS Nascentes Geraizeiras - RDS Nascentes \nGeraizeiras - COPAÍBAS “ \n \n \nA proposta de FINANCEIRA deverá seguir o roteiro abaixo: \n \nO conteúdo da proposta financeira deverá ser devidamente identificado e anexado \nSEPARADAMENTE da Proposta Técnica, dentro do item, no campo “Anexo(s) da proposta”, \nna Plataforma de Compras do Funbio. \n \na) Carta de apresentação da proposta financeira assinada pelo representante legal, \nendereçada ao Funbio, referenciando à Carta Convite nº 163/2025, contendo: \ni. \nA descrição do objeto da Proposta; \nii. \nQue foram considerados todos os dados e informações contidos nesta Carta Convite e \nseus anexos para a formulação da proposta; \niii. \nO valor total da proposta, informando que estão inclusos todos e quaisquer custos \nnecessários a completa execução do serviço, inclusive impostos (INSS E IRRF), taxas, \nseguros, etc.; \niv. \nValidade de proposta de 75 (setenta e cinco) dias.\n\n[Página 6]\nCarta Convite nº 163/2025 \nRio de Janeiro, 17 de dezembro de 2025 \nReferência: COPAÍBAS \nAssunto: Contratação de serviço especializado pessoa física para subsidiar a elaboração e \nexecução do Plano de Educação Ambiental da RDS Nascentes Geraizeiras (PEA RDSNG). \n.......................................................................................................................................................... \n \n6 de 7 \nFundo Brasileiro para a Biodiversidade Rua Voluntários da Pátria, 286 5º andar 22270-014 Rio de Janeiro RJ Brasil \nTel: (55 21) 2123 5300 Fax: (55 21) 2123 5354 funbio@funbio.org.br www.funbio.org.br \n \nb) Planilha de preços por produto conforme descrito no TdR e o preço global com impostos, \nconforme anexo IV; \n \n6. Preço \nO valor total da proposta deve ser apresentado em reais (R$) e\n...[truncado para limite de contexto JSON]"
+}

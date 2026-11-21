@@ -1,0 +1,134 @@
+{
+  "id": 8111,
+  "entity": "IPE",
+  "year": "2024",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PJ",
+  "status_window": "HISTORICO_2024",
+  "score": 45.6,
+  "title": "IPÊ divulga Termo de Referência para contratação de pessoa jurídica na área de apoio operacional em Manaus/AM - Confira o Termo de Referência",
+  "filename": "TdR_para_apoio_operacional_AGROECOLOGIA_23out24.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/IPE/2024/TdR_para_apoio_operacional_AGROECOLOGIA_23out24.pdf",
+  "source_url": "https://ipe.org.br/downloads/TdR para apoio operacional AGROECOLOGIA 23out24.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:27",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "2024",
+    "all_dates_mentioned": [
+      "01/11/2024",
+      "03/11/2024",
+      "04/11/2024",
+      "05/11/2024",
+      "30/10/2024"
+    ]
+  },
+  "sections": {
+    "objeto": "1. \nOBJETIVO \nContratação de serviço pessoa jurídica para apoio operacional, no âmbito do Projeto \nAgroecologia em Rede para atuar com Associação Maniva de Certificação Participativa \n(OPAC Maniva). Local de atuação na cidade de Manaus/AM e região metropolitana.",
+    "escopo_e_entregaveis": "ESCOPO DA CONTATAÇÃO \nLocal Execução: Manaus/AM e região metropolitana \n \nServiço: 1.920 horas com execução num período de 12 meses, podendo ser renovado. \n \nModalidade: preço e qualidade \n \nDesejado: \na) Empresa de Manaus \nb) Experiência de 2 anos \nc) Demonstrar conhecimento de ferramentas virtuais (pacote office) para que possa \ndesenvolver o conteúdo \nd) Conhecimento em Sistema Participativo de Garantia (SPG) para conformidade orgânica. \ne) Disponibilizar profissional para realizar viagens junto à equipe do projeto \n \n \nDescrição das Atividades \nNo. \nAtividades \nEntregas \n1 \nSistematização das informações para \ncompor relatórios e documentos sobre \nas certificações para o Ministério da \nAgricultura \nRelatórios \nDocumentos relativos ao funcionamento das \ncertificações de orgânico em SPG. \nCadastro/atualização dos produtores \ncertificados no SigOrg Web \n2 \nDigitação das informações sobre as \ncertificações no banco de dados \nBanco de dados atualizados \n3 \nOrganização logísticas das \ncapacitações \nProgramação e lista de presença \nCronograma \n4 \nOrganização logísticas das visitas as \npropriedades a serem certificadas para \navaliação da conformidade orgânica \nCronograma \n \n4. \nINSUMOS NECESSÁRIOS \nA empresa contratada, por meio do profissional indicado, terá como insumo básico para \no trabalho o acesso a documentos internos do IPÊ relacionados com a execução do\n\n[Página 4]\nserviço. Terá que assinar um termo de responsabilidade e confidencialidade sobre as \ninformações utilizadas durante a execução do serviço. \n \n5. \nCOMO SE CANDIDATAR A VAGA \nEncaminhar o cadastro nacional de pessoa jurídica (cartão CNPJ), proposta comercial \nconforme modelo (anexo 2), além portifólio e/ou currículo da experiência do executor \npara o e-mail: jessica.soares@ipe.org.br até às 23:00 horas (Horário de Brasília) do dia \n30 de Outubro de 2024. \n \nAssunto do e-mail: Seleção de serviço pessoa jurídica para apoio operacional no \nProjeto Agroecologia. \n \nObs. 1: Não será considerado o corpo do e-mail. Toda e qualquer informação requerida \nà seleção deve estar contida nos anexos. \n \nObs. 2: A seleção utiliza-se dos critérios do item 6. Importante que as informações \nestejam explicitas e sintéticas.",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 3,
+      "rows": [
+        [
+          "No.",
+          "Atividades",
+          "Entregas"
+        ],
+        [
+          "1",
+          "Sistematização das informações para compor relatórios e documentos sobre as certificações para o Ministério da Agricultura",
+          "Relatórios Documentos relativos ao funcionamento das certificações de orgânico em SPG. Cadastro/atualização dos produtores certificados no SigOrg Web"
+        ],
+        [
+          "2",
+          "Digitação das informações sobre as certificações no banco de dados",
+          "Banco de dados atualizados"
+        ],
+        [
+          "3",
+          "Organização logísticas das capacitações",
+          "Programação e lista de presença Cronograma"
+        ],
+        [
+          "4",
+          "Organização logísticas das visitas as propriedades a serem certificadas para avaliação da conformidade orgânica",
+          "Cronograma"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "Critérios",
+          "Pontuação"
+        ],
+        [
+          "Ter CNAE compatível com as atividades a serem realizadas",
+          "Eliminatório"
+        ],
+        [
+          "Demonstrar experiência profissional relacionada com as atividades",
+          "1 a 4"
+        ],
+        [
+          "Ter experiência com agroecologia e/ou agricultura familiar",
+          "1 a 3"
+        ],
+        [
+          "Ter prestado serviço em OSC (Organizações da Sociedade Civil) com processos similares",
+          "1 a 2"
+        ],
+        [
+          "Menor preço da proposta técnica",
+          "1"
+        ],
+        [
+          "Identificar-se com as políticas afirmativas do IPÊ (item 8)",
+          "item 8"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "Encaminhamento da proposta comercial e portifólio/currículos até as 23:00 (Horário de Brasília)",
+          "30/10/2024"
+        ],
+        [
+          "Habilitação e análise das propostas",
+          "até o dia 01/11/2024"
+        ],
+        [
+          "Entrevista",
+          "até o dia 03/11/2024"
+        ],
+        [
+          "Comunicação dos resultados",
+          "A partir do dia 04/11/2024"
+        ],
+        [
+          "Envio dos documentos para formalização da contratação",
+          "A partir do dia 05/11/2024"
+        ],
+        [
+          "Iniciar os trabalhos",
+          "A partir da assinatura do contrato"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nTERMO DE REFERÊNCIA \nContratação de Serviço Pessoa Jurídica para apoio operacional no \nProjeto Agroecologia em Rede \n23 de outubro de 2024 \n \n1. \nOBJETIVO \nContratação de serviço pessoa jurídica para apoio operacional, no âmbito do Projeto \nAgroecologia em Rede para atuar com Associação Maniva de Certificação Participativa \n(OPAC Maniva). Local de atuação na cidade de Manaus/AM e região metropolitana. \n \n2. \nCONTEXTO \nInstitucional \nO IPÊ - Instituto de Pesquisas Ecológicas é uma organização brasileira sem fins \nlucrativos que trabalha pela conservação da biodiversidade do país, por meio de ciência, \neducação e negócios sustentáveis. Fundado em 1992, tem sede em Nazaré Paulista \n(São Paulo), onde também fica o seu centro de educação, a ESCAS - Escola Superior \nde Conservação Ambiental e Sustentabilidade. \n \nPara o IPÊ, a conservação da biodiversidade é central para a transformação \nsocioeconômica e o enfrentamento dos desafios climáticos. Nos biomas Mata Atlântica, \nAmazônia, Pantanal e Cerrado, realiza cerca de 30 projetos ao ano, além de trabalhos \nrelacionados a Áreas Protegidas, Voluntariado para a Conservação e Pesquisa & \nDesenvolvimento. As ações do Instituto já foram reconhecidas por meio de 50 \npremiações nacionais e internacionais, entre elas o Whitley Awards, considerado o Oscar \nda conservação ambiental. \n \nO IPÊ é responsável pelo plantio de mais de 7 milhões de árvores na Mata Atlântica, \ncontribui diretamente para a conservação de seis espécies de fauna, realiza educação \nambiental e capacitação para 15 mil pessoas por ano. Os projetos beneficiam mais de\n\n[Página 2]\n200 famílias com ações sustentáveis, conhecimento sobre conservação socioambiental \ne geração de renda. A organização conta com parceiros de todos os setores e trabalha \ncomo articuladora em frentes que promovem o engajamento e o fortalecimento mútuo \nentre organizações socioambientais, iniciativa privada e instituições governamentais. \n \nRegião de Atuação \nO IPÊ atua na região do Baixo Rio Negro há mais de 20 anos, promovendo ações em \nparceria com as comunidades e instituições locais, visando fortalecer a conservação e \nuso sustentável da biodiversidade. A região apresenta rica sociobiodiversidade, \ninserida em um mosaico de 13 áreas protegidas. As comunidades localizadas nesta \nregião, de forma geral mantêm uma relação direta com os recursos naturais, utilizando-\nos com base em seu profundo conhecimento do ambiente (saber/fazer). \n \n \nÁrea de Atuação - Projeto Agroecologia em Rede \nEste projeto visa consolidar a cadeia de valor da agroecologia e produção orgânica no \nestado do Amazonas, promover a melhoria da qualidade de vida dos agricultores \nfamiliares e comunidades tradicionais e a conservação da biodiversidade, por meio de \nassessoria e capacitação, fortalecimento das organizações locais, estruturação das \nunidades de produção, certificação orgânica e apoio à comercialização. \n \nAssociação Maniva de Certificação Participativa (OPAC Maniva) \nOrganização parceira no Projeto Agroecologia em Rede, foi criada em 2014 pela \ndemanda dos grupos de agricultores que fazem parte da Rede Maniva de Agroecologia \npara ampliar a comercialização e buscar novos mercados para produção \nagroecológica. A OPAC é reconhecida pelo Ministério da Agricultura para emitir \ncertificado de orgânicos, por meio de Sistema Participativo de Garantia. Atualmente, \natende mais de 90 agricultores e extrativistas e certifica produtos beneficiados como \ncafé em agrofloresta e chocolate de cacau nativo.\n\n[Página 3]\n3. \nESCOPO DA CONTATAÇÃO \nLocal Execução: Manaus/AM e região metropolitana \n \nServiço: 1.920 horas com execução num período de 12 meses, podendo ser renovado. \n \nModalidade: preço e qualidade \n \nDesejado: \na) Empresa de Manaus \nb) Experiência de 2 anos \nc) Demonstrar conhecimento de ferramentas virtuais (pacote office) para que possa \ndesenvolver o conteúdo \nd) Conhecimento em Sistema Participativo de Garantia (SPG) para conformidade orgânica. \ne) Disponibilizar profissional para realizar viagens junto à equipe do projeto \n \n \nDescrição das Atividades \nNo. \nAtividades \nEntregas \n1 \nSistematização das informações para \ncompor relatórios e documentos sobre \nas certificações para o Ministério da \nAgricultura \nRelatórios \nDocumentos relativos ao funcionamento das \ncertificações de orgânico em SPG. \nCadastro/atualização dos produtores \ncertificados no SigOrg Web \n2 \nDigitação das informações sobre as \ncertificações no banco de dados \nBanco de dados atualizados \n3 \nOrganização logísticas das \ncapacitações \nProgramação e lista de presença \nCronograma \n4 \nOrganização logísticas das visitas as \npropriedades a serem certificadas para \navaliação da conformidade orgânica \nCronograma \n \n4. \nINSUMOS NECESSÁRIOS \nA empresa contratada, por meio do profissional indicado, terá como insumo básico para \no trabalho o acesso a documentos internos do IPÊ relacionados com a execução do\n\n[Página 4]\nserviço. Terá que assinar um termo de responsabilidade e confidencialidade sobre as \ninformações utilizadas durante a execução do serviço. \n \n5. \nCOMO SE CANDIDATAR A VAGA \nEncaminhar o cadastro nacional de pessoa jurídica (cartão CNPJ), proposta comercial \nconforme modelo (anexo 2), além portifólio e/ou currículo da experiência do executor \npara o e-mail: jessica.soares@ipe.org.br até às 23:00 horas (Horário de Brasília) do dia \n30 de Outubro de 2024. \n \nAssunto do e-mail: Seleção de serviço pessoa jurídica para apoio operacional no \nProjeto Agroecologia. \n \nObs. 1: Não será considerado o corpo do e-mail. Toda e qualquer informação requerida \nà seleção deve estar contida nos anexos. \n \nObs. 2: A seleção utiliza-se dos critérios do item 6. Importante que as informações \nestejam explicitas e sintéticas. \n \n6. \nCRITÉRIOS DE SELEÇÃO \nCritérios \nPontuação \nTer CNAE compatível com as atividades a serem realizadas \nEliminatório \nDemonstrar experiência profissional relacionada com as atividades \n1 a 4 \nTer experiência com agroecologia e/ou agricultura familiar \n1 a 3 \nTer prestado serviço em OSC (Organizações da Sociedade Civil) com \nprocessos similares \n1 a 2 \nMenor preço da proposta técnica \n1 \nIdentificar-se com as políticas afirmativas do IPÊ (item 8) \nitem 8\n\n[Página 5]\n7. \nCRONOGRAMA DE CONTRATAÇÃO \n \nEncaminhamento da proposta comercial e \nportifólio/currículos até as 23:00 (Horário de \nBrasília) \n30/10/2024 \nHabilitação e análise das propostas \naté o dia 01/11/2024 \nEntrevista \naté o dia 03/11/2024 \nComunicação dos resultados \nA partir do dia 04/11/2024 \nEnvio dos documentos para formalização da \ncontratação \nA partir do dia 05/11/2024 \nIniciar os trabalhos \nA partir da assinatura do contrato \n \n8. \nPOLÍTICAS AFIRMATIVAS \nQuando a pessoa jurídica for Empresa Individual ou Microempreendedor Individual, \nvisando à ampliação da diversidade de nossos prestadores de serviço, o IPÊ estimula a \ncandidatura de mulheres, mulheres e homens negros, indígenas e membros da \ncomunidade LGBTQIA+. O(A) candidato(a) que tiver a intenção de concorrer através da \npolítica de ações afirmativas deverá, no momento da sua inscrição, declarar-se \npertencente aos grupos sociais conforme modelo de autodeclaração anexo, a saber: \nautodeclarados (pretos ou pardos); mulheres; membros da comunidade LGBTQIA+; e \nindígenas. \n \nSerão acrescidas notas bônus sobre as médias finais: \n1,0 (um ponto) para mulheres; \n1,0 (um ponto) para mulheres negras; \n1,0 (um ponto) para membros da comunidade LGBTQIA; \n1,0 (um ponto) para mulheres indígenas; \n0,6 (seis décimos) para homens negros; \n0,6 (seis décimos) para homens indígenas. \n \nConfira o modelo de autodeclaração no Anexo I\n\n[Página 6]\nANEXO I \nAUTODECLARAÇÃO \n \n \nEu \n_______________________________, \nabaixo \nassinado, \nde \nnacionalidade \n_____________, nascido(a) em __/__/____, no município de _______________, Estado \nde \n_______________, \nfilho(a) \nde \n______________________ \ne \nde \n______________________, estado civil ________________, residente e domiciliado(a) \nà ______________________,CEP ______________, portador(a) da cédula de \nidentidade ______________,expedida em __/__/____, órgão expedidor __________, \nCPF _____________,declaro, que sou ___________________. \n \n \n \n \n_______________, ___ de outubro de 2024. \n \n \n \n \n_______________________________________________ \nAssinatura do(a) declarante por meio do aplicativo MeuGov\n\n[Página 7]\nANEXO II \nModelo Proposta Comercial \n(Colocar papel timbrado da empresa) \n \nLocal, dia de outubro de 2024 \n \nAo \nIPÊ - Instituto de Pesquisas Ecológicas \n \nRef: contratação de serviço pessoa jurídica para apoio operacional, no âmbito do \nProjeto Agroecologia em Rede \n \n \n 1. Descritivo da empresa e valor do serviço - texto com no máximo 500 \ncaracteres com espaço. \n \n2. Descrever experiência relacionada com agroecologia e/ou agricultura familiar - texto com \nno máximo 800 caracteres com espaço. \n \n3. Experiência profissional de preferência relacionada às atividades, currículo - com \nlink para portfólio (pode ser documento anexo - ou texto com no máximo 800 \ncaracteres com espaço)."
+}

@@ -1,0 +1,343 @@
+{
+  "id": 3595,
+  "entity": "FEST",
+  "year": "2026",
+  "axis": "AMBIENTAL_CAATINGA",
+  "modality": "PF_BOLSA_DTI",
+  "status_window": "ABERTO_OU_PRAZO_NOV_DEZ_2026",
+  "score": 54.6,
+  "title": "Edital-de-Bolsa-009-2026.pdf",
+  "filename": "Edital-de-Bolsa-009-2026.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FEST/2026/Edital-de-Bolsa-009-2026.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:46:35",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 7800.0,
+    "max_value_formatted": "R$ 7.800,00",
+    "all_values_mentioned": [
+      "R$ 7.800,00",
+      "R$ 5.200,00"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "02/12/2026, 18/12/2026, 24/11/2026, 27/11/2026, 28/11/2026",
+    "all_dates_mentioned": [
+      "02/12/2026",
+      "10/11/2026",
+      "18/12/2026",
+      "24/11/2026",
+      "27/11/2026",
+      "28/11/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "[Página 1]\nEDITAL Nº 009/2026– “GESTÃO DO CONHECIMENTO PARA APRIMORAMENTO DA \nGESTÃO SOCIOAMBIENTAL NAS UNIDADES DE CONSERVAÇÃO FEDERAIS DO \nICMBIO” \n \n \nCHAMADA DE BOLSAS DE PESQUISA NO SUBTEMA “GESTÃO DAS INFORMAÇÕES \nSOBRE POLÍTICAS PÚBLICAS E FOMENTO PARA AS COMUNIDADES \nTRADICIONAIS (CGPT)” \n \n \nLOCAL \nNº DE VAGAS \nBrasília - DF \n02 \nCRONOGRAMA \nPublicação da Chamada \n10/11/2026 \nInício de Inscrição \n10/11/2026 \nTérmino de Inscrição \n24/11/2026 \nData de divulgação do resultado dos Bolsistas Pré-classificados \n27/11/2026 \nInício para Submissão de Recurso \n27/11/2026 \n \nTérmino para Submissão de Recurso \n28/11/2026 \n \nData de divulgação do resultado dos Bolsistas Pré-Classificados \n02/12/2026 \nData de divulgação do resultado dos Bolsistas Selecionados \nAté 18/12/2026 \n \nA Fundação Espírito-santense de Tecnologia - FEST, por meio das suas atribuições legais, \ntorna pública o Edital para a concessão de bolsas de mestrado e doutorado, nos termos \nda Resolução 01/2016 da FEST e Portaria ICMBio nº 810, de 20 de março de 2024, visando \natender a necessidade do \"Gestão do conhecimento para aprimoramento da gestão \nsocioambiental nas Unidades de Conservação Federais do ICMBio\", Processo",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "LOCAL",
+          "Nº DE VAGAS"
+        ],
+        [
+          "Brasília - DF",
+          "02"
+        ],
+        [
+          "CRONOGRAMA",
+          ""
+        ],
+        [
+          "Publicação da Chamada",
+          "10/11/2026"
+        ],
+        [
+          "Início de Inscrição",
+          "10/11/2026"
+        ],
+        [
+          "Término de Inscrição",
+          "24/11/2026"
+        ],
+        [
+          "Data de divulgação do resultado dos Bolsistas Pré-classificados",
+          "27/11/2026"
+        ],
+        [
+          "Início para Submissão de Recurso",
+          "27/11/2026"
+        ],
+        [
+          "Término para Submissão de Recurso",
+          "28/11/2026"
+        ],
+        [
+          "Data de divulgação do resultado dos Bolsistas Pré-Classificados",
+          "02/12/2026"
+        ],
+        [
+          "Data de divulgação do resultado dos Bolsistas Selecionados",
+          "Até 18/12/2026"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "Nº",
+          "Tipo de Bolsa (ID)",
+          "Quant.",
+          "Critérios exigidos de",
+          "Duração",
+          "Valor"
+        ],
+        [
+          "",
+          "",
+          "Vagas",
+          "formação",
+          "da bolsa",
+          ""
+        ],
+        [
+          "1",
+          "Apoio científico A: Bolsa de doutorado – Estudos estratégicos, indicadores e análise de políticas públicas.",
+          "01",
+          "Formação em nível de doutorado concluído, preferencialmente em políticas públicas, ciências sociais, geografia, planejamento territorial, desenvolvimento sustentável, gestão ambien",
+          "Até 19 meses",
+          "R$ 7.800,00 (Sete mil e oitocentos reais)"
+        ],
+        [
+          "2",
+          "Apoio Científico B: Bolsa de mestrado – Sistematização de dados, diagnósticos territoriais e gestão do conhecimento",
+          "01",
+          "Formação em nível de mestrado concluído, preferencialmente em políticas públicas, ciências sociais, geografia, desenvolvimento territorial, gestão ambiental, economia, planejamento",
+          "12 meses",
+          "R$ 5.200,00 (Cinco mil e duzentos reais)"
+        ]
+      ]
+    },
+    {
+      "page": 8,
+      "rows": [
+        [
+          "",
+          "BOLSA DE DOUTORADO",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Análise curricular e documental (70 pontos)",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Critério",
+          "Critério",
+          "Parâmetros de pontuação",
+          "",
+          "Pontuação",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "máxima",
+          ""
+        ],
+        [
+          "1. Experiência em pesquisa aplicada e elaboração de estudos técnicos afetos à temática deste Edital",
+          "",
+          "Experiência em pesquisa aplicada, análise de políticas públicas, estudos socioeconômicos ou socioambientais e elaboração de estudos estratégicos. Serão atribuídos 5 pontos por seme",
+          "25",
+          "",
+          ""
+        ],
+        [
+          "2. Experiência em desenvolvimento de metodologias, indicadores e análises estratégicas",
+          "",
+          "Experiência no desenvolvimento ou aplicação de metodologias, construção de indicadores, utilização de métodos quantitativos e/ou qualitativos, tratamento de bases de dados e anális",
+          "20",
+          "",
+          ""
+        ],
+        [
+          "3. Experiência temática específica",
+          "",
+          "Experiência profissional ou de pesquisa relacionada a povos e comunidades tradicionais, unidades de conservação, políticas públicas socioambientais, vulnerabilidade, risco e adapta",
+          "10",
+          "",
+          ""
+        ],
+        [
+          "4. Produção técnica e científica",
+          "",
+          "Autoria ou coautoria de artigos,",
+          "5",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "rows": [
+        [
+          "relacionada às atividades da bolsa",
+          "",
+          "capítulos, livros, relatórios técnicos, notas técnicas, estudos, diagnósticos e publicações relacionados diretamente ao objeto da bolsa. 1 ponto por produto comprovado, até o limit",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "5.Formação complementar",
+          "",
+          "Cursos de aperfeiçoamento e formação complementar relacionados a políticas públicas, métodos de pesquisa, estatística, indicadores, análise territorial, gestão ambiental ou mudança",
+          "",
+          "10",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Total de Pontos análise documental e curricular",
+          "",
+          "",
+          "",
+          "Até 70",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "rows": [
+        [
+          "Critério",
+          "O que avaliar",
+          "",
+          "Pontuação",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "máxima",
+          ""
+        ],
+        [
+          "1. Domínio das experiências apresentadas no currículo",
+          "Capacidade de explicar as atividades realizadas, as responsabilidades assumidas, os métodos utilizados e os resultados alcançados.",
+          "15",
+          "",
+          ""
+        ],
+        [
+          "2. Aplicabilidade dos",
+          "Capacidade de relacionar",
+          "10",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 10,
+      "rows": [
+        [
+          "conhecimentos aos desafios do projeto.",
+          "",
+          "experiências e conhecimentos às atividades previstas no plano de trabalho e de propor encaminhamentos para situações concretas.",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3. Comunicação e trabalho interdisciplinar.",
+          "",
+          "Clareza na exposição das ideias, capacidade de diálogo e de colaboração com profissionais de diferentes áreas.",
+          "",
+          "5",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Total de Pontos entrevista técnica",
+          "",
+          "",
+          "",
+          "Até 30",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 10,
+      "rows": [
+        [
+          "",
+          "BOLSA DE MESTRADO",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Análise curricular e documental (70 pontos)",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Critério",
+          "",
+          "Parâmetros de pontuação",
+          "",
+          "Pontuação",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "máxima",
+          ""
+        ],
+        [
+          "1. Experiência em organização, sistematização e análise de informações",
+          "",
+          "Experiência em levantamento, organização, sistematização e análise de informações socioeconômicas, territoriais, ambientais ou relacionadas a políticas públicas. 5 pontos por semes",
+          "20",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nEDITAL Nº 009/2026– “GESTÃO DO CONHECIMENTO PARA APRIMORAMENTO DA \nGESTÃO SOCIOAMBIENTAL NAS UNIDADES DE CONSERVAÇÃO FEDERAIS DO \nICMBIO” \n \n \nCHAMADA DE BOLSAS DE PESQUISA NO SUBTEMA “GESTÃO DAS INFORMAÇÕES \nSOBRE POLÍTICAS PÚBLICAS E FOMENTO PARA AS COMUNIDADES \nTRADICIONAIS (CGPT)” \n \n \nLOCAL \nNº DE VAGAS \nBrasília - DF \n02 \nCRONOGRAMA \nPublicação da Chamada \n10/11/2026 \nInício de Inscrição \n10/11/2026 \nTérmino de Inscrição \n24/11/2026 \nData de divulgação do resultado dos Bolsistas Pré-classificados \n27/11/2026 \nInício para Submissão de Recurso \n27/11/2026 \n \nTérmino para Submissão de Recurso \n28/11/2026 \n \nData de divulgação do resultado dos Bolsistas Pré-Classificados \n02/12/2026 \nData de divulgação do resultado dos Bolsistas Selecionados \nAté 18/12/2026 \n \nA Fundação Espírito-santense de Tecnologia - FEST, por meio das suas atribuições legais, \ntorna pública o Edital para a concessão de bolsas de mestrado e doutorado, nos termos \nda Resolução 01/2016 da FEST e Portaria ICMBio nº 810, de 20 de março de 2024, visando \natender a necessidade do \"Gestão do conhecimento para aprimoramento da gestão \nsocioambiental nas Unidades de Conservação Federais do ICMBio\", Processo SEI nº \n02070.006981/2023-03. \n \n1. INFORMAÇÕES DO PROJETO \nO presente projeto, especificamente no âmbito do subprojeto \"Gestão das informações \nsobre políticas públicas e fomento para as comunidades tradicionais\", tem por finalidade\n\n[Página 2]\napoiar a Coordenação de Articulação de Políticas para Povos e Comunidades Tradicionais \n- COPCT/CGPT na produção e disseminação de conhecimento aplicado à articulação e ao \nmonitoramento de políticas públicas voltadas aos povos e comunidades tradicionais em \nUnidades de Conservação (UCs) federais. Para tanto, contempla a sistematização e análise \nde informações sobre as condições socioeconômicas e socioambientais das famílias, suas \ndemandas e seu acesso às políticas públicas, de modo a subsidiar o planejamento e a \ndefinição de prioridades de atuação da Coordenação. \nAs atividades dos bolsistas serão desenvolvidas de forma integrada e complementar, \nabrangendo estudos estratégicos e desenvolvimento de métodos; elaboração de \ndiagnósticos socioeconômicos e territoriais; análise do acesso, da cobertura e do alcance \ndas políticas públicas; identificação de lacunas de atendimento e proposição de \noportunidades de aperfeiçoamento e integração de programas e ações governamentais. \nCompreendem, ainda, o mapeamento de tecnologias sociais e soluções sustentáveis; o \ndesenvolvimento de métodos para priorizar unidades de conservação, considerando o \ngrau de vulnerabilidade das famílias às mudanças climáticas, e subsidiar o planejamento \nde ações de adaptação; a articulação técnica com o INPE e a utilização de informações da \nplataforma AdaptaBrasil; o apoio metodológico à construção do Índice de Vulnerabilidade \nSocial às Mudanças Climáticas, em articulação com a Coordenação de Informações para \no Bem Viver (COBEM); e a elaboração e o acompanhamento do Plano de Políticas Públicas \npara Adaptação às Mudanças Climáticas. \nPara a realização dessas atividades, serão utilizados dados do SisFamílias e de outras \nfontes oficiais, conforme disponibilidade e condições de acesso, com foco em sua \naplicação às análises e aos instrumentos de planejamento e monitoramento da COPCT. A \natuação será articulada com as unidades do ICMBio e as demais instituições envolvidas, \nrespeitando as competências institucionais, os objetivos de cada iniciativa e as definições \nmetodológicas acordadas. O tratamento das informações observará as normas de \nsegurança da informação e de proteção de dados pessoais.\n\n[Página 3]\n2. NORMAS GERAIS \n \n2.1 Este processo seletivo será conduzido colaborativamente pelo ICMBio e pela FEST. \n2.2 Os(as) aprovados(as) neste Edital serão selecionados como bolsistas de acordo com \na modalidade escolhida e cadastrados(as) como parte da equipe técnica para atuar \ndiretamente no Projeto; \n2.3 Os pré-requisitos e atribuições do(a) candidato(a) à vaga disponibilizada neste Edital \nestão discriminados no item 3. \n2.4 A contratação dos(as) bolsistas a que se destina este Edital terá duração determinada \nem cada tipo de bolsa, com a finalidade de atender o escopo do Projeto. Durante a \nvigência do Projeto, o desempenho dos(as) bolsistas será sistematicamente monitorado \npor instrumentos de acompanhamento e avaliação de resultados. \n2.5 A bolsa poderá ser cancelada a qualquer tempo em função de eventual desempenho \ninsatisfatório, garantida a atenção ao contraditório em caso de discordância do(a) \nbolsista. \n2.6 A aprovação neste Edital não garante o início imediato das atividades, ficando a \nconvocação do(a) candidato(a) classificado(a) condicionada às necessidades da \ncoordenação do projeto. \n2.7 A participação dos candidatos neste processo não implica a obrigatoriedade de sua \naceitação, cabendo à FEST e ao ICMBio a avaliação da conveniência e oportunidade de \naproveitá-los, respeitando-se a ordem de classificação. \n2.8 É de inteira responsabilidade do candidato acompanhar o cronograma, as \nconvocações e tomar ciência da publicação de todos os atos e dos resultados referentes \na este Edital, divulgados no site da FEST- https://fest.org.br/editais/. \n2.9 A seleção em questão não gera qualquer vínculo empregatício com o Instituto Chico \nMendes de Conservação da Biodiversidade – ICMBIO ou com a Fundação Espírito-\nsantense de Tecnologia – FEST ou com qualquer parceiro do projeto. \n2.10 A seleção dos(as) bolsistas será feita com base no artigo 4º B da Lei 8.958/1994 - \nLei das Fundações de Apoio e o Convênio nº 00014/2023, formulado entre a FEST e o \nICMBio.\n\n[Página 4]\n2.11 Todo e qualquer esclarecimento, informação, impugnação ou recurso a respeito \ndeste Edital deverá ser feito somente por escrito, por meio do endereço eletrônico para \nselecao@fest.org.br com o título da mensagem “EDITAL Nº 009/2026 – “Gestão do \nconhecimento – SUBPROJETO 2 - Gestão das informações sobre políticas públicas e \nfomento para as comunidades tradicionais, no âmbito das atribuições da Coordenação-\nGeral de Articulação de Políticas Públicas e Economias da Sociobiodiversidade (CGPT), \ncom atuação específica na Coordenação de Articulação de Políticas Públicas para Povos \ne Comunidades Tradicionais (COPCT). \n2.12 Fica assegurado à FEST e ao Instituto Chico Mendes de Conservação da \nBiodiversidade – ICMBio, em comum acordo, o direito de cancelar, no todo ou em parte, \nesta seleção, de forma discricionária, sem que caiba, em decorrência dessa medida, \nqualquer indenização, compensação ou reclamação dos participantes. \n2.13 Os candidatos, ao se inscreverem, concordam expressamente com o fornecimento \nde informações pessoais a seu respeito exclusivamente para a participação do presente \nEdital de Seleção. A FEST em conjunto com a Coordenação do Projeto fará o tratamento \nde dados nos termos da Lei 13.709/2018 (Lei Geral de Proteção de Dados), ficando \nresponsável pela privacidade, segurança e armazenamento de todos os dados até a \nconclusão do Edital. \n2.14 Para a efetiva concessão da bolsa, em nenhum dos casos é permitido que o bolsista \nseja servidor público, mantenha durante a vigência da bolsa vínculo empregatício de \nqualquer natureza (exceto no caso previsto na Portaria conjunta CAPES/CNPq Nº 1 de \n15 de julho de 2010, bem como os artigos 9º e 14-A da Lei nº 13.243, de 11 de janeiro \nde 2016), ou acumule bolsa de pesquisa de outra agência de fomento. \n2.15 Compete aos Orientadores/Coordenadores orientar os bolsistas em todas as fases \nde execução do trabalho. \n2.16 Os bolsistas poderão ser dispensados a qualquer tempo, caso este não cumpra suas \nobrigações e atividades acordadas no Plano de Trabalho (Anexo II), onde está descrita a \nárea de atuação e atividades previstas. O local de atuação será na sede do ICMBio em \nBrasília- DF, na modalidade híbrida. \n2.17 Os bolsistas selecionados deverão executar as atividades previstas em seu “Plano\n\n[Página 5]\nde Trabalho”, no Anexo II. \nOs eixos temáticos envolvidos são: acesso a políticas públicas e serviços essenciais; gestão \ndo conhecimento e análise de informações territoriais; mudanças climáticas e adaptação; \ntecnologias sociais, soluções sustentáveis e experiências territoriais; articulação \ninterinstitucional e aprimoramento da implementação de políticas públicas. \n \n3. DAS VAGAS \n3.1 \nSerão selecionados (as) 02 (dois) bolsistas para as vagas abaixo, conforme critérios \nconstantes neste edital e no ANEXO I - PLANILHA DE DISPONIBILIDADE DE BOLSAS: \n \nNº \nTipo de Bolsa (ID) \nQuant. \nVagas \nCritérios exigidos de \nformação \nDuração \nda bolsa \nValor \n1 \nApoio científico A: Bolsa \nde doutorado – Estudos \nestratégicos, \nindicadores e análise de \npolíticas públicas. \n01 \nFormação em nível de doutorado \nconcluído, \npreferencialmente \nem \npolíticas públicas, ciências sociais, \ngeografia, planejamento territorial, \ndesenvolvimento sustentável, gestão\nambiental, climatologia, economia,\nestatística ou áreas correlatas. \n \nAté 19 \nmeses \nR$ 7.800,00 \n(Sete mil e \noitocentos reais) \n2 \nApoio Científico B: Bolsa de \nmestrado – Sistematização \nde \ndados, \ndiagnósticos \nterritoriais e gestão do \nconhecimento \n \n01 \nFormação em nível de mestrado\nconcluído, \npreferencialmente \nem \npolíticas públicas, ciências sociais, \ngeografia, \ndesenvolvimento\nterritorial, \ngestão \nambiental,\neconomia, planejamento, sociologia, \nantropologia ou áreas correlatas. \n \n12 meses \nR$ 5.200,00 \n(Cinco mil e \nduzentos reais)\n\n[Página 6]\n4) DOS PRÉ-REQUISITOS DA VAGA \n4.1 Ter perfil, formação e experiência profissional adequados e atender aos \nrequisitosespecíficos para as áreas de atuação do projeto e seu escopo, conforme plano \nde trabalho (Anexo II); \n4.2 Ter seu currículo cadastrado e atualizado em 2026 na Plataforma Lattes \n(http://lattes.cnpq.br/), o qual demonstrará a formação acadêmica e a experiência \nprofissional do candidato; \n4.3 Ter disponibilidade para dedicar-se em tempo integral às necessidades do Projeto, \ncumprindo as atribuições do bolsista, relacionado no plano de trabalho (Anexo II), sob \nsupervisão da FEST e do ICMBio. \n4.4 Atender aos requisitos específicos de inscrição para cada tipo de bolsa (ID). \n4.5 Apresentar produtos semestrais das atividades,de acordo com o Plano de Trabalho. \n \n5) DA INSCRIÇÃO E DOCUMENTOS NECESSÁRIOS \n5.1 Os interessados deverão candidatar-se do dia 10/11/2026 a 24/11/2026, até 23:59h \n(horário de Brasília), através do preenchimento do formulário eletrônico, anexando os \nseguintes documentos: \n● Cópia de RG e CPF (ou CNH) em pdf único; \n● Currículo Lattes atualizado (2026) em formato pdf; \n● Cópia do comprovante do diploma ou declaração de conclusão, compatível \ncom a bolsa pretendida em formato pdf; \n5.2 Somente os que seguirem as instruções acima poderão participar do processo \nseletivo. Os candidatos são os únicos responsáveis pelo envio da documentação exigida \npor este edital. \n5.3 Os interessados deverão, obrigatoriamente, efetivar sua inscrição por meio do \nFormulário de Inscrição online (Google Forms), disponível através do link: \nhttps://forms.gle/J89jjG8TagbCwtg86. No próprio formulário, deve-se informar o (i) link \npara o seu currículo cadastrado na plataforma Lattes/CNPq, o (ii) nº do CPF e o (iii)\n\n[Página 7]\ntelefone para contato com DDD, até as 23h59min do dia 24/11/2026 (horário de \nBrasília). \n5.4 As informações prestadas são de responsabilidade do candidato e deverão estar em \nconformidade com o currículo atualizado e disponível na Plataforma Lattes/CNPq. \n5.5. Todos os documentos e informações solicitadas no Formulário de Inscrição online \ndevem ser enviadas no ato da inscrição. Caso o candidato deixe de encaminhar qualquer \ninformação ou documento exigidos nos itens 5.1 e 5.3, será considerado inapto e, \nportanto, automaticamente eliminado do processo seletivo. \n5.6 Os dados pessoais fornecidos pelos candidatos serão tratados pela FEST e ICMBio \nem conformidade com a Lei Geral de Proteção de Dados (LGPD). \n \n6) DOS CRITÉRIOS DE SELEÇÃO E RESULTADOS \n6.1. O processo seletivo será realizado mediante análise dos currículos Lattes e dos demais \ndocumentos e informações apresentados pelos(as) candidatos(as), conforme especificado \nneste Edital e em seus respectivos Anexos. Essa etapa terá caráter eliminatório e \nclassificatório. A critério da equipe de seleção, poderão ser realizadas entrevistas \nexclusivamente quando houver necessidade de esclarecer aspectos da formação ou da \nexperiência profissional de candidatos(as) com pontuações ou qualificações semelhantes. \n6.2. Em caso de empate na classificação final, serão considerados, como critérios de \ndesempate, a experiência profissional e a produção técnica dos(as) candidatos(as), \nobservada sua pertinência em relação à área de atuação do projeto.\n\n[Página 8]\n6.3. Matriz de avaliação, pontuação e critérios de desempate: \nBOLSA DE DOUTORADO \nAnálise curricular e documental (70 pontos) \nCritério \nParâmetros de pontuação \nPontuação \nmáxima \n1. Experiência em pesquisa \naplicada e elaboração de estudos \ntécnicos afetos à temática deste \nEdital \nExperiência em pesquisa aplicada, \nanálise de políticas públicas, \nestudos socioeconômicos ou \nsocioambientais e elaboração de \nestudos estratégicos. Serão \natribuídos 5 pontos por semestre \ncompleto de experiência \ncomprovada, até o limite de 25 \npontos. \n25 \n2. Experiência em \ndesenvolvimento de \nmetodologias, indicadores e \nanálises estratégicas \nExperiência no desenvolvimento ou \naplicação de metodologias, \nconstrução de indicadores, \nutilização de métodos quantitativos \ne/ou qualitativos, tratamento de \nbases de dados e análise territorial. \nSerão atribuídos 5 pontos por \nexperiência ou produto técnico \ncomprovado, até o limite de 4 \nregistros. \n20 \n3. Experiência temática específica \nExperiência profissional ou de \npesquisa relacionada a povos e \ncomunidades tradicionais, unidades \nde conservação, políticas públicas \nsocioambientais, vulnerabilidade, \nrisco e adaptação climática. Serão \natribuídos 2 pontos por semestre \ncompleto de experiência \ncomprovada, até o limite de 10 \npontos. \n10 \n4. Produção técnica e científica \nAutoria ou coautoria de artigos, \n5\n\n[Página 9]\nrelacionada às atividades da \nbolsa \ncapítulos, livros, relatórios \ntécnicos, notas técnicas, estudos, \ndiagnósticos e publicações \nrelacionados diretamente ao \nobjeto da bolsa. 1 ponto por \nproduto comprovado, até o limite \nde 5 registros. \n5.Formação complementar \nCursos de aperfeiçoamento e \nformação complementar \nrelacionados a políticas públicas, \nmétodos de pesquisa, estatística, \nindicadores, análise territorial, \ngestão ambiental ou mudanças \nclimáticas. 2 pontos por curso \ncom carga horária mínima de 30 \nhoras, até o limite de 5 registros. \n10 \nTotal de Pontos análise documental e curricular \nAté 70 \n \nEntrevista Técnica: etapa de caráter complementar, com pontuação máxima de 30 (trinta) \npontos, realizada exclusivamente na hipótese de persistirem dúvidas entre candidatos com \nqualificações semelhantes. Quando necessária, a pontuação obtida na entrevista será \nsomada à nota da análise curricular, totalizando até 100 (cem) pontos no processo seletivo, \nsendo 70 (setenta) pontos referentes à análise curricular e documental e 30 (trinta) pontos \nà entrevista técnica. \nCritério \nO que avaliar \nPontuação \nmáxima \n1. Domínio das experiências \napresentadas no currículo \nCapacidade de explicar as \natividades realizadas, as \nresponsabilidades assumidas, os \nmétodos utilizados e os resultados \nalcançados. \n15 \n2. Aplicabilidade dos \nCapacidade de relacionar \n10\n\n[Página 10]\nconhecimentos aos desafios do \nprojeto. \nexperiências e conhecimentos às \natividades previstas no plano de \ntrabalho e de propor \nencaminhamentos para situações \nconcretas. \n3. Comunicação e trabalho \ninterdisciplinar. \nClareza na exposição das ideias, \ncapacidade de diálogo e de \ncolaboração com profissionais de \ndiferentes áreas. \n5 \nTotal de Pontos entrevista técnica \nAté 30 \n \nCaso dois ou mais candidatos obtenham a mesma pontuação final, serão adotados, \nsucessivamente, os seguintes critérios de desempate: \n• Maior pontuação na entrevista técnica, quando realizada; \n• Maior pontuação nos critérios de experiência prática diretamente relacionados às \natividades da bolsa (critérios 1 e 2 da etapa de análise curricular e documental); \n• Maior tempo de experiência profissional ou de pesquisa em atividades correlatas; \n• Maior idade, nos termos da legislação aplicável. \nBOLSA DE MESTRADO \nAnálise curricular e documental (70 pontos) \nCritério \nParâmetros de pontuação \nPontuação \nmáxima \n1. Experiência em organização, \nsistematização e análise de \ninformações \nExperiência em levantamento, \norganização, sistematização e \nanálise de informações \nsocioeconômicas, territoriais, \nambientais ou relacionadas a \npolíticas públicas. 5 pontos por \nsemestre de experiência, até o \nlimite de 4 registros. \n20\n\n[Página 11]\n2. Experiência na elaboração de \ndiagnósticos, estudos e produtos \ntécnicos \nExperiência na elaboração de \ndiagnósticos socioeconômicos e \nterritoriais, matrizes, \nlevantamentos, relatórios \nanalíticos, fichas territoriais, \nmapas temáticos, boletins e \nnotas técnicas em temáticas \ncorrelatas ao Edital. 3 pontos por \nproduto comprovado, até o limite \nde 5 registros. \n15 \n3. Experiência em organização e \nanálise de bases de dados e \ninformações territoriais \nExperiência comprovada com \norganização e tratamento de \nbases de dados, construção e \norganização de variáveis, análises \ncomparativas, estatística \ndescritiva, planilhas e \nvisualização de dados. 3 pontos \npor semestre de experiência, até \no limite de 5 registros. \n15 \n4. Experiência temática \nespecífica \nExperiência com povos e \ncomunidades tradicionais; \nunidades de conservação; \npolíticas públicas \nsocioambientais; vulnerabilidade, \nrisco e adaptação climática. 3 \npontos por semestre de \nexperiência em área temática \ncomprovada. \n15 \n5. Experiência com tecnologias \nsociais, soluções sustentáveis e \nadaptação climática \nExperiência na identificação, \nsistematização, análise ou \nmapeamento de tecnologias \nsociais, soluções sustentáveis, \nexperiências exitosas ou \n5\n\n[Página 12]\niniciativas de adaptação \nclimática. Será atribuído 1 ponto \npor experiência ou produto \ncomprovado, até o limite de 5 \nregistros. \nTotal de Pontos análise documental e curricular \nAté 70 \n \nEntrevista Técnica: etapa de caráter complementar, com pontuação máxima de 30 (trinta) \npontos, realizada exclusivamente na hipótese de persistirem dúvidas entre candidatos com \nqualificações semelhantes. Quando necessária, a pontuação obtida na entrevista será \nsomada à nota da análise curricular, totalizando até 100 (cem) pontos no processo seletivo, \nsendo 70 (setenta) pontos referentes à análise curricular e documental e 30 (trinta) pontos à \nentrevista técnica. \nCritério \nO que avaliar \nPontuação \nmáxima \n1. Domínio das experiências \napresentadas no currículo \nCapacidade de explicar as \natividades realizadas, as \nresponsabilidades assumidas, os \nmétodos utilizados e os \nresultados alcançados. \n15 \n2. Aplicabilidade dos \nconhecimentos aos desafios do \nprojeto. \nCapacidade de relacionar \nexperiências e conhecimentos às \natividades previstas no plano de \ntrabalho e de propor \nencaminhamentos para \nsituações concretas. \n10 \n3. Comunicação e trabalho \ninterdisciplinar. \nClareza na exposição das ideias, \ncapacidade de diálogo e de \ncolaboração com profissionais de \ndiferentes áreas. \n5 \nTotal de Pontos entrevista técnica \nAté 30\n\n[Página 13]\nCaso dois ou mais candidatos obtenham a mesma pontuação final, serão adotados, \nsucessivamente, os seguintes critérios de desempate: \n• Maior pontuação na entrevista técnica, quando realizada; \n• Maior pontuação nos critérios de experiência prática diretamente relacionados às \natividades da bolsa (critérios 1 e 2 da etapa de análise curricular e documental); \n• Maior tempo de experiência profissional ou de pesquisa em atividades correlatas; \n• Maior idade, nos termos da legislação aplicável. \nRegras gerais de avaliação (para bolsa de doutorado e mestrado) \n1. A pontuação será atribuída mediante comprovação documental das experiências e dos \nprodutos informados no currículo, observados os parâmetros estabelecidos nesta \nmatriz. \n2. Para fins de pontuação, serão considerados documentos que permitam identificar, \nsempre que possível, a natureza da atividade desenvolvida, o período de realização, as \natribuições desempenhadas e os produtos ou resultados alcançados. \n3. A mesma experiência ou produto não poderá ser contabilizado mais de uma vez dentro \nde um mesmo critério. A contabilização em critérios distintos será admitida quando \nhouver comprovação de aspectos ou atividades diferentes, compatíveis com os \nrespectivos parâmetros de avaliação. \n4. Nos critérios cuja pontuação considera períodos de experiência, serão contabilizados \nos semestres completos, não sendo admitida a contagem duplicada de períodos \nconcomitantes de atuação. \n5. A ausência de comprovação documental de determinada experiência ou produto \nimplicará a não atribuição da pontuação correspondente, sem prejuízo da análise dos \ndemais itens apresentados. \n6. A entrevista técnica, quando excepcionalmente realizada, será com base em roteiro \ncomum aos candidatos à mesma modalidade de bolsa, observados os critérios e as \npontuações estabelecidos nesta matriz. \n7) DA PUBLICAÇÃO DOS RESULTADOS E PRAZOS PARA RECURSO \nA relação preliminar dos(as) candidatos(as) com inscrição deferida (pré-classificadas) será \ndivulgada no site da FEST em http://fest.org.br/edital, até o dia 27/11/2026.\n\n[Página 14]\n7.1 Os recursos ao resultado das inscrições pré-classificadas serão aceitos via e-mail \nselecao@fest.org.br, com o título da mensagem “EDITAL Nº 009/2026 – RECURSO”, até \n48 horas (úteis) após a sua divulgação, e serão avaliados pela equipe gestora do projeto, \ntendo esta o prazo para publicar o resultado do recurso até o dia 28/11/2026. \n7.2 A divulgado do resultado final com a relação dos(as) bolsistas selecionados(as) \nocorrerá no site da FEST em http://fest.org.br/edital, até o dia 18/12/2026. \n \n8) INFORMAÇÕES COMPLEMENTARES \n8.1 A inscrição do candidato no processo seletivo implica o conhecimento e a aceitação \nirrestrita das normas estabelecidas neste Edital. \n8.2 A inexatidão das declarações e irregularidades de documentos constatadas no \ndecorrer do processo, ou posteriormente, eliminará o candidato, anulando-se todos os \natos decorrentes da sua inscrição. \n8.3 É de inteira responsabilidade do candidato o fornecimento de informações e a \natualização de seu endereço eletrônico, durante o processo de seleção. \n8.4 A FEST não se responsabiliza por eventuais prejuízos que o candidato possa sofrer \nem decorrência de informações incorretas ou insuficientes. \n8.5 A aprovação do candidato na seleção não implicará obrigatoriedade ao início de sua \natuação, cabendo à Coordenação do Projeto o direito de convocar os candidatos de \nacordo com as suas necessidades, na estrita observância da ordem classificatória. \n8.6 Quando devidamente justificado, a equipe gestora do projeto poderá indicar \ndocentes e servidores técnico-administrativos para participar do projeto, em \ndecorrência de experiência anterior e de suas especialidades relacionadas ao tema. \n8.7 O não pronunciamento dos candidatos convocados no prazo estabelecido para esse \nfim autorizará a Coordenação do Projeto a excluí-los do processo de seleção e a convocar \nos candidatos seguintes. \n8.8 Ainda que classificado, o candidato que se pronunciar impedido de assumir a vaga a \nque concorreu no momento de sua convocação será automaticamente encaminhado \npara o final da listagem de classificação. \n8.9 A qualquer momento, o bolsista que deixar de apresentar disponibilidade de carga\n\n[Página 15]\nhorária para cumprimento das atividades, conforme as atribuições dos bolsistas listadas \nao final deste edital, será desligado do projeto. \n8.10 A interpretação deste Edital, a condução do processo seletivo e os casos omissos \nserão resolvidos em conjunto, pela equipe gestora do projeto “Gestão do \nconhecimento/ ICMBio” e pela FEST. \n \n9) DA CONCESSÃO DAS BOLSAS \n9.1 Os(as) bolsistas selecionados(as) receberão um e-mail oficial da Fundação FEST \ninformando sua aprovação no processo seletivo e solicitando o preenchimento dos \nFormulários necessários para a implementação da Bolsa; neste e-mail, constará um \nprazo para retorno e caso o mesmo não seja atendido, o candidato terá seu processo de \nbolsa encerrado. \n9.2 Caso os documentos solicitados não sejam encaminhados conforme as orientações \ne dentro do prazo indicado, ou haja desistência do primeiro colocado, o segundo \ncolocado poderá ser convocado. \n9.3 A implementação da bolsa concedida somente poderá ocorrer depois de cumpridas \ntodas as exigências pelos candidatos, não sendo autorizado o pagamento de meses \nretroativos. \n \n10) CANCELAMENTO DA CONCESSÃO \n10.1 A concessão da bolsa poderá ser cancelada a qualquer tempo pela FEST a pedido \ndos Orientadores/Coordenadores, por ocorrência durante sua implementação de fato \nque justifique o cancelamento, sem prejuízo de outras providências cabíveis em decisão \ndevidamente fundamentada ou caso o bolsista não apresente desempenho condizente \ncom as atividades previstas no respectivo Plano de Trabalho.\n\n[Página 16]\n11) ANEXOS \n \nANEXO I – PLANILHA DE DISPONIBILIDADE DE BOLSAS \nANEXO II – PLANOS DE TRABALHOS POR TIPO DE BOLSA E ID \n \n \n \n \n \n \n \n \n \nARMANDO BIONDO FILHO \nSUPERINTENDENTE \nAssinado digitalmente por ARMANDO BIONDO \nFILHO:37671740730\nDN: C=BR, O=ICP-Brasil, OU=videoconferencia, \nOU=11717421000154, OU=Secretaria da Receita \nFederal do Brasil - RFB, OU=ARLIDERSIS, OU=RFB \ne-CPF A3, CN=ARMANDO BIONDO FILHO:\n37671740730\nRazão: Eu sou o autor deste documento\nLocalização: sua localização de assinatura aqui\nData: 2026-11-10 16:37:52\nFoxit PhantomPDF Versão: 9.7.1\nARMANDO \nBIONDO FILHO:\n37671740730"
+}

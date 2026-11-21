@@ -1,0 +1,375 @@
+{
+  "id": 5325,
+  "entity": "FUNBIO",
+  "year": "2026",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PJ",
+  "status_window": "RECENTE_2026",
+  "score": 59.4,
+  "title": "Carta-Convite-205_2026.zip",
+  "filename": "Carta-Convite-205_2026.zip",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNBIO/2026/Carta-Convite-205_2026.zip",
+  "source_url": "",
+  "parser_engine": "zip+pymupdf+docx+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:46:49",
+  "contained_files": [
+    "Anexo III - Modelo Experiência da Proponente.docx",
+    "Anexo IV - Modelo Proposta Técnica.docx",
+    "Anexo V - Modelo qualificação equipe.docx",
+    "Anexo VI - Modelo para composição de preços.docx",
+    "Anexo VII - Preço por produto.docx",
+    "Carta Convite nº 205_2026.pdf",
+    "Anexo I - TdR 2026.0326.00015-7.pdf",
+    "Anexo II - Ficha de Cadastro.doc"
+  ],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "18/11/2026",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "Assunto: Contratação de serviço PJ para criação de painel de gestão e automações com recursos do \nOffice 365 para otimizar a rotina operacional do projeto G7 e das equipes nas UCs. \npág. 1 de 9 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte – Quadra 04 – Pétala A – Sala 401 - Ed. Centro Empresarial Varig Brasília – \nDF - CEP: 70.714-900 \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \nPrezados Senhores, \n \nO Fundo Brasileiro para a Biodiversidade (FUNBIO) é uma associação civil sem fins lucrativos que \niniciou sua operação em 1996. É um mecanismo financeiro privado inovador, criado para desenvolver \nestratégias que contribuam para a implementação da Convenção sobre Diversidade Biológica (CDB) no \nBrasil. Atua como parceiro estratégico dos setores público, priva",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Descrição",
+          "Anexo"
+        ],
+        [
+          "Especificação Técnica n° 2026.0326.00015-7",
+          "Anexo I"
+        ],
+        [
+          "Ficha de cadastro",
+          "Anexo II"
+        ],
+        [
+          "Modelo para Experiência Específica da proponente",
+          "Anexo III"
+        ],
+        [
+          "Modelo para “Proposta Técnica” (apresentação da abordagem técnica e metodológica e Plano de Trabalho detalhado)",
+          "Anexo IV"
+        ],
+        [
+          "Modelo para detalhamento da qualificação e experiência da equipe chave",
+          "Anexo V"
+        ],
+        [
+          "Modelo para composição dos preços",
+          "Anexo VI"
+        ],
+        [
+          "Planilha de preço por produto",
+          "Anexo VII"
+        ]
+      ],
+      "inner_file": "Carta Convite nº 205_2026.pdf"
+    },
+    {
+      "inner_file": "Anexo III - Modelo Experiência da Proponente.docx",
+      "rows": [
+        [
+          "Período do Serviço/Contrato (data de início – mês e ano - e data final – mês e ano)",
+          "Nome do serviço/contrato/Projeto e breve descrição",
+          "Nome e telefone do contato para verificação da informação",
+          "Nome do contratante",
+          "Região de atuação",
+          "Principais Produtos Entregues"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo V - Modelo qualificação equipe.docx",
+      "rows": [
+        [
+          "Cargo",
+          ""
+        ],
+        [
+          "Nome",
+          ""
+        ],
+        [
+          "Data de Nascimento",
+          ""
+        ],
+        [
+          "Endereço residencial",
+          ""
+        ],
+        [
+          "Telefone fixo com DDD",
+          ""
+        ],
+        [
+          "Celular com DDD",
+          ""
+        ],
+        [
+          "E-mails",
+          ""
+        ],
+        [
+          "nº cédula identidade, órgão expedidor e data de expedição",
+          ""
+        ],
+        [
+          "CPF",
+          ""
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo V - Modelo qualificação equipe.docx",
+      "rows": [
+        [
+          "Instituição",
+          ""
+        ],
+        [
+          "Nome do curso",
+          ""
+        ],
+        [
+          "Título (informando a linha de atuação de monografia, especialização, mestrado ou doutorado)",
+          ""
+        ],
+        [
+          "Data de graduação",
+          ""
+        ],
+        [
+          "(acrescente linhas em acordo à sua formação)",
+          ""
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo V - Modelo qualificação equipe.docx",
+      "rows": [
+        [
+          "Nome do Projeto / Contrato / Serviço: Período: início (mês/ano) / fim (mês /ano) Cliente: Breve descrição objetiva do projeto / contrato / serviço: Atividades realizadas: Produtos entregues: Contato com telefone para verificação:"
+        ],
+        [
+          "(acrescente linhas em acordo à sua experiência)"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo V - Modelo qualificação equipe.docx",
+      "rows": [
+        [
+          "(acrescente linhas se necessário)"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo V - Modelo qualificação equipe.docx",
+      "rows": [
+        [
+          "",
+          "Lê",
+          "Fala",
+          "Escreve"
+        ],
+        [
+          "Português",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Inglês",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo VI - Modelo para composição de preços.docx",
+      "rows": [
+        [
+          "",
+          "",
+          "Hora/Mês (insira as horas empregadas por mês)",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Nome",
+          "Área de Especialidade ou Cargo",
+          "1",
+          "2",
+          "3",
+          "4",
+          "n",
+          "Quantidade de horas empregadas total",
+          "Valor da hora incluso os encargos, impostos, seguros e lucro (R$)",
+          "Valor total incluso encargos, impostos, seguros e lucro (R$)"
+        ],
+        [
+          "",
+          "Profissional 1",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Profissional 2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Profissional 3",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo VI - Modelo para composição de preços.docx",
+      "rows": [
+        [
+          "",
+          "",
+          "Quantidade (insira as quantidades necessárias por mês)",
+          "",
+          "",
+          "Quantidade total",
+          "",
+          ""
+        ],
+        [
+          "Descrição",
+          "Un.",
+          "1",
+          "2",
+          "3",
+          "4",
+          "n",
+          "",
+          "R$ unit. (valor incluso impostos, seguros e lucro)",
+          "R$ Total (valor incluso impostos, seguros e lucro)"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo VI - Modelo para composição de preços.docx",
+      "rows": [
+        [
+          "",
+          "R$ Total"
+        ],
+        [
+          "Pessoal",
+          ""
+        ],
+        [
+          "Outros custos",
+          ""
+        ],
+        [
+          "Valor Global (R$)",
+          ""
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo VII - Preço por produto.docx",
+      "rows": [
+        [
+          "N°",
+          "",
+          "Produto",
+          "%",
+          "R$"
+        ],
+        [
+          "1",
+          "Plano de Trabalho e Requisitos",
+          "Documento de requisitos e mapeamento de fluxos das UCs.",
+          "10%",
+          ""
+        ],
+        [
+          "2",
+          "Protótipo do Painel G7",
+          "Modelagem de dados e design visual (Mockup).",
+          "15%",
+          ""
+        ],
+        [
+          "3",
+          "Painel BI V.1 e Automação 01",
+          "Painel funcional com dados reais e primeira automação de rotina implementada.",
+          "20%",
+          ""
+        ],
+        [
+          "4",
+          "Ecossistema de Automações",
+          "Finalização dos fluxos de Power Automate e integração SharePoint para as UCs.",
+          "20%",
+          ""
+        ],
+        [
+          "5",
+          "Treinamento e Homologação",
+          "Capacitação das equipes das UCs e ajustes baseados no feedback de uso.",
+          "20%",
+          ""
+        ],
+        [
+          "6",
+          "Entrega Final e Documentação",
+          "Código-fonte, manuais de operação e relatório final de encerramento.",
+          "15%",
+          ""
+        ],
+        [
+          "",
+          "",
+          "TOTAL",
+          "100%",
+          ""
+        ]
+      ]
+    }
+  ],
+  "full_text": "=== ARQUIVO INTERNO: Anexo I - TdR 2026.0326.00015-7.pdf ===\n[Página 1]\nESPECIFICAÇÃO TÉCNICA \nCONTRATAÇÃO DE SERVIÇO DE PESSOA JURÍDICA EM INTELIGÊNCIA DE DADOS E AUTOMAÇÃO \nPROCESSUAL DAS UNIDADES VINCULADAS AO PROJETO G7 \n \n1. INTRODUÇÃO \nO Fundo Brasileiro para a Biodiversidade (FUNBIO) é uma associação civil sem fins lucrativos que \niniciou sua operação em 1996. É um mecanismo financeiro privado inovador, criado para desenvolver \nestratégias que contribuam para a implementação da Convenção sobre Diversidade Biológica (CDB) \nno Brasil. Atua como parceiro estratégico dos setores público, privado e da sociedade civil organizada, \nem parcerias que consolidam políticas de conservação, viabilizam programas de financiamento \nambiental e também investimentos socioambientais de empresas, redução e mitigação de seus \nimpactos, bem como o cumprimento de suas obrigações legais. \nO FUNBIO tem o desafio de aportar recursos estratégicos para a conservação da biodiversidade, \nviabilizando a interface entre programas e projetos e diferentes fontes de recursos, e identificando \nnovas oportunidades para maximizar resultados. \nUma das iniciativas realizadas pelo FUNBIO é o Projeto G7 Parques Nacionais, que tem por objetivo \nfortalecer e apoiar as 7 (sete) Unidades de Conservação (UCs) federais. \nO Projeto G7 Parques Nacionais visa atender às obrigações de natureza compensatória no âmbito do \nTermo de Ajustamento de Conduta (TAC), que estabeleceu o Acordo Substitutivo de Multa \nAdministrativa Ambiental nº 01/2020 entre a Vale S.A. e o Instituto Brasileiro do Meio Ambiente e \ndos Recursos Naturais Renováveis (IBAMA) com a interveniência e anuência da União (Ministério do \nMeio Ambiente - MMA), do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio) e do \nMinistério Público Federal (MPF). O Fundo Brasileiro para a Biodiversidade (Funbio) é o executor dos \nrecursos financeiros desta iniciativa. \nA presente Especificação Técnica propõe a contratação de serviços técnicos especializados para a \nconcepção, desenvolvimento e implementação de uma solução integrada de gestão, composta por \num Painel de Indicadores (Business Intelligence) e a Automação de Procedimentos Operacionais \nPadrão (POPs), utilizando exclusivamente as ferramentas do pacote Microsoft 365. \n \n2. OBJETIVO \nA presente contratação tem como objetivo a modernização da gestão e a eficiência operacional, \nalinhando-se à Estratégia de Governo Digital (Decreto nº 10.332/2020). A solução busca eliminar \ngargalos em processos repetitivos, garantir a integridade dos dados e facilitar a tomada de decisão \nbaseada em evidências, utilizando o licenciamento Microsoft 365 já disponível no ICMBio. \nSão objetivos específicos da contratação:\n\n[Página 2]\na) Concepção e Implantação de Painel de Business Intelligence (BI) para o monitoramento do \nProjeto G7, que facilite o registro, compilação, visualização de dados e informações para \navaliação do Projeto e tomada de decisão. \nb) Automação de Procedimentos Operacionais Padrão (POPs) e rotinas administrativas das \nUnidades de Conservação (UCs) via Power Platform, para otimizar os recursos humanos na \nexecução das atividades e tarefas da gestão, ao mesmo tempo que propicie uma memória \ngerencial, considerando a rotatividade de pessoal nas equipes das UCs. \nc) Transferência de Conhecimento e documentação técnica das soluções para que o ICMBio \npossa replicar como experiência de melhoria da rotina operacional em unidades de \nconservação não integrantes do Projeto G7. \n \n3. ESCOPO DO SERVIÇO \nMETODOLOGIA \nA CONTRATADA deverá adotar o modelo de desenvolvimento ágil, com reuniões de alinhamento \nsemanais virtuais (check-points) de até duas horas, preferencialmente na plataforma Teams. Todo o \ncódigo-fonte (scripts DAX, fluxos Power Automate) e direitos de propriedade intelectual da solução \ndesenvolvida pertencerão ao ICMBio. \nDIRETRIZES \nA solução deverá ser construída sob os pilares da Estratégia de Governo Digital (Decreto nº \n10.332/2020): \n Dados Abertos (Decreto nº 8.777/2016): O painel deve ser capaz de gerar exportações em \nformatos abertos (.csv, .json) para integração com o Portal Brasileiro de Dados Abertos, \ngarantindo a transparência pública dos resultados do G7, resguardadas informações sigilosas. \n Comunicação Digital: Integração obrigatória com o Microsoft Teams (interface central de \ntrabalho do ICMBio) e notificações automatizadas via Outlook para padronizar a comunicação \ninstitucional. \n Interoperabilidade: Uso de APIs nativas do Office 365 para garantir que os dados de rotina das \nUCs possam ser consumidos por outros sistemas governamentais (SEI, Cérebro, PETRUS, \nSAMGe). \nREQUISITOS TÉCNICOS \nA solução deve ser construída sobre o \"tenant\" institucional, respeitando as políticas de segurança \nde dados: \n Power BI: Para modelagem e visualização de dados. \n Power Automate: Para integração de sistemas e disparos de alertas. \n SharePoint Online: Como base de dados principal para listas e armazenamento de \ndocumentos.\n\n[Página 3]\n Microsoft Teams: Como interface de centralização para comunicação e acesso às ferramentas. \n Microsoft Forms/Power Apps: Para coleta de dados padronizada em campo ou nas sedes das \nUCs \nPara desenvolvimento do Painel de Gestão (Business Intelligence), o painel deve permitir a \nconsolidação de dados estratégicos com os seguintes níveis de detalhamento e funcionalidades: \n1. Premissas: \n1.1. Que a informação seja útil para quem lê. \n1.2. Transformar dados em respostas rápidas. \n1.3. Medir o sucesso quantitativo. \n1.4. Explicar os motivos por trás dos números - Camada Qualitativa. \n1.5. Garantir a integridade e rastreabilidade da informação - não podem ser deletados; apresentar \nlistas com histórico de versão (quem e quando). \n1.6. O painel deve levar a uma decisão e não apenas informar: \"Aprovar reforço\", \"Ajustar \ncronograma\", \"Celebrar marco\", \"Priorizar contratação\". \n1.7. Facil para preenchimento pelas UCs \n \n \n2. Apresentar 4 eixos de organização/ visualização dos dados e das informações: ESTRATÉGICO, \nPROCESSO DE GESTÃO, UNIDADE DE CONSERVAÇÃO E FINANCEIRO. \n \n2.1. Eixo Estratégico (O impacto) \n2.1.1. Perguntas para serem respondidas: “O projeto está no prazo?”; “Onde o recurso está \ntravado?”; “Qual o impacto social/ambiental hoje?”; \"Todas as ações executadas estão \nde fato servindo a um Objetivo Específico?\"; “Qual processo (Proteção, Uso Público, \nRegularização) está avançando mais rápido?”. \n2.1.2. Foco: Impacto Global (Taxa de Execução Global, % de Orçamento FUNBIO, Índice de \nMetas Alcançadas). \n2.1.3. Saúde Financeira do Projeto e Termômetro Financeiro: (Orçado vs. Realizado por \nMarco Referencial/ Objetivo/ Processo; Velocidade de queima orçamentária vs. tempo \ndecorrido de projeto. \n2.1.4. Status das 7 Unidades de Conservação (quem está performando melhor). \n2.1.5. Verticalidade Estratégica: Garantir que 100% das Ações de Manejo (SAMGe) estejam \n\"penduradas\" em um Objetivo Específico (Acordo Cooperação). \n2.1.6. Top-Down (Estratégico): O Diretor olha o topo do painel. Se o Farol Global estiver \namarelo ou vermelho, ele desce para o nível médio. \n \n2.2. Eixo Processo de Gestão (Os produtos, entregas e metas) \n2.2.1. Perguntas para serem respondidas: “Qual é e como está a relação entre o esforço \noperacional e resultados alcançados?”; “O esforço está distribuído conforme o planejado \nou estamos focados apenas em Processo X?”; “Quais foram as dificuldades/ bloqueios\n\n[Página 4]\nencontrados para a execução?”; “Quais processos exigem alguma medida de \nintervenção?”; “Quem precisa de mais apoio técnico?”. \n2.2.2. Foco: Eficiência dos Processos, Gestão de Riscos e Eficácia (\"Em execução\" para \n\"Entregue/Sucesso\"). \n2.2.3. Drill-Down (Tático): O Coordenador olha o Radar de Gestão. Ele identifica que o \nprocesso de \"Proteção\" está com baixo desempenho comparado ao de \"Uso Público\". \n2.2.4. Deep-Dive (Operacional/Quali): O Coordenador clica no processo de \"Proteção\" e o \npainel filtra a Matriz de Gargalos e as Narrativas. Ele lê o relato do técnico: \"Atraso devido \nà quebra da viatura e falta de manutenção local\". \n2.2.5. Comparação de desempenho entre as 7 UCs. \n \n2.3. Eixo Unidade de Conservação (A execução da UC) \n2.3.1. Perguntas as serem respondidas: “O que a UC planejou?”; “Como está o alcance das \nmetas pela UC?”; “Quais são as dificuldade e gargalos enfrentados pela UC?”; “Quais \nforam as lições aprendidas e recomendações da execução pela UC?”. \n2.3.2. Foco: Planejamento de Atividades, Execução de Atividade, Realidade Local. \n2.3.3. Execução Acumulada: A soma de tudo o que foi realizado de fato até hoje pela UC. \n2.3.4. Operacional/Qualitativo: Justificativas e observações em texto (O \"Porquê\") com \nmatriz de Gargalos, Lições Aprendidas, Narrativas de Campo. \n2.3.5. Atividades (Esforço): Monitoramento diário de atividades \"Em andamento\" vs \n\"Atrasadas\". \n2.3.6. Gestão de Insumos: Alerta de vencimento de bolsas, contratações ou necessidade de \nmanutenção de viaturas/ equipamentos/ infraestrutura. \n2.3.7. CFR (Conversas e Feedback): Com o dado real e a narrativa em mãos, a reunião de \ngestão foca em resolver o problema da viatura (causa raiz), e não apenas em cobrar o \nindicador atrasado. \n \n2.4. Eixo Financeiro \n2.4.1. Perguntas a serem respondidas: “Quanto já gastamos?”; “Em que gastamos, por tipo \nde insumo, processo, objetivos e marcos referencial e pelas atividades planejadas?”; \n“Como está a execução financeira para cada UC?”; Quais são os pontos de atenção na \nexecução financeira (registro qualitativo)?”. \n2.4.2. Foco: Acompanhamento da execução orçamentária a partir de dados fornecidos pelo \nSistema Cérebro (FUNBIO). \n2.4.3. Como as informações financeiras são produzidas pelo Sistema Cérebro (FUNBIO) deve-\nse, a partir de um API ou exportação e importação de dados do Cérebro, alimentar o \npainel da gestão do Projeto G7 e reorganizá-los conforme as perguntas que queremos \nresponder em cada eixo do painel. \n2.4.4. Incluir campo para que UC possa discorrer sobre desafios, gargalos e lições \napreendidas nos aspectos restritos da execução financeira como descrição do insumo,\n\n[Página 5]\nlicitação/chamamento, compra/aquisição, execução do serviço, entrega do produto/ \nserviço. \n \n3. Outras Funcionalidades: \n3.1. Organizar um SharePoint - Site Intranet da Coordenação do Projeto, que, além de direcionar \npara o painel do Projeto G7, possa reunir as informações, orientações e comunicados da \nCoordenação Territorial para o Projeto G7, como também para outros projetos sob a \ncoordenação da Coordenação Territorial Lagoa Santa. \n3.2. Acessibilidade: Compatibilidade com dispositivos móveis e integração direta no ambiente \nMicrosoft Teams. \n3.3. Granularidade: Visualização de dados por Unidade de Conservação (UC) e consolidado. \n3.4. Análises e Visibilidades: \n3.4.1. Atrasos como \"Atividades Planejadas que ainda não foram Concluídas\". \n3.4.2. Consolida o Status Quantitativo (Quanto fizemos?) ao lado da Análise Qualitativa \n(Como e por que fizemos?). \n3.4.3. Comparar o desvio acumulado para ver se o atraso é pontual ou recorrente. \n3.4.4. Nuvem de Desafios: Um gráfico que agrupa as palavras mais citadas nos campos de \n\"Fatores de Bloqueio\" (ex: \"Logística\", \"Clima\", \"Pessoal\"). \n3.4.5. Linha do Tempo de Evidências: Galeria de fotos e links de documentos que comprovam \na qualidade da entrega, não apenas o status \"Concluído\". \n3.4.6. Registro Operacional: No final de cada atividade no SAMGe, a UC insere uma \"Nota de \nPercurso\". \n3.4.7. Crítica Gerencial: O coordenador tático lê as notas e resume os \"Principais Insights\" do \nmês para os diretores. \n \n \nPara desenvolvimento da Automação e Padronização de Procedimentos (POPs), os fluxos de \ntrabalho devem reduzir a carga administrativa e padronizar a execução nas unidades. Os \nseguintes fluxos identificados como necessários, vinculado aos principais processos de gestão \nda UC, são: \n \n1. Processo Fiscalização e Manejo de Fogo \n1.1. Registro de denúncias e ocorrências na UC e relatoria das atividades realizadas (Alimenta \nPETRUS) \n1.2. Registro de propriedades rurais e área para queima controlada e queima prescrita (Alimenta \nindicador do PMIF) \n1.3. Registro de aceiros: descrição das atividades realizadas (Alimenta indicador do PMIF) \n2. Processo Rotina Administrativa e Suporte Operacional \n2.1. Gestão de frota: controle de movimentação, sinistros e manutenção veicular; contemplar \nsituação documental e registro de multas e responsáveis.\n\n[Página 6]\n2.2. Controle Patrimonial: registro e conferência de inventário e movimentação de bens \n2.3. Gestão de Pessoas: controle de férias, folgas e horas trabalhadas, outros afastamentos; \nDescrição de atividades realizadas (Alimenta PETRUS) \n3. Processo Gestão Participativa \n3.1. Registro de Informações de Conselheiros e Reuniões (Alimenta indicador do G7) \n3.2. Controle de Frequência e de Encaminhamentos das Reuniões ou Plano de Ação do Conselho \n3.3. Registro de Outros Fóruns com participação e/ou coordenação da UC \n4. Processo Uso público e Visitação (Alimenta indicador do G7) \n4.1. Controle de Entrada e Saida do Visitante (Alimenta indicador da CGEUP) \n4.2. Registro da Avaliação do Visitantes \n4.3. Registro dos Impactos da Visitação \n4.4. Controle de agendamento de visitas, alojamento, camping \n4.5. Controle de condutores com dados sobre situação cadastral, agendamentos, avaliação do \nvisitante e penalidades \nOs fluxos acimas devem apresentar: \n Alertas de Prazos: Notificações automáticas sobre vencimentos ou entrada de dados. \n Gestão de Gargalos e Riscos: Criação de fluxos automáticos de notificação para atrasos em \nmarcos críticos e escalonamento de riscos operacionais. \n Padronização: Digitalização de procedimentos e fluxos internos de aprovação. \n Comunicação Institucional: Configuração padronizada de e-mails de grupo e calendários \ncompartilhados via Teams/Outlook para garantir a continuidade da informação entre as \nequipes. \n Repositório de Documentos: Estruturação de bibliotecas no SharePoint Online com \npermissões hierárquicas e controle de versões para os procedimentos operacionais. \n Quando pertinente, disponibilizar informações que foram produzidas nos fluxos para o \ncidadão ou acionamentos pelo usuário/ cidadão na homepage oficial do ICMBio. \n \n4. ATIVIDADES, PRODUTOS E CRONOGRAMA \nDescrevemos a seguir os com a contratação e o cronograma de 180 dias (6 meses) para execução, \ncom previsão de entregas produtos esperados e pagamentos mensais: \nAtividade 1 - Plano de Trabalho e Levantamento de Requisitos: A Contratada deve realizar reunião \nvirtual com a equipe da Gestão de Projetos Lagoa Santa GR4/ICMBio e com os gestores das UCs para \nalinhamento, definição e detalhamento dos itens do Plano de Trabalho. \n \nProduto 1 - Plano de Trabalho e Requisitos: Documento de requisitos e mapeamento de \nfluxos das UCs. \n \nFormato de entrega: Deverá ser elaborado e entregue um documento técnico (em formato \nPDF ou Word) contendo o plano de trabalho detalhado, cronograma validado e o \nmapeamento dos requisitos e fluxos das UCs.\n\n[Página 7]\nAtividade 2 - Desenvolvimento do Painel de Gestão e Automações: Desenvolvimento e modelagem \nprogressiva do ambiente de BI e dos fluxos de automação de rotina, tornando-os totalmente \nfuncionais e testados. \n \nProduto 2 - Protótipo do Painel G7: Modelagem de dados e design visual (Mockup). \no Formato de entrega e pagamento: Deverá ser apresentado um relatório preliminar e \num mockup navegável demonstrando a arquitetura da modelagem de dados e o design \nvisual planejado. \n \nProduto 3 - Painel BI V.1 e Automação 01: Painel funcional com dados reais e primeira \nautomação de rotina implementada. \no Formato de entrega e pagamento: Deverá ser entregue o painel publicado e acessível \nno ambiente Microsoft 365, juntamente com um relatório técnico de execução e testes \nda primeira automação implementada. \n \nProduto 4 - Ecossistema de Automações: Finalização dos fluxos de Power Automate e \nintegração SharePoint para as UCs. \no Formato de entrega e pagamento: Deverá ser entregue o pacote completo de fluxos \noperando de forma integrada no Power Automate e SharePoint, acompanhado de um \nrelatório de validação técnica do ecossistema. \nAtividade 3 - Treinamento de Multiplicadores e Homologação: A Contratada deve realizar \ntreinamento, em formato online (duração de até 4 horas), da equipe técnica que trabalhará na \natualização e revisão dos painéis e documentação técnica entregue (estimado em 20 participantes). \nHaverá também a apresentação dos produtos e painéis finais aos parceiros executores para \nverificação de usabilidade e realização de ajustes. A data da apresentação será acordada na fase de \nelaboração do plano de trabalho. \n \nProduto 5 - Treinamento e Homologação: Capacitação das equipes das UCs e ajustes \nbaseados no feedback de uso. \no Formato de entrega e pagamento: Deverá ser entregue um relatório de capacitação \ncontendo a lista de presença do treinamento online, o material didático utilizado, e o \nregistro descritivo das homologações e ajustes realizados a partir do feedback. \nAtividade 4 - Consolidação de Manuais de Operação e Encerramento: Elaboração e revisão final do \nguia tutorial (POPs Digitais) para o uso contínuo das automações e padronização na alimentação dos \ndados pelas UCs. \n \nProduto 6 - Entrega Final e Documentação: Código-fonte, manuais de operação e relatório \nfinal de encerramento.\n\n[Página 8]\no Formato de entrega e pagamento: Deverão ser entregues os manuais de operação \nformatados, todo o escopo do código-fonte (scripts DAX e lógicas de automação), e \num relatório final consolidando os resultados de toda a prestação de serviço. \n \nTabela 1: Cronograma das Entregas \nN° \nProduto \nDescrição \nPrazo de entrega \n(dias corridos a \npartir da assinatura \ndo contrato) \n% do valor \ndo contrato \n1 \nPlano de Trabalho e Requisitos \nDocumento de \nrequisitos e \nmapeamento de \nfluxos das UCs. \n30 \n10% \n2 \nProtótipo do Painel G7 \nModelagem de \ndados e design \nvisual (Mockup). \n60 \n15% \n3 \nPainel BI V.1 e Automação 01 \nPainel funcional \ncom dados reais \ne primeira \nautomação de \nrotina \nimplementada. \n90 \n20% \n4 \nEcossistema de Automações \nFinalização dos \nfluxos de Power \nAutomate e \nintegração \nSharePoint para \nas UCs. \n120 \n20% \n5 \nTreinamento e Homologação \nCapacitação das \nequipes das UCs \ne ajustes \nbaseados no \nfeedback de uso. \n150 \n20% \n6 \nEntrega Final e Documentação \nCódigo-fonte, \nmanuais de \noperação e \nrelatório final de \nencerramento. \n180 \n15% \nFinal/Total \n180 dias \n100%\n\n[Página 9]\nAs atividades descritas nesta Especificação Técnica serão desempenhadas no prazo de 180 dias, de \nacordo com o cronograma de entrega dos produtos. O contrato terá vigência de 240 dias \nconsiderando a análise dos produtos após cada entrega e encerramento das obrigações contratuais. \nA Contratada deve encaminhar uma cópia de todos os produtos para o Funbio, em meio digital (por \ne-mail, para o setor de contratos e para a gerência do projeto), devidamente aprovados pela \nCoordenação Territorial Lagoa Santa GR4. \nO pagamento de cada produto será feito em até 10 (dez) dias úteis, contados a partir do recebimento, \npelo Funbio, do documento de cobrança e do Termo de Recebimento e Aceite - TRA (documento \nemitido pelo beneficiário, responsável pelo recebimento e aceite, atestando que os serviços foram \nprestados em conformidade com as especificações solicitadas, quantidades e etapas, se for o caso). \n \n5. PERFIL E CONDIÇÕES PARA CONTRATAÇÃO \nÉ desejável que a CONTRATADA possua experiência prévia em implementações de Microsoft 365 no \nsetor público ou em projetos de conservação ambiental, garantindo que as automações respeitem as \nnormas vigentes de governança de dados. \nEQUIPE MÍNIMA SUGERIDA \n1. Coordenador de Projeto (Gestor de Entrega) com experiência mínima de 5 anos em gestão de \nprojetos e projetos de TI. \n Papel: Ponto focal entre o ICMBio e a consultoria. Responsável pelo cumprimento do \ncronograma, gestão de riscos e garantia da qualidade das entregas. \n Principais Atribuições: \no Conduzir as reuniões de alinhamento e validação. \no Assegurar que os produtos atendam aos requisitos do Projeto G7. \no Gerenciar a transferência de conhecimento para a equipe do Instituto. \no Qualificação Desejada: Certificação em Gestão de Projetos (PMP, Scrum Master ou \nsimilar) e experiência comprovada em projetos de TI no setor público. \n2. Analista de BI Sênior (Especialista em Dados) com experiencia mínima de 3 anos em Power BI \n Papel: Responsável por toda a arquitetura de dados e visualização no Power BI. \n Principais Atribuições: \no Realizar a modelagem de dados (ETL) e criar medidas complexas em DAX. \no Desenvolver o design dos dashboards com foco em UX (User Experience) para \ngestores. \no Garantir a integridade e atualização automática dos dados. \no Dedicação de, no mínimo, 30 horas semanais na contratação, para garantir que o \nmapeamento das rotinas operacionais seja feito com a profundidade necessária\n\n[Página 10]\no Qualificação Obrigatória: Certificação Microsoft ativa (Ex: PL-300: Power BI Data \nAnalyst). \n3. Analista de Automação e Processos (Especialista em Power Platform) com experiencia mínima \nde 3 anos em M365/Power Platform \n Papel: Responsável por construir os fluxos de trabalho no Power Automate e a estrutura de \ndados no SharePoint. \n Principais Atribuições: \no Mapear os Procedimentos Operacionais Padrão (POPs) das unidades de conservação. \no Desenvolver automações de e-mails, aprovações e integração entre ferramentas do \nOffice 365. \no Configurar permissões de segurança e níveis de acesso. \no Dedicação de, no mínimo, 30 horas semanais na contratação, para garantir que o \nmapeamento das rotinas operacionais seja feito com a profundidade necessária \no Qualificação Obrigatória: Conhecimento avançado em Power Automate e SharePoint \nOnline (Desejável certificação PL-500 ou PL-900). \nCRITÉRIOS OBRIGATÓRIOS \n Comprovação de Capacidade Técnica: Apresentação de pelo menos 02 (dois) atestados de \ncapacidade técnica emitidos por pessoas jurídicas (públicas ou privadas), comprovando a \nexecução de serviços similares (Dashboards em Power BI e automação em Power \nAutomate/SharePoint). \n Certificação da Equipe: Pelo menos 01 (um) profissional da equipe deve possuir certificação \nativa da Microsoft relacionada a dados ou Power Platform (ex: PL-300 ou PL-900). \n Experiência com LGPD: Declaração de conformidade técnica atestando que a arquitetura \nproposta respeita a Lei Geral de Proteção de Dados (Lei nº 13.709/2018). \nCRITÉRIOS RECOMENDÁVEIS \n Experiência no Setor Público: Projetos anteriores realizados para órgãos federais ou \nautarquias. \n Gestão Ambiental: Experiência em projetos que envolvam indicadores de conservação \nambiental ou áreas protegidas. \n Certificações de Gestão: Equipe com profissionais certificados em metodologias ágeis (Scrum) \nou gestão de projetos (PMP). \n \n6. INSUMOS E RESPONSABILIDADES \nÉ de responsabilidade da CONTRATADA a execução de todas as atividades necessárias à completa \nrealização dos serviços contratados, em consonância com as prescrições contidas no Contrato e \nEspecificações Técnicas, como:\n\n[Página 11]\n Estações de Trabalho: Notebooks/Computadores de alto desempenho, capazes de processar \ngrandes volumes de dados localmente (Power BI Desktop) e realizar chamadas de vídeo via \nMicrosoft Teams. \n Conectividade: Conexão de internet estável e segura, com suporte a VPN (se necessário), para \nacesso remoto ao ambiente do ICMBio. \n Licenciamento Próprio: Softwares de escritório e ferramentas de desenvolvimento próprios \npara uso interno da equipe da contratada (o acesso ao ambiente Microsoft 365 do ICMBio \nserá fornecido para a implementação, mas a contratada deve ter sua própria estrutura de \ntrabalho). \nOs softwares para implantação no painel de gestão e das automações, quando exigir versões não \ncontempladas pela licença do ICMBio, serão adquiridas pelo Projeto G7, a partir da orientação da \nCONTRATADA. \nA CONTRATADA deve possuir frameworks e metodologias consolidadas para garantir a agilidade e a \npadronização: \n Metodologia Ágil: Framework de gestão (Scrum ou Kanban) para controle de sprints e \nentregas mensais. \n Padrões de Desenvolvimento BI: Conjunto de bibliotecas de funções DAX, templates de design \n(UX/UI) para dashboards e padrões de modelagem de dados (Star Schema/Snowflake). \n Ferramentas de Mapeamento de Processos: Software ou notação (ex: BPMN 2.0) para \ndesenhar os fluxos de automação antes da implementação no Power Automate. \n Repositório de Código/Documentação: Ferramenta para versionamento de documentação \ntécnica e manuais. \nÉ de responsabilidade do ICMBio a articulação institucional (ofícios/apresentação da contratada), \ndisponibilizar acesso a dados e documentos do Projeto, ao ambiente virtual do ICMBio, apoio na \nmarcação de reuniões/entrevistas e compartilhar todo o material que possa ser subsídios para \nelaboração dos produtos. \nAs reuniões e entrevistas devem ser realizadas, preferencialmente, de forma virtual, assim como pode \nser aplicado questionários eletrônicos para levantamento de subsídios. Mas, caso seja identificado e \nde comum acordo a realização de reuniões/ visitas nas UCs do Projeto, caberá ao ICMBio custear o \ndeslocamento da CONTRATADA, conforme as regras do Projeto, para pagamento de diárias e \npassagens. \n \n7. RESPONSABILIDADE TÉCNICA \nO responsável técnico pela análise e aprovação dos produtos entregues pela Contratada para \nexecução do serviço será a servidora Carolina Carneiro da Fonseca e o Coordenador Territorial \nFrederico Drumond Martins, que terão pleno acesso a todas as informações e atividades realizadas \npara a execução dos serviços desta Especificação Técnica. Supletivamente a Chefia do Parque que\n\n[Página 12]\nestiver ativamente envolvida na elaboração dos produtos poderá atuar como supervisor e aprovador \ndas entregas. \n \n8. REFERENCIAS \n IN SGD/ME nº 94/2022: Dispõe sobre o processo de contratação de soluções de TIC. \n Guia de Contratação de Software do Governo Federal: Portal de Governança Digital. \n Estratégia de Governo Digital 2020-2022: Decreto nº 10.332/2020. \n Principais sites e roteiros metodológicos sobre planejamento e avaliação de uma UC \no Plano de Manejo (PM) (https://www.gov.br/icmbio/pt-br/centrais-de-\nconteudo/publicacoes/roteiros/roteiro_metodologico_elaboracao_revisao_plano_m\nanejo_ucs.pdf) \no Plano de Manejo Integrada do Fogo (PMIF) \n(https://biblioteca.sophia.com.br/terminal/9836/VisualizadorPdf?codigoArquivo=83\n&tipoMidia=0) \no Manejo de Impactos da Visitação (https://www.gov.br/icmbio/pt-br/centrais-de-\nconteudo/publicacoes/roteiros/Roteiro_Impactos_de_Visitacao_WEB.pdf) \no Guia Conselhos Gestores das UCs Federais (https://www.gov.br/icmbio/pt-br/acesso-\na-informacao/participacao-social/guiaconselhos2014.pdf) \no Programa de Desempenho e Gestão do Serviço Público Federal e Sistema PETRUS \n(PDG e PETRUS) (https://www.gov.br/servidor/pt-br/assuntos/programa-de-\ngestao/nova-in-2023/guia-pgd) \no Sistema SAMGe (https://www.gov.br/mma/pt-br/assuntos/biodiversidade-e-\nbiomas/areas-protegidas/gestaodeucs/samge)\n\n=== ARQUIVO INTERNO: Carta Convite nº 205_2026.pdf ===\n[Página 1]\nCarta Convite nº 205/2026. \nRio de Janeiro, 02 de outubro de 2026. \nReferência: G7 Parques Nacionais \nAssunto: Contratação de serviço PJ para criação de painel de gestão e automações com recursos do \nOffice 365 para otimizar a rotina operacional do projeto G7 e das equipes nas UCs. \npág. 1 de 9 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte – Quadra 04 – Pétala A – Sala 401 - Ed. Centro Empresarial Varig Brasília – \nDF - CEP: 70.714-900 \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \nPrezados Senhores, \n \nO Fundo Brasileiro para a Biodiversidade (FUNBIO) é uma associação civil sem fins lucrativos que \niniciou sua operação em 1996. É um mecanismo financeiro privado inovador, criado para desenvolver \nestratégias que contribuam para a implementação da Convenção sobre Diversidade Biológica (CDB) no \nBrasil. Atua como parceiro estratégico dos setores público, privado e da sociedade civil organizada, em \nparcerias que consolidam políticas de conservação, viabilizam programas de financiamento ambiental e \ntambém investimentos socioambientais de empresas, redução e mitigação de seus impactos, bem como \no cumprimento de suas obrigações legais. \nO FUNBIO tem o desafio de aportar recursos estratégicos para a conservação da biodiversidade, \nviabilizando a interface entre programas e projetos e diferentes fontes de recursos, e identificando novas \noportunidades para maximizar resultados. \nUma das iniciativas realizadas pelo FUNBIO é o Projeto G7 Parques Nacionais, que tem por objetivo \nfortalecer e apoiar as 7 (sete) Unidades de Conservação (UCs) federais. \nO Projeto G7 Parques Nacionais visa atender às obrigações de natureza compensatória no âmbito \ndo Termo de Ajustamento de Conduta (TAC), que estabeleceu o Acordo Substitutivo de Multa \nAdministrativa Ambiental nº 01/2020 entre a Vale S.A. e o Instituto Brasileiro do Meio Ambiente e dos \nRecursos Naturais Renováveis (IBAMA) com a interveniência e anuência da União (Ministério do Meio \nAmbiente - MMA), do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio) e do \nMinistério Público Federal (MPF). O Fundo Brasileiro para a Biodiversidade (Funbio) é o executor dos \nrecursos financeiros desta iniciativa. \nO FUNBIO, como Agente Financeiro, é o responsável pela gestão financeira do Programa, \ncontratações e aquisições. \n1. Dessa forma, convidamos os prestadores de serviços interessados, a apresentarem suas \npropostas, conforme a seguir: \nA presente contratação tem como objetivo a modernização da gestão e a eficiência operacional, \nalinhando-se à Estratégia de Governo Digital (Decreto nº 10.332/2020). A solução busca eliminar \ngargalos em processos repetitivos, garantir a integridade dos dados e facilitar a tomada de decisão \nbaseada em evidências, utilizando o licenciamento Microsoft 365 já disponível no ICMBio.\n\n[Página 2]\nCarta Convite nº 205/2026. \nRio de Janeiro, 02 de outubro de 2026. \nReferência: G7 Parques Nacionais \nAssunto: Contratação de serviço PJ para criação de painel de gestão e automações com recursos do \nOffice 365 para otimizar a rotina operacional do projeto G7 e das equipes nas UCs. \npág. 2 de 9 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte – Quadra 04 – Pétala A – Sala 401 - Ed. Centro Empresarial Varig Brasília – \nDF - CEP: 70.714-900 \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \nSão objetivos específicos da contratação: \na) \nConcepção e Implantação de Painel de Business Intelligence (BI) para o monitoramento do \nProjeto G7, que facilite o registro, compilação, visualização de dados e informações para avaliação do \nProjeto e tomada de decisão. \nb) \nAutomação de Procedimentos Operacionais Padrão (POPs) e rotinas administrativas das \nUnidades de Conservação (UCs) via Power Platform, para otimizar os recursos humanos na execução das \natividades e tarefas da gestão, ao mesmo tempo que propicie uma memória gerencial, considerando a \nrotatividade de pessoal nas equipes das UCs. \nc) \nTransferência de Conhecimento e documentação técnica das soluções para que o ICMBio possa \nreplicar como experiência de melhoria da rotina operacional em unidades de conservação não \nintegrantes do Projeto G7. \n \n2. CADASTRO E DOCUMENTAÇÃO DE CADASTRO \nCaso a empresa/instituição não esteja cadastrada no Funbio e desejar apresentar proposta para a \nrealização dos serviços, deve inicialmente cadastrar-se na Plataforma de Compras do Funbio, no \nendereço \neletrônico \nhttps://compras.cerebro.org.br/Default.aspx, \nou \natravés \ndo \n \nlink \nhttps://compras.cerebro.org.br/Empresa/CadastroExterno/ApresentacaoCadastro, \nclicando \nem \n“Cadastro”. \nAo cadastrar-se na plataforma, o participante deve incluir os documentos abaixo informados no campo \ndenominado “Documentos”, a saber: \nProva de inscrição no CNPJ; \nContrato Social / Estatuto Social; \nA empresa/instituição, deve também cadastrar-se no campo denominado “Categorias de Produto”, \nidentificada como “SOLUÇÕES TECNOLÓGICAS”. \nApós realizar o cadastro, é necessário encaminhar e-mail para o endereço luiza.lima@funbio.org.br com \ncópia para servicosespecializados@funbio.org.br, informando a realização do cadastro para que haja a \nhomologação e o direcionamento para a negociação, permitindo o acesso da empresa/instituição ao\n\n[Página 3]\nCarta Convite nº 205/2026. \nRio de Janeiro, 02 de outubro de 2026. \nReferência: G7 Parques Nacionais \nAssunto: Contratação de serviço PJ para criação de painel de gestão e automações com recursos do \nOffice 365 para otimizar a rotina operacional do projeto G7 e das equipes nas UCs. \npág. 3 de 9 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte – Quadra 04 – Pétala A – Sala 401 - Ed. Centro Empresarial Varig Brasília – \nDF - CEP: 70.714-900 \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \nProcesso de Cotação. No assunto do e-mail informar: “G7 Parques Nacionais - Carta Convite nº \n205/2026 – Painel de gestão e automações – HOMOLOGAÇÃO – 0015-10/26” \nNo corpo do e-mail, deverá informar o código que foi gerado e a sua RAZÃO SOCIAL E O SEU CNPJ. Em \nseguida a proponente será incluída no processo de cotação para inclusão da sua proposta e acesso às \ndemais informações sobre a especificação/TdR. \nCaso a empresa já esteja cadastrada na Plataforma de Compras, deve verificar se está cadastrada nas \n“categorias de produto” identificadas como “SOLUÇÕES TECNOLÓGICAS” e se a documentação de \ncadastro está atualizada. \nSugerimos que o acesso seja realizado através do navegador Google Chrome. \n3. DOCUMENTAÇÃO QUE DISPONIBILIZAMOS \n \nDescrição \nAnexo \nEspecificação Técnica n° 2026.0326.00015-7 \nAnexo I \nFicha de cadastro \nAnexo II \nModelo para Experiência Específica da proponente \nAnexo III \nModelo para “Proposta Técnica” (apresentação da abordagem técnica e \nmetodológica e Plano de Trabalho detalhado) \nAnexo IV \nModelo para detalhamento da qualificação e experiência da equipe chave \nAnexo V \nModelo para composição dos preços \nAnexo VI \nPlanilha de preço por produto \nAnexo VII \nEsta Carta Convite e seus anexos estão disponíveis dentro da linha do item, no campo “Anexos do item \nda cotação”. \nAs empresas/instituições que já estiverem cadastradas e homologadas nas “categorias de produto” \n“SOLUÇÕES TECNOLÓGICAS” na Plataforma de Compras do Funbio poderão identificar esse processo, \ncomo segue: \nProcesso 0015-10/26 - Contratação de Serviço PJ para criação de painel de gestão e automações com \nrecursos do Office 365 para otimizar a rotina operacional do projeto G7 e das equipes nas UC\n...[truncado para limite de contexto JSON]"
+}

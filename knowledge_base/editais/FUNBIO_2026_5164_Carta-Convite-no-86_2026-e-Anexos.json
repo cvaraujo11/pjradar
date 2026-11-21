@@ -1,0 +1,410 @@
+{
+  "id": 5164,
+  "entity": "FUNBIO",
+  "year": "2026",
+  "axis": "AMBIENTAL_CAATINGA",
+  "modality": "PJ",
+  "status_window": "RECENTE_2026",
+  "score": 71.1,
+  "title": "Carta-Convite-no-86_2026-e-Anexos.zip",
+  "filename": "Carta-Convite-no-86_2026-e-Anexos.zip",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNBIO/2026/Carta-Convite-no-86_2026-e-Anexos.zip",
+  "source_url": "",
+  "parser_engine": "zip+pymupdf+docx+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:50",
+  "contained_files": [
+    "Anexo I - TdR Termo de Referência.pdf",
+    "Anexo II - Critérios de Avaliação de Propostas.pdf",
+    "Anexo III - Modelo Experiência da Proponente.docx",
+    "Anexo IV - Modelo Proposição Técnica.docx",
+    "Anexo IX - Ficha de Cadastro.doc",
+    "Anexo V - Modelo qualificação equipe.docx",
+    "Anexo VI - Modelo para detalhamento da quantidade de horas mês.docx",
+    "Anexo VII - Modelo para composição de preços.docx",
+    "Anexo VIII - Preço por produto.docx",
+    "Anexos ao Termo de Referência.zip",
+    "Carta Convite nº 86_2026.pdf"
+  ],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "25/05/2026",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "=== ARQUIVO INTERNO: Anexo I - TdR Termo de Referência.pdf ===\n[Página 1]\n1. Antecedentes \nO Fundo Brasileiro para a Biodiversidade - FUNBIO é uma associação \ncivil sem fins lucrativos que iniciou sua operação em 1996. É um mecanismo \nfinanceiro privado inovador, criado para desenvolver estratégias que contribuam \npara a implementação da Convenção sobre Diversidade Biológica (CDB) no \nBrasil. Atua como parceiro estratégico dos setores público, privado e da \nsociedade civil organizada, em parcerias que consolidam políticas de \nconservação, viabilizam programas de financiamento ambiental e também \ninvestimentos socioambientais de empresas, redução e mitigação de seus \nimpactos, bem como o cumprimento de suas obrigações legais. \nO FUNBIO tem o desafio de aportar recursos estratégicos para a \nconservação da biodiversidade, viabilizando a interface entre programas e \nprojetos e diferentes fontes de recursos, e identificando novas oportunidades \npara maximizar resultados. \nNa qualidade de executor de projetos o FUNBIO realiza um amplo rol de \natividades, com destaque para: a) gerenciamento operacional e financeiro; b) \napoio ao planejamento dos projetos; c) aquisição e logística de bens",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 2,
+      "rows": [
+        [
+          "OBS. O cadastro deverá ser efetuado com antecedência mínima de um dia útil em relação ao prazo"
+        ],
+        [
+          "final para apresentação da proposta, a fim de viabilizar sua homologação e inclusão no processo."
+        ]
+      ],
+      "inner_file": "Carta Convite nº 86_2026.pdf"
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Descrição",
+          "Anexo"
+        ],
+        [
+          "Termo de Referência (TdR) n° 2026.0209.00061-4",
+          "Anexo I"
+        ],
+        [
+          "Critérios de Avaliação das Propostas",
+          "Anexo II"
+        ],
+        [
+          "Modelo para Experiência Específica da Consultora",
+          "Anexo III"
+        ],
+        [
+          "Modelo para “Proposição Técnica” (apresentação da abordagem técnica e metodológica e Plano de Trabalho detalhado)",
+          "Anexo IV"
+        ],
+        [
+          "Modelo para detalhamento da qualificação e experiência da equipe chave",
+          "Anexo V"
+        ],
+        [
+          "Modelo para detalhamento da quantidade de horas mês",
+          "Anexo VI"
+        ]
+      ],
+      "inner_file": "Carta Convite nº 86_2026.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Modelo para composição dos preços",
+          "Anexo VII"
+        ],
+        [
+          "Planilha de preço por produto",
+          "Anexo VIII"
+        ],
+        [
+          "Ficha de cadastro",
+          "Anexo IX"
+        ]
+      ],
+      "inner_file": "Carta Convite nº 86_2026.pdf"
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "ITEM",
+          "CRITÉRIOS DE AVALIAÇÃO DA QUALIDADE",
+          "PONTUAÇÃO"
+        ],
+        [
+          "",
+          "",
+          "MÁXIMA"
+        ],
+        [
+          "A",
+          "Qualificação e experiência da Proponente",
+          "10"
+        ],
+        [
+          "B",
+          "Adequação da Proposta Técnica aos objetivos fixados no Termo de Referência",
+          "40"
+        ],
+        [
+          "C",
+          "Qualificação e experiência da “Equipe principal”",
+          "50"
+        ],
+        [
+          "PONTUAÇÃO FINAL MÁXIMA",
+          "",
+          "100"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação de Propostas.pdf"
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Qualificações da proponente",
+          "Pontuação Máxima"
+        ],
+        [
+          "- Experiência com projetos de plano de prevenção e combate a incêndios (3 pontos por experiência); - Experiências com projetos socioambientais que utilize metodologias participativ",
+          "10 pontos"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação de Propostas.pdf"
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Descrição das atividades a serem desenvolvidas pela proponente, com cronograma, nível de detalhamento, coerência com os resultados pretendidos.",
+          "18"
+        ],
+        [
+          "Metodologia de trabalho (descrição clara, detalhada, amparada em referências métodos, ferramentas, tecnologias e programas reconhecidos, coerente com os resultados a serem alcançad",
+          "17"
+        ],
+        [
+          "Contextualização e referencial teórico de experiências existentes no desenvolvimento de Plano Integrado do Manejo do Fogo.",
+          "5"
+        ],
+        [
+          "PONTUAÇÃO FINAL MÁXIMA",
+          "40"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação de Propostas.pdf"
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Profissional 1. Coordenador do Trabalho",
+          ""
+        ],
+        [
+          "Qualificações e competência",
+          "Pontuação Máxima"
+        ],
+        [
+          "",
+          "(20 pontos)"
+        ],
+        [
+          "Formação Acadêmica e/ou especialização",
+          "05 pontos"
+        ],
+        [
+          "Formação acadêmica em Biologia, Ecologia, Geografia, Geologia, Engenharia Ambiental, Agronomia, Engenharia Florestal, Gestão Ambiental, Ciências Sociais, Antropologia, ou áreas afi",
+          "3 pontos no máximo"
+        ],
+        [
+          "Pós-graduação em Biologia, Ecologia, Geografia, Geologia, Engenharia Ambiental, Agronomia, Engenharia Florestal, Engenharia de Segurança do Trabalho, Gestão Ambiental, ou áreas rel",
+          "2 pontos no máximo"
+        ],
+        [
+          "Experiência profissional",
+          "A. pontos"
+        ],
+        [
+          "- Desenvolvimento de produtos relacionados a projetos socioambientais que utilize metodologias participativas (3",
+          "15 pontos no máximo"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação de Propostas.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Profissional 2. Analista ambiental para desenvolvimento de Plano de Manejo Integrado do",
+          ""
+        ],
+        [
+          "Fogo – PMIF (primeiro contratado)",
+          ""
+        ],
+        [
+          "Qualificações e competência",
+          "Pontuação Máxima"
+        ],
+        [
+          "",
+          "(15 pontos)"
+        ],
+        [
+          "I.1 Formação Acadêmica",
+          "05 pontos"
+        ],
+        [
+          "Graduação em Turismo, Biologia, Ecologia, Geografia, Geologia, Engenharia Ambiental, Agronomia, Engenharia Civil, Engenharia Florestal, Gestão Ambiental, Ciências Sociais, Antropol",
+          "3 pontos no máximo"
+        ],
+        [
+          "Pós-graduação em Biologia, Ecologia, Geografia, Geologia, Engenharia Ambiental, Agronomia, Engenharia Florestal, Engenharia de Segurança do Trabalho, Gestão Ambiental, ou áreas rel",
+          "2 pontos no máximo"
+        ],
+        [
+          "I.2 Experiência profissional",
+          "10 pontos"
+        ],
+        [
+          "- Desenvolvimento de produtos relacionados a projetos socioambientais que utilize metodologias participativas (3 pontos por experiência). - Desenvolvimento de produtos relacionados",
+          "10 pontos no máximo"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação de Propostas.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Profissional 3. Profissional de cartografia (segundo contratado)",
+          ""
+        ],
+        [
+          "Qualificações e competência",
+          "Pontuação Máxima"
+        ],
+        [
+          "",
+          "(15 pontos)"
+        ],
+        [
+          "I.1 Formação Acadêmica",
+          "05 pontos"
+        ],
+        [
+          "Formação acadêmica em Geografia, Cartografia, Engenharia Ambiental, Engenharia Cartográfica e de Agrimensura, e áreas afins. Tecnólogos em Geoprocessamento ou Agrimensura contam co",
+          "3 pontos no máximo"
+        ],
+        [
+          "Pós-graduação em Geografia, Cartografia, Geoprocessamento, Engenharia Cartográfica, Engenharia Ambiental, Agronomia,",
+          "2 pontos no máximo"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação de Propostas.pdf"
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "Engenharia Florestal, Ciências Ambientais (01 ponto por pós- graduação comprovada).",
+          ""
+        ],
+        [
+          "I.2 Experiência profissional",
+          "10 pontos"
+        ],
+        [
+          "- Desenvolvimento de produtos relacionados a peças cartográficas (3 pontos por experiência). - Participação comprovada em uso do método de cartografia cognitiva ou metodologia seme",
+          "10 pontos no máximo"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação de Propostas.pdf"
+    },
+    {
+      "inner_file": "Anexo III - Modelo Experiência da Proponente.docx",
+      "rows": [
+        [
+          "Período do Serviço/Contrato (data de início – mês e ano - e data final – mês e ano)",
+          "Nome do serviço/contrato/Projeto e breve descrição",
+          "Nome e telefone do contato para verificação da informação",
+          "Nome do contratante",
+          "Região de atuação",
+          "Principais Produtos Entregues"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo V - Modelo qualificação equipe.docx",
+      "rows": [
+        [
+          "Cargo",
+          ""
+        ],
+        [
+          "Nome",
+          ""
+        ],
+        [
+          "Data de Nascimento",
+          ""
+        ],
+        [
+          "Endereço residencial",
+          ""
+        ],
+        [
+          "Telefone fixo com DDD",
+          ""
+        ],
+        [
+          "Celular com DDD",
+          ""
+        ],
+        [
+          "E-mails",
+          ""
+        ],
+        [
+          "nº cédula identidade, órgão expedidor e data de expedição",
+          ""
+        ],
+        [
+          "CPF",
+          ""
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo V - Modelo qualificação equipe.docx",
+      "rows": [
+        [
+          "Instituição",
+          ""
+        ],
+        [
+          "Nome do curso",
+          ""
+        ],
+        [
+          "Título (informando a linha de atuação de monografia, especialização, mestrado ou doutorado)",
+          ""
+        ],
+        [
+          "Data de graduação",
+          ""
+        ],
+        [
+          "(acrescente linhas em acordo à sua formação)",
+          ""
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo V - Modelo qualificação equipe.docx",
+      "rows": [
+        [
+          "Nome do Projeto / Contrato / Serviço: Período: início (mês/ano) / fim (mês /ano) Cliente: Breve descrição objetiva do projeto / contrato / serviço: Atividades realizadas: Produtos entregues: Contato com telefone para verificação:"
+        ],
+        [
+          "(acrescente linhas em acordo à sua experiência)"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo V - Modelo qualificação equipe.docx",
+      "rows": [
+        [
+          "(acrescente linhas se necessário)"
+        ]
+      ]
+    }
+  ],
+  "full_text": "=== ARQUIVO INTERNO: Anexo I - TdR Termo de Referência.pdf ===\n[Página 1]\n1. Antecedentes \nO Fundo Brasileiro para a Biodiversidade - FUNBIO é uma associação \ncivil sem fins lucrativos que iniciou sua operação em 1996. É um mecanismo \nfinanceiro privado inovador, criado para desenvolver estratégias que contribuam \npara a implementação da Convenção sobre Diversidade Biológica (CDB) no \nBrasil. Atua como parceiro estratégico dos setores público, privado e da \nsociedade civil organizada, em parcerias que consolidam políticas de \nconservação, viabilizam programas de financiamento ambiental e também \ninvestimentos socioambientais de empresas, redução e mitigação de seus \nimpactos, bem como o cumprimento de suas obrigações legais. \nO FUNBIO tem o desafio de aportar recursos estratégicos para a \nconservação da biodiversidade, viabilizando a interface entre programas e \nprojetos e diferentes fontes de recursos, e identificando novas oportunidades \npara maximizar resultados. \nNa qualidade de executor de projetos o FUNBIO realiza um amplo rol de \natividades, com destaque para: a) gerenciamento operacional e financeiro; b) \napoio ao planejamento dos projetos; c) aquisição e logística de bens e \ncontratação de serviços (procurement); d) realização de chamada de projetos; \ne) constituição e administração de fundos para garantir a sustentabilidade \nfinanceira de longo prazo das atividades; e f) realização de estudos e \ndesenvolvimento de novos mecanismos financeiros, entre outros. \nO Projeto Estratégias de Conservação, Restauração e Manejo para a \nBiodiversidade da Caatinga, Pampa e Pantanal - GEF Terrestre, é coordenado \npelo Departamento de Áreas Protegidas (DAP), da Secretaria de Biodiversidade, \nFlorestas e Direitos Animais – SBio, do Ministério do Meio Ambiente e Mudança \ndo Clima – MMA e tem duração prevista de 7 anos (2018-2025). É financiado \ncom recursos do Fundo Global para o Meio Ambiente (GEF) e tem o Banco \nInteramericano de Desenvolvimento (BID) como agência implementadora, além \ndo Fundo Brasileiro para a Biodiversidade (FUNBIO) como agência executora. \nO GEF Terrestre tem por objetivo promover a conservação efetiva da \nbiodiversidade em ecossistemas terrestres, com foco nos biomas Caatinga, \nPampa e Pantanal por meio do fortalecimento da gestão de Unidades de \nConservação (UCs), da recuperação de áreas degradadas e da conservação de \nespécies ameaçadas. Para o pleno alcance deste objetivo, o projeto é \ndesenvolvido e implementado através de cinco componentes: (1) Criação de \nUnidades de Conservação; (2) Fortalecimento da gestão de Unidades de \nConservação e manejo do fogo; (3) Recuperação de áreas degradadas; (4) \nAvaliação do risco de extinção da fauna e da flora; e (5) Integração com \ncomunidades locais.\n\n[Página 2]\nA contratação discutida ao longo deste documento se relaciona com o \nComponente 2 do Projeto GEF Terrestre e tem o objetivo fortalecer a gestão de \nUnidades de Conservação por meio do provimento de insumos e do apoio a \nprogramas e práticas de manejo, visando promover a consolidação e o manejo \nefetivo de UCs e seu entorno por meio de diferentes estratégias. Entre elas, \ndestaca-se as práticas participativas de Manejo Integrado do Fogo (MIF). \n \n \n \n2. Objetivo \nElaborar, de forma participativa, o Plano de Manejo Integrado do Fogo \n(PMIF) do Parque Estadual da Pedra da Boca, visando subsidiar a gestão eficaz \ndo uso do fogo no território da unidade e em sua área de influência, por meio da \nintegração entre conhecimentos técnicos e saberes tradicionais, com foco na \nprevenção de incêndios florestais, redução de riscos socioambientais, \ncontemplando diagnóstico da situação atual, legislação específica aplicável, \nhistórico do uso do fogo na UC e zona de abrangência, questões culturais do \nfogo no entorno da UC, definição de estratégias e ações de prevenção, \npreparação, resposta, recuperação e monitoramento de incêndios florestais. \nO plano deverá considerar os saberes tradicionais e práticas culturais \nlocais, bem como os aspectos ecológicos, socioeconômicos e produtivos do \nterritório, \nintegrando \ninstrumentos \nde \ngestão \nadaptativa, \narticulação \ninterinstitucional e promoção de práticas sustentáveis compatíveis com o \ncontexto do semiárido paraibano, de forma a subsidiar uma gestão eficiente e \nparticipativa do fogo no território da UC. \nPara a elaboração do Plano, deverá ser usado como referência as normas \ne diretrizes estabelecidas nas Orientações Metodológicas para a Elaboração do \nPlano de Manejo Integrado do Fogo, institucionalizado pela IN do ICMBio nº \n07/2017, Portaria ICMBio 1.150/2022, o Roteiro para a Elaboração do Plano de \nManejo Integrado do Fogo das Unidades de Conservação Federal do \nICMBio/2022 e a Lei Federal 14.944/2024, de forma que precisará estar alinhado \ntambém com o Plano de Manejo da UC e seus outros planos específicos, quando \nesses documentos existirem. \n \n \n \n3. Contextualização \nA contratação de consultoria especializada para a elaboração do Plano \nde Manejo Integrado do Fogo para o PE Pedra da Boca, visa a sustentabilidade \nambiental, social e econômica das ações propostas na manutenção e gerência \ndo parque. Onde o plano deve estar em consonância com os objetivos de criação \nda UC, seus planos de manejo e demais normas institucionais.\n\n[Página 3]\nO manejo integrado do fogo (MIF) se apresenta como uma ferramenta de \ngestão em evidência nas unidades de conservação, promovendo uma mudança \nde paradigma no Brasil. Os PMIF são instrumentos de planejamento estratégico, \nagregando valor ao portfólio dos Planos de Manejo das UC, orientando a gestão \ndo fogo nas UC, a médio e longo prazo, balizando os planejamentos, os \nmonitoramentos e as avaliações anuais. \nO Parque Estadual Pedra da Boca foi instituído pelo Decreto 20.889 de \n07 de fevereiro de 2000, situa-se na porção norte do município de Araruna, na \nregião do Curimataú paraibano. Com uma área de 157,268 hectares, está \ncompletamente inserido no bioma Caatinga. O parque é conhecido por suas \nformações rochosas imponentes, grutas e trilhas deslumbrantes. \nApresenta uma rica biodiversidade, contando com mais de 81 espécies \nde vertebrados (anfíbios, répteis, aves e mamíferos). Quanto à flora, foram \nidentificadas 42 espécies, distribuídas em 23 famílias, com destaque para \nLeguminosas e Cactáceas. \nO aumento das temperaturas médias, a maior incidência de ondas de \ncalor, a redução da umidade relativa do ar e a alteração nos regimes de \nprecipitação contribuem para criar condições climáticas mais favoráveis à \nocorrência e propagação do fogo, especialmente em regiões com vegetação \nseca e suscetível à combustão, como o bioma Caatinga. E, nesse mesmo \ncontexto, as mudanças climáticas globais influenciam no aumento da frequência, \nintensidade e extensão dos incêndios florestais ao redor do mundo. \nA região do Parque Estadual da Pedra da Boca, localizado no município \nde Araruna, Paraíba, apresenta uma longa trajetória de uso do fogo como prática \ntradicional associada a atividades agropecuárias, especialmente nos territórios \ndo entorno da Unidade de Conservação. \nO uso do fogo, nesses contextos, está historicamente ligado ao manejo \nde áreas de caatinga e campos rupestres para a renovação de pastagens, \npreparação do solo para o plantio de subsistência, limpeza de roçados e controle \nde espécies vegetais indesejadas. \nO Parque Estadual Pedra da Boca já possui um Plano de Manejo \nelaborado, onde o mesmo norteia principalmente o regramento necessário e o \nuso público da Unidade de Conservação, entretanto, o documento não \ncontempla diretrizes específicas para a prevenção e o manejo do uso do fogo. \nA realidade do Parque Estadual da Pedra da Boca e de seu entorno \nreflete, em escala local, os grandes dilemas globais enfrentados na atualidade, \ncomo: \na \nintensificação \ndas \nmudanças \nclimáticas, \na \nvulnerabilidade \nsocioambiental dos territórios e a necessidade urgente de transição para formas \nsustentáveis e resilientes de convivência com o fogo.\n\n[Página 4]\nSendo assim, pensando na conservação florestal e nas comunidades do \nentorno da UC, surgiu a necessidade de uma abordagem sistêmica e integrada \ndo manejo do fogo, considerando os vetores externos que influenciam a \nrecorrência de queimadas e a necessidade de envolver as comunidades e \nterritórios vizinhos na construção coletiva de soluções sustentáveis, alinhadas à \nrealidade do semiárido paraibano. \n \n \n \n4. Produtos \nA construção do Plano de Manejo Integrado do Fogo se dará conforme \nos produtos e cronograma de execução dispostos a seguir. Ressalta-se que esta \nlista se baseia nos produtos de sistematização do Roteiro para Elaboração do \nPlano de Manejo Integrado do Fogo das Unidades de Conservação Federais \ndo ICMBio (2022), com exceção de algumas modificações definidas neste \nTermo. A seguir, são apresentadas informações necessárias para nortear o \ndesenvolvimento da proposta pelos candidatos. \n \n \nPremissas norteadoras a todos os produtos: \na) Visão Cotidiana - Normalizar o uso do fogo no cotidiano da UC, dentro de \nseu perímetro, em consonância com o Plano de Manejo e com a Política \nNacional de Manejo Integrado do Fogo (Lei Federal n° 14.944, de 31 de \njulho de 2024). \nb) Visão Preditiva (Preventiva e Responsiva) - Classificar o uso do fogo, \nseus efeitos e conceitos em consonância com o art. 2º da Lei Federal n° \n14.944, de 31 de julho de 2024 e demais dispositivos ambientais \ncorrelatos, abrangendo possíveis cenários com ações de contenção, \nmitigação e correção no que for aplicável. \nc) Visão Integralista - Classificar o uso do fogo como pertinente ao elemento \nhumano do entorno da UC, sua ambiência e seu regramento necessário, \na partir da Política Nacional de Manejo Integrado do Fogo e dos demais \ndispositivos ambientais correlatos. \n \n \nPRODUTO 1 – Plano de trabalho \n● Detalhamento das atividades que serão realizadas, metodologia e \ncronograma de execução previsto pelo candidato para entrega dos \ndemais produtos;\n\n[Página 5]\n● Necessidade de realizar reunião prévia de alinhamento com a equipe de \nplanejamento da UC envolvida e a Gerência de Áreas Protegidas, \nBiodiversidade e Gestão Costeira (GEAPBGC/SEMAS-PB) sobre as \natividades e cronograma de execução estabelecidas no plano de trabalho; \n● O produto 1 não se encontra presente no roteiro metodológico acima \ncitado; \n● O contratado deverá agendar reunião virtual e apresentar o Produto para \nrepresentantes da UC e da GEAPBGC/SEMAS-PB, antes de encaminhar \npara aprovação formal da SEMAS-PB; \n● O plano de trabalho deverá ser entregue em arquivo digital .pdf e docx \ndiagramado a partir do template oferecido pela SEMAS, levando em conta \ntambém que a produção tecno-normativa textual deve estar de acordo \ncom as normas da Associação Brasileira de Normas Técnicas (ABNT). \nPara os dados geoespaciais, os arquivos vetoriais deverão ser \napresentados em extensão “.kml” ou “.kmz “ (formato que possibilita a \nvisualização no software – livre – de mapas denominado de Google \nEarth). \n \n \nPRODUTO 2 Análise preliminar: Contexto territorial, caracterização da UC \nPE Pedra da Boca e levantamentos de potencial interesse para o manejo \nintegrado do fogo. \n• Levantamento de informações secundárias sobre o contexto \nterritorial e a caracterização da UC PE Pedra da Boca: \nFicha Técnica da Unidade de Conservação: Construir uma ficha descritiva \nda UC em pauta com detalhamento de sua área; estrutura existente; dados \nda \nadministração \nlocal; \nmunicípios \nde \nabrangência; \ncoordenadas \ngeográficas das bases no interior das UC (identificar por nome e listar \nquando houver mais de uma base); data e número de decretos e atos legais \nde criação e de alteração da UC; povos e comunidades tradicionais que \npossuem relação com o território da UC (informar como os grupos se auto \nidentificam); equipe de planejamento (atores da governança local validados \npelo Conselho da Unidade). \nLegislação específica/aplicável: Criar um repositório que contenha as \nlegislações específicas ao território, que tratem do tema e que afetem as \nações de manejo do fogo na unidade caso existam. Na inexistência de \nlegislação pertinente, sugerir quais instrumentos podem ser elaborados no \nsentido de gestão do fogo. Considerar também o arcabouço técnico-legal \nexistente para o Manejo Integrado do Fogo:\n\n[Página 6]\n➔ IN do ICMBio nº 07/2017 \n➔ Lei federal 14.944/2024 \n➔ Portaria ICMBio 1150/ 2022 \n➔ Roteiro para Elaboração do Plano de Manejo Integrado do Fogo das \nUnidades de Conservação Federais \nContextualização e Análise situacional: Construir documento taxativo que \ndetermine os componentes fundamentais para a análise das necessidades \nde uso e/ou exclusão do fogo no contexto do território em planejamento. \nConsiderar minimamente as três tipologias estabelecidas para o uso do fogo, \nsegundo a Lei Federal 14.944/2024, a saber: \n➔ Queima prescrita: uso planejado, monitorado e controlado do fogo, \nrealizado para fins de conservação, de pesquisa ou de manejo em áreas \ndeterminadas e sob condições específicas, com objetivos pré definidos \nem plano de manejo integrado do fogo; \n➔ Queima controlada: uso planejado, monitorado e controlado do fogo, \nrealizado para fins agrossilvipastoris em áreas determinadas e sob \ncondições específicas; \n➔ Uso tradicional e adaptativo do fogo: prática ancestral adaptada às \ncondições territoriais, ambientais e climáticas atuais, empregada por \npovos indígenas, comunidades quilombolas e outras comunidades \ntradicionais em suas atividades de reprodução física e cultural, \nrelacionada com a agricultura, a caça, o extrativismo, a cultura e a \ncosmovisão, próprias de sua gestão territorial e ambiental. \n \n \n● Fatores geográficos do clima e os padrões meteorológicos que \nocorrem na região \nIdentificar e descrever fatores geográficos que influenciam o clima da região \ne seus padrões meteorológicos, de modo a subsidiar a caracterização do(s) \nregime(s) de fogo atuais e esperados, bem como as estratégias, ações e \nferramentas a serem executadas. Considerar prioritariamente dados do \nSistema Estadual de Informações de Riscos Agrohidroclimáticos (SEIRA) da \nAgência Executiva de Gestão das Águas (AESA) disponível no seguinte \nendereço eletrônico https://seira.aesa.pb.gov.br/. Em casos de lacunas de \ndados climáticos, realizar buscas no banco de dados do Instituto Nacional de \nMeteorologia \n(INMET), \natravés \ndos \nendereços: \nhttps://www.basedosdados.org e/ou https://bdmep.inmet.gov.br/.\n\n[Página 7]\n● Histórico do fogo no território alvo \nCaracterizar o histórico de fogo no território, de modo a possibilitar que \numa pessoa que desconheça as peculiaridades desse lugar possa compreender \na dinâmica nele vivenciada. Incluir análise do histórico de ocorrência de fogo no \nterritório e região baseados em dados ou informações disponíveis. Considerar \ndados disponibilizados nos portais do Instituto Nacional de Pesquisas Especiais \n(INPE) e da National Aeronautics and Space Administration (NASA); para \nacessar \nhistórico \nde \nfocos \nde \ncalor: \nhttps://queimadas.dgi.inpe.br/queimadas/bdqueimadas/ \n \n \ne \nhttps://firms.modaps.eosdis.nasa.gov/map. \nProduzir produto cartográfico, em escala compatível, das zonas críticas \nde intensidade das queimadas e incêndios florestais da UC e área de influência, \na partir do método de densidade Kernel (mapa de calor). \n \n \n● \nPossíveis causas e origens da propagação dos incêndios \nIdentificar fontes e locais de ignição e formas de propagação do fogo \n(onde surgem e por onde comumente avançam). Evidenciar se há diferenças \nrelevantes nessa dinâmica ao longo das estações do ano ou conforme a porção \nda UC, e como se constitui essa diferença. Caso pertinente, estabelecer e \napresentar a setorização da UC para facilitar o entendimento. \n \n \n● Incêndios e/ou mudanças de regime do fogo que ameaçam a \nproteção da UC (frequência de focos de fogo, mudanças na \nintensidade e/ou tamanho das áreas atingidas, regimes de fogo \nindesejados) \nDescrever qual o regime do fogo predominante nos últimos anos, \nconsiderando quando possível os seguintes fatores e diferentes localidades: \n• Padrão espacial e temporal de sazonalidade (época do ano em que ocorrem); \n• Frequência (intervalo de ocorrência, de quanto em quanto tempo acontecem); \n• Extensão (tamanho da área atingida); \n• Severidade e Intensidade. \nDescrever o cenário atual da relação da UC com parceiros e quais as \nestratégias de ação para aproximar e integrar as entidades públicas e privadas \nnos trabalhos do Manejo Integrado do Fogo da UC.\n\n[Página 8]\nConsiderar como parceiros em potencial os órgãos municipais, órgãos \nestaduais, corpo de bombeiros, ministério público, universidades, associações, \ncooperativas, sindicatos, fundações, empresas públicas, empresas privadas, \nagências de cooperação internacional, organizações não governamentais, entre \noutros e montar quadro ilustrativo da relação atual e desejada destes para com \na UC na questão do manejo integrado do fogo. \n \n \n● Recursos e valores fundamentais (RVF) \nConstruir um descritivo dos recursos e valores fundamentais identificados \nno Plano de Manejo e ato de criação da UC, relacionando a tolerância, \ndependência ou sensibilidade dos mesmos à passagem do fogo, considerando \nos distintos tipos de fogo. Os respaldos técnico e científico para as conclusões \nsão importantes, mas também são bem-vindas observações de campo e \ninformações e entendimentos dos agentes locais. \nOBS: Reportar publicações que sirvam de respaldo para a construção do \ndescritivo (ex. publicação científica, observação pessoal, conhecimento \necológico local, etc.). \n \n \n● Áreas sujeitas a visita técnica no caso de emissões de autorização \nde queima controlada \nO Decreto nº 2.661, de 8 de julho de 1998, regula a permissão do emprego \ndo fogo para fins agropecuários e florestais e estabelece a prévia autorização do \nórgão do SISNAMA para o uso da queima controlada. No caso das UC federais, \nà exceção da categoria APA, quando as áreas se situam em seu interior, cabe \nao ICMBio a análise e a emissão da autorização de queima controlada. \nPara subsidiar a análise, há situações em que as condições \nsocioambientais demandam a realização de vistorias técnicas. Identificar neste \nitem as situações e/ou locais, se houver informação espacial e de ordenamento \nde uso, em que haja possibilidade ou que haja vedação à realização de queimas \ncontroladas. Dentre essas situações/locais em que haja possibilidade de \nidentificar aqueles cujas características exigem vistoria técnica in loco para \nsubsidiar a análise dos pedidos de realização de queimas controladas. \n \n \n● Parcerias com outras instituições \nDescrever o cenário atual da relação da UC com parceiros e quais as \nestratégias de ação para aproximar e integrar as entidades públicas e privadas \nnos trabalhos do Manejo Integrado do Fogo da UC (exemplo de possíveis\n\n[Página 9]\nparceiros: órgãos municipais, órgãos estaduais, corpo de bombeiros, ministério \npúblico, universidades, associações, cooperativas, sindicatos, fundações, \nempresas públicas, empresas privadas, agências de cooperação internacional, \norganizações não governamentais, entre outros). \n \n \n● Integração com outras áreas protegidas \nDescrever o cenário atual e quais as ações de integração planejadas com \noutras áreas protegidas localizadas no entorno/próximas a UC, a fim de otimizar \nos custos e investimentos nas ações de prevenção e combate. \n \n \n● Brigada voluntária e brigada comunitária \nDescrever se existe alguma atuação com brigada voluntária e/ou \ncomunitária, se há perspectiva de adoção ou necessidade desse tipo de trabalho, \nou em caso negativo, descreva os motivos pelos quais não cabe o fomento ao \ntrabalho com esses tipos de brigadas. \nEm caso positivo quanto ao trabalho com brigadas não contratadas, \ndetalhar o seu funcionamento e operacionalização e como se dá (ou se dará) a \nrelação dos voluntários e/ou comunitários com a gestão da UC, nas ações de \nprevenção e combate. Descrever quais são os públicos envolvidos e como se \ndá a participação do SEMAS-PB na atuação dessas brigadas. \nOBS 1: O contratado deverá agendar reunião virtual e apresentar o Produto para \nrepresentantes da UC e da GEAPBGC/SEMAS-PB, antes de encaminhar para \naprovação formal da SEMAS-PB; \nOBS 2: A análise preliminar deve ser sistematizada em formato de relatório \ntécnico e deverá ser entregue em arquivo digital .pdf e arquivo editável .docx, \ndiagramado a partir do template oferecido pela SEMAS/PB, levando em conta \ntambém que a produção tecno-normativa textual deve estar de acordo com as \nnormas da Associação Brasileira de Normas Técnicas (ABNT). Para os dados \ngeoespaciais, os arquivos vetoriais deverão ser apresentados em extensão \n“.kml” ou “.kmz “ (formato que possibilita a visualização no software – livre – de \nmapas denominado de Google Earth). \n \n \nPRODUTO 3 – Diagnóstico e diretrizes de atuação do PMIF Unidade de \nConservação PE Pedra da Boca \n• Levantamento de Dados Primários (Trabalho de campo): \n- \nO papel ecológico do fogo no território alvo.\n\n[Página 10]\nDescrever o ecossistema protegido pela UC e relacioná-lo com o papel \necológico do fogo, levando em consideração as possíveis respostas da \nvegetação à passagem ou à exclusão do fogo. Classificar os ecossistemas \nexistentes quanto a sua sensibilidade ao fogo, considerando o exposto no papel \nsocial, econômico e cultural do fogo no território, a inflamabilidade e a \ncapacidade de recuperação/resiliência, de modo a subsidiar a definição das \nestratégias e ações visando à manutenção dos processos e funções ecológicos. \n- \nO papel social, econômico e cultural do fogo no território (como as \npessoas e comunidades fazem uso do fogo) \nIdentificar e descrever os papéis socioeconômico e cultural do fogo no \ncontexto em que a UC está inserida. Informar: \n(I) Quais grupos sociais fazem uso tradicional e adaptativo do fogo; \n(II) Quais as necessidades dos diferentes grupos no uso do fogo; \n(III) Quais as formas de uso; \n(IV) Quais os dilemas existentes, ou de potencial ocorrência, relacionados \nao uso ou não uso do fogo. \n(V) Uso de lenha no cotidiano local. \n(VI) Áreas de queima prescrita; \n(VII) áreas de queima controlada; \n(VIII) Áreas de recorrência de incêndios \n(IX) Tipo de vegetação \n(X) Áreas prioritárias para proteção \nOBS: O diálogo com a comunidade é imprescindível para um levantamento \nfidedigno sobre o ponto em construção. Devem ser realizadas duas oficinas \nparticipativas com as comunidades do externa e interna da UC, visitas aos \nnúcleos familiares, além de revisão de literatura científica e documentos \nhistóricos. \n- \nPlano de Ações de Contingência \nConstruir um Plano de Acionamento com passo a passo e informações \nde preparação da UC para a execução das ações de contingência, voltadas à \nsupressão dos incêndios florestais utilizando-se dos princípios, funções e \ndiretrizes definidas pelo Sistema de Comando de Incidentes (SCI), tais como: \nestrutura organizacional da UC e fluxograma operacional em função do nível de \nacionamento.\n\n[Página 11]\nElencar parceiros locais e regionais e seus contatos, servidores e \ncolaboradores responsáveis pelas funções, localização das instalações, entre \noutras informações cujo objetivo seja diminuir o tempo de resposta e aumentar \na eficácia na supressão das ignições indesejadas. \nDefinir com base nas informações obtidas um prazo sugerindo revisão \nperiódica, de modo que a UC possua sempre as informações atualizadas \n(contatos, parceiros, quantitativos, equipamentos, lacunas e necessidades, entre \noutros dados). \n- \nGestão de Conhecimento \nIdentificar questões chaves que precisam ser respondidas para dar mais \nrobustez às decisões futuras, indicando as lacunas de conhecimento e \nprioridades de pesquisa para a inserção no Plano de Pesquisa e Gestão da \nInformação da UC, respondendo os seguintes pontos: \n❖ Como está se dando a gestão do fogo? \n❖ Quais informações foram relevantes e contribuíram para mudanças \ne/ou ajustes nos planejamentos e na execução das ações do MIF? \n❖ Quais as lacunas de conhecimento ainda persistem para o \naprimoramento do MIF? \n❖ Como a UC registra os aprendizados obtidos? \n❖ Como esses aprendizados são socializados? \n❖ Como as perguntas de manejo têm impactado as pesquisas e \nexperimentações, sejam elas acadêmicas, técnicas ou populares? \n❖ Como as pesquisas e as experimentações populares têm \nrespondido a essas perguntas? \n❖ Quais as parcerias atuais e possíveis de serem ampliadas? \n❖ Quais ferramentas podem ser utilizadas? \n- \nPlano de Comunicação \nConstruir um descritivo de estratégias de comunicação social a serem \nexecutadas por meio de ações, considerando: os diferentes públicos, setores e \nsegmentos da sociedade, as instâncias de participação social e de tomada de \ndecisão existentes no território; o potencial das parcerias; a adequação das \nlinguagens, dos meios, dos canais e dos materiais de comunicação; a temática \ne os temas relevantes.\n\n[Página 12]\nA comunicação no MIF é ponto fundamental na construção de canais de \nmobilização social e de potencialização do envolvimento dos múltiplos atores do \nterritório na compreensão e na apropriação da implementação do MIF na UC, \nassim deve ser orientado por objetivos educacionais, com delineamento de \nestratégias que contribuem para a qualificação e a democratização da \ninformação, da participação social e da gestão do conhecimento na própria \ngestão do fogo. \n- \nInformações Geográficas \nApresentar o zoneamento e a espacialização geográfica conforme as \nestratégias e as prioridades de ação a serem desenvolvidas, em formato de \nmapas para orientação. Considerar situações de servidores e outros agentes \nque venham a atuar no MIF que não conheçam a região. \nOs mapas serão, em estado preliminar, apresentados no produto 4 para \nvalidação e devem ser inseridos no corpo do PMIF ou em anexo. Abaixo segue \nlista de mapas com informações geográficas que vêm sendo úteis para o MIF na \nUC. Se possível, ao final todas as informações podem ser agregadas num \nmesmo mapa. Os mapas deverão seguir Manual de Identidade Visual da SEMAS \ne demais diretrizes da cartografia científica. \n• Mapa 01: Carga de combustível (material orgânico seco disponível \npara queima, ex: gramíneas, galhos, serapilheira); \n• Mapa 02: Setorização ou zoneamento da UC (zonas de manejo); \n• Mapa 03: Áreas Sensíveis e Prioritárias para Preservação ou \nConservação; \n• Mapa 04: Pontos de captação de água (açudes), poços artesianos e \nacessos; \n• Mapa 05: Altimétrico (ou mapa de altitude/hipsométrico); \n• Mapa 06: Declividade de terreno (Intervalos ou Classes de Relevo e \nDeclividade advindos do Manual de Licenciamento Ambiental da \nSUDEMA); \n• Mapa 07: Pistas de pouso/helipontos/campos de futebol; \n• Mapa 08: Infraestrutura de Detecção (bases/pontos de apoio e de \nobservação); \n• Mapa 09: Histórico de Queimadas e Incêndios Florestais (Cicatrizes) \nanual (período 2008-2025); \n• Mapa 10: Zonas críticas de intensidade das queimadas e incêndios \nflorestais;\n\n[Página 13]\n• Mapa 11: Climático; \n• Mapa 12: Queima Prescrita (Plano de Queima); \n• Mapa 13: Mapa de Uso Tradicional do Fogo; \n• Mapa 14: Cobertura Vegetal e Uso do Solo (com os perímetros de \npropriedades e posses rurais, e suas respectivas informações ambientais \ndefinidas na Instrução Normativa n° 2/MMA, de 06 de maio de 2014). \n• Mapa 15: Suscetibilidade a Ocorrência de Incêndio (Altitude + \nDeclividade + Orientação de encostas + Curvatura das encostas + \nRadiação Solar + Cobertura do solo). \nConstruir documento de gestão, validado no produto 4 e que conste o \nseguinte corpo de texto: \n● \nObjetivos do PMIF: Definir os objetivos do PMIF para o \nhorizonte temporal de planejamento proposto, considerando as várias \ndimensões do manejo integrado do fogo. Por exemplo, os ganhos \nesperados em conservação e proteção de recursos e como isso se \nexpressa em mudanças gerais no regime do fogo, expectativas quanto \nao envolvimento social, valorização cultural, aprendizado, entre outros. \nEstes objetivos devem agregar elementos que sejam importantes \nna gestão da UC, como aspectos referentes: ao uso público, aos sistemas \nprodutivos, aos sistemas sociais e culturais, a sustentabilidade ou ameaça \naos atributos, recursos e valores da UC, a proteção de alvos específicos \nde conservação ou ainda a forma de participação social a ser promovida. \nDevem estar em harmonia com a visão ou o propósito da UC, conforme \nconste em seu plano de manejo e outros instrumentos de gestão. O \nenunciado dos objetivos orienta o desenho e a forma de implementação \ndas estratégias de gestão. \n● \nEstratégias: Estabelecer estratégias de gestão vinculadas \naos objetivos e que representem um desdobramento destes em questões \nmais específicas e alinhadas com as decisões gerenciais. As estratégias \nfazem a ligação entre os objetivos e as ações a serem executadas, \npautadas por linhas de atuação. \n● \nAções: Elaborar ações visando ao alcance dos objetivos \ndefinidos e que representem o desdobramento das estratégias. As ações \ndevem ser redigidas de forma clara e objetiva, pensando em atender \nquestões como: O QUÊ? QUANDO? E ONDE? \n● \nMetas: As metas devem ser definidas, de forma \nquantitativa, para que possam ser mensuradas e devem representar \nvalores desejáveis para o cumprimento de determinado objetivo ou ação.\n\n[Página 14]\nPodem ser definidas metas relativas aos recursos e valores (RV), ao \nmanejo do fogo, às condições ecossistêmicas e sociais almejadas (onde \nqueremos chegar). Também poderão ser definidas metas relacionadas \nàs questões sociais, no contexto do MIF. É importante que os principais \necossistemas e espécies estejam contemplados. \nAs metas devem estar relacionadas aos objetivos visando \npossibilitar o monitoramento e avaliação do alcance dos próprios \nobjetivos. Bem como às ações de forma a mensurar o esforço da gestão \nna implementação do planejamento. \n● \nIndicadores de resultado e indicadores de execução: \nDefinir os indicadores do PMIF considerando os objetivos, as ações e as \nrespectivas metas estabelecidas, permitindo monitorar e avaliar o que e \nquanto foi alcançado das metas. Devem, de preferência, ser de fácil \nobtenção, relacionados ao dia a dia da gestão da UC. Conforme for, \npodem ser obtidos a partir de bases disponíveis na internet, mediante \ndados de geoprocessamento ou outros registros. \nAssim como as metas, os indicadores precisam estar relacionados \nao alcance dos objetivos ou das ações. No planejamento do MIF estão \nestabelecidos dois tipos de indicadores a serem trabalhados: \n(I) Os indicadores denominados indicadores de resultado, que são \naqueles vinculados aos objetivos; \n(II) Os indicadores denominados indicadores de execução, que \nsão aqueles vinculados diretamente às ações. \n● \nSistematização do planejamento:O planejamento do MIF \ntambém deve ser organizado em forma de uma tabela, que facilite a \nvisualização do planejamento proposto e indicando periodicidade de \nrevisão dos itens elencados. \nOBS: Deverá ser realizada com validação in loco das informações \ncontidas no subitem “Contextuaização e Análise Situacional” do Produto \n2 e demais pontos que necessitem, para inserção no relatório do Produto \n3 e documento final. \nConsiderar minimamente as três tipologias estabelecidas para o uso do \nfogo, segundo a Lei Federal 14.944/2024, a saber: \n➔ Queima prescrita; \n➔ Queima controlada; \n➔ Uso tradicional e adaptativo do fogo.\n\n[Página 15]\n● Entregar \nbanco \nde \nfotos \ndas atividades \nde \ncampo: \nDisponibilização por link em nuvem (Google Drive, OneDrive, \nWeTransfer ou similar), os arquivos em alta resolução (mínimo 300 \ndpi), em formatos preferenciais JPEG e PNG, e sem marcas d’água \nou edições que comprometam a originalidade. \nOBS 1: O contratado deverá agendar reunião virtual e apresentar o Produto para \nrepresentantes da UC e da GEAPBGC/SEMAS-PB, antes de encaminhar para \naprovação formal da SEMAS-PB; \nOBS 2: Os dados devem ser sistematizados em formato de relatório técnico e \ndeverá ser entregue em arquivo digital .pdf e arquivo editável .docx, diagramado \na partir do template oferecido pela SEMAS-PB, levando em conta também que \na produção tecno-normativa textual deve estar de acordo com as normas da \nAssociação Brasileira de Normas Técnicas (ABNT). Para os dados geoespaciais, \nos arquivos vetoriais deverão ser apresentados em extensão “.kml” ou “.kmz \n“ (formato que possibilita a visualização no software – livre – de mapas \ndenominado de Google Earth). \n \n \nPRODUTO 4 - Oficina de planejamento participativo do Plano de Manejo \nIntegrado do Fogo. \n✔ Realização de oficina de planejamento participativo do manejo integrado \ndo fogo com objetivo de validar informações relevantes à elaboração do \nPMIF: \n● Definição junto à equipe da UC e a GEAPBGC sobre a lista de \nparticipantes; elaboração e envio de convite com a programação da \nOficina aos participantes; elaboração de manual dos participantes da \nOficina; organização do evento (conceitual e logística); moderação e \nrelatoria da oficina junto aos atores relacionados com a utilização do fogo \nna UC, com o objetivo de construir e validar os componentes estratégicos \ndo plano de manejo integrado do fogo na UC; validação da metodologia; \nvalidação e complementação das diretrizes; elaboração de matriz com a \npriorização de ações estratégicas; definição de práticas a serem \nimplementadas; elaboração do Plano Operativo de Prevenção e Combate \naos Incêndios Florestais de acordo com a Lei Federal 14.944/2024. \n● O contratado deverá agendar e organizar reuniões virtuais junto a equipe \nda UC e a GEAPBGC para avaliação conjunta sobre a proposta de \nprogramação da Oficina e as definições metodológicas para o \ndesenvolvimento dos componentes do Plano de Manejo Integrado do \nFogo.\n\n[Página 16]\n● Após a oficina, seus resultados e ações desenvolvidas deverão ser \nsistematizados em um relatório técnico, acompanhado do banco de \nimagens da oficina. \nOBS 1: Os custos da oficina serão de responsabilidade da contratada (materiais \nde moderação, local de realização do evento, alimentação para os participantes \n(coffee break e almoço). Deverá ser considerado ao menos um (01) dia de \noficina, com aproximadamente 30 pessoas. \nOBS 2: O contratado deverá agendar reunião virtual e apresentar o Produto para \nrepresentantes da UC e da GEAPBGC/SEMAS-PB, antes de encaminhar para \naprovação formal da SEMAS-PB; \nOBS 3: Os dados devem ser sistematizados em formato de relatório técnico e \ndeverá ser entregue em arquivo digital .pdf e arquivo editável .docx, diagramado \na partir do template oferecido pela SEMAS-PB, levando em conta também que \na produção tecno-normativa textual deve estar de acordo com as normas da \nAssociação Brasileira de Normas Técnicas (ABNT). Para os dados geoespaciais, \nos arquivos vetoriais deverão ser apresentados em extensão “.kml” ou “.kmz \n“ (formato que possibilita a visualização no software – livre – de mapas \ndenominado de Google Earth). \n \n \nPRODUTO 5 - PMIF PE Pedra da Boca \n● Elaboração de documento final (Plano de Manejo Integrado do Fogo): \n○ Entre\n...[truncado para limite de contexto JSON]"
+}

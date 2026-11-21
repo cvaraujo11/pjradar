@@ -1,0 +1,129 @@
+{
+  "id": 6424,
+  "entity": "FUNETEC-PB",
+  "year": "2026",
+  "axis": "TI_DADOS",
+  "modality": "INDEFINIDO",
+  "status_window": "ABERTO_OU_PRAZO_NOV_DEZ_2026",
+  "score": 11.2,
+  "title": "16/11/2026 EDITAL Nº 001/2026 - 2ª RETIFICAÇÃO - PROCESSO SELETIVO SIMPLIFICADO PARA CONCESSÃO DE BOLSAS PARA ATUAÇÃO NO",
+  "filename": "edital-n-001-2026-2-retifica-o-processo-seletivo-simplificado-para-concess-o-de-bolsas-para-atua-o-no-projeto-sead-moderniza-o-e-transforma.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNETEC-PB/2026/edital-n-001-2026-2-retifica-o-processo-seletivo-simplificado-para-concess-o-de-bolsas-para-atua-o-no-projeto-sead-moderniza-o-e-transforma.pdf",
+  "source_url": "https://www.funetec.org.br/editais/baixar/01a95602bf065b8200c1947849c86022_1345.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:46:41",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "03/12/2026, 04/12/2026, 07/12/2026, 11/12/2026, 14/12/2026, 25/11/2026, 26/11/2026, 29/12/2026, 30/1",
+    "all_dates_mentioned": [
+      "03/12/2026",
+      "04/01/2027",
+      "04/12/2026",
+      "05/01/2027",
+      "05/11/2026",
+      "06/11/2026",
+      "07/12/2026",
+      "09/11/2026",
+      "11/11/2026",
+      "11/12/2026",
+      "12/01/2027",
+      "13/11/2026",
+      "14/12/2026",
+      "16/11/2026",
+      "17/11/2026",
+      "25/11/2026",
+      "26/11/2026",
+      "29/12/2026",
+      "30/12/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "[Página 1]\nFUNDAÇÃO DE EDUCAÇÃO TECNOLÓGICA E CULTURAL DA PARAÍBA - FUNETEC-PB \nSECRETARIA DE ESTADO DA ADMINISTRAÇÃO - SEAD PB \nEDITAL Nº 001/2026 - EDITAL SEAD - TRANSFORMAÇÃO DIGITAL \n \nRETIFICAÇÃO Nº 02/2026 \n \nA Comissão do Processo Seletivo regido pelo Edital nº 001/2026 - Edital SEAD - Transformação Digital \ntorna pública a presente retificação, que dispõe sobre a alteração do cronograma do processo seletivo. A \nalteração justifica-se pela necessidade de adequação dos prazos previstos no cronograma às disposições do \nitem 8 - DOS RECURSOS, especialmente quanto ao prazo de 02 (dois) dias úteis assegurado aos(às) \ncandidatos(as) para interposição de recursos contra os resultados preliminares de cada etapa, bem como pela \nnecessidade de organização dos procedimentos internos da Comissão. \n \n1. DA RETIFICAÇÃO DO CRONOGRAMA \n1.1. O item 11.1 do Edital passa a vigorar com o cronograma abaixo. \n \nEtapa \nData \nPublicação da Retificação \n05/11/2026 \nPrazo para impugnação do Edital \n05/11/2026 a 06/11/2026 \nPublicação do resultado das impugnações \n06/11/2026 \nPeríodo de reabertura das inscrições \n06/11/2026 a 09/11/2026 \nAnálise preliminar das inscrições \n11/11/2026 \nPublicação da hom",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Etapa",
+          "Data"
+        ],
+        [
+          "Publicação da Retificação",
+          "05/11/2026"
+        ],
+        [
+          "Prazo para impugnação do Edital",
+          "05/11/2026 a 06/11/2026"
+        ],
+        [
+          "Publicação do resultado das impugnações",
+          "06/11/2026"
+        ],
+        [
+          "Período de reabertura das inscrições",
+          "06/11/2026 a 09/11/2026"
+        ],
+        [
+          "Análise preliminar das inscrições",
+          "11/11/2026"
+        ],
+        [
+          "Publicação da homologação preliminar das inscrições",
+          "Até 13/11/2026"
+        ],
+        [
+          "Prazo para recurso contra a homologação preliminar",
+          "16/11/2026 a 17/11/2026"
+        ],
+        [
+          "Publicação da homologação definitiva das inscrições e resultado da análise dos recursos",
+          "Até 25/11/2026"
+        ],
+        [
+          "Análise da Etapa 1 – experiência",
+          "26/11/2026 a 03/12/2026"
+        ],
+        [
+          "Publicação do resultado preliminar da Etapa 1",
+          "Até 03/12/2026"
+        ],
+        [
+          "Prazo para recurso contra o resultado preliminar da Etapa 1",
+          "04/12/2026 a 07/12/2026"
+        ],
+        [
+          "Publicação do resultado definitivo da Etapa 1 e e resultado da análise dos recursos",
+          "Até 11/12/2026"
+        ],
+        [
+          "Realização da Etapa 2 – entrevistas",
+          "14/12/2026 a 29/12/2026"
+        ],
+        [
+          "Publicação do resultado preliminar do processo seletivo",
+          "Até 30/12/2026"
+        ],
+        [
+          "Prazo para recurso contra o resultado preliminar",
+          "04/01/2027 a 05/01/2027"
+        ],
+        [
+          "Publicação do resultado final do processo seletivo e e resultado da análise dos recursos",
+          "Até 12/01/2027"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nFUNDAÇÃO DE EDUCAÇÃO TECNOLÓGICA E CULTURAL DA PARAÍBA - FUNETEC-PB \nSECRETARIA DE ESTADO DA ADMINISTRAÇÃO - SEAD PB \nEDITAL Nº 001/2026 - EDITAL SEAD - TRANSFORMAÇÃO DIGITAL \n \nRETIFICAÇÃO Nº 02/2026 \n \nA Comissão do Processo Seletivo regido pelo Edital nº 001/2026 - Edital SEAD - Transformação Digital \ntorna pública a presente retificação, que dispõe sobre a alteração do cronograma do processo seletivo. A \nalteração justifica-se pela necessidade de adequação dos prazos previstos no cronograma às disposições do \nitem 8 - DOS RECURSOS, especialmente quanto ao prazo de 02 (dois) dias úteis assegurado aos(às) \ncandidatos(as) para interposição de recursos contra os resultados preliminares de cada etapa, bem como pela \nnecessidade de organização dos procedimentos internos da Comissão. \n \n1. DA RETIFICAÇÃO DO CRONOGRAMA \n1.1. O item 11.1 do Edital passa a vigorar com o cronograma abaixo. \n \nEtapa \nData \nPublicação da Retificação \n05/11/2026 \nPrazo para impugnação do Edital \n05/11/2026 a 06/11/2026 \nPublicação do resultado das impugnações \n06/11/2026 \nPeríodo de reabertura das inscrições \n06/11/2026 a 09/11/2026 \nAnálise preliminar das inscrições \n11/11/2026 \nPublicação da homologação preliminar das inscrições \nAté 13/11/2026 \nPrazo para recurso contra a homologação preliminar \n16/11/2026 a 17/11/2026 \nPublicação da homologação definitiva das inscrições e resultado \nda análise dos recursos \nAté 25/11/2026 \nAnálise da Etapa 1 – experiência \n26/11/2026 a 03/12/2026 \nPublicação do resultado preliminar da Etapa 1 \nAté 03/12/2026 \nPrazo para recurso contra o resultado preliminar da Etapa 1 \n04/12/2026 a 07/12/2026 \nPublicação do resultado definitivo da Etapa 1 e e resultado da \nanálise dos recursos \nAté 11/12/2026 \nRealização da Etapa 2 – entrevistas \n14/12/2026 a 29/12/2026 \nPublicação do resultado preliminar do processo seletivo \nAté 30/12/2026 \nPrazo para recurso contra o resultado preliminar \n04/01/2027 a 05/01/2027 \nPublicação do resultado final do processo seletivo e e resultado da \nanálise dos recursos \nAté 12/01/2027 \n2. DAS DEMAIS DISPOSIÇÕES \n2.1. Permanecem inalteradas as demais disposições do Edital nº 001/2026 que não conflitarem com a \npresente Retificação.\n\n[Página 2]\n2.2. Esta Retificação entra em vigor na data de sua publicação. \n \nJoão Pessoa/PB, 16 de novembro de 2026. \n \nCOMISSÃO DO PROCESSO SELETIVO"
+}

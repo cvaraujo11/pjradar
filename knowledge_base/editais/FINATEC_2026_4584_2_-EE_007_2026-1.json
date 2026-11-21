@@ -1,0 +1,213 @@
+{
+  "id": 4584,
+  "entity": "FINATEC",
+  "year": "2026",
+  "axis": "TI_DADOS",
+  "modality": "PJ",
+  "status_window": "RECENTE_2026",
+  "score": 9.8,
+  "title": "Edital de Estagiário 007/2026 – Estudantes Mulheres nas áreas de Ciência da Computação, Licenciatura em Computação, Engenharia de Computação, Engenharia Mecatrônica, Engenharia de Software e áreas afins. - Edital de Estagiário 007/2026 – Estudantes Mulheres nas áreas de Ciência da Computação, Licenciatura em Computação, Engenharia de Computação, Engenharia Mecatrônica, Engenharia de Software e áreas afins.",
+  "filename": "2.-EE_007.2026-1.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FINATEC/2026/2.-EE_007.2026-1.pdf",
+  "source_url": "https://www.finatec.org.br/wp-content/uploads/2026/03/2.-EE_007.2026-1.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:43",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 740.0,
+    "max_value_formatted": "R$ 740,00",
+    "all_values_mentioned": [
+      "R$ 740,00",
+      "R$ 80,00"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "08/04/2026",
+    "all_dates_mentioned": [
+      "08/04/2026",
+      "12/03/2026",
+      "19/03/2026",
+      "23/03/2026",
+      "25/03/2026",
+      "27/03/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "[Página 1]\nEDITAL ESTAGIÁRIO Nº 007/2026 \n \nA Fundação de Empreendimentos Científicos e Tecnológicos - Finatec, pessoa jurídica \nde direito privado, sem fins lucrativos, por meio da Comissão de Seleção, torna público o \nProcesso Seletivo destinado ao suprimento de vaga de ESTAGIÁRIO para atuação no âmbito \ndo Projeto nº 8048 intitulado “EMENDA/UNB/IE- Meninas.comp: inspirando e atraindo \nmeninas \npara \natuarem \nprofissionalmente \nem \nComputação” \nconforme condições e \nespecificações previstas no presente Edital. \n \n \n1. \nDAS DISPOSIÇÕES PRELIMINARES \n1.1. O presente Edital tem por objeto selecionar estudantes (mulheres) de graduação em \nCiência da Computação, Licenciatura em Computação, Engenharia de Computação, \nEngenharia Mecatrônica, Engenharia de Software, Engenharia de Redes de \nComunicação, Inteligência Artificial, Ciência da Computação e áreas afins para \nsuprimento de 4 (quatro) vagas de Estágio, para início imediato, mais formação de \ncadastro reserva. \n1.2. O projeto tem como objetivo promover a inclusão e a participação ativa de meninas e \nmulheres na área de Computação no Brasil, especialmente no Distrito Federal, por \nmeio de iniciativas educacionais, capacitações e se",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 5,
+      "rows": [
+        [
+          "",
+          "CRITÉRIOS DE AVALIAÇÃO PARA O CARGO",
+          "",
+          "",
+          "PONTUAÇÃO",
+          ""
+        ],
+        [
+          "",
+          "REQUISITOS DESEJÁVEIS",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "a) Ter concluído disciplinas de programação comprovado por meio de histórico escolar;",
+          "",
+          "",
+          "0 a 20 (sendo 10 pontos por cada disciplina)",
+          "",
+          ""
+        ],
+        [
+          "b) Ter experiência em projetos de extensão em escolas públicas do DF comprovado por meio de certificado, plano de trabalho e/ou outros;",
+          "",
+          "",
+          "0 a 20 (5 pontos por projeto)",
+          "",
+          ""
+        ],
+        [
+          "c) Possuir experiência em trabalhos e ações em equipe que promovam a equidade de gênero e inclusão comprovado por meio de certificado e/ou outros;",
+          "",
+          "",
+          "0 a 20 (5 pontos por trabalho/ação)",
+          "",
+          ""
+        ],
+        [
+          "d) Ter habilidades pessoais comprovadas por carta de referência;",
+          "",
+          "",
+          "0 a 20 (0 se não apresentar carta e até 20 pontos se apresentar carta)",
+          "",
+          ""
+        ],
+        [
+          "e) Possuir experiência em projetos criativos e atividades lúdicas comprovados por meio de certificado de participação, declaração descritiva e/ou outros.",
+          "",
+          "",
+          "0 a 20 (5 pontos por projeto/atividade)",
+          "",
+          ""
+        ],
+        [
+          "TOTAL DE PONTOS",
+          "",
+          "",
+          "100",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "rows": [
+        [
+          "ENTREVISTA PESSOAL",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "CRITÉRIOS DE AVALIAÇÃO",
+          "",
+          "",
+          "PONTUAÇÃO",
+          "",
+          ""
+        ],
+        [
+          "a) Possuir conhecimento das atividades e atribuições a serem realizadas no Projeto;",
+          "",
+          "",
+          "0 a 30",
+          "",
+          ""
+        ],
+        [
+          "b) Ter experiência em projetos de extensão;",
+          "",
+          "",
+          "0 a 20",
+          "",
+          ""
+        ],
+        [
+          "c) Ter conhecimento do Projeto Meninas Comp;",
+          "",
+          "",
+          "0 a 30",
+          "",
+          ""
+        ],
+        [
+          "d) Possuir motivação para participação do projeto;",
+          "",
+          "",
+          "0 a 10",
+          "",
+          ""
+        ],
+        [
+          "e) Demonstrar motivação para trabalhar em equipe.",
+          "",
+          "",
+          "0 a 10",
+          "",
+          ""
+        ],
+        [
+          "",
+          "TOTAL DE PONTOS",
+          "",
+          "",
+          "100",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "rows": [
+        [
+          "ETAPA",
+          "DATA"
+        ],
+        [
+          "Período de Inscrições",
+          "12/03/2026 a 19/03/2026"
+        ],
+        [
+          "Avaliação Curricular e Documental: Etapas 1 e 2",
+          "Até 23/03/2026"
+        ],
+        [
+          "Avaliação da Etapa 3 – Entrevista",
+          "Até 25/03/2026"
+        ],
+        [
+          "Resultado Preliminar do Processo Seletivo",
+          "Até 27/03/2026"
+        ],
+        [
+          "Resultado Final do Processo Seletivo",
+          "Até 08/04/2026"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nEDITAL ESTAGIÁRIO Nº 007/2026 \n \nA Fundação de Empreendimentos Científicos e Tecnológicos - Finatec, pessoa jurídica \nde direito privado, sem fins lucrativos, por meio da Comissão de Seleção, torna público o \nProcesso Seletivo destinado ao suprimento de vaga de ESTAGIÁRIO para atuação no âmbito \ndo Projeto nº 8048 intitulado “EMENDA/UNB/IE- Meninas.comp: inspirando e atraindo \nmeninas \npara \natuarem \nprofissionalmente \nem \nComputação” \nconforme condições e \nespecificações previstas no presente Edital. \n \n \n1. \nDAS DISPOSIÇÕES PRELIMINARES \n1.1. O presente Edital tem por objeto selecionar estudantes (mulheres) de graduação em \nCiência da Computação, Licenciatura em Computação, Engenharia de Computação, \nEngenharia Mecatrônica, Engenharia de Software, Engenharia de Redes de \nComunicação, Inteligência Artificial, Ciência da Computação e áreas afins para \nsuprimento de 4 (quatro) vagas de Estágio, para início imediato, mais formação de \ncadastro reserva. \n1.2. O projeto tem como objetivo promover a inclusão e a participação ativa de meninas e \nmulheres na área de Computação no Brasil, especialmente no Distrito Federal, por \nmeio de iniciativas educacionais, capacitações e sensibilização. O foco é ampliar o \nacesso, a representatividade e o engajamento feminino neste setor estratégico e \ninovador. \n1.3. A admissão das candidatas aprovados será regida pela Lei 11.788, de 25 de setembro \nde 2008, e o presente Processo Seletivo seguirá os princípios da impessoalidade, da \nmoralidade, da probidade, da publicidade, da transparência, da eficiência, da \ncompetitividade, e da vinculação ao instrumento convocatório. \n1.4. A presente seleção será realizada pela Comissão de Seleção da FINATEC em conjunto \ncom a Coordenação Geral do Projeto. \n1.5. A inscrição da candidata no Processo Seletivo implica no conhecimento e na aceitação \ntácita das condições estabelecidas no presente Edital, das quais a candidata não \npoderá alegar desconhecimento. \n1.6. A candidata selecionada não estabelecerá qualquer vínculo empregatício com a \nFinatec. \n1.7. O presente Processo Seletivo possui o prazo de validade de 02 (dois) anos, contados da \npublicação do resultado final, com possibilidade de prorrogação, limitado à vigência do \nProjeto e desde que seja de interesse da Coordenação do Projeto e da Finatec. \n1.8. É vedada a participação de pessoas que tenham vínculo ativo com a Fundação de \nEmpreendimentos Científicos e Tecnológicos – Finatec ou vínculo de parentesco, até o \n3º grau, com ocupantes de cargos de Direção da Finatec.\n\n[Página 2]\n2. \nDA DESCRIÇÃO DAS ATIVIDADES A SEREM EXECUTADAS: \n2.1. Auxiliar na preparação de materiais didáticos e pedagógicos; \n2.2. Participar dos eventos internos e externos do Projeto Meninas.comp; \n2.3. Auxiliar na condução de aulas, oficinas e atividades com estudantes das escolas \nparticipantes; \n2.4. Apoiar o programa de mentoria para estudantes de graduação; \n2.5. Preparar palestras motivacionais que apresentam mulheres de sucesso da área e \ndestacam pesquisadoras brasileiras; \n2.6. Participar das rodas de conversa com as estudantes de computação e áreas afins \nda UnB, visando sua permanência no curso; \n2.7. Auxiliar na escrita de artigos científicos e relatórios técnicos; \n2.8. Auxiliar na organização das atividades e na exposição dos projetos em feiras e \neventos locais e nacionais; \n2.9. Organizar as competições de programação com as estudantes da Educação Básica \ne as estudantes das instituições de ensino superior deste projeto. \n \n3. \nDO LOCAL DE REALIZAÇÃO DO ESTÁGIO: A candidata selecionada atuará na \nmodalidade híbrida, de acordo com a necessidade do projeto, no Departamento de \nCiência da Computação da Universidade de Brasília – UnB. \n \n4. \nDO VALOR DA BOLSA: Valor mensal de R$ 740,00 reais (setecentos e quarenta \nreais). \n Os benefícios ofertados são: Vale Transporte R$ 80,00 (oitenta reais). \n \n5. \nDOS REQUISITOS A SEREM PREENCHIDOS PELO INTERESSADO \n5.1. Requisito Obrigatório a serem preenchidos pelo interessado: \n5.1.1. Ser estudante de graduação nos cursos de Ciência da Computação, \nLicenciatura em Computação, Engenharia de Computação, Engenharia \nMecatrônica, Engenharia de Software, Engenharia de Redes de Comunicação, \nInteligência Artificial, Ciência da Computação e áreas afins comprovado por \nmeio de declaração de vínculo; \n5.1.2. Possuir experiência prévia em projetos de ensino, extensão ou monitoria \ncomprovado por meio de certificado de participação, plano de trabalho e/ou \noutros; \n5.1.3. Ter conhecimentos básicos em ferramentas digitais (Canva, redes sociais, ...) \ncomprovado por meio de certificado de conclusão de curso, portfólio, \nexperiência profissional e/ou outros;\n\n[Página 3]\n5.1.4. Disponibilidade mínima de 15 horas presenciais semanais comprovado por \nmeio de confissão de próprio punho, incluindo as ações realizadas \npresencialmente nas escolas participantes do Projeto, conforme o modelo \nAnexo I; \n5.1.5. Não possuir outro estágio ou bolsa remunerada comprovado por meio de \nconfissão de próprio punho, conforme o modelo Anexo II. \n5.2. Requisitos Desejáveis a serem preenchidos pela interessada: \n5.2.1. Ter concluído disciplinas de programação comprovado por meio de histórico \nescolar; \n5.2.2. Ter experiência em projetos de extensão em escolas públicas do DF \ncomprovado por meio de certificado ou plano de trabalho; \n5.2.3. Possuir experiência em trabalhos e ações em equipe que promovam a equidade \nde gênero e inclusão comprovado por meio de certificado e/ou outros; \n5.2.4. Ter habilidades pessoais comprovadas por carta de referência de professores \nque não tenham vínculo com o Projeto Meninas.comp; \n5.2.5. Possuir experiência em projetos criativos e atividades lúdicas comprovados por \nmeio de certificado de participação, declaração descritiva e/ou outros. \n5.3. A candidata que não preencher os Requisitos Obrigatórios, listados no subitem 5.1, \nserá eliminando. \n5.4. Os Requisitos Desejáveis, listados no subitem 5.2, serão objeto de pontuação na \nETAPA 2 - Análise Documental, conforme item 9 deste Edital. \n \n6. \nDA INSCRIÇÃO \n6.1. As inscrições serão admitidas somente via internet, no endereço eletrônico: \nwww.finatec.org.br, no período entre 17 horas do dia 12 de março de 2026 às 17 \nhoras do dia 19 de março de 2026, observado o horário oficial de Brasília/DF. Após \no horário estipulado não será possível concluir a inscrição. \n6.2. Durante o preenchimento online do formulário de inscrição, a candidata deverá \nanexar: \n6.2.1. \nCópia legível, frente e verso, da Carteira de Identidade ou da Carteira \nNacional de Habilitação – CNH (nenhum outro documento oficial com foto \nserá aceito como comprovação de registro). \n6.2.2. \nCurriculum Vitae ou Lattes atualizado; \n6.2.3. \nDeclaração de Não Vinculação, conforme o item 1.8 e ANEXO III; \n6.2.4. \nTodos e quaisquer documentos que comprovem o atendimento aos requisitos \nlistados nos itens 5.1 e 5.2 deste Edital. \n6.3. Não \nserá \nadmitida \ninscrição \ncondicionada \nà \ncomplementação \nposterior \nde \ndocumentos.\n\n[Página 4]\n6.4. A falsidade nas declarações prestadas ou qualquer irregularidade nos documentos \napresentados, inclusive no Curriculum Vitae, acarretarão, a qualquer tempo, a \nanulação da inscrição, da seleção e a revogação da contratação do estagiário. \n6.5. As inscrições serão realizadas única e exclusivamente pela internet. Não serão \nrecebidas inscrições via correio ou de forma presencial. \n6.5.1. A Finatec não se responsabilizará por solicitação de inscrição não \nrecebida por motivos de ordem técnica dos computadores, de falhas de \ncomunicação, de congestionamento das linhas de comunicação, bem \ncomo por outros fatores que impossibilitem a transferência de dados e \ndocumentos. \n6.6. Somente as inscrições que preencherem todos os requisitos constantes deste Edital \nserão homologadas e submetidas a julgamento. \n6.7. Todos os anexos enviados durante o ato da inscrição deverão estar no formato “pdf”. \n6.8. Antes de efetuar a inscrição, a candidata deverá conhecer o Edital e certificar-se de \nque preenche todos os requisitos obrigatórios. \n6.9. Uma vez finalizado o período de inscrição, não será permitida sua alteração. \n6.10. Não serão aceitos outros documentos ou modelos de declarações que não sejam \naqueles especificados no Edital, sendo de total responsabilidade da candidata revisar e \nconfirmar a documentação enviada durante o período de inscrição. \n6.11. No ato da inscrição, a candidata deverá anexar todos os documentos comprobatórios \ndos requisitos obrigatórios e desejáveis em seus respectivos itens no local indicado \npelo Sistema de Acompanhamento de Processos Seletivos da Finatec – SPS. A \ncandidata que anexar a documentação em outro campo que não seja aquele destinado \npara a avaliação do requisito em questão, não terá sua documentação avaliada. \n \n7. \nDO PROCESSO SELETIVO \n7.1. \nA processo de seleção da estagiária ocorrerá em 03 (três) etapas: \n7.1.1. ETAPA 1 – Análise Curricular, onde serão avaliados o preenchimento dos \ndocumentos de inscrição e requisitos obrigatórios. \n7.1.2. ETAPA 2 – Análise Documental, onde serão pontuados os requisitos \ndesejáveis. \n7.1.3. ETAPA 3 – Entrevista Pessoal. \n \n8. \nETAPA 1 - ANÁLISE CURRICULAR (Requisitos Obrigatórios) \n8.1. A análise curricular tem por objetivo verificar o preenchimento dos requisitos listados \nno item 5.1 (Requisitos Obrigatórios) e da documentação listada no item 6.2 \n(Documentação de Inscrição) deste Edital. \n8.2. A ETAPA 1 tem caráter ELIMINATÓRIO, a candidata que não preencher os requisitos \nobrigatórios e encaminhar a documentação solicitada estará desclassificado.\n\n[Página 5]\n8.3. A candidata habilitada na ETAPA 1 será avaliado conforme critérios da ETAPA 2 – \nAnálise Documental (Requisitos Desejáveis). \n \n9. \nETAPA 2 – ANÁLISE DOCUMENTAL (Avaliação e Pontuação dos Requisitos \nDesejáveis) \n9.1. Todos os itens utilizados na pontuação dos Requisitos Desejáveis demandam de \ncomprovação anexada no ato de inscrição. \n9.2. Nesta Etapa a candidata será avaliado e classificado quanto aos Requisitos \nDesejáveis, conforme critérios de avaliação e pontuação definidos no quadro abaixo: \n \nCRITÉRIOS DE AVALIAÇÃO PARA O CARGO \nPONTUAÇÃO \nREQUISITOS DESEJÁVEIS \na) Ter concluído disciplinas de programação comprovado \npor meio de histórico escolar; \n0 a 20 (sendo 10 \npontos por cada \ndisciplina) \nb) Ter experiência em projetos de extensão em escolas \npúblicas do DF comprovado por meio de certificado, \nplano de trabalho e/ou outros; \n0 a 20 (5 pontos \npor projeto) \nc) Possuir experiência em trabalhos e ações em equipe \nque promovam a equidade de gênero e inclusão \ncomprovado por meio de certificado e/ou outros; \n0 a 20 (5 pontos \npor \ntrabalho/ação) \nd) Ter habilidades pessoais comprovadas por carta de \nreferência; \n0 a 20 (0 se não \napresentar carta \ne até 20 pontos \nse apresentar \ncarta) \ne) Possuir \nexperiência \nem \nprojetos \ncriativos \ne \natividades lúdicas comprovados por meio de certificado de \nparticipação, declaração descritiva e/ou outros. \n0 a 20 (5 pontos \npor \nprojeto/atividade) \nTOTAL DE PONTOS \n100 \n \n9.3. A ETAPA 2 tem caráter CLASSIFICATÓRIO. \n9.4. Serão classificadas, e posteriormente convocados, para a ETAPA 3 – Entrevista \nPessoal, as 12 (doze) candidatas que obtiverem a melhor classificação na ETAPA 2, a \npartir da soma da pontuação atribuída aos Requisitos Desejáveis desta Etapa. \n9.5. Em caso de empate, terá preferência a candidata que apresentar, na seguinte ordem: \n9.5.1. Maior pontuação na alínea “a” do item 9.2, da Etapa 2 – Análise Documental; \n9.5.2. Maior pontuação na alínea “b” do item 9.2, da Etapa 2 – Análise Documental; \ne \n9.5.3. Maior pontuação na alínea “c” do item 9.2, da Etapa 2 – Análise Documental. \n \n10. ETAPA 3 - ENTREVISTA PESSOAL\n\n[Página 6]\n10.1. A entrevista pessoal terá caráter ELIMINATÓRIO E CLASSIFICATÓRIO, observando-\nse os seguintes critérios: \nENTREVISTA PESSOAL \nCRITÉRIOS DE AVALIAÇÃO \nPONTUAÇÃO \na) Possuir conhecimento das atividades e atribuições a serem \nrealizadas no Projeto; \n0 a 30 \nb) Ter experiência em projetos de extensão; \n0 a 20 \nc) Ter conhecimento do Projeto Meninas Comp; \n0 a 30 \nd) Possuir motivação para participação do projeto; \n0 a 10 \ne) Demonstrar motivação para trabalhar em equipe. \n0 a 10 \nTOTAL DE PONTOS \n100 \n \n10.2. Para não ser eliminado e obter classificação nesta etapa do Processo Seletivo, a \ncandidata deverá obter o mínimo de 50 (cinquenta) PONTOS, conforme quadro \nacima. \n10.3. A Entrevista Pessoal será realizada via web em plataforma a ser definida pela \nComissão de Seleção da Finatec juntamente com a coordenação do Projeto ou \npresencialmente em local a ser definido pela Comissão de Seleção da Finatec \njuntamente com a coordenação do Projeto. \n10.4. Os nomes das candidatas classificadas para a ETAPA 3 - Entrevista Pessoal, os dias, \nhorários e link para acesso a plataforma de realização das entrevistas, serão \ndivulgados \nem \ncomunicado \noficial \npublicado \nno \nsite \nda \nFinatec \n(http://www.finatec.org.br/trabalhe-conosco/). \n10.5. A candidata que não comparecer na data e horário previamente agendado para a \nETAPA 3 – Entrevista Pessoal será eliminado do Processo Seletivo. As intercorrências \nocasionadas por falta de conexão no dia da entrevista não serão justificadas, devendo \na candidata se preparar e se responsabilizar pelos seus meios para a devida \nparticipação. \n10.6. A candidata deverá possuir disponibilidade e os insumos necessários para o \ncumprimento das atividades online, se for o caso, e presenciais, conforme orientação \ndo Coordenador do Projeto. \n \n11. \nRESULTADO DO PROCESSO SELETIVO \n11.1. Será aprovado a candidata que obtiver a maior pontuação de nota Final, a partir da \nsoma total de pontos obtidos na ETAPA 2 e ETAPA 3. \n11.2. Em caso de empate, terá preferência a candidata que apresentar, na seguinte ordem:\n\n[Página 7]\n11.2.1. Maior pontuação na alínea “a” do item 9.2. da ETAPA 2 – Análise \nDocumental. \n11.2.2. Maior idade. \n \n12. CRONOGRAMA DO PROCESSO SELETIVO \nETAPA \nDATA \nPeríodo de Inscrições \n12/03/2026 a 19/03/2026 \nAvaliação Curricular e Documental: Etapas 1 e 2 \nAté 23/03/2026 \nAvaliação da Etapa 3 – Entrevista \nAté 25/03/2026 \nResultado Preliminar do Processo Seletivo \nAté 27/03/2026 \nResultado Final do Processo Seletivo \nAté 08/04/2026 \n \n12.1. As demais datas do cronograma serão publicadas oportunamente no site da FINATEC, \nno endereço http://www.finatec.org.br/trabalhe-conosco/. \n \n13. \nDOS RECURSOS – FASE ÚNICA \n13.1. Das decisões da Comissão de Seleção, caberá recurso fundamentado, no prazo de 03 \n(três) dias úteis, contados da data de divulgação do resultado preliminar, que será \ndirigido aos membros da Comissão de Seleção da Finatec. \n13.2. Interposto o recurso, a Comissão de Seleção terá o prazo de até 08 (dias) dias úteis \npara proferir sua decisão, conforme estabelece o §5º do art. 30 do Decreto nº \n8.241/2014. \n13.3. Os recursos deverão ser encaminhados por meio eletrônico para o e-mail: \ncurriculos@finatec.org.br, com o título “RECURSO – Edital de Estagiário nº \nXXX/XXXX (inserir o número do edital) – Nome (inserir o nome da candidata)”. \n \n14. \n DOS ESCLARECIMENTOS \n14.1. A solicitação de esclarecimento a respeito de condições deste Edital, e de outros \nassuntos relacionados a presente Seleção, deverá ser efetuada até o 2º (segundo) dia \nútil que anteceder a data final estabelecida para o envio dos documentos e formulário \neletrônico e exclusivamente por meio eletrônico no e-mail: curriculos@finatec.org.br. \n14.2. As respostas às solicitações de esclarecimentos serão divulgadas no sítio da \nFINATEC, http://www.finatec.org.br/trabalhe-conosco/, cabendo aos interessados \nacessar o endereço eletrônico para obtenção das informações prestadas pela Comissão \nde Seleção. \n \n15. \nDAS DISPOSIÇÕES FINAIS\n\n[Página 8]\n15.1. Os \nresultados \ndo \nProcesso \nSeletivo \nserão \ndivulgados \nno \nsítio \nhttp://www.finatec.org.br/trabalhe-conosco/. \n15.2. A candidata aprovada será convocada para apresentar a documentação listada no \nANEXO I, no prazo estabelecido no cronograma item 12 deste Edital. O não \ncumprimento do prazo implicará na eliminação automática da candidata. \n15.3. A candidata aprovada será convocada para realização de Exame Médico Admissional a \nser realizado em data agendada pelo Setor de Gestão de Pessoas da FINATEC. A \ncandidata que não for aprovada no Exame Médico Admissional será eliminada e não \nserá contratada. \n15.4. Se ocorrer a eliminação ou a desistência da candidata aprovada, será convocada a \npróxima da lista de aprovadas. \n15.5. Outras informações a respeito deste Processo Seletivo poderão ser obtidas no endereço \neletrônico: curriculos@finatec.org.br. \n15.6. Incorporar-se-ão \na \neste \nEdital, \npara \ntodos \nos \nefeitos, \nquaisquer \nEditais \nComplementares, Avisos e Convocações relativos ao Processo Seletivo. \n15.7. Os casos omissos neste Edital serão resolvidos pela Comissão de Seleção da FINATEC. \n15.8. A FINATEC poderá revogar esta Seleção a qualquer tempo, total ou parcialmente, por \nrazões de interesse da Fundação, sem que caiba candidatas qualquer direito à \nconvocação ou indenização. \n15.9. Constituem parte integrante deste instrumento convocatório: \n \nANEXO I – DECLARAÇÃO DE NÃO VINCULAÇÃO. \nANEXO II – CONFISSÃO DE NÃO VINCULAÇÃO EM ESTÁGIO OU BOLSA REMUNERADA \n \n \nBrasília-DF, 12 de março de 2026. \nComissão de Seleção \nFINATEC\n\n[Página 9]\nANEXO I \n \nEDITAL DE ESTAGIÁRIO N° 007/2026 \n \nDECLARAÇÃO DE DISPONIBILIDADE DE HORÁRIO \n \nEu, (nome da candidata), \ninscrito(a) sob o CPF nº . . - , portador(a) da Carteira de Identidade \nnº , órgão emissor: , em cumprimento ao Edital de \nBolsista nº 007/2026, DECLARO que possuo disponibilidade de, no mínimo, 15 horas \npresenciais semanais, incluindo as ações realizadas presencialmente nas escolas \nparticipantes do Projeto, para dedicação ao projeto, conforme Edital. \n \n \n \n \n________________, ____ de ______________________de 2026. \n \n \n_______________________________________________ \nNome: \nCPF:\n\n[Página 10]\nANEXO II \n \nEDITAL DE ESTAGIÁRIO Nº 007/2026 \n \nCONFISSÃO DE NÃO VINCULAÇÃO EM ESTÁGIO OU BOLSA REMUNERADA \n \nEu, _____________________________________________________________ (nome da candidata), \ninscrito (a) no CPF nº ______.______.______-____, portador (a) da Carteira de Identidade nº \n___________________, órgão emissor: __________, em cumprimento ao item 5 do Edital de \nEstagiário nº 007/2026, DECLARO para os fins que se fizerem necessários que não possuo \nvínculo ativo com qualquer bolsa acadêmica, projeto institucional remunerado, estágio ou \nprograma similar, em instituições públicas ou privadas. \n. \n \n__________________, ____ de ________________ de 2026. \n \n \n________________________________________________ \n(Assinatura da candidata)"
+}

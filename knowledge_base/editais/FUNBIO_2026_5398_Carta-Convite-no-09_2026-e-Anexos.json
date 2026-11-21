@@ -1,0 +1,1051 @@
+{
+  "id": 5398,
+  "entity": "FUNBIO",
+  "year": "2026",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PJ",
+  "status_window": "RECENTE_2026",
+  "score": 20.5,
+  "title": "Carta-Convite-no-09_2026-e-Anexos.zip",
+  "filename": "Carta-Convite-no-09_2026-e-Anexos.zip",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNBIO/2026/Carta-Convite-no-09_2026-e-Anexos.zip",
+  "source_url": "",
+  "parser_engine": "zip+pymupdf+docx+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:04",
+  "contained_files": [
+    "Anexo I - TdR _2025.0721.00016-7.pdf",
+    "Anexo II - Critérios de Avaliação de Propostas.pdf",
+    "Anexo III - Modelo Experiência da Proponente.docx",
+    "Anexo IV - Modelo Proposição Técnica.docx",
+    "Anexo IX - Ficha de Cadastro.doc",
+    "Anexo V - Modelo qualificação equipe.docx",
+    "Anexo VI - Modelo para detalhamento da quantidade de horas mês.docx",
+    "Anexo VII - Modelo para composição de preços.docx",
+    "Anexo VIII - Preço por produto.docx",
+    "Anexo X - Termo de compromisso quanto à subcontratação.docx",
+    "Carta Convite nº 09_2026.pdf"
+  ],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "06/02/2026",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "=== ARQUIVO INTERNO: Anexo I - TdR _2025.0721.00016-7.pdf ===\n[Página 1]\nProjeto CITinova II - Promovendo Planejamento Metropolitano Integrado e Investimentos \nInovadores em Tecnologias Urbanas no Brasil \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nTERMO DE REFERÊNCIA PARA A CONTRATAÇÃO DE CONSULTORIA \nESPECIALIZADA PARA O DESENVOLVIMENTO DE PROJETO-PILOTO DE \nPAGAMENTO POR SERVIÇOS AMBIENTAIS (PSA) HÍDRICO, EM BELÉM, NO \nESTADO DO PARÁ. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nBrasília, dezembro de 2025 \n \n1. INTRODUÇÃO\n\n[Página 2]\nO Projeto GEF-7 CITinova II - “Promovendo Planejamento Metropolitano Integrado e \nInvestimentos Inovadores em Tecnologias Urbanas no Brasil”, com financiamento do \nFundo Global para o Meio Ambiente (GEF), foi celebrado entre a Agência Brasileira de \nCooperação (ABC), o Ministério de Ciência, Tecnologia e Inovação (MCTI) e o Programa \ndas Nações Unidas para o Meio Ambiente (PNUMA). O Projeto CITinova II tem como \nparceiros estratégicos o Ministério das Cidades (MCID) e o Ministério do Meio Ambiente \ne Mudança do Clima (MMA). O projeto tem por objetivo a redução de emissão de gases \nde efeito estufa, o fortalecimento da conservação da biodiversidade e a obtençã",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 3,
+      "rows": [
+        [
+          "2 A Contribuição da Natureza para as Pessoas é definida como todas as contribuições positivas, ocasionalmente negativas, que as pessoas obtêm da natureza. A expressão é"
+        ],
+        [
+          "derivada da definição de serviços ecossistêmicos do Millenium Ecossystem Assessment. Desta forma ampla, o conceito dá conta de englobar diferentes sistemas de"
+        ],
+        [
+          "conhecimento e visões de mundo sobre a relação homem-natureza. Cabem neste termo tanto as perspectivas utilitaristas, como a produção de alimentos, quanto as"
+        ],
+        [
+          "perspectivas sagradas, como aquelas que entendem a Terra como um ser vivo venerável. Inclui-se igualmente neste conceito possíveis aspectos negativos (por exemplo, doenças"
+        ],
+        [
+          "tropicais transmitidas por vetores) [...] classificadas em três grupos:"
+        ],
+        [
+          "a) Contribuições regulatórias – Aspectos funcionais e estruturais de organismos e ecossistemas que modificam as condições ambientais da vida das pessoas e ou sustentam ou"
+        ],
+        [
+          "regulam a geração de benefícios materiais e não materiais. Por exemplo: purificação da água, regulação do clima, erosão do solo. Via de regra não são percebidas diretamente"
+        ],
+        [
+          "pelas pessoas."
+        ],
+        [
+          "b) Contribuições Materiais – Substâncias, objetos, ou outros elementos da natureza que sustentam a existência física e de infraestrutura fundamentais para a sociedade humana."
+        ],
+        [
+          "Cabem neste grupo alimentos de origem animal e vegetal, produção de energia, materiais para construção de habitações, ornamentação, entre outros."
+        ],
+        [
+          "c) Contribuições não Materiais – Refere-se às contribuições da natureza para a qualidade de vida em uma dimensão subjetiva ou psicológica individual e/ou coletiva das pessoas."
+        ],
+        [
+          "As entidades que fornecem essas contribuições intangíveis podem ser fisicamente consumidas no processo (por exemplo, animais em pesca recreativa, rituais ou caça) ou não"
+        ],
+        [
+          "(por exemplo, a sombra de uma árvore ou paisagens como fontes de inspiração)."
+        ],
+        [
+          "Fonte: https://www.bpbes.net.br/contribuicoes-da-natureza-para-as-pessoas/"
+        ]
+      ],
+      "inner_file": "Anexo I - TdR _2025.0721.00016-7.pdf"
+    },
+    {
+      "inner_file": "Anexo X - Termo de compromisso quanto à subcontratação.docx",
+      "rows": [
+        [
+          "#",
+          "Empresa a ser subcontratada",
+          "CNPJ/ CPF",
+          "Atividade a ser subcontratada",
+          "% do valor da proposta a ser subcontratado",
+          "Item ou produto relacionado"
+        ],
+        [
+          "1",
+          "XXX",
+          "XX",
+          "XXX",
+          "X%",
+          "XXX"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Descrição",
+          "Anexo"
+        ],
+        [
+          "Termo de Referência (TdR) n° 2025.0721.00016-7",
+          "Anexo I"
+        ],
+        [
+          "Critérios de Avaliação das Proposta",
+          "Anexo II"
+        ],
+        [
+          "Modelo para Experiência Específica da Consultora",
+          "Anexo III"
+        ],
+        [
+          "Modelo para “Proposição Técnica” (apresentação da abordagem técnica e metodológica e Plano de Trabalho detalhado)",
+          "Anexo IV"
+        ],
+        [
+          "Modelo para detalhamento da qualificação e experiência da equipe chave",
+          "Anexo V"
+        ],
+        [
+          "Modelo para detalhamento da quantidade de horas mês",
+          "Anexo VI"
+        ],
+        [
+          "Modelo para composição dos preços",
+          "Anexo VII"
+        ],
+        [
+          "Planilha de preço por produto",
+          "Anexo VIII"
+        ],
+        [
+          "Ficha de cadastro",
+          "Anexo IX"
+        ]
+      ],
+      "inner_file": "Carta Convite nº 09_2026.pdf"
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Qualidade da proposta técnica",
+          "peso = 70% (setenta por cento"
+        ],
+        [
+          "Valor financeiro da proposta",
+          "peso = 30% (trinta por cento)"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação de Propostas.pdf"
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "ITEM",
+          "CRITÉRIOS DE AVALIAÇÃO DA QUALIDADE",
+          "PONTUAÇÃO MÁXIMA"
+        ],
+        [
+          "A",
+          "Experiência da consultoria/instituição",
+          "40"
+        ],
+        [
+          "B",
+          "Adequação do plano de trabalho e metodologia proposta ao contido no Termo de Referência",
+          "30"
+        ],
+        [
+          "C",
+          "Qualificação da Equipe Técnica para o Serviço",
+          "30"
+        ],
+        [
+          "TOTAL",
+          "",
+          "100"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação de Propostas.pdf"
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Critério",
+          "",
+          "Especificação",
+          "",
+          "Tipo",
+          "",
+          "Pontuação",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Máxima",
+          ""
+        ],
+        [
+          "Experiências comprovadas na elaboração de projetos de mecanismos de Pagamento por Serviços Ambientais (PSA).",
+          "",
+          "1 experiência",
+          "-",
+          "Eliminatório",
+          "-",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "De 2 a 3 experiências",
+          "2 pontos",
+          "Classificatório",
+          "10 pontos",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "De 4 a 6 experiências",
+          "4 pontos",
+          "Classificatório",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "De 7 a 9 experiências",
+          "6 pontos",
+          "Classificatório",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "De 10 ou mais experiências",
+          "8 pontos",
+          "Classificatório",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "PSA com enfoque hídrico",
+          "1 ponto (cumulativo)",
+          "Classificatório",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Na Região Metropolitana de Belém",
+          "0,7 ponto (cumulativo)",
+          "Classificatório",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "No Estado do Pará",
+          "0,3 ponto (cumulativo)",
+          "Classificatório",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Experiências comprovadas na",
+          "",
+          "1 experiência",
+          "-",
+          "Eliminatório",
+          "-",
+          "",
+          ""
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação de Propostas.pdf"
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "implementação de mecanismos Pagamento por Serviços Ambientais (PSA).",
+          "",
+          "De 2 a 3 experiências",
+          "2 pontos",
+          "Classificatório",
+          "10 pontos",
+          ""
+        ],
+        [
+          "",
+          "",
+          "De 4 a 6 experiências",
+          "4 pontos",
+          "Classificatório",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "De 7 a 9 experiências",
+          "6 pontos",
+          "Classificatório",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "De 10 ou mais experiências",
+          "8 pontos",
+          "Classificatório",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "PSA com enfoque hídrico",
+          "1 ponto (cumulativo)",
+          "Classificatório",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Na Região Metropolitana de Belém",
+          "0,7 ponto (cumulativo)",
+          "Classificatório",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "No Estado do Pará",
+          "0,3 ponto (cumulativo)",
+          "Classificatório",
+          "",
+          ""
+        ],
+        [
+          "Experiências comprovadas de atuação com mecanismos de Pagamento por Serviços Ambientais (PSA) com enfoque Hídrico.",
+          "",
+          "De 1 a 3 experiências",
+          "2 pontos",
+          "Classificatório",
+          "8 pontos",
+          ""
+        ],
+        [
+          "",
+          "",
+          "De 4 a 6 experiências",
+          "4 pontos",
+          "Classificatório",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "De 7 a 9 experiências",
+          "6 pontos",
+          "Classificatório",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "De 10 ou mais experiências",
+          "8 pontos",
+          "Classificatório",
+          "",
+          ""
+        ],
+        [
+          "Experiências comprovadas em articulação com atores locais, demonstrando capacidade de lidar com diferentes perfis, considerando as questões de vulnerabilidade social e inclusão de ",
+          "",
+          "De 1 a 3 experiências",
+          "1 pontos",
+          "Classificatório",
+          "6 pontos",
+          ""
+        ],
+        [
+          "",
+          "",
+          "De 4 a 6 experiências",
+          "3 pontos",
+          "Classificatório",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "De 7 a 9 experiências",
+          "5 pontos",
+          "Classificatório",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "De 10 ou mais experiências",
+          "6 pontos",
+          "Classificatório",
+          "",
+          ""
+        ],
+        [
+          "Experiências comprovadas em Coordenação de Projetos na área de Conservação Ambiental com enfoque em Contribuições da Natureza para as Pessoas",
+          "",
+          "De 1 a 3 experiências",
+          "1 ponto",
+          "Classificatório",
+          "4 pontos",
+          ""
+        ],
+        [
+          "",
+          "",
+          "De 4 a 6 experiências",
+          "2 pontos",
+          "Classificatório",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "De 7 a 9 experiências",
+          "3 pontos",
+          "Classificatório",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "De 10 ou mais experiências",
+          "4 pontos",
+          "Classificatório",
+          "",
+          ""
+        ],
+        [
+          "Experiências comprovada de",
+          "",
+          "1 experiência",
+          "0,5 ponto",
+          "Classificatório",
+          "2 pontos",
+          ""
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação de Propostas.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "atuação com projetos socioambientais na Região Metropolitana de Belém",
+          "2 experiências",
+          "1 ponto",
+          "Classificatório",
+          ""
+        ],
+        [
+          "",
+          "3 ou mais experiências",
+          "2 pontos",
+          "Classificatório",
+          ""
+        ],
+        [
+          "TOTAL DE PONTUAÇÃO",
+          "",
+          "",
+          "",
+          "40"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação de Propostas.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Critérios",
+          "",
+          "Pontuação",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Máxima",
+          ""
+        ],
+        [
+          "As atividades previstas foram apresentadas de forma detalhada, indicando que a consultoria compreendeu aspectos importantes do escopo do trabalho.",
+          "10 pontos",
+          "",
+          ""
+        ],
+        [
+          "O plano de trabalho considera peculiaridades locais, de gênero e de povos e comunidades tradicionais, quando necessário.",
+          "7 pontos",
+          "",
+          ""
+        ],
+        [
+          "As metodologias de execução propostas são adequadas e flexíveis, permitindo sua adaptação a mudanças que podem ocorrer durante a execução dos serviços.",
+          "7 pontos",
+          "",
+          ""
+        ],
+        [
+          "O cronograma e prazos de entregas previstos no TDR são considerados na proposta da consultoria.",
+          "6 pontos",
+          "",
+          ""
+        ],
+        [
+          "TOTAL DE PONTUAÇÃO",
+          "30 pontos",
+          "",
+          ""
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação de Propostas.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "Pontuação"
+        ],
+        [
+          "Critérios",
+          "Especificação",
+          "",
+          "Tipo",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "máxima"
+        ],
+        [
+          "A equipe técnica indicada possui uma composição equilibrada entre integrantes homens e mulheres, evidenciando um compromisso com a equidade de gênero. Entende-se por equidade de gê",
+          "50% ou mais integrantes da equipe são mulheres",
+          "1 ponto",
+          "Classificatório",
+          "1 ponto"
+        ],
+        [
+          "A equipe indicada pela proponente apresenta diversidade nos perfis contratados. Entende-se por diversidade profissionais autodeclarados negros(as), LGBTQIA+, indígenas e outras min",
+          "Até 2 profissionais",
+          "0,3 ponto",
+          "Classificatório",
+          "1 ponto"
+        ],
+        [
+          "",
+          "De 3 a 4 profissionais",
+          "0,6 ponto",
+          "",
+          ""
+        ],
+        [
+          "",
+          "5 ou mais profissionais",
+          "1 ponto",
+          "",
+          ""
+        ],
+        [
+          "TOTAL",
+          "",
+          "",
+          "",
+          "2 pontos"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação de Propostas.pdf"
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "Critério",
+          "Especificação",
+          "",
+          "",
+          "Tipo",
+          "",
+          "Pontuação",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Máxima",
+          ""
+        ],
+        [
+          "Formação Acadêmica",
+          "",
+          "Engenharia Ambiental e Sanitária,",
+          "",
+          "Eliminatório",
+          "-",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Biologia, Engenharia Florestal,",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Ciências Ambientais ou áreas afins",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Tempo de experiência profissional em coordenação e gestão de projetos na área socioambiental.",
+          "Mínimo de 5 anos",
+          "",
+          "",
+          "Eliminatório",
+          "-",
+          "",
+          ""
+        ],
+        [
+          "",
+          "De 5 a 7 anos – 1 ponto De 7 a 9 anos – 2 pontos 10 anos ou mais – 3 pontos (não cumulativos)",
+          "",
+          "",
+          "Classificatório",
+          "3 pontos",
+          "",
+          ""
+        ],
+        [
+          "Especialização, mestrado ou doutorado na área",
+          "Especialização – 0,5 ponto Mestrado – 0,7 ponto Doutorado – 1 ponto (não cumulativos)",
+          "",
+          "",
+          "Classificatório",
+          "1 ponto",
+          "",
+          ""
+        ],
+        [
+          "Atuação prévia na Região Metropolitana de Belém",
+          "1 experiência - 0,5 ponto 2 ou mais experiências – 1 ponto (não cumulativos)",
+          "",
+          "",
+          "Classificatório",
+          "1 ponto",
+          "",
+          ""
+        ],
+        [
+          "Experiência com mecanismos de Pagamento por Serviços Ambientais",
+          "1 experiência - 0,2 ponto 2 ou mais experiências – 0,5 ponto (não cumulativos)",
+          "",
+          "",
+          "Classificatório",
+          "0,5 ponto",
+          "",
+          ""
+        ],
+        [
+          "Experiência com mecanismos de Pagamento por Serviços Ambientais com Enfoque Hídrico",
+          "1 experiência - 0,2 ponto 2 ou mais experiências – 0,5 ponto (não cumulativos)",
+          "",
+          "",
+          "Classificatório",
+          "0,5 ponto",
+          "",
+          ""
+        ],
+        [
+          "TOTAL",
+          "",
+          "",
+          "",
+          "",
+          "6 pontos",
+          "",
+          ""
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação de Propostas.pdf"
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "Critério",
+          "Especificação",
+          "Tipo",
+          "",
+          "Pontuação",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Máxima",
+          ""
+        ],
+        [
+          "Formação Acadêmica",
+          "Comunicação Social, Jornalismo, Publicidade e Propaganda ou áreas afins.",
+          "Eliminatório",
+          "-",
+          "",
+          ""
+        ],
+        [
+          "Tempo de experiência profissional área de comunicação.",
+          "Mínimo de 3 anos",
+          "Eliminatório",
+          "-",
+          "",
+          ""
+        ],
+        [
+          "",
+          "De 3 a 4 anos – 0,5 ponto De 5 a 7 anos – 1 ponto 8 anos ou mais – 2 pontos (não cumulativos)",
+          "Classificatório",
+          "2 pontos",
+          "",
+          ""
+        ],
+        [
+          "Especialização, mestrado ou doutorado na área de comunicação",
+          "Especialização – 0,5 ponto Mestrado – 0,7 ponto Doutorado – 1 ponto (não cumulativos)",
+          "Classificatório",
+          "1 ponto",
+          "",
+          ""
+        ],
+        [
+          "Atuação prévia na Região Metropolitana de Belém",
+          "1 experiência - 0,5 ponto 2 ou mais experiências – 1 ponto (não cumulativos)",
+          "Classificatório",
+          "1 ponto",
+          "",
+          ""
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação de Propostas.pdf"
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "Critério",
+          "Especificação",
+          "",
+          "",
+          "Tipo",
+          "",
+          "Pontuação",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Máxima",
+          ""
+        ],
+        [
+          "Formação Acadêmica",
+          "",
+          "Economia, Administração,",
+          "",
+          "Eliminatório",
+          "-",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Contabilidade, Engenharia",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Ambiental, Direito ou áreas afins",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Tempo de experiência profissional na área da Economia Ambiental.",
+          "Mínimo 3 anos",
+          "",
+          "",
+          "Eliminatório",
+          "-",
+          "",
+          ""
+        ],
+        [
+          "",
+          "De 3 a 4 anos – 0,5 ponto De 5 a 7 anos – 1 ponto 8 anos ou mais – 2 pontos (não cumulativos)",
+          "",
+          "",
+          "Classificatório",
+          "2 pontos",
+          "",
+          ""
+        ],
+        [
+          "Especialização, mestrado ou doutorado na área",
+          "Especialização – 0,5 ponto Mestrado – 0,7 ponto Doutorado – 1 ponto (não cumulativos)",
+          "",
+          "",
+          "Classificatório",
+          "1 ponto",
+          "",
+          ""
+        ],
+        [
+          "Atuação prévia na Região Metropolitana de Belém",
+          "1 experiência - 0,5 ponto 2 ou mais experiências – 1 ponto (não cumulativos)",
+          "",
+          "",
+          "Classificatório",
+          "1 ponto",
+          "",
+          ""
+        ],
+        [
+          "Experiência com mecanismos de Pagamento por Serviços Ambientais",
+          "1 experiência - 0,2 ponto 2 ou mais experiências – 0,5 ponto (não cumulativos)",
+          "",
+          "",
+          "Classificatório",
+          "0,5 ponto",
+          "",
+          ""
+        ],
+        [
+          "Experiência com mecanismos de Pagamento por Serviços Ambientais com Enfoque Hídrico",
+          "1 experiência - 0,2 ponto 2 ou mais experiências – 0,5 ponto (não cumulativos)",
+          "",
+          "",
+          "Classificatório",
+          "0,5 ponto",
+          "",
+          ""
+        ],
+        [
+          "TOTAL",
+          "",
+          "",
+          "",
+          "",
+          "5 pontos",
+          "",
+          ""
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação de Propostas.pdf"
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "Critério",
+          "Especificação",
+          "Tipo",
+          "",
+          "Pontuação",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Máximo",
+          ""
+        ],
+        [
+          "Formação Acadêmica",
+          "Ciências Sociais, Ciências Ambientais, Geografia, Biologia, Engenharia Ambiental ou áreas afins",
+          "Eliminatório",
+          "-",
+          "",
+          ""
+        ],
+        [
+          "Tempo de experiência profissional na área socioambiental",
+          "Mínimo 3 anos",
+          "Eliminatório",
+          "-",
+          "",
+          ""
+        ],
+        [
+          "",
+          "De 3 a 4 anos – 0,5 ponto De 5 a 7 anos – 1 ponto 8 anos ou mais – 1,5 pontos (não cumulativos)",
+          "Classificatório",
+          "1,5 pontos",
+          "",
+          ""
+        ],
+        [
+          "Especialização, mestrado ou doutorado na área",
+          "Especialização – 0,5 ponto Mestrado – 0,7 ponto",
+          "Classificatório",
+          "1 ponto",
+          "",
+          ""
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação de Propostas.pdf"
+    },
+    {
+      "page": 6,
+      "rows": [
+        [
+          "",
+          "Doutorado – 1 ponto (não cumulativos)",
+          "",
+          ""
+        ],
+        [
+          "Experiência com a realização de diagnósticos participativos",
+          "De 1 a 2 experiências – 0,2 ponto 3 ou mais experiências – 0,5 ponto (não cumulativos)",
+          "Classificatório",
+          "0,5 ponto"
+        ],
+        [
+          "Experiência com mobilização social, com diferentes atores, considerando vulnerabilidades e questões de gênero",
+          "De 1 a 2 experiências – 0,2 ponto 3 ou mais experiências – 0,5 ponto (não cumulativos)",
+          "Classificatório",
+          "0,5 ponto"
+        ],
+        [
+          "Atuação prévia na Região Metropolitana de Belém",
+          "1 experiência - 0,5 ponto 2 ou mais experiências – 1 ponto (não cumulativos)",
+          "Classificatório",
+          "0,5 ponto"
+        ],
+        [
+          "TOTAL",
+          "",
+          "",
+          "4 pontos"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação de Propostas.pdf"
+    }
+  ],
+  "full_text": "=== ARQUIVO INTERNO: Anexo I - TdR _2025.0721.00016-7.pdf ===\n[Página 1]\nProjeto CITinova II - Promovendo Planejamento Metropolitano Integrado e Investimentos \nInovadores em Tecnologias Urbanas no Brasil \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nTERMO DE REFERÊNCIA PARA A CONTRATAÇÃO DE CONSULTORIA \nESPECIALIZADA PARA O DESENVOLVIMENTO DE PROJETO-PILOTO DE \nPAGAMENTO POR SERVIÇOS AMBIENTAIS (PSA) HÍDRICO, EM BELÉM, NO \nESTADO DO PARÁ. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nBrasília, dezembro de 2025 \n \n1. INTRODUÇÃO\n\n[Página 2]\nO Projeto GEF-7 CITinova II - “Promovendo Planejamento Metropolitano Integrado e \nInvestimentos Inovadores em Tecnologias Urbanas no Brasil”, com financiamento do \nFundo Global para o Meio Ambiente (GEF), foi celebrado entre a Agência Brasileira de \nCooperação (ABC), o Ministério de Ciência, Tecnologia e Inovação (MCTI) e o Programa \ndas Nações Unidas para o Meio Ambiente (PNUMA). O Projeto CITinova II tem como \nparceiros estratégicos o Ministério das Cidades (MCID) e o Ministério do Meio Ambiente \ne Mudança do Clima (MMA). O projeto tem por objetivo a redução de emissão de gases \nde efeito estufa, o fortalecimento da conservação da biodiversidade e a obtenção de \ncobenefícios econômicos, sociais e ambientais por meio de planejamento urbano \nintegrado. \nO projeto está sendo executado pelo Programa das Nações Unidas para o Meio \nAmbiente Brasil (PNUMA-BR) e pelo Fundo Brasileiro para a Biodiversidade (FUNBIO), \nsob liderança do Ministério de Ciência, Tecnologia e Inovação (MCTI) e supervisão do \nPrograma de Meio Ambiente das Nações Unidas (PNUMA) como Agência \nImplementadora do GEF.  \nO Projeto inclui atividades nos níveis nacional e local, em três regiões brasileiras: Região \nMetropolitana de Belém (RMB), Região Metropolitana de Florianópolis e Região \nIntegrada de Desenvolvimento (RIDE) da Grande Teresina. As atividades estão \norganizadas em quatro componentes, quais sejam: \nComponente 1: fortalecimento da governança metropolitana, desenvolvimento de \nplanos metropolitanos integrados e desenvolvimento de sistemas de informações \ngeoespaciais.  \nComponente 2: Implementação de pilotos para teste de soluções de baixa emissão de \ncarbono e de gestão e conservação da biodiversidade.  \nComponente 3: fortalecimento de mecanismos de financiamento para o \ndesenvolvimento urbano sustentável e capacitação de entes federativos para acesso a \nfinanciamento.  \nComponente 4: Disseminação de conhecimento e capacitação para o planejamento \nurbano sustentável.  \n \n \nDe forma específica, o Projeto-Piloto de Pagamentos por Serviços Ambientais (PSA) \nHídrico que será implementado no Parque Estadual do Utinga Camillo Vianna (PEUt), na \ncidade de Belém, está integrado ao Componente 3 do Projeto CITinova II, e corresponde \nao resultado 3.3, tendo o objetivo principal de gerar um mecanismo de financiamento \ninovador para melhorar a conservação e provisão das Contribuições da Natureza para \nas Pessoas, sobretudo aqueles de caráter hídricos, obtendo assim benefícios para as \ncomunidades do entorno e para toda a população da Região Metropolitana de Belém. \n \n 2. JUSTIFICATIVA\n\n[Página 3]\nO PEUt está localizado no município de Belém e sob a gestão do Instituto de \nDesenvolvimento Florestal e da Biodiversidade (IDEFLOR-Bio), possui cerca de 1.400 \nhectares de floresta tropical, com alta biodiversidade, e é classificado como Unidade de \nConservação de Proteção Integral. Nele, estão situados os lagos Água Preta e Bolonha, \nresponsáveis por aproximadamente dois terços da água que abastece a Região \nMetropolitana de Belém (RMB). \nApesar de sua importância ecológica e social, o PEUt sofre pressões contínuas \ndecorrentes da expansão urbana desordenada, incluindo ocupações irregulares, \nausência de infraestrutura de saneamento e descarte inadequado de resíduos, que \ncomprometem a qualidade da água e ameaçam os ecossistemas locais. \nO Plano de Manejo do PEUt, instituído pela Portaria n.º 773/2013, já prevê a \nimplementação de um subprograma de serviços ambientais1, o qual inclui a criação de \num sistema de Pagamento por Serviços Ambientais (PSA), com o objetivo de arrecadar \nfundos para a manutenção das Contribuições da Natureza para as Pessoas2 prestadas \npelo Parque. Essa diretriz converge com o arcabouço normativo vigente nas esferas \nfederal, estadual e municipal, em especial a Lei Federal n.º 14.119/2021, que institui a \nPolítica Nacional de Pagamento por Serviços Ambientais, e a Lei n.º 9.985/2000, que \nestabelece o Sistema Nacional de Unidades de Conservação (SNUC). Esta última, em \nseus artigos 47 e 48, determina que usuários de recursos hídricos e energia elétrica que \nse beneficiam da proteção de unidades de conservação devem contribuir para a sua \nmanutenção. \nO Estado do Pará está aprimorando a implementação de seu Programa Estadual de \nPagamentos por Serviços Ambientais, com base nas legislações vigentes, como a Política \nEstadual do Meio Ambiente, instituída pela Lei n.º 5.887, de 9 de maio de 1995; o Plano \nEstadual Amazônia Agora (PEAA), instituído pelo Decreto n.º 941, de 3 de agosto de \n2020; a Política Estadual sobre Mudanças Climáticas do Pará (PEMC/PA), instituída pela \nLei n.º 9048, de 29 de abril de 2020; o Plano de Bioeconomia do Estado do Pará (PlanBio), \ninstituído no Decreto n.º 1.943/2021; e o Projeto Valoriza Territórios Sustentáveis \n(Valoriza TS), regulamentado pelo Decreto n.º 3.527 de 20 de novembro de 2023. \nTambém se destacam o Programa de atuação integrada para Território Sustentáveis \n(PTS) o Plano de Recuperação da Vegetação Nativa (PRVN). \nPor meio da Secretaria de Meio Ambiente e Sustentabilidade (SEMAS), uma nova etapa \ndo Programa de Pagamentos por Serviços Ambientais com enfoque hídrico está sendo \ndiscutida e isso faz parte do processo de consolidação destas macros políticas \nambientais e climáticas no Estado do Pará, voltadas à conservação dos ecossistemas e à \nvalorização dos serviços ambientais. Nesse sentido, a estruturação de um sistema de \n \n1 Programa Manejo dos Recursos Naturais, Subprograma Serviços Ambientais, página 284 do Plano de Manejo do Parque Estadual do Utinga (Portaria nº 773/2013) \n2 A Contribuição da Natureza para as Pessoas é definida como todas as contribuições positivas, ocasionalmente negativas, que as pessoas obtêm da natureza. A expressão é \nderivada da definição de serviços ecossistêmicos do Millenium Ecossystem Assessment. Desta forma ampla, o conceito dá conta de englobar diferentes sistemas de \nconhecimento e visões de mundo sobre a relação homem-natureza. Cabem neste termo tanto as perspectivas utilitaristas, como a produção de alimentos, quanto as \nperspectivas sagradas, como aquelas que entendem a Terra como um ser vivo venerável. Inclui-se igualmente neste conceito possíveis aspectos negativos (por exemplo, doenças \ntropicais transmitidas por vetores) [...] classificadas em três grupos: \na) Contribuições regulatórias – Aspectos funcionais e estruturais de organismos e ecossistemas que modificam as condições ambientais da vida das pessoas e ou sustentam ou \nregulam a geração de benefícios materiais e não materiais. Por exemplo: purificação da água, regulação do clima, erosão do solo. Via de regra não são percebidas diretamente \npelas pessoas. \nb) Contribuições Materiais – Substâncias, objetos, ou outros elementos da natureza que sustentam a existência física e de infraestrutura fundamentais para a sociedade humana. \nCabem neste grupo alimentos de origem animal e vegetal, produção de energia, materiais para construção de habitações, ornamentação, entre outros. \nc) Contribuições não Materiais – Refere-se às contribuições da natureza para a qualidade de vida em uma dimensão subjetiva ou psicológica individual e/ou coletiva das pessoas. \nAs entidades que fornecem essas contribuições intangíveis podem ser fisicamente consumidas no processo (por exemplo, animais em pesca recreativa, rituais ou caça) ou não \n(por exemplo, a sombra de uma árvore ou paisagens como fontes de inspiração). \nFonte: https://www.bpbes.net.br/contribuicoes-da-natureza-para-as-pessoas/\n\n[Página 4]\nPSA Hídrico no PEUt e sua zona de amortecimento dialoga diretamente com esse \nesforço, funcionando como uma experiência piloto estratégica, com potencial de \nreplicabilidade em outros territórios e instrumentos da política estadual em construção. \nDiante deste cenário, a contratação de serviços de consultoria especializada para a \nestruturação e implementação de um Projeto-Piloto de PSA Hídrico para o PEUt e sua \nzona de amortecimento deve contemplar aspectos socioeconômicos, jurídicos, \nadministrativos e financeiros necessários para o fortalecimento das Contribuições da \nNatureza para as Pessoas. Essa ação contribui com os esforços que vem sendo realizados \nem nível estadual e também para o fortalecimento de mecanismos inovadores para a \nconservação ambiental na RMB. \n \n3. OBJETO DA CONTRATAÇÃO \nContratação de uma consultoria técnica especializada, na forma de pessoa jurídica, que \nserá responsável por estruturar e implementar um Projeto-Piloto de Pagamento por \nServiços Ambientais (PSA) Hídrico no Parque Estadual do Utinga Camillo Vianna (PEUt) \ne em sua zona de amortecimento, com foco na valorização dos serviços ambientais já \nprestados e no estímulo à geração de novos serviços, por meio de incentivos. \nA proposta contará com duas fases, sendo elas estruturação e implementação – e \ndeverá ser executada com base nos termos e prazos descritos nos próximos itens. \nImportante ressaltar que este Projeto-Piloto integra estratégias de planejamento \nurbano sustentável, e será incorporado às estruturas de governança metropolitana, \nintegrado às legislações vigentes, sendo imprescindível o alinhamento com a Equipe do \nProjeto CITinova II e o diálogo com atores locais. \nAo final das atividades e entregas, por meio do Projeto-Piloto de PSA Hídrico no PEUt e \nsua zona de amortecimento, espera-se alcançar melhorias na conservação e \nmanutenção das Contribuições da Natureza para as Pessoas prestados à Região \nMetropolitana de Belém (RMB). \n \n4. OBJETIVO GERAL \nO principal objetivo desta contratação é estruturar o Projeto-Piloto de Pagamento por \nServiços Ambientais (PSA) Hídrico no Parque Estadual do Utinga Camillo Vianna (PEUt) \ne em sua zona de amortecimento. \n \n5. ÁREA DE ABRANGÊNCIA \nO presente Termo de Referência tem como área de abrangência o Parque Estadual do \nUtinga Camillo Vianna (PEUt) e sua zona de amortecimento, conforme Figura 1.\n\n[Página 5]\nLocalizado em Belém, capital do Estado do Pará. O PEUt é uma Unidade de Conservação \nde relevante importância socioambiental, especialmente no que diz respeito à proteção \ndos recursos hídricos que abastecem a Região Metropolitana de Belém (RMB). \nO parque abriga os lagos Bolonha e Água Preta, principais mananciais responsáveis pelo \nfornecimento de água potável a grande parte da população da capital paraense e de \nmunicípios vizinhos. Em um contexto urbano marcado por intensas pressões antrópicas, \ncomo expansão urbana desordenada, poluição e ocupações irregulares, a conservação \ndos ecossistemas do PEUt e de sua zona de amortecimento é essencial para garantir a \nsegurança hídrica e a manutenção das Contribuições da Natureza para as Pessoas \nestratégicas para a garantia do bem-estar da população local e a resiliência ambiental \nda região. \nFigura 1: Zoneamento do Parque Estadual do Utinga \nFonte: Plano de Manejo Parque Estadual do Utinga – Resumo Executivo (2013) \n \n6. DIRETRIZES DE EXECUÇÃO \na. \nDiretrizes Gerais \nOs serviços de consultoria, objeto deste contrato, seguirão as orientações da Direção \nNacional do Projeto, do Ministério da Ciência, Tecnologia e Inovação (MCTI), da Equipe \nGestora do Projeto, composta por integrantes do Programa das Nações Unidas para o \nMeio Ambiente (PNUMA) e do Fundo Brasileiro para a Biodiversidade (FUNBIO). Os \npontos focais para a implementação das atividades, no que se refere à Equipe técnica, \nserão a Coordenação Técnica e Nacional do Projeto e a Coordenação Técnica\n\n[Página 6]\nMetropolitana da Região Metropolitana de Belém (RMB), ambas também como parte \nda Equipe Gestora do Projeto. \nPara a execução das atividades, será constituído um Grupo de Trabalho (GT), que \ncontemplará a participação de membros da estrutura do Grupo Consultivo Local do \nprojeto CITinova II na RMB. A Coordenadora Técnica Metropolitana da RMB junto às \npartes interessadas identificadas e mobilizadas, deverão participar das atividades de \ndesenho do Projeto-Piloto de Pagamento por Serviços Ambientais, para fins de gestão \ndo conhecimento e acompanhamento das ações realizadas. \nO desenho do Projeto-Piloto deverá considerar o arcabouço legal vigente em nível \nnacional, estadual e municipal. Importante considerar experiências e aprendizados \nmapeados a partir da implementação de outros modelos de PSA na RMB, a fim de \ngarantir uma proposta alinhada à realidade local. \nAs atividades descritas neste termo de referência articulam-se também com outras \nentregas do projeto CITinova II e deverão seguir as diretrizes, indicadores, resultados \nesperados e demais informações constantes no Documento do Projeto3. A consultoria \ndeverá participar de reuniões de alinhamento, promover trocas de experiência e \nincorporar lições aprendidas ao longo da execução. \nDeverão ser conduzidas, consultas e diálogos com atores-chaves da RMB. É necessário \nincluir as comunidades e pessoas envolvidas diretamente nas atividades, considerando \nainda os grupos vulnerabilizados que serão beneficiados, e que vivem na zona de \namortecimento do Parque Estadual do Utinga. \nb. \nDiretrizes de Gênero \nDeverá ser incluída a abordagem de gênero de forma transversal, tomando como base \nas diretrizes do Objetivo de Desenvolvimento Sustentável nº 5, definido pela Agenda \n2030. Para isto ocorrer, recomenda-se:   \n● Garantir que a equipe de trabalho da consultoria tenha as capacidades e os \nconhecimentos necessários quanto às questões de gênero, de modo que os olhares \ne ações sejam sensíveis e inclusivos.  \n● Realizar análises que incorporem a perspectiva de gênero desde o início do \nplanejamento até a fase de implementação do PSA Hídrico no PEUt. E sempre que \npossível, que sejam incluídos recortes etários, identitários e raciais. \n● Aplicar metodologias que integram a perspectiva de gênero, a fim de reunir \ninformações sobre a temática no âmbito local, por meio de dados e indicadores \nespecíficos. Importante sempre documentar boas práticas e lições aprendidas neste \nâmbito. \n \n3 Para fins deste edital, considera-se o Documento do Projeto o pacote endossado pelo CEO do GEF no dia 18 de dezembro de \n2021, considerando suas revisões posteriores.\n\n[Página 7]\n● Promover a participação social em todas as atividades desenvolvidas, de forma \nigualitária e equitativa ao gênero, sendo este um compromisso que deve ser \nrefletido nas entregas. \n \n7. DEFINIÇÃO DE PRODUTOS POR ETAPAS \n \nA CONTRATADA desenvolverá suas atividades em duas fases, de elaboração e \nimplementação do PSA Hídrico no PEUt e sua zona de amortecimento, sendo as entregas \ndos produtos divididas em 10 etapas. Durante a FASE 1, de Elaboração, são contidas as \netapas de análises iniciais, desenho e validação da proposta de Piloto de Pagamento por \nServiços Ambientais (PSA). Na FASE 2, de Implementação, tem-se a aplicação, \nmonitoramento, boas práticas e análises finais. A Tabela 1 apresenta mais detalhes \nsobre estas etapas e um resumo dos produtos: \nTabela 1 - Etapas e produtos associados \nNº \nEtapa \nProdutos \n1 \nElaboração de plano de \ntrabalho, Plano de \nComunicação e Engajamento \n1.1 - Plano de trabalho e matriz de marco \nlógico \n \n1.2 - Plano de Comunicação e Engajamento \n2 \nDiagnóstico Socioambiental, \nJurídico e Institucional do \nPEUt \n2.1 – Diagnóstico Socioambiental \n2.2 – Diagnóstico Jurídico e Institucional \n3 \nDiagnóstico Participativo do \nPEUt e sua zona de \namortecimento \n3 –Documento de Diagnóstico Participativo do \nPEUT e sua zona de amortecimento \n4 \nEstudo de viabilidade técnica \ne financeira para o Projeto-\nPiloto de PSA Hídrico no PEUt \ne sua zona de \namortecimento \n4 – Documento síntese de viabilidade do \nProjeto-Piloto de PSA Hídrico no PEUt e sua \nzona de amortecimento \n5 \nProposta de Projeto-Piloto \nde PSA Hídrico no PEUt e sua \nzona de amortecimento \n5 – Documento de Projeto-Piloto de PSA \nHídrico no PEUt sua zona de amortecimento \n6 \nValidação do Projeto-Piloto \nde PSA Hídrico no PEUt e sua \nzona de amortecimento \n6.1 – Relatório do Processo de Consulta Pública \nsobre o Projeto-Piloto de PSA Hídrico no PEUt \ne sua zona de amortecimento\n\n[Página 8]\n6.2 – Documento Final Validado do Projeto-\nPiloto de PSA Hídrico no PEUt e sua zona de \namortecimento. \n7 \nInstitucionalização do \nProjeto-Piloto de PSA Hídrico \nno PEUt e sua zona de \namortecimento \n7 – Proposta de institucionalização do Projeto-\nPiloto de PSA Hídrico no PEUt e sua zona de \namortecimento. \n8 \nImplementação do Projeto-\nPiloto de PSA Hídrico no PEUt \ne sua zona de \namortecimento \n8 – Aplicação do Projeto-Piloto de PSA Hídrico \nno PEUt e sua zona de amortecimento. \n9 \nConsolidação de \nMonitoramento e Avaliação \ndo Projeto-Piloto de PSA \nHídrico no PEUt e sua zona \nde amortecimento \n9 – Documento Consolidado do \nMonitoramento e Avaliação do Projeto-Piloto \nde PSA Hídrico no PEUt e sua zona de \namortecimento. \n10 \nRegistro de lições \naprendidas, boas práticas e \nexperiências \n10 - Relatório de lições aprendidas, boas \npráticas e experiências. \n \nA seguir a descrição detalhada as etapas: \n \nEtapa 1: Elaboração de Plano de Trabalho, Matriz de Marco Lógico e \nPlano de Comunicação e Engajamento \n \nProduto 1.1 – Plano de Trabalho e Matriz de Marco Lógico \n \nAtividades: \n \n1.1.1 - Reunir com a Equipe Gestora do Projeto CITinova II para alinhamento inicial. \n \n1.1.2 - Elaborar o plano de trabalho que contenha o cronograma e o detalhamento das \natividades e a metodologia a ser utilizada, com bibliografia de referência. \n \n1.1.3 - Elaborar a matriz de marco lógico contendo descrição dos produtos e atividades \ncom seus respectivos objetivos de impacto e indicadores de resultados. \n \nProduto 1.2 – Plano de Comunicação e Engajamento\n\n[Página 9]\nAtividades: \n \n1.2.1 - Elaborar o plano de comunicação e engajamento com definição clara de \nobjetivos, públicos-alvo, mensagens-chave, canais de comunicação, cronograma de \natividades e enfoques estratégicos alinhados com as metas e a estratégia de \ncomunicação do Projeto CITinova II; \n \n1.2.2 - Mapear e articular atores locais chaves, definindo junto da Coordenação Técnica \nMetropolitana a participação no Grupo de Trabalho (GT) referente ao PSA; \n \n1.2.3 - Construir o plano de engajamento, com estratégias de participação contínuas e \neficazes de todas as partes interessadas, facilitando o diálogo entre os diferentes atores; \n \n1.2.4 – Identificar canais de comunicação e definir estratégias para cada um deles, com \nenfoques direcionados a cada grupo de atores chaves; \n \n1.2.5 - Ampliar acesso à informação referente a PSA Hídrico e Contribuições da Natureza \npara as pessoas, por meio da produção de materiais gráficos com linguagem acessível; \n \n1.2.6 – Garantir a realização das atividades de forma inclusiva e participativa, mantendo \na mobilização e engajamento dos atores locais, considerando a perspectiva de gênero e \ndiversidade; \n \n1.2.7 – Registrar as ações, estabelecendo uma periodicidade de entrega dos arquivos \npara a Assessoria de Comunicação do Projeto CITinova II; \n \n1.2.8 - Criar materiais de comunicação que favoreçam a implementação e divulgação \ndas atividades, utilizando a identidade visual do Projeto CITinova II como apoio gráfico. \n \n1.2.9 – Alinhar sempre com a Assessora de Comunicação do CITinova II as entregas e \nformatos. \n \n \nEtapa 2: Diagnóstico Socioambiental, Jurídico e Institucional do PEUt \n \nOs diagnósticos dão base para o trabalho a ser desenvolvido para o Piloto de PSA Hídrico \nno PEUt e sua zona de amortecimento, e serão feitos a partir de dados secundários. \nConsiderando que existem documentos técnicos recentes de estudos elaborados neste \ncontexto, a proposta é que os produtos a seguir complementem e sistematizem o que \njá existe disponível, a partir dos órgãos competentes, especialmente Secretaria Estadual \nde Meio Ambiente e Sustentabilidade (SEMAS) e IDEFLOR-Bio, além de outros estudos \ne dados relevantes encontrados ou disponibilizados. \n \nProduto 2.1 – Diagnóstico Socioambiental \n \nAtividades:\n\n[Página 10]\n2.1.1 – Consultar o Grupo de Trabalho para solicitar dados e documentos já disponíveis \nem nível do PEUt e sua zona de amortecimento. \n \n2.1.2 - Sistematizar as características físicas e bióticas do PEUt e sua zona de \namortecimento, identificando as principais Contribuições da Natureza para as pessoas \nprestadas, sobretudo no âmbito hídrico. \n \n2.1.3 – Analisar a disposição ecológica do PEUt, sobretudo dos Lagos Água Preta e \nBolonha, de modo a identificar a atual condição e suas principais funções (consultar \npontos focais sobre estudos já desenvolvidos). \n \n2.1.4 – Identificar cenários climáticos que interferem na dinâmica do PEUt e sua zona de \namortecimento, incluindo fatores de fontes de calor e regime das chuvas (consultar \npontos focais se existem estudos já desenvolvidos). \n \n2.1.5 - Listar os principais impactos e fontes de poluição já existentes que dificultam a \nmanutenção e conservação dos bens e serviços no PEUt. \n \n2.1.6 – Construir um documento síntese com as principais informações que serão \nutilizadas para dar base ao Projeto-Piloto do PSA Hídrico no PEUt e sua zona de \namortecimento. \n \nProduto 2.2 – Diagnóstico Jurídico e Institucional \n \nAtividades: \n \n2.2.1 - Consultar o Grupo de Trabalho para disponibilizar documentos e diagnósticos, \njurídicos e institucionais, já realizadas no âmbito do PEUt e de mecanismos de \nPagamentos por Serviços Ambientais desenvolvidos na Região Metropolitana de Belém \nou no Estado do Pará. \n \n2.2.2 - Avaliar documentos estratégicos referentes à gestão do PEUt, identificando \nestrutura de governança e dispositivos que amparam ou orientam a criação de \nmecanismos de PSA. \n \n2.2.3 - Listar os marcos normativos, jurídicos e institucionais vigentes em nível nacional, \nestadual e municipal, aplicáveis ao contexto do Projeto-Piloto de PSA Hídrico no PEUt e \nsua zona de amortecimento. \n \n2.2.4 - Identificar lacunas ou barreiras legais e institucionais que possam comprometer \na implementação do Projeto-Piloto de PSA Hídrico no PEUt e sua zona de \namortecimento. \n \n2.2.5 – Construir um documento síntese de orientações jurídicas e institucionais para a \nimplementação do Projeto-Piloto de PSA Hídrico no PEUt e sua zona de amortecimento.\n\n[Página 11]\nEtapa 3: Diagnóstico Participativo do PEUt e sua Zona de Amortecimento \n \nEsta etapa visa elaborar um Diagnóstico Participativo no âmbito do PEUt e sua zona de \namortecimento, com o principal objetivo de ampliar o conhecimento local e de obter \ndados mais concretos que ajudem a compreender o contexto, desafios e oportunidades \nna área de implementação do PSA Hídrico, a partir da visita in loco, a partir do uso de \nmetodologias participativas que incluam os atores locais. \n \nProduto 3.1 – Documento de Diagnóstico Participativo do PEUt e sua zona de \nAmortecimento \n \nAtividades: \n \n3.1.1 – Identificar os impactos e conflitos socioambientais existentes no PEUt e na sua \nzona de amortecimento, apontando áreas críticas que demandem atenção no escopo \ndo Projeto-Piloto de PSA Hídrico. \n \n3.1.2 – Caracterizar a população que vive na zona de amortecimento do PEUt, a partir \nde entrevistas e visitas in loco, em termos socioeconômicos e das condições de \nvulnerabilidade socioambiental e climática. \n \n3.1.3 – Mapear zonas prioritárias que poderão ser incluídas como beneficiárias do \nProjeto-Piloto de PSA Hídrico no PEUt e sua zona de amortecimento. \n \n3.1.4 – Identificar as práticas e saberes locais que se alinham à conservação ambiental \nao redor do PEUt, incluindo projetos socioambientais existentes em sua zona de \namortecimento. \n \n3.1.5 – Consultar frequentadores do parque para analisar os principais usos do PEUt, \nlistando as principais práticas existentes, sejam sustentáveis ou não. \n \n3.1.6 – Caracterizar o PEUt e sua zona de amortecimento por meio de metodologias \nparticipativas, demonstrando desafios e oportunidades a partir das relações existentes \ncom a população de sua zona de amortecimento. \n \n3.1.7 – Consultar e identificar principais temas e interesses que podem ser \ndesenvolvidos em processos de capacitação e educação socioambiental. \n3.1.8. Dialogar com técnicos e gestores do PEUt, para entender a situação atual em que \nse encontra e o funcionamento da estrutura de governança. \n \n3.1.9 – Verificar com os atores locais os principais mecanismos e estratégias que \npoderiam ser viáveis a nível do Projeto-Piloto de PSA Hídrico no PEUt e sua zona de \namortecimento.\n\n[Página 12]\n3.1.10 - Consolidar um documento do Diagnóstico Participativo que incluam os registros \ndos processos realizados e identificando os aspectos mais relevantes para dar base ao \nProjeto-Piloto de PSA Hídrico no PEUt e sua zona de amortecimento. \n \nEtapa 4: Estudo de viabilidade técnica e financeira do Projeto-Piloto de PSA \nhídrico no PEUt e sua zona de amortecimento \nEsta etapa visa avaliar a viabilidade técnica e financeira para implementação de um \nProjeto-Piloto de PSA Hídrico no PEUt e sua zona de amortecimento com base em \npotenciais fontes de financiamento, custos operacionais e estratégias de precificação, \nincluindo beneficiários, além das disposições na estrutura de governança que viabilizem \nà execução continuada. \n \nProduto 4 – Documento síntese de viabilidade do Projeto-Piloto de PSA Hídrico \nno PEUt e sua zona de amortecimento \nAtividades: \n \n4.1 – Sistematizar propostas para o Projeto-Piloto de PSA Hídrico, identificando os \ninstrumentos, normas e atores a serem envolvidos. \n \n4.2 – Listar as fontes de recursos possíveis para a estruturação do mecanismo de \nfinanciamento e oportunidades de captação de recursos, seja via instrumentos legais \ne/ou outros potenciais pagadores. \n \n4.3 - Avaliar e estimar os custos associados à implementação do Projeto-Piloto de PSA \nHídrico no PEUt e sua zona de amortecimento. \n \n4.4 - Desenvolver uma metodologia de precificação das Contribuições da Natureza para \nas Pessoas, com base em critérios técnicos, ambientais e econômicos, considerando \nabordagens que incluam disposição a pagar e incentivos por manutenção e conservação \nno PEUt e sua zona de amortecimento. \n \n4.5 - Propor arranjos de governança adequados para o PSA Hídrico no PEUt e sua zona \nde amortecimento, que garantam a segurança jurídica, estabilidade e eficácia a longo \nprazo. \n \n4.6 – Elaborar um documento técnico síntese, integrando a análise de viabilidade técnica \ne financeira com estimativas de receitas e custos associados à sustentabilidade a longo \nprazo, com propostas viáveis para embasar a melhor escolha do Projeto-Piloto de PSA \nHídrico no PEUt e sua zona de amortecimento. \n \n4.7 – Reunir com o Grupo de Trabalho e a Equipe Técnica do Projeto CITinova II para \napresentar possibilidades e validar uma escolha para o Escopo do Projeto-Piloto de PSA \nHídrico no PEUt e sua zona de amortecimento.\n\n[Página 13]\nEtapa 5: Proposta de Projeto-Piloto de PSA Hídrico no PEUt e sua zona de \namortecimento \n \nEsta etapa buscará consolidar a melhor proposta para o Projeto-Piloto de PSA Hídrico \nno PEUt e sua zona de amortecimento, com base nas informações já coletadas nas \netapas anteriores. Sendo assim, o produto esperado é um documento contendo \nproposta mais viável para a implementação, que já inclua as questões técnicas, jurídicas \ne financeiras, além das ações, os arranjos de governança, plano de ação e o plano de \nmonitoramento e avaliação. \n \nProduto 5 – Documento de Projeto-Piloto de PSA Hídrico no PEUt e sua zona de \namortecimento \n \nAtividades: \n \n5.1 – Definir a estrutura de governança, incluindo as responsabilidades de cada ator \nenvolvido, de modo que se garanta a eficiência, transparência e continuidade do \nProjeto-Piloto de PSA Hídrico no PEUt e sua zona de amortecimento. \n \n5.2 – Consolidar um cronograma de acompanhamento periódico de implementação do \nProjeto-Piloto de PSA Hídrico no PEUt e sua zona de amortecimento. \n \n5.3 - Construir um Plano de Ação Integrado para ser executado na etapa de \nimplementação, para garantir uma base de continuidade do Projeto-Piloto de PSA \nHídrico no PEUt e sua zona de amortecimento, de modo que os atores locais consigam \nvisualizar estratégias de execução a longo prazo. É importante que esta parte do \ndocumento contenha proposições e/ou diretrizes que ajudem tanto a potencializar as \nsoluções a partir dos recursos investidos no piloto, quanto a melhora continuada da \ngovernança entre os atores locais. \n \n5.4 - Elaborar o Plano de Monitoramento e Avaliação, definindo os indicadores \nrelevantes que serão acompanhados durante a implementação, sendo importante \nconter: linha de base, avaliação de meio termo e avaliação final. O documento deve \nconter cronograma de prazos e resultados esperados, alinhados com as metas do \nCITinova II. Deve conter métricas de medição tanto de impactos nas condições hídricas \ne ambientais, quanto das soluções de conservação das Contribuições da Natureza para \nas Pessoas a partir do Projeto-Piloto de PSA Hídrico no PEUt e sua zona de \namortecimento. \n \n5.5 ´- Descrever cenários de riscos e considerar soluções alternativas e/ou \ncomplementares para a implementação do Projeto-Piloto de PSA Hídrico no PEUt e sua \nzona de amortecimento. \n5.6 - Conduzir, facilitar e articular conversas com possíveis potenciais pagadores, do \nsetor público e privado, que possam ser incorporados no Projeto-Piloto de PSA Hídrico \nno PEUt e sua zona de amortecimento;\n\n[Página 14]\n5.7 – Considerar realizar um acordo de cooperação técnica com o Governo do Estado do \nPará para garantir a institucionalização e continuidade do Projeto-Piloto de PSA Hídrico, \nmesmo se houver mudança de gestão durante a implementação. \n \n5.8 - Consolidar o documento de proposta de desenho do Projeto-Piloto de PSA Hídrico \nno PEUt e sua zona de amortecimento que considere todas as informações obtidas nas \netapas anteriores. \n \n5.9 - Validar com o Grupo de Trabalho e a Equipe Técnica do Projeto CITinova II. \n \nEtapa 6: Validação do Projeto-Piloto de Pagamento Por Serviços Ambientais \n(PSA) Hídrico no PEUT e sua zona de amortecimento \nEsta etapa visa validar o Projeto-Piloto de PSA Hídrico do PEUt e sua zona de \namortecimento, com os atores locais envolvidos, por meio de processo de consulta \npública, assegurando a inclusão das contribuições e alinhamento com as comunidades \nbeneficiárias que apoiaram no processo elaboração. Mas também, consolidar um \ndocumento final que considere a aprovação técnica do Grupo de Trabalho e a Equipe \nTécnica do Projeto CITinova II. \n \n \nProduto 6.1 – Relatório de Processo de Consulta Pública sobre o Projeto-Piloto \nde PSA Hídrico no PEUt e sua zona de amortecimento \n \nAtividades: \n \n6.1.1 – Estruturar metodologia para o Processo de Consulta Pública, que inclua um \nquestionário online, a ser disponibilizado amplamente, e a realização de um evento \npresencial. Devem ser estabelecidas ferramentas participativas e mecanismos que \npermitam coletar e guardar os dados de forma ampla e acessível a todos os \nparticipantes, considerando as sensibilidades e vulnerabilidades locais. \n \n6.1.2 – Elaborar questionário, validar metodologia e acordar melhor data para o evento \nde Consulta Pública com o Grupo de Trabalho e a Equipe Técnica do Projeto CITinova II. \n \n6.1.3 – Divulgar amplamente o processo de Consulta Pública, enviando os questionários \npara os atores envolvidos, no PEUt e sua zona de amortecimento, e convidando para o \nevento presencial. \n \n6.1.4 – Articular com o Grupo de Trabalho e a Equipe Técnica do Projeto CITinova II a \nrealização, convites e divulgação do Evento de Consulta Pública. Indica-se que seja \nrealizado em um período de até 4 horas (manhã ou tarde), no espaço do IDEFLOR-Bio \ndentro do próprio Parque do Utinga, considerando um público de até 100 pessoas de \nforma presencial, sem acréscimos de custos logísticos.\n\n[Página 15]\n6.1.5. Realizar o Evento de Consulta Pública, convidando os atores pertinentes, incluindo \nos órgãos governamentais e todas as pessoas já engajadas e envolvidas na construção \ndo Projeto-Piloto de PSA Hídrico no PEUt e sua zona de amortecimento. \n \n6.1.6 – Elaborar o Relatório de Consulta Pública completo, com registros do Evento e \ncom todas as contribuições sistematizadas, de modo que essas possam ser avaliadas e \nintegradas posteriormente ao documento final. \n \n \nProduto 6.2 – Documento Final Validado do Projeto-Piloto de PSA Hídrico no \nPEUt e sua zona de amortecimento \n \nAtividades: \n \n6.2.1 – Apresentar as sugestões relevantes obtidas pelo processo de consulta pública \npara o Grupo de Trabalho e Equipe Técnica do Projeto CITinova II e validar o que deve \nser incorporado ou não ao Projeto-Piloto de PSA Hídrico no PEUt e sua zona de \namortecimento. \n \n6.2.2 - Elaborar o Documento Final Validado do Projeto-Piloto de PSA Hídrico no PEUt e \nsua zona de amortecimento. Como anexo, devem conter as explicações das \nconsiderações integradas ou não. \n \n6.2.3 – Reunir com o Grupo de Trabalho e Equipe Técnica do Projeto CITinova II para \nanalisar a melhor forma de comunicar às pessoas que contribuíram na consulta pública \nsobre o Documento Final. \n \n \nEtapa 7 - Institucionalização do Projeto-Piloto de PSA Hídrico no PEUt e sua zona \nde amortecimento \n \nComo parte importante do processo posterior à Validação do Projeto-Piloto de PSA \nHídrico no PEUt e sua zona de amortecimento, esta fase pretende garantir a melhor \nforma de institucionalização. Esta análise e definição deve ser feita com base no diálogo \ncom atores locais e nos meios normativos já disponíveis, considerando o cronograma, \nviabilidade e celeridade para a implementação. \n \n \nProduto 7 – Proposta para institucionalização do Projeto-Piloto de PSA Hídrico \nno PEUt e sua zona de amortecimento \n7.1 – Realizar uma reunião com os pontos focais indicados pela Equipe Técnica do \nProjeto CITinova II para definir possibilidades mais rápidas e eficazes para \ninstitucionalizar o Projeto-Piloto de PSA Hídrico no PEUt e sua zona de amortecimento, \nconsiderando o cronograma previsto.\n\n[Página 16]\n7.2 – Construir uma proposta de documento legal para a Institucionalização Projeto-\nPiloto de PSA Hídrico no PEUt e sua zona de amortecimento, que pode envolver desde \nminuta normativa até acordo de cooperação, a depender do que for alinhado com os \natores locais. \n7.3 – Estruturar, se necessário, os acordos de cooperação técnica para institucionalizar \ne implementar o Projeto-Piloto de PSA Hídrico no PEUt e sua zona de amortecimento. \nSempre dar encaminhamentos validados junto ao Grupo de Trabalho e a Equipe Técnica \ndo Projeto CITinova II. \n7.4 - Articular e acompanhar decisões junto aos potenciais pagadores, , p\n...[truncado para limite de contexto JSON]"
+}

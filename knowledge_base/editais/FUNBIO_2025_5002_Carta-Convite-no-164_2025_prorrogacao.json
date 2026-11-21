@@ -1,0 +1,401 @@
+{
+  "id": 5002,
+  "entity": "FUNBIO",
+  "year": "2025",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PF_CONSULTORIA",
+  "status_window": "HISTORICO_2025",
+  "score": 44.7,
+  "title": "Carta-Convite-no-164_2025_prorrogacao.zip",
+  "filename": "Carta-Convite-no-164_2025_prorrogacao.zip",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNBIO/2025/Carta-Convite-no-164_2025_prorrogacao.zip",
+  "source_url": "",
+  "parser_engine": "zip+pymupdf+docx+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:22",
+  "contained_files": [
+    "Anexo I - TdR 2025.1016.00048-6.pdf",
+    "Anexo II - Critérios de Avaliação.pdf",
+    "Anexo III - Ficha de Cadastro.doc",
+    "Anexo IV - Planilha de Preço por Produto.docx",
+    "Anexo V - Declaração Negativa de Vínculo Empregatício.doc",
+    "Anexo VI - Declaração de Desimpedimento.doc",
+    "Anexo VII - Modelo de Currículo.docx",
+    "Carta Convite nº 164_2025 - GEF MAR.pdf"
+  ],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "23/02/2026",
+    "all_dates_mentioned": [
+      "09/01/2026",
+      "16/01/2025",
+      "23/02/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "1. OBJETIVO \nContratação de serviços de consultoria pessoa física para aprimorar e automatizar os fluxos e",
+    "escopo_e_entregaveis": "atividades previstas, com destaque para as licenças \nMicrosoft Office 365 e Power BI. \nTodas as informações necessárias que irão subsidiar a execução dos trabalhos, serão \nencaminhadas pela UCP/MMA e FUNBIO, quando for o caso.",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 5,
+      "rows": [
+        [
+          "N°",
+          "Produto",
+          "Prazo de entrega (dias a partir da assinatura do contrato)",
+          "% do valor do contrato"
+        ],
+        [
+          "1*",
+          "Plano de trabalho ajustado (Atividade 1)",
+          "20",
+          "0%"
+        ],
+        [
+          "2",
+          "Formulários de Tracking Tools, de levantamento de informações sobre a execução anual do projeto e planilhas finais adequados, gerados e organizados no sharepoint (Atividade 2)",
+          "40",
+          "20%"
+        ],
+        [
+          "3",
+          "Painel Power BI para sistematização e análise de",
+          "60",
+          "25%"
+        ]
+      ],
+      "inner_file": "Anexo I - TdR 2025.1016.00048-6.pdf"
+    },
+    {
+      "page": 6,
+      "rows": [
+        [
+          "",
+          "dados de execução física elaborado, incluindo disponibilização de resultados sobre atividades realizadas e indicadores do projeto, se possível. (Atividade 3)",
+          "",
+          ""
+        ],
+        [
+          "4",
+          "16º Relatório de Progresso elaborado a partir de novo Modelo simplificado. (Atividade 4)",
+          "90",
+          "25%"
+        ],
+        [
+          "5",
+          "Materiais do treinamento (gravações e transcrição), incluindo guia simplificado de uso e uma proposta de fluxo de dados (detalhando desde o preenchimento de formulários até disponi",
+          "120",
+          "30%"
+        ]
+      ],
+      "inner_file": "Anexo I - TdR 2025.1016.00048-6.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Documento",
+          "Anexo"
+        ],
+        [
+          "Especificação Técnica/ TdR nº 2025.1016.00048-6",
+          "Anexo I"
+        ],
+        [
+          "Critérios de Avaliação",
+          "Anexo II"
+        ],
+        [
+          "Ficha de Cadastro PF",
+          "Anexo III"
+        ],
+        [
+          "Planilha de Preço por Produto",
+          "Anexo IV"
+        ],
+        [
+          "Declaração Negativa de Vínculo Empregatício",
+          "Anexo V"
+        ],
+        [
+          "Declaração de Desimpedimento",
+          "Anexo VI"
+        ],
+        [
+          "Modelo de Currículo",
+          "Anexo VII"
+        ]
+      ],
+      "inner_file": "Carta Convite nº 164_2025 - GEF MAR.pdf"
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "A sua proposta de preço e técnica para o TdR, deverão ser enviadas de forma detalhada:"
+        ],
+        [
+          "Informando a forma como abordará as questões, confirmando as atividades e produtos a serem"
+        ],
+        [
+          "entregues, bem como sua estimativa de dias e horas para as atividades, valor de seus"
+        ],
+        [
+          "honorários, o valor total e também o seu de acordo para a proposição de prazos de entrega e"
+        ],
+        [
+          "percentuais de pagamento dos produtos previstos no TdR."
+        ],
+        [
+          "O valor global da proposta deve ser apresentado em reais (R$) e nele deverão estar inclusos"
+        ],
+        [
+          "todos os custos necessários à plena execução do serviço demandados, informando que estão"
+        ],
+        [
+          "inclusos todos os impostos previstos, inclusive os impostos que serão descontados das parcelas"
+        ],
+        [
+          "de pagamento (IRPF e INSS do contratado), exceto aqueles custos previstos como contrapartida"
+        ],
+        [
+          "do Projeto."
+        ]
+      ],
+      "inner_file": "Carta Convite nº 164_2025 - GEF MAR.pdf"
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "a) Proposta Financeira (valor de seus honorários (valor por hora), valor por produto,"
+        ],
+        [
+          "valor total e também o seu de acordo para a proposição de prazos de entrega e"
+        ],
+        [
+          "percentuais de pagamento dos produtos previstos no TdR)."
+        ]
+      ],
+      "inner_file": "Carta Convite nº 164_2025 - GEF MAR.pdf"
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Qualificação - Formação e Experiência",
+          "Pontuação Máxima"
+        ],
+        [
+          "Formação acadêmica em nível superior em qualquer área de conhecimento",
+          "requisito"
+        ],
+        [
+          "FORMAÇÃO ACADÊMICA",
+          ""
+        ],
+        [
+          "1. Certificação comprovada e conhecimento avançado em Power BI",
+          "20"
+        ],
+        [
+          "2. Conhecimentos em princípios de usabilidade e design de experiência do usuário (UX), aplicados à construção de painéis interativos e relatórios digitais (5 pontos para experiênci",
+          "15"
+        ],
+        [
+          "3. Formação complementar (2 pontos para Pós-graduação/especialização, mais 3 pontos para Mestrado e mais 5 pontos para Doutorado)",
+          "10"
+        ],
+        [
+          "4. Tempo de formação na área (1 ponto para cada ano completo de formação, até um máximo de 10 pontos)",
+          "10"
+        ],
+        [
+          "5. Experiência de trabalho com monitoramento de projetos de cooperação internacional na área ambiental (5 pontos para experiência de até 1 trabalho e 10 pontos para experiência de ",
+          "10"
+        ],
+        [
+          "6. Experiência de trabalho em projetos governamentais (1 ponto por projeto, até um máximo de 5 pontos)",
+          "5"
+        ],
+        [
+          "METODOLOGIA",
+          ""
+        ],
+        [
+          "O Plano de trabalho é realista e consistente com a abordagem técnica, os prazos do projeto são considerados (Até 10 pontos)",
+          "10"
+        ],
+        [
+          "A abordagem técnica e/ou a metodologia para realizar as principais atividades indicadas no TDR indicam que o profissional compreendeu aspectos importantes do escopo do trabalho. (A",
+          "20"
+        ],
+        [
+          "PONTUAÇÃO FINAL",
+          "100"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação.pdf"
+    },
+    {
+      "inner_file": "Anexo IV - Planilha de Preço por Produto.docx",
+      "rows": [
+        [
+          "Nº",
+          "Produto",
+          "%",
+          "R$"
+        ],
+        [
+          "1",
+          "Produto 1: ● Plano de Trabalho",
+          "0%",
+          ""
+        ],
+        [
+          "2",
+          "Produto 2: ● Formulários de Tracking Tools, de levantamento de informações sobre a execução anual do projeto e planilhas finais adequados, gerados e organizados no SharePoint.",
+          "20%",
+          ""
+        ],
+        [
+          "3",
+          "Produto 3: ● Painel Power B.I.  para sistematização e análise de dados de execução física elaborado, incluindo disponibilização de resultados sobre atividades realizadas e indicadores do projeto, se possível.",
+          "25%",
+          ""
+        ],
+        [
+          "4",
+          "Produto 4: ● 16º Relatório de Progresso elaborado a partir de novo Modelo Simplificado.",
+          "25%",
+          ""
+        ],
+        [
+          "5",
+          "Produto 5: ● Materiais do treinamento (gravações e transcrição), incluindo guia simplificado de uso e uma proposta de fluxo de dados (detalhando desde o preenchimento de formulários até disponibilização na Plataforma BI) com instruções claras, validado por equipe técnica.",
+          "30%",
+          ""
+        ],
+        [
+          "",
+          "Total",
+          "100%",
+          ""
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo VII - Modelo de Currículo.docx",
+      "rows": [
+        [
+          "Nome",
+          ""
+        ],
+        [
+          "Data de Nascimento",
+          ""
+        ],
+        [
+          "Endereço residencial",
+          ""
+        ],
+        [
+          "Telefone fixo com DDD",
+          ""
+        ],
+        [
+          "Celular com DDD",
+          ""
+        ],
+        [
+          "E-mails",
+          ""
+        ],
+        [
+          "nº cédula identidade, órgão expedidor e data de expedição",
+          ""
+        ],
+        [
+          "CPF",
+          ""
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo VII - Modelo de Currículo.docx",
+      "rows": [
+        [
+          "Instituição",
+          ""
+        ],
+        [
+          "Nome do curso",
+          ""
+        ],
+        [
+          "Título (informando a linha de atuação de monografia, especialização, mestrado ou doutorado)",
+          ""
+        ],
+        [
+          "Data de graduação",
+          ""
+        ],
+        [
+          "(acrescente linhas em acordo à sua formação)",
+          ""
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo VII - Modelo de Currículo.docx",
+      "rows": [
+        [
+          "Nome do Projeto / Contrato / Serviço: Período: início (mês/ano) / fim (mês /ano) Cliente: Breve descrição objetiva do projeto / contrato / serviço: Atividades realizadas: Produtos entregues: Contato com telefone para verificação:"
+        ],
+        [
+          "(acrescente linhas em acordo à sua experiência)"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo VII - Modelo de Currículo.docx",
+      "rows": [
+        [
+          "(acrescente linhas se necessário)"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo VII - Modelo de Currículo.docx",
+      "rows": [
+        [
+          "",
+          "Lê",
+          "Fala",
+          "Escreve"
+        ],
+        [
+          "Português",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Inglês",
+          "",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "full_text": "=== ARQUIVO INTERNO: Anexo I - TdR 2025.1016.00048-6.pdf ===\n[Página 1]\n1 \n \nTERMO DE REFERÊNCIA nº 2025.1016.00048-6 \n \n \nTERMO DE REFERÊNCIA PARA CONTRATAÇÃO DE CONSULTORIA PESSOA FÍSICA \nESPECIALIZADA PARA REALIZAR ATIVIDADES DE APRIMORAMENTO DOS FLUXOS DE COLETA, \nSISTEMATIZAÇÃO E ANÁLISE DE DADOS PARA MONITORAMENTO E RELATORIA DO \nPROGRESSO DO PROJETO GEF MAR INCLUINDO A OTIMIZAÇÃO DE PAINEL POWER BI E \nPROPOSTA DE SIMPLIFICAÇÃO DE RELATORIA \n \nSetor/Órgão/UC: Departamento de Áreas Protegidas, Secretaria Nacional de Biodiversidade, \nFlorestas e Direitos Animais, Ministério do Meio Ambiente e Mudança do Clima – \nDAP/SBIO/MMA \n \n1. OBJETIVO \nContratação de serviços de consultoria pessoa física para aprimorar e automatizar os fluxos e \natividades de coleta, sistematização e análise de dados do Projeto Áreas Marinhas e Costeiras \nProtegidas – GEF Mar, utilizando a ferramenta Power BI para o monitoramento e elaboração \nde Relatório de Progresso. A consultoria também tem o objetivo de propor a revisão dos \nformulários e a simplificação do Modelo de Relatório de Progresso atualmente adotado com \nvistas a torná-lo mais acessível e inteligível aos parceiros e à sociedade em geral. \n \n2. ANTECEDENTES E CONTEXTO \nO Projeto Áreas Marinhas e Costeiras Protegidas – GEF Mar é uma iniciativa do governo \nfederal, criado e implementado em parceria com instituições privadas e sociedade civil, para \npromover a conservação da biodiversidade marinha e costeira. O projeto busca apoiar o \nestabelecimento, ampliação e implementação de um Sistema globalmente significativo, \nrepresentativo e eficaz de Áreas Marinhas e Costeiras Protegidas (AMCPs) no Brasil, e \nidentificar mecanismos para a sua sustentabilidade financeira, a fim de reduzir a perda de \nbiodiversidade marinha e costeira. Este sistema integra diferentes categorias de Unidades de \nConservação (UCs) e outras medidas de conservação baseadas em área, sob diferentes \nestratégias de gestão. \nO Governo Federal implementa o Projeto GEF-Mar por meio de um Acordo de Cooperação \nentre o Ministério do Meio Ambiente e Mudança do Clima (MMA) com o Fundo Brasileiro \npara a Biodiversidade (Funbio), sendo financiado com recursos provenientes do Termo de \nCompromisso nº 1777032 entre Petrobras e IBAMA, como parte da compensação ambiental \npara adequação das plataformas marítimas de produção da empresa em relação ao descarte \nde \nágua \nde \nprodução, \nconforme \nconteúdo \nconstante \ndo \nProcesso \nIBAMA\n\n[Página 2]\n2 \n \n02001.000128/2018-26. Informações detalhadas do Projeto GEF Mar estão disponíveis no \nlink: \nhttps://www.gov.br/mma/pt-br/assuntos/biodiversidade-e-biomas/areas-\nprotegidas/programas-e-projetos/gef-mar-1 \n O monitoramento físico financeiro do projeto GEF MAR é realizado de forma conjunta pelo \nMMA e FUNBIO. Esse monitoramento visa garantir que os recursos do Projeto GEF-Mar sejam \nbem aplicados, utilizados de forma transparente, que as diretrizes de salvaguarda sejam \ncumpridas, que as dificuldades e lições aprendidas sejam registradas e que as metas sejam \nalcançadas dentro do cronograma acordado entre os parceiros. \nComo ferramenta de monitoramento, anualmente são elaborados Relatórios de Progresso, \nconsolidados pela Unidade de Coordenação do Projeto (UCP/MMA), atualmente exercida \npela equipe do Departamento de Áreas Protegidas da Secretaria Nacional de Biodiversidade, \nFlorestas e Direitos Animais do MMA (DAP/SBIO/MMA), a partir das informações fornecidas \ne validadas pelos pontos focais e unidades executoras do projeto. \nA coleta de informações e elaboração dos relatórios, que historicamente vêm sendo \nrealizadas pela equipe de analistas DAP, detalham as atividades executadas no período, os \navanços em relação às metas propostas, a atualização dos indicadores do projeto e a \nexecução financeira no período. Para complementar esses dados, é aplicada a ferramenta de \nmonitoramento Tracking Tool – TT, cujos resultados são apresentados nos relatórios \nentregues. Desta maneira, torna-se necessário coletar, sistematizar e analisar dados sobre \nos aspectos técnicos e financeiros do Projeto GEF-Mar, bem como monitorar o envio de \ninformações pelos executores, controlar o atendimento aos prazos, uniformizar e tabular os \ndados recebidos, além de complementar as informações recebidas. \nDestaca-se que atualmente o projeto apoia 36 Unidades de Conservação sendo 12 estaduais \nalém de 24 federais. Como parceiros executores constam, além do Instituto Chico Mendes de \nConservação da Biodiversidade- ICMBio (por meio de duas áreas: Divisão de Projetos e \nParcerias- DPAR e Diretoria de Pesquisa, Avaliação e Monitoramento da Biodiversidade- \nDIBIO), Órgãos Gestores Estaduais de Meio Ambiente (BA, CE, ES, MA, PE, PB), além de dois \nDepartamentos do Ministério do Meio Ambiente e Mudança do Clima (Departamento de \nOceanos- DOCEANOS e Departamento de Conservação e Uso Sustentável da Biodiversidade- \nDCBio) \nDentro deste contexto, entende-se como estratégica a contratação de um(a) consultor(a) que \npossa atuar no aprimoramento dos fluxos e na implementação das ferramentas de \nmonitoramento, na articulação com parceiros do GEF-Mar e no levantamento, análise, \norganização dos dados necessários para confecção de relatórios. \n 3. ESCOPO DO TRABALHO/ATIVIDADES/PRODUTOS - \n \nA consultoria deverá se basear na metodologia já existente de levantamento de dados e \ninformações, incluindo o uso de formulários e do Painel BI Monitoramento de Tracking Tool \npreviamente desenvolvidos. O objetivo é aperfeiçoar e automatizar os processos, garantindo \nmaior eficiência, confiabilidade e continuidade operacional. As melhorias propostas visam\n\n[Página 3]\n3 \n \notimizar a coleta, o tratamento (envolvendo, por exemplo, a realização de ajustes e \npadronização de bases de dados) e a visualização dos dados (a fim de garantir uma interface \namigável e dinâmica que permita subsidiar análises e decisões). Com isso, deverá se buscar \npromover a integração entre ferramentas e a atualização automática dos indicadores, além \nde assegurar a sustentabilidade das soluções implementadas ao longo do tempo. \nRegistra-se que atualmente a coleta é realizada por meio de envio anual, pela UCP/MMA, de \nsolicitação de preenchimento de formulário de Tracking Tools e formulários de atividades \nrealizadas aos pontos focais dos OGs que, por sua vez, acionam as equipes gestoras das \nUnidades. Tais dados são recepcionados e sistematizados manualmente pela UCP por meio \nde formulários Microsoft Forms, e-mails e planilhas excel. Trata-se de um processo que onera \ndemasiadamente os esforços nas diferentes camadas de parceiros envolvidos, além de ser \nmais suscetível a erros e dificultar a realização de análises dinâmicas e mais consistentes. \nPor meio da consultoria, espera-se adotar um fluxo simplificado que permita automatizar a \nimportação de dados preenchidos nos formulários dos diferentes parceiros para um Power \nBI, a ser aprimorado igualmente pela consultoria. Ademais, prevê-se uma proposta de revisão \ndos formulários para preenchimento das Tracking Tools, a simplificação do Modelo de \nRelatório de Progresso atualmente utilizado pelo GEF Mar (a fim de torná-lo mais acessível \naos diferentes parceiros e à sociedade em geral), bem como a elaboração do 16º Relatório de \nProgresso, considerando todas as propostas de melhorias supracitadas. \nPara a proposta de simplificação do Modelo de Relatório de Progresso, também deverão ser \nconsideradas as informações disponibilizadas na plataforma do Sistema de Monitoramento e \nAnálise de Gestão- SAMGe, que tem contado com preenchimento anual obrigatório por todas \nas UCs apoiadas pelo Projeto GEF Mar. A seleção das informações na plataforma e análises \ndeverão considerar o maior grau de pertinência e compatibilidade com os objetivos e \nindicadores do projeto. Links e documentos de referência: \n \nBI Monitoramento TT: Microsoft Power BI \n \nBI Monitoramento de execução financeira ICMBio: Microsoft Power BI \n \nPlataforma SAMGe – Painel de resultados consolidados: Painel BI \n \n \nAtividade 1: Elaboração de Plano de Trabalho \n O(A) Consultor(a) deverá participar de reunião virtual com a Equipe UCP GEF Mar para \nelaboração e Plano de Trabalho e detalhamento dos itens do TdR. Nesta reunião \ntambém serão entregues pelo MMA e pelo FUNBIO os insumos para a realização do \ntrabalho (banco de dados, relatórios anteriores, painéis BI atualmente utilizados, \nformulários etc.). Reuniões online com FUNBIO, ICMBio, áreas técnicas do MMA e \nÓrgãos Gestores Parceiros poderão ser agendadas se necessário; \n \n Elaborar Plano de Trabalho ajustado com base nos alinhamentos iniciais.\n\n[Página 4]\n4 \n \nProduto 1: Plano de Trabalho elaborado e ajustado com base nos alinhamentos \niniciais. \n \nAtividade 2: Adequação de formulários de Tracking Tools, de levantamento de informações \nsobre a execução anual do projeto e planilhas finais para importação automatizada para \nplataforma de PowerBI. Alinhamento junto parceiros executores para orientação e \nacompanhamento do preenchimento dos formulários de monitoramento Tracking Tool e de \natividades realizadas referentes a 2024. A orientação envolve a interlocução direta (remota) \ncom os parceiros para apoio ao preenchimento e coleta de eventuais colaborações que \ncontribuam para a revisão e aprimoramento do formulário. \n Produto 2. Formulários de Tracking Tools, de levantamento de informações sobre a \nexecução anual do projeto e planilhas finais adequados, gerados e organizados no \nsharepoint . \n \nAtividade 3: Proposição de fluxo de dados que permita automatizar a importação de dados \noriundos dos formulários e de arquitetura de infraestrutura de Power BI, possibilitando o \ncruzamento de dados de execução física com financeira (para monitoramento da execução \nfinanceira avaliar replicar o modelo de BI atualmente utilizado pelo ICMBio, incluindo as UCs \nestaduais). Os painéis BI devem ser elaborados considerando os seguintes critérios: Tempo \nde carregamento inferior a 10 segundos por visualização; visualização disponível em \ndiferentes dispositivos (celular, tablet, desktop). \n \n \nProduto 3. Painel Power BI para sistematização e análise de dados de execução física \nelaborado, incluindo disponibilização de resultados sobre atividades realizadas e \nindicadores do projeto, se possível. \n \nAtividade 4: Elaboração do 16º relatório de progresso do projeto GEF Mar 1 a partir de \nproposta de simplificação do modelo atual. Devem ser consideradas as informações \nessenciais requeridas pelos documentos que respaldam sua operacionalização com vistas a \ntorná-lo mais acessível e a necessidade de facilitar a comunicação e inteligibilidade das \ninformações junto aos parceiros e à sociedade em geral quanto aos seus principais aspectos \ne resultados. Tal modelo incluirá informações e análises principais obtidas apor meio do \nSistema de Análise e Monitoramento da Gestão - SAMGe, considerando o maior grau de \npertinência e compatibilidade com os objetivos e indicadores do projeto se os dados \nestiverem disponíveis. \nComo etapa necessária, o consultor deverá coletar, junto aos parceiros executores, \nsistematizar e analisar os dados e informações enviadas pelos executores do Projeto GEF-Mar \nnecessárias à elaboração dos relatórios do Projeto, utilizando os fluxos propostos e Painel \nPower BI (produto 3) como ferramenta central para elaboração do 16º Relatório de Progresso \ndo Projeto GEF MAR, utilizando os formulários e planilhas ajustados (Produto 2).\n\n[Página 5]\n5 \n \n Produto 4. 16º Relatório de Progresso elaborado a partir de novo Modelo \nsimplificado. \n \nAtividade 5: Apresentação dos produtos e painéis finais aos parceiros executores (em \nformato online) para verificação de usabilidade e realização de ajustes, se necessário \n(estimado em 20 participantes). A data da apresentação será acordada entre as partes na fase \nde elaboração do plano de trabalho. \n \nComo etapa final, o(a) consultor(a) deverá realizar treinamento, em formato online (duração \nde até 4 horas), da equipe técnica que trabalhará na atualização e revisão dos painéis e \ndocumentação técnica entregue nos produtos anteriores (estimado em 20 participantes). \n \n Produto 5. Materiais do treinamento (gravações e transcrição), incluindo guia \nsimplificado de uso e uma proposta de fluxo de dados (detalhando desde o \npreenchimento de formulários até disponibilização na Plataforma BI) com instruções \nclaras, validado por equipe técnica. \n \nPara a realização de todas as atividades, o(a) consultor(a) deverá ter acesso ao Microsoft \nTeams e estar disponível para reuniões online e presenciais com MMA e demais parceiros do \nprojeto. Estima-se a necessidade de aproximadamente 3 reuniões por atividade, além do \ncontato contínuo com a equipe da UCP/MMA por meio de chat do Teams, telefone e e-mails. \nSe houver necessidade de reuniões presenciais essas serão agendadas com no mínimo 15 dias \nde antecedência. \n \n4. RESULTADOS, PAGAMENTO E CRONOGRAMA \nO(A) consultor(a) deverá cumprir as atividades listadas acima e apresentar como resultado os \nprodutos especificados nos prazos relacionados: \nN° \nProduto \nPrazo de entrega (dias \na partir da assinatura \ndo contrato) \n% do valor do contrato \n1* \nPlano de trabalho ajustado \n(Atividade 1) \n20 \n0% \n2 \nFormulários de Tracking Tools, \nde levantamento de \ninformações sobre a execução \nanual do projeto e planilhas \nfinais adequados, gerados e \norganizados no sharepoint \n(Atividade 2) \n40 \n20% \n3 \nPainel Power BI para \nsistematização e análise de \n60 \n25%\n\n[Página 6]\n6 \n \n*o prazo para a entrega do 1° produto contará a partir de 02 de março de 2026, tendo em vista que \nserá a partir desta data que o MMA disponibilizará uma servidora para acompanhar o(a) contratado(a) \nAs atividades descritas neste TdR serão desempenhadas no prazo de 120 dias, de acordo com \no cronograma de entrega dos produtos. O contrato terá vigência de 180 dias considerando o \nprazo para análise dos produtos pelo MMA após cada entrega. \nSerão deduzidos, no ato dos pagamentos os descontos estipulados por lei. \nO consultor deverá encaminhar uma cópia de todos os produtos para o Funbio, em meio \ndigital (por e-mail, para contratos@funbio.org.br e gerencia.mar@funbio.org.br), \ndevidamente aprovados pela UCP/MMA. \nO pagamento será feito em até 10 (dez) dias úteis, contados a partir do recebimento, no \nFunbio, do documento de cobrança e do Termo de Recebimento e Aceite - TRA (documento \nemitido pelo beneficiário, responsável pelo recebimento e aceite, atestando que os serviços \nforam prestados em conformidade com as especificações solicitadas, quantidades e etapas, \nse for o caso). \n \n5. FORMA DE APRESENTAÇÃO \nÉ recomendado que os produtos sejam entregues em formato digital no sharepoint do MMA, \nassim como a extensão dos documentos deve ser compatível com o padrão Microsoft Office \n(ex: .pbix, .docx, .pdf, .xlsx). \ndados de execução física \nelaborado, incluindo \ndisponibilização de resultados \nsobre atividades realizadas e \nindicadores do projeto, se \npossível. \n(Atividade 3) \n4 \n16º Relatório de Progresso \nelaborado a partir de novo \nModelo simplificado. \n(Atividade 4) \n90 \n25% \n5 \nMateriais do treinamento \n(gravações e transcrição), \nincluindo guia simplificado de \nuso e uma proposta de fluxo \nde dados (detalhando desde o \npreenchimento de formulários \naté disponibilização na \nPlataforma BI) com instruções \nclaras, validado por equipe \ntécnica. \n(Atividade 5) \n120 \n30%\n\n[Página 7]\n7 \n \n \n6. INSUMOS NECESSÁRIOS \nPassagens, diárias, transporte, materiais de papelaria e recursos para a realização das \nreuniões presenciais serão cobertos pela UCP/MMA com recursos do Projeto GEF MAR. \nO(A) consultor(a) deverá realizar o trabalho utilizando seu próprio acervo técnico, incluindo \nlicenças de softwares necessários para as atividades previstas, com destaque para as licenças \nMicrosoft Office 365 e Power BI. \nTodas as informações necessárias que irão subsidiar a execução dos trabalhos, serão \nencaminhadas pela UCP/MMA e FUNBIO, quando for o caso. \n \n7. QUALIFICAÇÃO PF \nOs serviços acima descritos serão desempenhados por pessoa física com formação de nível \nsuperior, sem restrição de área de formação. \nSerão considerados os seguintes critérios para avaliação dos candidatos, conforme pontuação \ndiscriminada abaixo. \n1. Certificação comprovada e conhecimento avançado em Power BI \n2. Conhecimentos em princípios de usabilidade e design de experiência do usuário (UX), \naplicados à construção de painéis interativos e relatórios digitais \n3. Formação complementar (pós-graduação e/ou especialização, mestrado e doutorado) \n4. Tempo de formação na área \n5. Experiência de trabalho com monitoramento de projetos de cooperação internacional na \nárea ambiental \n6. Experiência de trabalho em projetos governamentais \n \n8. RESPONSABILIDADE TÉCNICA \nA UCP/MMA será a responsável pela análise e aprovação dos produtos entregues pelo \ncontratado para execução do serviço a que se refere este Termo de Referência, que terá pleno \nacesso a todas as informações e atividades realizadas para a execução dos serviços deste \ntermo de referência. \nA equipe técnica da UCP/MMA terá 10 dias úteis para avaliar cada produto, após a entrega \npela contratante. Em caso de necessidade de ajustes, o contratado terá até 05 cinco dias \núteis para efetuar os ajustes. É recomendável que a equipe técnica realize no máximo duas \nrevisões para aprovar determinado produto.\n\n[Página 8]\n8 \n \n9. ANEXOS \nANEXO 1 – Modelo de Currículo sugerido (para (PF) \nVisando a qualidade da análise comparativa dos currículos, o currículo não deve ultrapassar \n03 páginas, fonte Time News Roman 10. Não pode ser currículo lattes. \nAbaixo um Modelo de apresentação de currículo. \n• Dados pessoais (nome completo, data de nascimento, endereço, telefones de contato e e-\nmail). \n• Atividade atual. \n• Formação acadêmica (começar a partir da mais recente). \n• Pós-graduação (instituição, ano, título da monografia/dissertação/tese e orientador). \n • Graduação (instituição e ano). \n• Atuação profissional (começar a partir da mais recente) Instituição, local, cargo, ano e \ntempo de trabalho, vínculo institucional e atividades desenvolvidas. \n• Projetos/trabalhos relacionados à cooperação internacional na área ambiental realizados \n \nProjetos/trabalhos realizados em projetos governamentais; \n• Dados complementares que não se enquadram em nenhum item anterior e que tenham \nrelação com as qualificações exigidas no edital de contratação. \nANEXO 2 – Modelo de formulários enviados aos Órgãos Gestores para preenchimento \n(modelos word e excel) \nANEXO 3 – Formulários recebidos \nANEXO 4 – 15º Relatório de Progresso do Projeto GEF Mar\n\n=== ARQUIVO INTERNO: Carta Convite nº 164_2025 - GEF MAR.pdf ===\n[Página 1]\nCarta Convite nº 164/2025 \nRio de Janeiro, 19 de dezembro de 2025 \nReferência: GEF MAR \nAssunto: Contratação de serviço especializado pessoa física para realizar atividades de \naprimoramento dos fluxos de coleta, sistematização e análise de dados para monitoramento e \nrelatoria do progresso do projeto GEF Mar incluindo a otimização de painel Power BI e proposta \nde simplificação de relatoria. \n.......................................................................................................................................................... \n \n1 de 7 \nFundo Brasileiro para a Biodiversidade Rua Voluntários da Pátria, 286 5º andar 22270-014 Rio de Janeiro RJ Brasil \nTel: (55 21) 2123 5300 funbio@funbio.org.br www.funbio.org.br \n \nPrezados, \n \nO Projeto Áreas Marinhas e Costeiras Protegidas – GEF Mar é uma iniciativa do governo federal, \ncriado e implementado em parceria com instituições privadas e sociedade civil, para promover \na conservação da biodiversidade marinha e costeira. O projeto busca apoiar o estabelecimento, \nampliação e implementação de um Sistema globalmente significativo, representativo e eficaz \nde Áreas Marinhas e Costeiras Protegidas (AMCPs) no Brasil, e identificar mecanismos para a \nsua sustentabilidade financeira, a fim de reduzir a perda de biodiversidade marinha e costeira. \nEste sistema integra diferentes categorias de Unidades de Conservação (UCs) e outras medidas \nde conservação baseadas em área, sob diferentes estratégias de gestão. \n \n \n1. Objeto \n \nContratação de serviços de consultoria pessoa física para aprimorar e automatizar os fluxos e \natividades de coleta, sistematização e análise de dados do Projeto Áreas Marinhas e Costeiras \nProtegidas – GEF Mar, utilizando a ferramenta Power BI para o monitoramento e elaboração \nde Relatório de Progresso. A consultoria também tem o objetivo de propor a revisão dos \nformulários e a simplificação do Modelo de Relatório de Progresso atualmente adotado com \nvistas a torná-lo mais acessível e inteligível aos parceiros e à sociedade em geral. \n \n2. Cadastro e Documentação \nCaso a empresa/instituição ou Pessoa Física não esteja cadastrada no Funbio e desejar \napresentar proposta para a realização dos serviços, deve inicialmente cadastrar-se na \nPlataforma \nde \nCompras \ndo \nFunbio, \n \nno \nendereço \neletrônico \nhttps://compras.cerebro.org.br/Default.aspx, \nou \natravés \ndo \n \nlink \nhttps://compras.cerebro.org.br/Empresa/CadastroExterno/ApresentacaoCadastro, clicando em \n“Cadastro”. \nAo cadastrar-se na plataforma, o participante deve incluir os documentos abaixo informados no \ncampo denominado “Documentos”, a saber: \n• \nRG e CPF\n\n[Página 2]\nCarta Convite nº 164/2025 \nRio de Janeiro, 19 de dezembro de 2025 \nReferência: GEF MAR \nAssunto: Contratação de serviço especializado pessoa física para realizar atividades de \naprimoramento dos fluxos de coleta, sistematização e análise de dados para monitoramento e \nrelatoria do progresso do projeto GEF Mar incluindo a otimização de painel Power BI e proposta \nde simplificação de relatoria. \n.......................................................................................................................................................... \n \n2 de 7 \nFundo Brasileiro para a Biodiversidade Rua Voluntários da Pátria, 286 5º andar 22270-014 Rio de Janeiro RJ Brasil \nTel: (55 21) 2123 5300 funbio@funbio.org.br www.funbio.org.br \n \n \nA Pessoa Física, deve também cadastrar-se no campo denominado “Categorias de Produto”, \nidentificada como “ESTUDOS ESPECIALIZADOS”. \nApós \nrealizar \no \ncadastro, \né \nnecessário \nencaminhar \ne-mail \npara \no \nendereço \nviviane.silva@funbio.org.br com cópia para servicosespecializados@funbio.org.br informando a \nrealização do cadastro para que haja a homologação e o direcionamento para a negociação, \npermitindo o acesso da Pessoa Física ao Processo de Cotação, através do seu Login e Senha. No \nassunto do e-mail informar GEF Mar - CARTA CONVITE Nº 164/2025, Processo de cotação 0083-\n12/25 – HOMOLOGAÇÃO \nNo corpo do e-mail, deverá informar o código que foi gerado e o NOME DO CANDIDATO E CPF. \nEm seguida, após a homologação, o proponente será incluído no processo de cotação para \ninclusão da sua proposta e acesso às demais informações sobre a especificação/TdR. \nOs proponentes terão login de identificação e senha de acesso exclusivos para acessar a \nPlataforma de Compras. \n \nAtenção: As Pessoas Físicas que já estiverem cadastradas e homologadas nas “categorias de \nproduto” “ESTUDOS ESPECIALIZADOS” na Plataforma de Compras do Funbio, poderão \nidentificar esse processo, como segue: \n \nCotação 0083-12/25 - Contratação de Serviço Especializado Pessoa Física (PF) para realizar \natividades de aprimoramento dos fluxos de coleta, sistematização e análise de dados para \nmonitoramento e relatoria do progresso do projeto GEF Mar incluindo a otimização de painel \nPower BI e proposta de simplificação de relatoria UCP – MMA – GEF Mar. \n \nSugerimos que o acesso seja realizado através do navegador Google Chrome.\n\n[Página 3]\nCarta Convite nº 164/2025 \nRio de Janeiro, 19 de dezembro de 2025 \nReferência: GEF MAR \nAssunto: Contratação de serviço especializado pessoa física para realizar atividades de \naprimoramento dos fluxos de coleta, sistematização e análise de dados para monitoramento e \nrelatoria do progresso do projeto GEF Mar incluindo a otimização de painel Power BI e proposta \nde simplificação de relatoria. \n.......................................................................................................................................................... \n \n3 de 7 \nFundo Brasileiro para a Biodiversidade Rua Voluntários da Pátria, 286 5º andar 22270-014 Rio de Janeiro RJ Brasil \nTel: (55 21) 2123 5300 funbio@funbio.org.br www.funbio.org.br \n \n \n3. Documentação que disponibilizamos \nDocumento \nAnexo \nEspecificação Técnica/ TdR nº 2025.1016.00048-6 \nAnexo I \nCritérios de Avaliação \nAnexo II \nFicha de Cadastro PF \nAnexo III \nPlanilha de Preço por Produto \nAnexo IV \nDeclaração Negativa de Vínculo Empregatício \nAnexo V \nDeclaração de Desimpedimento \nAnexo VI \nModelo de Currículo \nAnexo VII \n \nEsta Carta Convite e seus anexos estão disponíveis dentro da linha do item, no campo \n“Anexos do item da cotação”. \n \n4. Pedidos de esclarecimentos complementares \nPedidos de Esclarecimentos complementares poderão ser solicitados até a data de \n09/01/2026. As perguntas deverão ser direcionadas exclusivamente por e-mail para \nviviane.silva@funbio.org.br com cópia para servicosespecializados@funbio.org.br. O título do \ne-mail deve ser obrigatoriamente “Questionamentos – GEF MAR - Carta Convite nº 164/2025 – \n0083-12/25 – Consultoria PF POWER BI - NOME DO CONSULTOR(A)”. \nObs.: E-mails com pedido de questionamentos, deverão obrigatoriamente ser identificados \nconforme acima. Caso não estejam, poderão ser desconsiderados. \nO Funbio prestará os esclarecimentos até a data limite de 16/01/2025, disponibilizando as \nrespostas no campo “Fórum” do Processo de Cotação, e no Anexos da cotação sem identificar \nsua origem, cabendo aos potenciais proponentes acessá-los para obtê-los.\n\n[Página 4]\nCarta Convite nº 164/2025 \nRio de Janeiro, 19 de dezembro de 2025 \nReferência: GEF MAR \nAssunto: Contratação de serviço especializado pessoa física para realizar atividades de \naprimoramento dos fluxos de coleta, sistematização e análise de dados para monitoramento e \nrelatoria do progresso do projeto GEF Mar incluindo a otimização de painel Power BI e proposta \nde simplificação de relatoria. \n.......................................................................................................................................................... \n \n4 de 7 \nFundo Brasileiro para a Biodiversidade Rua Voluntários da Pátria, 286 5º andar 22270-014 Rio de Janeiro RJ Brasil \nTel: (55 21) 2123 5300 funbio@funbio.org.br www.funbio.org.br \n \n5. Apresentação da proposta: Formato e data \nO conteúdo da proposta deverá ser anexado dentro do item, no campo “Anexo(s) da proposta”, \nna Plataforma de Compras do Funbio. \nPara apresentar proposta na Plataforma, além de preencher o valor, deverá ser anexado um \narquivo no formato .pdf , descrevendo o serviço que será realizado a cada produto/entregue \ncom a informação de que estão inclusos no valor da proposta, todos os impostos previstos \n(INSS e IRPF), o Valor Total para realização do serviço e o aceite da proposição do cronograma \nde pagamento. \nA sua proposta de preço e técnica para o TdR, deverão ser enviadas de forma detalhada: \nInformando a forma como abordará as questões, confirmando as atividades e produtos a serem \nentregues, bem como sua estimativa de dias e horas para as atividades, valor de seus \nhonorários, o valor total e também o seu de acordo para a proposição de prazos de entrega e \npercentuais de pagamento dos produtos previstos no TdR. \nO valor global da proposta deve ser apresentado em reais (R$) e nele deverão estar inclusos \ntodos os custos necessários à plena execução do serviço demandados, informando que estão \ninclusos todos os impostos previstos, inclusive os impostos que serão descontados das parcelas \nde pagamento (IRPF e INSS do contratado), exceto aqueles custos previstos como contrapartida \ndo Projeto. \nA interessada em apresentar a proposta, deverá anexar na Plataforma de Compras do Funbio \na Proposta, as declarações (disponíveis no campo anexos da cotação na Plataforma) \ndevidamente preenchidas, e demais documentos informados abaixo: \n \n5.1. \nConteúdo da proposta para Serviço Especializado PF \na) Proposta Financeira (valor de seus honorários (valor por hora), valor por produto, \nvalor total e também o seu de acordo para a proposição de prazos de entrega e \npercentuais de pagamento dos produtos previstos no TdR). \nb) Proposta Técnica (a forma como abordará as questões, metodologia a ser aplicada, \nconfirmando as atividades e produtos a serem entregues, bem como sua estimativa \nde dias e quantidade de horas para cada uma das atividades/produtos). \nc) Ficha de Cadastro PF – Anexo III \nd) Planilha de Preço por Produto – Anexo IV \ne) Declaração Negativa de Vínculo Empregatício - Anexo V \nf) Declaração de Desimpedimento – Anexo VI\n\n[Página 5]\nCarta Convite nº 164/2025 \nRio de Janeiro, 19 de dezembro de 2025 \nReferência: GEF MAR \nAssunto: Contratação de serviço especializado pessoa física para realizar atividades de \naprimoramento dos fluxos de coleta, sistematização e análise de dados para monitoramento e \nrelatoria do progresso do projeto GEF Mar incluindo a otimização de painel Power BI e proposta \nde simplificação de relatoria. \n.......................................................................................................................................................... \n \n5 de 7 \nFundo Brasileiro para a Biodiversidade Rua Voluntários da Pátria, 286 5º andar 22270-014 Rio de Janeiro RJ Brasil \nTel: (55 21) 2123 5300 funbio@funbio.org.br www.funbio.org.br \n \ng) Comprovante de Residência \nh) RG e CPF \ni) Comprovante de Situação Cadastral no CPF \nj) Currículo (e suas comprovações – formação e experiência profissional) – Anexo VII \n \n \nObs.: Não há limite para o número de arquivos a serem anexados, desde que cada um deles \nesteja limitado ao tamanho máximo de 50mb. Também não há restrição de tipo de arquivo. \nNOTA IMPORTANTE: Favor inserir no campo “Observação” da proposta na plataforma de \ncompras o objeto da Contratação, a seguir: \n \n“Contratação de serviços especializado pessoa física (PF) para s para realizar atividades de \naprimoramento dos fluxos de coleta, sistematização e análise de dados para monitoramento e \nrelatoria do progresso do projeto GEF Mar incluindo a otimização de painel Power BI e proposta \nde simplificação de relatoria - GEF Mar “ \n \n \nA proposta de FINANCEIRA deverá seguir o roteiro abaixo: \n \nO conteúdo da proposta financeira deverá ser devidamente identificado e anexado \nSEPARADAMENTE da Proposta Técnica, dentro do item, no campo “Anexo(s) da proposta”, \nna Plataforma de Compras do Funbio. \n \na) Carta de apresentação da proposta financeira assinada pelo representante legal, \nendereçada ao Funbio, referenciando à Carta Convite nº 164/2025, contendo: \ni. \nA descrição do objeto da Proposta; \nii. \nQue foram considerados todos os dados e informações contidos nesta Carta Convite e \nseus anexos para a formulação da proposta; \niii. \nO valor total da proposta, informando que estão inclusos todos e quaisquer custos \nnecessários a completa execução do serviço, inclusive impostos (INSS E IRRF), taxas, \nseguros, etc.; \niv. \nValidade de proposta de 75 (setenta e cinco) dias.\n\n[Página 6]\nCarta Convite nº 164/2025 \nRio de Janeiro, 19 de dezembro de 2025 \nReferência: GEF MAR \nAssunto: Contratação de serviço especializado pessoa física para realizar atividades de \naprimoramento dos fluxos de coleta, sistematização e análise de dados para monitoramento e \nrelatoria do progresso do projeto GEF Mar incluindo a otimização de painel Power BI e proposta \nde simplificação de relatoria. \n.......................................................................................................................................................... \n \n6 de 7 \nFundo Brasileiro para a Biodiversidade Rua Voluntários da Pátria, 286 5º andar 22270-014 Rio de Janeiro RJ Brasil \nTel: (55 21) 2123 5300 funbio@funbio.org.br www.funbio.org.br \n \n \nb) Planilha de preços por produto conforme descrito no TdR e o preço global com impostos, \nconforme anexo IV; \n \n6. Preço \nO valor total da proposta deve ser apresentado em reais (R$) e nele deverão estar inclusos \ntodos e quaisquer custos necessários à execução do serviço conforme solicitado no TdR, bem \ncomo todos e quaisquer encargos, impostos, seguros e outros. \n \nO valor de contratação tem limite pré-aprovado. \n \nTodo e qualquer custo relacionado à elaboração e envio da proposta é de responsabilidade do \nProponente. O Funbio não está obrigado a aceitar qualquer proposta apresentada e se reserva \no direito de cancelar o Processo de Seleção a qualquer momento anterior à assinatura do \nContrato, sem incorrer em quaisquer responsabilidades perante a Proponente. \n \n6.1. \nPrazo para Apresentação da Proposta (Acolhimento da Proposta) \n \nO acolhimento da proposta na Plataforma de Compras será até às 23:59h do dia 23/02/2026. \nEste é o prazo limite que os interessados terão para inserir suas propostas e documentação na \nPlataforma de Compras do Funbio. \n \n7. Declaração de vencedor \nO processo será conduzido em acordo com os Procedimentos Operacionais de Compras e \nContratações do Funbio. \n \n8. Contrato \nO contrato será por preço Global e firmado com o Fundo Brasileiro para a Biodiversidade.\n\n[Página 7]\nCarta Convite nº 164/2025 \nRio de Janeiro, 19 de dezembro de 2025 \nReferência: GEF MAR \nAssunto: Contratação de serviço especializado pessoa física para realizar atividades de \naprimoramento dos fluxos de coleta, sistematização e análise de dados para monitoramento e \nrelatoria do progresso do projeto GEF Mar incluindo a otimização de painel Power BI e proposta \nde simplificação de relatoria. \n.......................................................................................................................................................... \n \n7 de 7 \nFundo Brasileiro para a Biodiversidade Rua Voluntários da Pátria, 286 5º andar 22270-014 Rio de Janeiro RJ Brasil \nTel: (55 21) 2123 5300 funbio@funbio.org.br www.funbio.org.br \n \n9. Forma e Prazo de Pagamento \nOs pagamentos serão efetuados em até 10 (dez) dias úteis, contados a partir da emissão do \nTRA (Termo de Recebimento e Aceite), documento emitido pelo responsável técnico que atesta \nque os serviços foram concluídos em conformidade com o solicitado, dentro dos padrões \nexigidos, e contra a apresentação do documento de cobrança (nota fiscal). \n \n10. Faturamento \nO prestador do serviço deverá emitir e encaminhar as notas fiscais/fatura ao Fundo Brasileiro \npara a Biodiversidade - Funbio, sito à Rua Voluntários da Pátria, nº 286 - 5º andar, CEP 22270-\n014 - Rio de Janeiro – RJ, CNPJ: 03.537.443/0001-04, aos cuidados da Gestão de Contratos: \ncontratos@funbio.org.br \n \n11. Demais Informações \n \nConforme procedimentos de aquisições e contratações FUNBIO, este processo não é passível \nde protesto sobre o seu resultado final. \n \n12. Termo de Con\n...[truncado para limite de contexto JSON]"
+}

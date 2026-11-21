@@ -1,0 +1,134 @@
+{
+  "id": 8152,
+  "entity": "IPE",
+  "year": "2026",
+  "axis": "AMBIENTAL_CAATINGA",
+  "modality": "PJ",
+  "status_window": "RECENTE_2026",
+  "score": 58.6,
+  "title": "TDR Comunicador ES",
+  "filename": "TDR-Comunicador-ES.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/IPE/2026/TDR-Comunicador-ES.pdf",
+  "source_url": "https://ipe.org.br/images/TDR-Comunicador-ES.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:48",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "22/06/2026",
+    "all_dates_mentioned": [
+      "05/06/2026",
+      "19/06/2026",
+      "22/06/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "1. DO OBJETO \nContratação de prestação de serviços, por pessoa jurídica, para atuação como \ncomunicador(a) no âmbito do Programa Paisagens Climáticas no estado do Espírito Santo e \ndo Laboratório de Inteligência Socioambiental (LIS) do IPÊ – Instituto de Pesquisas \nEcológicas. O(a) profissional atuará no apoio às ações de comunicação dos projetos, \ncontribuindo com a produção de conteúdos, organização de informações e suporte as",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 7,
+      "rows": [
+        [
+          "o do email: Seleção de Comunicador(a) - LIS"
+        ],
+        [
+          "Obs 1: Aqueles que deixarem de enviar uma das documentações requeridas"
+        ],
+        [
+          "(proposta comercial e cv) serão automaticamente desclassificados."
+        ],
+        [
+          "Obs 2: Só deverão preencher o modelo de autodeclaração aqueles que se"
+        ],
+        [
+          "enquadrarem na listagem disposta no item 14 do presente edital."
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "rows": [
+        [
+          "TERMO DE REFERÊNCIA Nº 01/2026 - S ITE ES e LIS - LABORATÓRIO DE"
+        ],
+        [
+          "INTELIGÊNCIA SOCIOAMBIENTAL”"
+        ],
+        [
+          "(Colocar no papel de carta da empresa, se possuir)"
+        ],
+        [
+          "R azão Social:"
+        ],
+        [
+          "CNPJ:"
+        ],
+        [
+          "Endere ço sede:"
+        ],
+        [
+          "E-mail:"
+        ],
+        [
+          "Telefone :"
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "rows": [
+        [
+          "Segue abaixo os dados da Proposta Comercial para execução dos serviços"
+        ],
+        [
+          "relacionados ao termo de referência nº. 01/2026,"
+        ],
+        [
+          "SITE ES e LIS - LABORATÓRIO DE INTELIGÊNCIA SOCIOAMBIENTAL"
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "rows": [
+        [
+          "Data abertura da empresa:",
+          ""
+        ],
+        [
+          "CNAI compatível com os serviços a serem executados:",
+          "[ [INDICAR O CNAE]"
+        ],
+        [
+          "Pretensão Salarial (R$)",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "rows": [
+        [
+          "Assinatura"
+        ],
+        [
+          "Nome"
+        ],
+        [
+          "Nome da empresa ou p essoa jurídica"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nTERMO DE REFERÊNCIA \nContratação de Consultoria Técnica em Comunicação – Programa Paisagens \nClimáticas - ES e Laboratório de Inteligência Socioambiental (LIS) \nPara transformar paisagens é necessário transformar relações entre pessoas, territórios e \nnatureza. E a comunicação é uma das ferramentas mais potentes para isso. \nEstamos em busca de profissionais da comunicação que queiram colocar seu trabalho a \nserviço da conservação da biodiversidade, da restauração ecológica e da construção de \nterritórios mais resilientes e sustentáveis. Pessoas que se interessem por escutar, traduzir e \nconectar histórias do campo, que tenham sensibilidade para dialogar com diferentes \npúblicos, especialmente agricultores(as), comunidades locais e parceiros institucionais, e \nque desejem contribuir para o engajamento coletivo em torno de soluções socioambientais. \nSe você acredita que a comunicação pode mobilizar pessoas, fortalecer redes e impulsionar \nmudanças reais no território; se quer atuar diretamente em projetos que promovem \nagroecologia, sociobiodiversidade, restauração ecológica e adaptação às mudanças \nclimáticas; e se busca um trabalho com propósito, impacto e conexão com o mundo real, \neste chamado é para você. \n1. DO OBJETO \nContratação de prestação de serviços, por pessoa jurídica, para atuação como \ncomunicador(a) no âmbito do Programa Paisagens Climáticas no estado do Espírito Santo e \ndo Laboratório de Inteligência Socioambiental (LIS) do IPÊ – Instituto de Pesquisas \nEcológicas. O(a) profissional atuará no apoio às ações de comunicação dos projetos, \ncontribuindo com a produção de conteúdos, organização de informações e suporte as \natividades de mobilização e atuação territorial. \nResponsável: Vanessa Silveira \nCoordenadora do Projeto \n \n2. IPÊ – INSTITUTO DE PESQUISAS ECOLÓGICAS \nO IPÊ - Instituto de Pesquisas Ecológicas é uma organização brasileira sem fins lucrativos \nque trabalha pela conservação da biodiversidade do país, por meio de ciência, educação e \nnegócios sustentáveis. Fundado em 1992, tem sede em Nazaré Paulista (São Paulo), onde \ntambém fica o seu centro de educação, a ESCAS - Escola Superior de Conservação Ambiental \ne Sustentabilidade.\n\n[Página 2]\nPresente nos biomas Mata Atlântica, Amazônia, Pantanal e Cerrado, o Instituto realiza cerca \nde 30 projetos ao ano, aplicando o Modelo IPÊ de Conservação, que envolve pesquisa \ncientífica de espécies, educação ambiental, envolvimento e mobilização comunitária, \nconservação de habitats e da paisagem e apoio à construção de políticas públicas. Além de \nprojetos locais, o Instituto também implementa trabalhos em diversas regiões do país, \nseguindo temas como Áreas Protegidas, Restauração Ecológica, Educação, Negócios \nSustentáveis e Pesquisa & Desenvolvimento (Capital Natural e Biodiversidade), entre \noutros. \nO IPÊ é responsável pelo plantio de mais de 12 milhões de árvores na Mata Atlântica, \ncontribui diretamente para a conservação de cinco espécies de fauna, realiza educação \nambiental e capacitação para 15 mil pessoas por ano, em média. Os projetos beneficiam 200 \nfamílias com ações sustentáveis e conhecimento sobre conservação ambiental. \nPara o desenvolvimento dos projetos socioambientais, a organização conta com parceiros \nde todos os setores e trabalha como articulador em frentes que promovem o engajamento e \no fortalecimento mútuo entre organizações socioambientais, iniciativa privada e \ninstituições governamentais. \n \n3. ATUAÇÃO DO IPÊ NA BACIA DO RIO DOCE, ESPÍRITO SANTO \nA atuação do IPÊ na bacia do rio Doce, com destaque para a região noroeste e litoral norte, \nse insere em um contexto de desafios socioambientais complexos, marcados pelos impactos \nambientais, sociais e econômicos decorrentes do rompimento da barragem de Mariana, bem \ncomo por processos de degradação ambiental, estresse hídrico e suscetibilidade à \ndesertificação. Trata-se de uma região estratégica para a recarga hídrica e conservação da \nbiodiversidade, onde se tornam fundamentais iniciativas integradas de pesquisa, \nconservação e desenvolvimento territorial sustentável. \nComo resposta a esse contexto, o IPÊ desenvolve um conjunto articulado de projetos que \nintegram duas frentes complementares: a produção de conhecimento para a conservação da \nbiodiversidade e o fortalecimento de estratégias de desenvolvimento local sustentável, \npromovendo soluções que conectam pesquisa, ação em campo e articulação territorial. \nEntre as principais iniciativas desenvolvidas na região, destacam-se: \n• \nPrograma Paisagens Climáticas, que promove a formação e o engajamento de \nagricultores familiares, comunidades e organizações locais na construção de \npaisagens multifuncionais, por meio de práticas sustentáveis, soluções baseadas na \nnatureza e planejamento participativo da paisagem, com foco na transição \nagroecológica, na restauração e implementação de corredores ecológicos. \n• \nCentro de Educação e Cooperação Socioambiental, que atua na mobilização e \narticulação de atores locais em rede, promovendo processos formativos, soluções\n\n[Página 3]\nparticipativas, educação ambiental e fortalecimento da governança territorial \nvoltada à sustentabilidade, agroecologia e à adaptação às mudanças climáticas; \nEssas iniciativas se articulam de forma complementar, contribuindo para a geração de \nconhecimento aplicado, o fortalecimento das redes locais e a implementação de estratégias \nintegradas de conservação e desenvolvimento territorial nos municípios de Alto Rio Novo, \nÁguia Branca, Pancas, Colatina, Linhares e Santa Teresa, no Espírito Santo. \n4. O LABORATÓRIO DE INTELIGÊNCIA SOCIOAMBIENTAL (LIS) \nO Laboratório de Inteligência Socioambiental (LIS) é um núcleo interdisciplinar do IPÊ que \natua na integração de metodologias de geoprocessamento, análise espacial, pesquisa \nsocioambiental e sistematização de dados, com o objetivo de desenvolver soluções \ninovadoras voltadas à conservação da biodiversidade, restauração ecológica e planejamento \nterritorial. \nO LIS apoia a geração de conhecimento aplicado e a tomada de decisão em projetos \nsocioambientais, articulando diferentes abordagens e ferramentas para qualificar \ndiagnósticos, fortalecer estratégias territoriais e subsidiar a implementação de ações em \ncampo em diferentes contextos e paisagens. \n5. CONTEXTO DE ATUAÇÃO \nA presente contratação está vinculada às ações desenvolvidas pelo LIS em projetos \nsocioambientais em diferentes paisagens e com foco especial para a atuação no noroeste e \nlitoral norte do estado do Espírito Santo, especialmente em territórios rurais e áreas \nprioritárias para conservação, restauração ecológica e fortalecimento de cadeias da \nsociobiodiversidade. \nOs projetos apoiados envolvem múltiplos atores, incluindo agricultores familiares, \nassociações, cooperativas, organizações da sociedade civil e instituições públicas, e têm \ncomo foco a promoção da agroecologia, da resiliência climática, da inclusão socioprodutiva \ne da conservação da biodiversidade. \nNesse contexto, a comunicação assume papel estratégico tanto na mobilização e \nengajamento dos públicos participantes quanto na sistematização, registro e disseminação \ndas ações e resultados dos projetos. \n6. IDENTIFICAÇÃO DO SERVIÇO \nPrestação de serviços por pessoa jurídica (PJ) para atuação como comunicador(a) no \nâmbito do Laboratório de Inteligência Socioambiental (LIS). \nA atuação envolve o apoio às estratégias de comunicação dos projetos, integrando produção \nde conteúdo, mobilização e engajamento de públicos, sistematização de informações, \nresultados dos projetos e apoio às atividades territoriais.\n\n[Página 4]\n7. SERVIÇOS CONTRATADOS \nA contratação será realizada pelo período de 20 meses (prorrogáveis), com pagamentos \nmensais mediante apresentação de nota fiscal, sendo de responsabilidade da contratada \ntodos os encargos tributários. \nO(a) profissional deverá apoiar e/ou ser responsável pelas seguintes atividades: \n7.1 Comunicação e produção de conteúdo \n• \nProdução de conteúdos de texto e audiovisuais institucionais e técnicos (textos, \nnotícias, storys, registros fotográficos, vídeos, relatos de campo, entre outros); \n• \nApoio à gestão e atualização de canais de comunicação dos projetos (redes sociais, \ngrupos de WhatsApp, e-mail, entre outros); \n• \nApoio à divulgação das ações, eventos e resultados dos projetos; \n• \nOrganização e sistematização de materiais de comunicação produzidos; \n• \nApoio à elaboração de relatórios técnicos com foco na comunicação das atividades \nrealizadas. \n• \nApoio na organização de informações e indicadores de resultados dos projetos. \n• \nApoio no trabalho da assessoria de imprensa institucional com informações, dados e \nacompanhamento de jornalistas (quando necessário); \n7.2 Mobilização e atuação territorial \n• \nApoiar o engajamento e a mobilização de participantes nos territórios de atuação; \n• \nApoiar a articulação com agricultores(as), associações, parceiros locais e demais \natores envolvidos através de ações de comunicação; \n• \nContribuir com a equipe na organização de oficinas, encontros, eventos e formações; \n• \nApoiar a convocação, comunicação e acompanhamento dos participantes das \natividades; \n• \nRealizar visitas de campo para registro e acompanhamento das ações \ndesenvolvidas; \n• \nIncentivar a participação nas atividades coletivas por meio de comunicação direta \ncom os públicos envolvidos. \n7.3 Sistematização e apoio à inteligência socioambiental \n• \nApoiar a organização e sistematização de informações provenientes das atividades \nde campo; \n• \nProduzir registros estruturados das ações realizadas (notícias, storys, relatórios de \ncomunicação, relatos, registros visuais); \n• \nContribuir para a construção de narrativas e materiais que comuniquem os \nresultados e aprendizados dos projetos; \n• \nApoiar equipes técnicas na organização de dados e informações relevantes para \nacompanhamento e divulgação das ações;\n\n[Página 5]\n• \nApoiar no contato e interação com canais de mídias locais e regionais; \n• \nColaborar com processos coletivos de leitura territorial a partir das experiências e \ninformações coletadas em campo. \nAlém das atividades descritas acima, o(a) profissional deverá também: \n• \nParticipar de reuniões periódicas com a equipe do IPÊ e parceiros; \n• \nParticipar das reuniões semanais de pauta com equipe de comunicação institucional \ne alinhar conteúdos. \n• \nProduzir relatórios mensais de atividades; \n• \nApoiar a produção de relatórios técnicos parciais e finais dos projetos; \n• \nParticipar de atividades de capacitação e integração promovidas pelo IPÊ; \n• \nInteragir de forma colaborativa com a equipe multidisciplinar; \n• \nRealizar viagens no âmbito dos projetos; \n• \nOrganizar o banco de fotos e imagens dos projetos; \n• \nApoiar equipes de audiovisual; \n• \nCriar roteiros para vídeos dos projetos, narrativas de multimidia e outros materiais \nde comunicação dos projetos; \n• \nLiderar a criação de identidade visual dos projetos; \n• \nApoiar a criação de redes de comunicação entre os parceiros para divulgação das \nações dos projetos; \n• \nRelatar o andamento das atividades à coordenação sempre que solicitado. \n8. PRODUTOS \n• \nPlano de comunicação e marketing do projeto; \n• \nRegistros fotográficos e audiovisuais das atividades e eventos; \n• \nPastas organizadas com registros fotográficos dos projetos; \n• \nGrupo de WhatsApp dos participantes dos projetos, funcional e gerido em conjunto \ncom a equipe; \n• \n2 conteúdos mensais de comunicação para divulgação das ações dos projetos nas \nredes sociais, incluindo textos, posts, stories, imagens, vídeos e outros formatos \ndigitais; \n• \nIdentidade visual dos projetos, incluindo peças gráficas, materiais institucionais e \npresença em canais digitais; \n• \nMateriais de apoio para oficinas, encontros e formações, como cartilhas, convites e \nguias informativos; \n• \n1 narrativa multimídia; \n• \n3 oficinas de agentes agroecológicos, realizadas em conjunto com a equipe; \n• \nPágina do projeto no site do IPÊ; \n• \nPágina do LIS no site do IPÊ; \n• \n2 infográficos anuais sobre o projeto; \n• \n2 fact sheets sobre o projeto;\n\n[Página 6]\n• \nMateriais visuais sob demanda, como banners, painéis e apresentações; \n• \nNotícias periódicas sobre os projetos nos canais de comunicação do IPÊ (mínimo de \n2 por mês); \n• \nPlano de comunicação do LIS, construído conjuntamente com a equipe e a \ncomunicação institucional; \n• \nRelatórios mensais de atividades. \n \nObs.: Os prazos e formatos poderão ser ajustados conforme o planejamento dos projetos \napoiados. \n9. FORMA DE APRESENTAÇÃO DOS PRODUTOS \n• \nOs produtos deverão ser entregues em formato digital (Drive online ou similar), em \narquivos editáveis (Word, Excel, PowerPoint ou equivalentes) e em versão PDF. \n• \nOs registros fotográficos deverão ser entregues em seus formatos originais. \n• \nOs modelos de relatórios e demais ferramentas serão disponibilizados pelo IPÊ. \n• \nAs pastas de comunicação dos projetos devem ser compartilhadas com equipe de \ncomunicação institucional. \n10. INSUMOS NECESSÁRIOS \nO(a) profissional terá acesso a documentos internos, sistemas e ferramentas necessárias ao \ndesenvolvimento das atividades. \nO IPÊ disponibilizará apoio logístico para viagens de campo, incluindo transporte, \nhospedagem e alimentação, conforme necessidade e alinhamento prévio. \nO(a) contratado(a) deverá assinar termo de responsabilidade e confidencialidade sobre as \ninformações acessadas durante a execução do serviço. \n11. \nQUALIFICAÇÃO \nDA \nPESSOA \nJURÍDICA \nE \nDO \nPROFISSIONAL \n \nA empresa ou MEI deverá: \n• \nEstar formalizada e possuir CNAE compatível com as atividades descritas; \n• \nO(a) profissional indicado(a) deverá apresentar: \n• \nFormação ou experiência em comunicação social, jornalismo, ou áreas afins; \n• \nExperiência com produção de conteúdo e ferramentas de comunicação digital; \n• \nExperiência em projetos sociais, ambientais ou educacionais; \n• \nExperiência ou afinidade com trabalho em territórios rurais e com comunidades; \n• \nHabilidade de comunicação interpessoal e articulação com diferentes públicos; \n• \nExperiência em elaboração de relatórios e sistematização de informações; \n• \nHabilidade em escrita formal e produção de notícias; \n• \nConhecimentos básicos de informática (pacote Office e ferramentas digitais);\n\n[Página 7]\nDesejável: \n• \nConhecimento sobre agroecologia, restauração ecológica e ou sociobiodiversidade; \n• \nExperiência com registro audiovisual (foto e vídeo); \n• \nPossuir CNH categoria B. \nRequisitos adicionais: \n• \nDisponibilidade para viagens; \n• \nDisponibilidade para atuação presencial nos territórios do Espírito Santo; \n• \nDisponibilidade para residir nos municípios de atuação do Projeto, no ES (estuda-se \no caso de residentes de Vitória e região metropolitana do ES). \n \n12. COMO SE CANDIDATAR \nEncaminhar PROPOSTA DE PRESTAÇÃO DE SERVIÇO, conforme modelo anexo (ANEXO I) \ne CURRÍCULO do profissional para os DOIS e-mails: poliana.fernandes@ipe.org.br e \nvanessa.silveira@ipe.org.br até às 18:00 horas do dia 05 de junho de 2026. \nAssunto do email: Seleção de Comunicador(a) - LIS \nObs 1: Aqueles que deixarem de enviar uma das documentações requeridas \n(proposta comercial e cv) serão automaticamente desclassificados. \nObs 2: Só deverão preencher o modelo de autodeclaração aqueles que se \nenquadrarem na listagem disposta no item 14 do presente edital. \nObs 3: Não será considerada informação enviada no corpo do e-mail. Toda e \nqualquer informação requerida à seleção deve estar contida nos anexos. \n \n13. CRONOGRAMA DE CONTRATAÇÃO (os prazos podem ser alterados conforme número \nde candidaturas) \nEncaminhamento de Proposta de Prestação de Serviços e Currículos até as 18:00 do dia \n05/06/2026; \nHabilitação, entrevista e análise dos candidatos do dia 05/06/2026 até o dia 19/06/2026; \nComunicação dos resultados a partir do dia 22/06/2026; \nEnvio dos contratos e início da execução dos serviços: previsão de início imediato.\n\n[Página 8]\n14. POLÍTICAS AFIRMATIVAS \nVisando a ampliação da diversidade na instituição, o IPÊ estimula a candidatura de \nmulheres, mulheres e homens negros, indígenas, membros da comunidade LGBTQIA+ e \negressos de escolas públicas. O(A) candidato(a) que tiver a intenção de concorrer através da \npolítica de ações afirmativas deverá, no momento da sua inscrição, declarar-se pertencente \na um dos grupos sociais conforme modelo de autodeclaração, a saber: autodeclarados \nnegro(a)s (pretos ou pardos); mulheres e membros da comunidade LGBTQIA+; indígenas; \nou egresso(a)s de ensino médio público (ou particular com bolsa). \n Serão acrescidas notas bônus sobre as médias finais: \n 1,0 (um ponto) para mulheres negras; \n1,0 (um ponto) para membros da comunidade LGBTQIA+ negros; \n1,0 (um ponto) para mulheres indígenas; \n1,0 (um ponto) para membros da comunidade LGBTQIA+ indígenas; \n0,6 (seis décimos) para membros da comunidade LGBTQIA+; \n0,6 (seis décimos) para homens negros; \n0,6 (seis décimos) para homens indígenas; \n0,3 (três décimos) para egressos do Ensino Médio público ou privado com bolsa.\n\n[Página 9]\nANEXO I \n \nTERMO DE REFERÊNCIA Nº 01/2026 - SITE ES e LIS - LABORATÓRIO DE \nINTELIGÊNCIA SOCIOAMBIENTAL” \n \n(Colocar no papel de carta da empresa, se possuir) \n \nRazão Social: \nCNPJ: \nEndereço sede: \nE-mail: \nTelefone: \n \nSegue abaixo os dados da Proposta Comercial para execução dos serviços \nrelacionados ao termo de referência nº. 01/2026, \nSITE ES e LIS - LABORATÓRIO DE INTELIGÊNCIA SOCIOAMBIENTAL \n \n \n Data abertura da empresa: \n \n \n CNAI \ncompatível \ncom \nos \nserviços a serem executados: \n[ [INDICAR O CNAE] \n Pretensão Salarial (R$) \n \n \n \nAssinatura \nNome \nNome da empresa ou pessoa jurídica"
+}

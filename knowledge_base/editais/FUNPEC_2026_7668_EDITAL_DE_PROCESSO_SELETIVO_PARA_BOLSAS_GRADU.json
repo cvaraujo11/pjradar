@@ -1,0 +1,643 @@
+{
+  "id": 7668,
+  "entity": "FUNPEC",
+  "year": "2026",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "INDEFINIDO",
+  "status_window": "RECENTE_2026",
+  "score": 35.0,
+  "title": "EDITAL_DE_PROCESSO_SELETIVO_PARA_BOLSAS_GRADUACAO_MESTRADO_E_POSDOC_25E2_2580_2593_ECOLOGIA_DE_FORAMINIFEROS_BENTONICOS_assinado.pdf",
+  "filename": "EDITAL_DE_PROCESSO_SELETIVO_PARA_BOLSAS_GRADUACAO_MESTRADO_E_POSDOC_25E2_2580_2593_ECOLOGIA_DE_FORAMINIFEROS_BENTONICOS_assinado.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNPEC/2026/EDITAL_DE_PROCESSO_SELETIVO_PARA_BOLSAS_GRADUACAO_MESTRADO_E_POSDOC_25E2_2580_2593_ECOLOGIA_DE_FORAMINIFEROS_BENTONICOS_assinado.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:04",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 8607.1,
+    "max_value_formatted": "R$ 8.607,10",
+    "all_values_mentioned": [
+      "R$ 8.607,10",
+      "R$ 2.996,00",
+      "R$ 1.092,00"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "02/10/2026",
+    "all_dates_mentioned": [
+      "01/10/2026",
+      "02/10/2026",
+      "25/09/2026",
+      "29/09/2026",
+      "30/09/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "[Página 1]\nMINISTÉRIO DA EDUCAÇÃO \n UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE \n \nP á g i n a 1 | 14 \n \n \n \n \n \nEDITAL DE PROCESSO SELETIVO PARA BOLSAS 01/2026 – ECOLOGIA DE FORAMINÍFEROS BENTÔNICOS \nDO MANGUEZAL, PLATAFORMA, TALUDE E SOPÉ CONTINENTAIS DA BACIA FOZ DO AMAZONAS. \n \nO projeto acadêmico ECOLOGIA DE FORAMINÍFEROS BENTÔNICOS DO MANGUEZAL, PLATAFORMA, \nTALUDE E SOPÉ CONTINENTAIS DA BACIA FOZ DO AMAZONAS, sob responsabilidade de sua \nCoordenadora, HELENICE VITAL, no uso de suas atribuições legais, torna pública a abertura de edital para \no processo de seleção de bolsistas. Os bolsistas selecionados integrarão o projeto no intuito de atender \nao objetivo de caracterizar as comunidades viventes de foraminíferos bentônicos na Bacia da Foz do \nAmazonas, que abrangem os ambientes manguezal, plataforma, talude e sopé continentais, e identificar \nos fatores ambientais que influenciam sua distribuição espacial e temporal. \n \n1. DAS DISPOSIÇÕES INICIAIS \n \n1.1 O presente edital destina-se à seleção de 03 (três) discentes de graduação, 2 (dois) discentes de \nmestrado e 1 (um) pesquisador doutor para ocupar vagas remuneradas no projeto Ecologia de \nforaminíferos bentônicos do mangu",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 5,
+      "rows": [
+        [
+          "CATEGORIA DO BOLSISTA NO PROJETO",
+          "Discente de Graduação"
+        ],
+        [
+          "",
+          "(Biologia ou Geologia)"
+        ],
+        [
+          "LOCAL DE ATUAÇÃO",
+          "Laboratório de Geologia e Geofísica Marinha e"
+        ],
+        [
+          "",
+          "Monitoramento Ambiental (GGEMMA) - UFRN"
+        ],
+        [
+          "NÚMERO DE VAGAS",
+          "2"
+        ],
+        [
+          "VALOR MENSAL DA BOLSA (R$)",
+          "R$1.092,00 (um mil e noventa e dois reais)"
+        ],
+        [
+          "QUANTIDADE (meses)",
+          "12"
+        ],
+        [
+          "CARGA HORÁRIA SEMANAL DEDICADA AO PROJETO (hora/semana)",
+          ""
+        ],
+        [
+          "",
+          "20h/semana"
+        ],
+        [
+          "CONHECIMENTOS NECESSÁRIOS:",
+          "- Preferencialmente o(a) candidato(a) deverá possuir"
+        ],
+        [
+          "",
+          "conhecimentos básicos relacionados à geologia"
+        ],
+        [
+          "",
+          "marinha, sedimentologia, micropaleontologia, biologia"
+        ],
+        [
+          "",
+          "marinha, ecologia marinha e costeira, oceanografia,"
+        ],
+        [
+          "",
+          "análise ambiental ou áreas correlatas, especialmente"
+        ],
+        [
+          "",
+          "em temas relacionados a ambientes costeiros e"
+        ],
+        [
+          "",
+          "marinhos, incluindo manguezais, plataforma"
+        ],
+        [
+          "",
+          "continental e ambientes oceânicos profundos."
+        ],
+        [
+          "",
+          "- Desejável que o(a) candidato(a) possua experiência"
+        ],
+        [
+          "",
+          "prévia em atividades laboratoriais; lavagem e"
+        ],
+        [
+          "",
+          "processamento de amostras sedimentares; triagem de"
+        ],
+        [
+          "",
+          "sedimentos e/ou organismos; microscopia;"
+        ],
+        [
+          "",
+          "organização de dados científicos; participação em"
+        ],
+        [
+          "",
+          "projetos de pesquisa, iniciação científica ou monitoria"
+        ],
+        [
+          "",
+          "acadêmica."
+        ],
+        [
+          "ATIVIDADES A SEREM DESENVOLVIDAS:",
+          ""
+        ],
+        [
+          "",
+          "O(A) bolsista atuará em atividades práticas"
+        ],
+        [
+          "",
+          "metodológicas e analíticas vinculadas ao projeto,"
+        ],
+        [
+          "",
+          "incluindo:"
+        ],
+        [
+          "",
+          "lavagem de amostras sedimentares; início da triagem"
+        ],
+        [
+          "",
+          "do sedimento; separação e observação de"
+        ],
+        [
+          "",
+          "foraminíferos bentônicos; organização de material"
+        ],
+        [
+          "",
+          "laboratorial; apoio em análises ambientais e"
+        ],
+        [
+          "",
+          "ecológicas; sistematização de dados científicos."
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "rows": [
+        [
+          "CATEGORIA DO BOLSISTA NO PROJETO",
+          "Discente de Graduação"
+        ],
+        [
+          "",
+          "(Ciência da Computação, TI, TADS ou áreas afins)"
+        ],
+        [
+          "LOCAL DE ATUAÇÃO",
+          "Laboratório de Geologia e Geofísica Marinha e"
+        ],
+        [
+          "",
+          "Monitoramento Ambiental (GGEMMA) - UFRN"
+        ],
+        [
+          "NÚMERO DE VAGAS",
+          "1"
+        ],
+        [
+          "VALOR MENSAL DA BOLSA (R$)",
+          "R$1.092,00 (um mil e noventa e dois reais)"
+        ],
+        [
+          "QUANTIDADE (meses)",
+          "12"
+        ],
+        [
+          "CARGA HORÁRIA SEMANAL DEDICADA AO PROJETO (hora/semana)",
+          ""
+        ],
+        [
+          "",
+          "20h/semana"
+        ],
+        [
+          "CONHECIMENTOS NECESSÁRIOS:",
+          "- Preferencialmente deve possuir conhecimentos"
+        ],
+        [
+          "",
+          "básicos relacionados ao processamento de dados,"
+        ],
+        [
+          "",
+          "Inteligência Artificial, análises estatísticas,"
+        ],
+        [
+          "",
+          "gerenciamento de banco de dados."
+        ],
+        [
+          "",
+          "- O(A) candidato(a) deverá demonstrar interesse em"
+        ],
+        [
+          "",
+          "pesquisa científica, capacidade de trabalho em equipe"
+        ],
+        [
+          "",
+          "multidisciplinar, organização, responsabilidade e"
+        ],
+        [
+          "",
+          "comprometimento com as atividades do projeto."
+        ],
+        [
+          "ATIVIDADES A SEREM DESENVOLVIDAS:",
+          "O(a) bolsista selecionado(a) integrará a equipe de"
+        ],
+        [
+          "",
+          "desenvolvimento e pesquisa do projeto, atuando de"
+        ],
+        [
+          "",
+          "forma transversal nas frentes tecnológica e científica,"
+        ],
+        [
+          "",
+          "sob a supervisão direta da coordenação e dos"
+        ],
+        [
+          "",
+          "mestrandos responsáveis. Suas atribuições incluem:"
+        ],
+        [
+          "",
+          "Apoio à Curadoria e Tratamento de Dados; Suporte ao"
+        ],
+        [
+          "",
+          "Desenvolvimento de Software e Interfaces; Gestão e"
+        ],
+        [
+          "",
+          "Organização de Bancos de Dados; Controle de"
+        ],
+        [
+          "",
+          "Qualidade e Testes Tecnológicos; Documentação e"
+        ],
+        [
+          "",
+          "Difusão Científica; outras atividades correlatas de"
+        ],
+        [
+          "",
+          "apoio técnico, científico e operacional que venham a"
+        ],
+        [
+          "",
+          "ser demandadas pela coordenação do projeto,"
+        ],
+        [
+          "",
+          "respeitando a carga horária e o escopo da bolsa."
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "rows": [
+        [
+          "CATEGORIA DO BOLSISTA NO PROJETO",
+          "Discente de Mestrado"
+        ],
+        [
+          "",
+          "(Geologia, Biologia ou Oceanografia)"
+        ],
+        [
+          "LOCAL DE ATUAÇÃO",
+          ""
+        ],
+        [
+          "",
+          "Museu Paraense Emílio Goeldi/PA"
+        ],
+        [
+          "NÚMERO DE VAGAS",
+          "2"
+        ],
+        [
+          "VALOR MENSAL DA BOLSA (R$)",
+          "R$2.996,00 (dois mil e novecentos e noventa e seis"
+        ],
+        [
+          "",
+          "reais)"
+        ],
+        [
+          "QUANTIDADE (meses)",
+          "24"
+        ],
+        [
+          "CARGA HORÁRIA SEMANAL DEDICADA AO PROJETO (hora/semana)",
+          ""
+        ],
+        [
+          "",
+          "20h/semana"
+        ],
+        [
+          "TITULAÇÃO MÍNIMA EXIGIDA",
+          "Graduação em Biologia, Geologia, Oceanografia ou"
+        ],
+        [
+          "",
+          "áreas afins"
+        ],
+        [
+          "CONHECIMENTOS NECESSÁRIOS:",
+          "- Possuir experiência ou interesse em: Ecologia bentônica;"
+        ],
+        [
+          "",
+          "Foraminíferos bentônicos; Ambientes costeiros e"
+        ],
+        [
+          "",
+          "marinhos; Sedimentologia marinha; Micropaleontologia;"
+        ],
+        [
+          "",
+          "Taxonomia de microfósseis; Ecologia marinha e"
+        ],
+        [
+          "",
+          "manguezais;"
+        ],
+        [
+          "",
+          "- Ter experiência prévia em atividades de pesquisa"
+        ],
+        [
+          "",
+          "científica, iniciação científica ou participação em projetos"
+        ],
+        [
+          "",
+          "acadêmicos;"
+        ],
+        [
+          "",
+          "- Apresentar familiaridade com atividades laboratoriais,"
+        ],
+        [
+          "",
+          "incluindo: Triagem e identificação de organismos;"
+        ],
+        [
+          "",
+          "Preparação e processamento de amostras sedimentares;"
+        ],
+        [
+          "",
+          "Organização de coleções biológicas ou"
+        ],
+        [
+          "",
+          "micropaleontológicas; Utilização de microscopia e"
+        ],
+        [
+          "",
+          "técnicas laboratoriais correlatas."
+        ],
+        [
+          "",
+          "- Elaboração de relatórios técnicos e científicos e utilização"
+        ],
+        [
+          "",
+          "de planilhas eletrônicas e ferramentas de análise de dados"
+        ],
+        [
+          "",
+          "ambientais."
+        ],
+        [
+          "ATIVIDADES A SEREM DESENVOLVIDAS:",
+          "O(A) bolsista atuará em atividades práticas metodológicas"
+        ],
+        [
+          "",
+          "e analíticas vinculadas ao projeto, incluindo:"
+        ],
+        [
+          "",
+          "Lavagem, triagem e identificação; Análise taxonômica e"
+        ],
+        [
+          "",
+          "descrição da composição das comunidades; Preparação"
+        ]
+      ]
+    },
+    {
+      "page": 8,
+      "rows": [
+        [
+          "CATEGORIA DO BOLSISTA NO PROJETO",
+          ""
+        ],
+        [
+          "",
+          "Pesquisador Recém Doutor"
+        ],
+        [
+          "LOCAL DE ATUAÇÃO",
+          "Laboratório de Geologia e Geofísica Marinha e"
+        ],
+        [
+          "",
+          "Monitoramento Ambiental (GGEMMA) - UFRN"
+        ],
+        [
+          "NÚMERO DE VAGAS",
+          "1"
+        ],
+        [
+          "VALOR MENSAL DA BOLSA (R$)",
+          "R$ 8.607,10 (oito mil e seiscentos e sete reais e dez"
+        ],
+        [
+          "",
+          "centavos)"
+        ],
+        [
+          "QUANTIDADE (meses)",
+          "36"
+        ],
+        [
+          "CARGA HORÁRIA SEMANAL DEDICADA AO PROJETO (hora/semana)",
+          ""
+        ],
+        [
+          "",
+          "20h/semana"
+        ],
+        [
+          "TITULAÇÃO MÍNIMA EXIGIDA",
+          ""
+        ],
+        [
+          "",
+          "Pós Graduação em Ciências Biológicas (Zoologia)"
+        ],
+        [
+          "CONHECIMENTOS NECESSÁRIOS:",
+          "- Possuir experiência em estudos de ecologia marinha,"
+        ],
+        [
+          "",
+          "especialmente na taxonomia, diversidade, composição"
+        ],
+        [
+          "",
+          "e distribuição de comunidades de foraminíferos"
+        ],
+        [
+          "",
+          "bentônicos em ambientes costeiros e marinhos. Além"
+        ],
+        [
+          "",
+          "de conhecimentos em ecologia de comunidades"
+        ],
+        [
+          "",
+          "bentônicas, taxonomia de foraminíferos,"
+        ],
+        [
+          "",
+          "micropaleontologia e análise de padrões de"
+        ],
+        [
+          "",
+          "distribuição espacial e temporal, particularmente em"
+        ],
+        [
+          "",
+          "ambientes estuarinos, manguezais, plataforma"
+        ],
+        [
+          "",
+          "continental e ambientes marinhos profundos."
+        ],
+        [
+          "",
+          "- Preferencialmente, apresentar experiência em"
+        ],
+        [
+          "",
+          "atividades laboratoriais e analíticas, incluindo"
+        ],
+        [
+          "",
+          "preparação e triagem de amostras sedimentares,"
+        ],
+        [
+          "",
+          "identificação taxonômica de foraminíferos bentônicos,"
+        ],
+        [
+          "",
+          "análises de biomassa, caracterização da composição e"
+        ],
+        [
+          "",
+          "estrutura das comunidades e interpretação de sua"
+        ],
+        [
+          "",
+          "relação com variáveis ambientais. E possuir"
+        ],
+        [
+          "",
+          "conhecimentos em organização, tratamento e análise"
+        ],
+        [
+          "",
+          "de dados ecológicos, preferencialmente com"
+        ],
+        [
+          "",
+          "experiência na aplicação de métodos estatísticos para"
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "rows": [
+        [
+          "ATIVIDADES A SEREM DESENVOLVIDAS:",
+          "O(A) bolsista atuará em atividades incluindo:"
+        ],
+        [
+          "",
+          "Processamento preliminar de amostras e início das"
+        ],
+        [
+          "",
+          "análises taxonômicas e de biomassa; Análise"
+        ],
+        [
+          "",
+          "taxonômica e descrição da composição das"
+        ],
+        [
+          "",
+          "comunidades ; Preparação das amostras, Identificação"
+        ],
+        [
+          "",
+          "de padrões, Avaliação variáveis ambientais; Discussão"
+        ],
+        [
+          "",
+          "e comparação de resultados, Redação de artigos"
+        ],
+        [
+          "",
+          "científicos; Apresentação de trabalhos em congressos"
+        ],
+        [
+          "",
+          "nacionais e internacionais; Repetição análises"
+        ],
+        [
+          "",
+          "estatísticas segunda campanha e integração com dados"
+        ],
+        [
+          "",
+          "coletados; Apresentação de dados preliminares em"
+        ],
+        [
+          "",
+          "workshops nacionais e internacionais; Relatórios Finais"
+        ],
+        [
+          "",
+          "e Divulgação; Disponibilização dos dados e publicação"
+        ],
+        [
+          "",
+          "de anais, artigos e livros; Apresentação em"
+        ],
+        [
+          "",
+          "conferências nacionais e internacionais."
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nMINISTÉRIO DA EDUCAÇÃO \n UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE \n \nP á g i n a 1 | 14 \n \n \n \n \n \nEDITAL DE PROCESSO SELETIVO PARA BOLSAS 01/2026 – ECOLOGIA DE FORAMINÍFEROS BENTÔNICOS \nDO MANGUEZAL, PLATAFORMA, TALUDE E SOPÉ CONTINENTAIS DA BACIA FOZ DO AMAZONAS. \n \nO projeto acadêmico ECOLOGIA DE FORAMINÍFEROS BENTÔNICOS DO MANGUEZAL, PLATAFORMA, \nTALUDE E SOPÉ CONTINENTAIS DA BACIA FOZ DO AMAZONAS, sob responsabilidade de sua \nCoordenadora, HELENICE VITAL, no uso de suas atribuições legais, torna pública a abertura de edital para \no processo de seleção de bolsistas. Os bolsistas selecionados integrarão o projeto no intuito de atender \nao objetivo de caracterizar as comunidades viventes de foraminíferos bentônicos na Bacia da Foz do \nAmazonas, que abrangem os ambientes manguezal, plataforma, talude e sopé continentais, e identificar \nos fatores ambientais que influenciam sua distribuição espacial e temporal. \n \n1. DAS DISPOSIÇÕES INICIAIS \n \n1.1 O presente edital destina-se à seleção de 03 (três) discentes de graduação, 2 (dois) discentes de \nmestrado e 1 (um) pesquisador doutor para ocupar vagas remuneradas no projeto Ecologia de \nforaminíferos bentônicos do manguezal, plataforma, talude e sopé continentais da bacia foz do \namazonas; \n1.2 Esse edital está disponível no site da Fundação Norte-Rio-Grandense de Pesquisa e Cultura (Funpec) \n( https://funpec.br )e no site do Laboratório de Geologia e Geofísica Marinha e Monitoramento \nAmbiental (GGEMMA) ( https://ggemma-ufrn.com/ ); \n1.3 As bolsas serão remuneradas de acordo com o Item 3. \n2. DOS REQUISITOS PARA A SELEÇÃO \n \n2.1 Discentes de graduação - Geologia ou Biologia (2 vagas) \n2.1.1 O(a) candidato(a) deverá estar regularmente matriculado(a) em curso de graduação nas áreas de \nGeologia ou Biologia. \n2.1.2 Preferencialmente o(a) candidato(a) deverá ter cursado a disciplina de Geologia Marinha; \n2.1.3 Preferencialmente deve possuir conhecimentos básicos relacionados à geologia marinha, \nsedimentologia, micropaleontologia, biologia marinha, ecologia marinha e costeira, oceanografia, \nanálise ambiental ou áreas correlatas, especialmente em temas relacionados a ambientes costeiros e \nmarinhos, incluindo manguezais, plataforma continental e ambientes oceânicos profundos.\n\n[Página 2]\nMINISTÉRIO DA EDUCAÇÃO \n UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE \n \nP á g i n a 2 | 14 \n \n2.1.4 Será desejável que o(a) candidato(a) possua experiência prévia em atividades laboratoriais; \nlavagem e processamento de amostras sedimentares; triagem de sedimentos e/ou organismos; \nmicroscopia; organização de dados científicos; participação em projetos de pesquisa, iniciação científica \nou monitoria acadêmica. \n2.1.5 O(A) candidato(a) deverá ter disponibilidade de tempo e disposição para participar de atividades \npráticas de laboratório e, quando necessário, atividades de campo relacionadas aos ambientes costeiros \ne marinhos da Bacia da Foz do Amazonas. \n2.1.6 O(A) candidato(a) deverá demonstrar interesse em pesquisa científica, capacidade de trabalho em \nequipe multidisciplinar, organização, responsabilidade e comprometimento com as atividades do \nprojeto. \n2.1.7 O(A) candidato(a) deverá possuir disponibilidade para atividades presenciais no campus da UFRN \nem Natal/RN durante a vigência da bolsa, conforme cronograma e demandas estabelecidas pela \ncoordenação do projeto. \n2.2 Discentes de graduação - Ciência da Computação, TI, TADS ou áreas afins (1 vaga) \n2.2.1 O(a) candidato(a) deverá estar regularmente matriculado(a) em curso de graduação nas áreas de \nCiência da Computação, Tecnologia da Informação (TI), Análise e Desenvolvimento de Sistemas (TADS), \nDesign, Engenharias ou áreas afins. \n2.2.2 Preferencialmente deve possuir conhecimentos básicos relacionados ao processamento de dados, \ninteligência artificial, desenvolvimento de software, lógica de programação em Python, familiaridade \ncom frameworks de interface gráfica ou web e noções de gerenciamento de banco de dados relacionais \ne estruturação de arquivos. \n2.2.3 O(A) candidato(a) deverá ter disponibilidade de tempo e disposição para participar de atividades \npráticas de pesquisa, desenvolvimento tecnológico e laboratório. \n2.2.4 O(A) candidato(a) deverá demonstrar interesse em pesquisa científica, capacidade de trabalho em \nequipe multidisciplinar, organização, responsabilidade e comprometimento com as metas e entregas do \nprojeto. \n2.2.5 O(A) candidato(a) deverá possuir disponibilidade para atividades presenciais no campus da UFRN \nem Natal/RN durante a vigência da bolsa, conforme cronograma e demandas estabelecidas pela \ncoordenação do projeto. \n2.3 Discente de Mestrado (2 vagas) \n2.3.1 O(a) candidato(a) deverá estar regularmente matriculado(a) em um Programa de Pós-graduação, \ncom formação nas áreas de Geologia, Biologia ou Oceanografia.\n\n[Página 3]\nMINISTÉRIO DA EDUCAÇÃO \n UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE \n \nP á g i n a 3 | 14 \n \n2.3.2 Preferencialmente o(a) candidato(a) deverá possuir conhecimentos básicos relacionados à geologia \nmarinha, sedimentologia, micropaleontologia, ecologia bentônica, foraminíferos bentônicos, ambientes \ncosteiros e marinhos, taxonomia de microfósseis. \n2.3.3 Será desejável que o(a) candidato(a) possua experiência prévia em pesquisa científica, iniciação \ncientífica ou participação em projetos acadêmicos; atividades laboratoriais incluindo: triagem e \nidentificação de organismos, preparação e processamento de amostras sedimentares, organização de \ncoleções biológicas ou micropaleontológicas, utilização de microscopia e técnicas laboratoriais \ncorrelatas; elaboração de relatórios técnicos e científicos e utilização de planilhas eletrônicas e \nferramentas de análise de dados ambientais. \n2.3.4 O(A) candidato(a) deverá ter disponibilidade de tempo e disposição para participar de atividades \npráticas de laboratório e, quando necessário, atividades de campo relacionadas aos ambientes costeiros \ne marinhos da Bacia da Foz do Amazonas. \n2.3.5 O(A) candidato(a) deverá demonstrar capacidade de trabalho em equipe multidisciplinar, \norganização, responsabilidade e comprometimento com as atividades do projeto. \n2.3.6 O(A) candidato(a) deverá possuir disponibilidade para atividades presenciais no Museu Paranse \nEmilio Goeldi no Pará/PA, durante a vigência da bolsa, conforme cronograma e demandas estabelecidas \npela coordenação do projeto. \n2.4 Pesquisador Recém Doutor (1 vaga) \n2.4.1 O(a) candidato(a) deverá possuir formação em Ciências Biológicas, com pós-graduação em Ciências \nBiológicas (Zoologia). \n2.4.2 Preferencialmente o(a) candidato(a) deverá possuir experiência em estudos de ecologia marinha, \nespecialmente na taxonomia, diversidade, composição e distribuição de comunidades de foraminíferos \nbentônicos em ambientes costeiros e marinhos. Além de conhecimentos em ecologia de comunidades \nbentônicas, taxonomia de foraminíferos, micropaleontologia e análise de padrões de distribuição \nespacial e temporal, particularmente em ambientes estuarinos, manguezais, plataforma continental e \nambientes marinhos profundos. \n2.4.3 Preferencialmente, o(a) candidato(a) deverá apresentar experiência em atividades laboratoriais e \nanalíticas, incluindo preparação e triagem de amostras sedimentares, identificação taxonômica de \nforaminíferos bentônicos, análises de biomassa, caracterização da composição e estrutura das\n\n[Página 4]\nMINISTÉRIO DA EDUCAÇÃO \n UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE \n \nP á g i n a 4 | 14 \n \ncomunidades e interpretação de sua relação com variáveis ambientais. E possuir conhecimentos em \norganização, tratamento e análise de dados ecológicos, preferencialmente com experiência na aplicação \nde métodos estatísticos para avaliação da diversidade, abundância, composição e distribuição de \ncomunidades bentônicas, bem como na identificação de padrões espaciais e temporais e integração de \ndados provenientes de diferentes campanhas de amostragem. \n2.4.4 O(A) candidato(a) deverá ter disponibilidade de tempo e disposição para participar de atividades \npráticas de laboratório e, quando necessário, atividades de campo relacionadas aos ambientes costeiros \ne marinhos da Bacia da Foz do Amazonas. \n2.4.5 O(A) candidato(a) deverá demonstrar capacidade de trabalho em equipe multidisciplinar, \norganização, responsabilidade e comprometimento com as atividades do projeto. \n2.4.6 O(A) candidato(a) deverá possuir disponibilidade para atividades presenciais no campus da UFRN \nem Natal/RN, durante a vigência da bolsa, conforme cronograma e demandas estabelecidas pela \ncoordenação do projeto.\n\n[Página 5]\nMINISTÉRIO DA EDUCAÇÃO \n UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE \n \nP á g i n a 5 | 14 \n \n3. DAS VAGAS E BOLSAS \n \n3.1 Serão ofertadas as seguintes vagas e as respectivas bolsas: \n \nÁREA DE ATUAÇÃO/CATEGORIA DE BOLSAS: \n \nCATEGORIA DO BOLSISTA NO \nPROJETO \nDiscente de Graduação \n(Biologia ou Geologia) \nLOCAL DE ATUAÇÃO \nLaboratório de Geologia e Geofísica Marinha e \nMonitoramento Ambiental (GGEMMA) - UFRN \nNÚMERO DE VAGAS \n2 \nVALOR MENSAL DA BOLSA (R$) \nR$1.092,00 (um mil e noventa e dois reais) \nQUANTIDADE (meses) \n12 \nCARGA \nHORÁRIA \nSEMANAL \nDEDICADA AO PROJETO \n(hora/semana) \n20h/semana \nCONHECIMENTOS NECESSÁRIOS: \n- Preferencialmente o(a) candidato(a) deverá possuir \nconhecimentos básicos relacionados à geologia \nmarinha, sedimentologia, micropaleontologia, biologia \nmarinha, ecologia marinha e costeira, oceanografia, \nanálise ambiental ou áreas correlatas, especialmente \nem temas relacionados a ambientes costeiros e \nmarinhos, \nincluindo \nmanguezais, \nplataforma \ncontinental e ambientes oceânicos profundos. \n- Desejável que o(a) candidato(a) possua experiência \nprévia em atividades laboratoriais; lavagem e \nprocessamento de amostras sedimentares; triagem de \nsedimentos \ne/ou \norganismos; \nmicroscopia; \norganização de dados científicos; participação em \nprojetos de pesquisa, iniciação científica ou monitoria \nacadêmica. \nATIVIDADES A SEREM \nDESENVOLVIDAS: \nO(A) \nbolsista \natuará \nem \natividades \npráticas \nmetodológicas e analíticas vinculadas ao projeto, \nincluindo: \nlavagem de amostras sedimentares; início da triagem \ndo \nsedimento; \nseparação \ne \nobservação \nde \nforaminíferos bentônicos; organização de material \nlaboratorial; \napoio \nem \nanálises \nambientais \ne \necológicas; sistematização de dados científicos.\n\n[Página 6]\nMINISTÉRIO DA EDUCAÇÃO \n UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE \n \nP á g i n a 6 | 14 \n \n \n \n \nCATEGORIA DO BOLSISTA NO \nPROJETO \nDiscente de Graduação \n(Ciência da Computação, TI, TADS ou áreas afins) \nLOCAL DE ATUAÇÃO \nLaboratório de Geologia e Geofísica Marinha e \nMonitoramento Ambiental (GGEMMA) - UFRN \nNÚMERO DE VAGAS \n1 \nVALOR MENSAL DA BOLSA (R$) \nR$1.092,00 (um mil e noventa e dois reais) \nQUANTIDADE (meses) \n12 \nCARGA \nHORÁRIA \nSEMANAL \nDEDICADA AO PROJETO \n(hora/semana) \n20h/semana \nCONHECIMENTOS NECESSÁRIOS: \n- Preferencialmente deve possuir conhecimentos \nbásicos relacionados ao processamento de dados, \nInteligência \nArtificial, \nanálises \nestatísticas, \ngerenciamento de banco de dados. \n- O(A) candidato(a) deverá demonstrar interesse em \npesquisa científica, capacidade de trabalho em equipe \nmultidisciplinar, \norganização, \nresponsabilidade \ne \ncomprometimento com as atividades do projeto. \nATIVIDADES A SEREM \nDESENVOLVIDAS: \nO(a) bolsista selecionado(a) integrará a equipe de \ndesenvolvimento e pesquisa do projeto, atuando de \nforma transversal nas frentes tecnológica e científica, \nsob a supervisão direta da coordenação e dos \nmestrandos responsáveis. Suas atribuições incluem: \nApoio à Curadoria e Tratamento de Dados; Suporte ao \nDesenvolvimento de Software e Interfaces; Gestão e \nOrganização de Bancos de Dados; Controle de \nQualidade e Testes Tecnológicos; Documentação e \nDifusão Científica; outras atividades correlatas de \napoio técnico, científico e operacional que venham a \nser demandadas pela coordenação do projeto, \nrespeitando a carga horária e o escopo da bolsa.\n\n[Página 7]\nMINISTÉRIO DA EDUCAÇÃO \n UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE \n \nP á g i n a 7 | 14 \n \nCATEGORIA DO BOLSISTA NO \nPROJETO \nDiscente de Mestrado \n(Geologia, Biologia ou Oceanografia) \nLOCAL DE ATUAÇÃO \nMuseu Paraense Emílio Goeldi/PA \nNÚMERO DE VAGAS \n2 \nVALOR MENSAL DA BOLSA (R$) \nR$2.996,00 (dois mil e novecentos e noventa e seis \nreais) \nQUANTIDADE (meses) \n24 \nCARGA \nHORÁRIA \nSEMANAL \nDEDICADA AO PROJETO \n(hora/semana) \n20h/semana \nTITULAÇÃO MÍNIMA EXIGIDA \nGraduação em Biologia, Geologia, Oceanografia ou \náreas afins \nCONHECIMENTOS NECESSÁRIOS: \n- Possuir experiência ou interesse em: Ecologia bentônica; \nForaminíferos \nbentônicos; \nAmbientes \ncosteiros \ne \nmarinhos; Sedimentologia marinha; Micropaleontologia; \nTaxonomia \nde \nmicrofósseis; \nEcologia \nmarinha \ne \nmanguezais; \n- Ter experiência prévia em atividades de pesquisa \ncientífica, iniciação científica ou participação em projetos \nacadêmicos; \n- Apresentar familiaridade com atividades laboratoriais, \nincluindo: Triagem e identificação de organismos; \nPreparação e processamento de amostras sedimentares; \nOrganização \nde \ncoleções \nbiológicas \nou \nmicropaleontológicas; \nUtilização \nde \nmicroscopia \ne \ntécnicas laboratoriais correlatas. \n- Elaboração de relatórios técnicos e científicos e utilização \nde planilhas eletrônicas e ferramentas de análise de dados \nambientais. \nATIVIDADES A SEREM \nDESENVOLVIDAS: \nO(A) bolsista atuará em atividades práticas metodológicas \ne analíticas vinculadas ao projeto, incluindo: \nLavagem, triagem e identificação; Análise taxonômica e \ndescrição da composição das comunidades; Preparação \ndas amostras, Identificação de padrões, Avaliação \nvariáveis ambientais; Discussão e comparação de \nresultados; Redação de artigos científicos; Validação e \nAjustes Metodológicos; Revisão das metodologias de \ncoleta e análise; Repetição análises estatísticas segunda \ncampanha \ne \nintegração \ncom \ndados \ncoletados; \nApresentação de dados em workshops e congressos \nnacionais e internacionais; Relatórios Finais e Divulgação.\n\n[Página 8]\nMINISTÉRIO DA EDUCAÇÃO \n UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE \n \nP á g i n a 8 | 14 \n \n \nCATEGORIA DO BOLSISTA NO \nPROJETO \nPesquisador Recém Doutor \nLOCAL DE ATUAÇÃO \nLaboratório de Geologia e Geofísica Marinha e \nMonitoramento Ambiental (GGEMMA) - UFRN \nNÚMERO DE VAGAS \n1 \nVALOR MENSAL DA BOLSA (R$) \nR$ 8.607,10 (oito mil e seiscentos e sete reais e dez \ncentavos) \nQUANTIDADE (meses) \n36 \nCARGA \nHORÁRIA \nSEMANAL \nDEDICADA AO PROJETO \n(hora/semana) \n20h/semana \nTITULAÇÃO MÍNIMA EXIGIDA \nPós Graduação em Ciências Biológicas (Zoologia) \nCONHECIMENTOS NECESSÁRIOS: \n- Possuir experiência em estudos de ecologia marinha, \nespecialmente na taxonomia, diversidade, composição \ne distribuição de comunidades de foraminíferos \nbentônicos em ambientes costeiros e marinhos. Além \nde conhecimentos em ecologia de comunidades \nbentônicas, \ntaxonomia \nde \nforaminíferos, \nmicropaleontologia \ne \nanálise \nde \npadrões \nde \ndistribuição espacial e temporal, particularmente em \nambientes \nestuarinos, \nmanguezais, \nplataforma \ncontinental e ambientes marinhos profundos. \n- Preferencialmente, apresentar experiência em \natividades \nlaboratoriais \ne \nanalíticas, \nincluindo \npreparação e triagem de amostras sedimentares, \nidentificação taxonômica de foraminíferos bentônicos, \nanálises de biomassa, caracterização da composição e \nestrutura das comunidades e interpretação de sua \nrelação \ncom \nvariáveis \nambientais. \nE \npossuir \nconhecimentos em organização, tratamento e análise \nde \ndados \necológicos, \npreferencialmente \ncom \nexperiência na aplicação de métodos estatísticos para \navaliação da diversidade, abundância, composição e \ndistribuição de comunidades bentônicas, bem como na \nidentificação de padrões espaciais e temporais e \nintegração de dados provenientes de diferentes \ncampanhas de amostragem.\n\n[Página 9]\nMINISTÉRIO DA EDUCAÇÃO \n UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE \n \nP á g i n a 9 | 14 \n \nATIVIDADES A SEREM \nDESENVOLVIDAS: \nO(A) bolsista atuará em atividades incluindo: \nProcessamento preliminar de amostras e início das \nanálises \ntaxonômicas \ne \nde \nbiomassa; \nAnálise \ntaxonômica \ne \ndescrição \nda \ncomposição \ndas \ncomunidades ; Preparação das amostras, Identificação \nde padrões, Avaliação variáveis ambientais; Discussão \ne comparação de resultados, Redação de artigos \ncientíficos; Apresentação de trabalhos em congressos \nnacionais \ne \ninternacionais; \nRepetição \nanálises \nestatísticas segunda campanha e integração com dados \ncoletados; Apresentação de dados preliminares em \nworkshops nacionais e internacionais; Relatórios Finais \ne Divulgação; Disponibilização dos dados e publicação \nde \nanais, \nartigos \ne \nlivros; \nApresentação \nem \nconferências nacionais e internacionais. \n \n3.2 As vagas serão destinadas a bolsistas que desenvolverão suas atividades científicas no contexto do \nprojeto em laboratórios específicos sob supervisão de professores integrantes do projeto. \n3.3 As bolsas para discentes de graduação terão duração de 12 meses, podendo ser renovada a depender \ndo prazo de vigência do projeto, a depender das avaliações periódicas da produtividade científica, no \ncontexto do desenvolvimento do projeto. A continuidade da bolsa dependerá do desempenho do \nbolsista na respectiva avaliação. \n4. DA INSCRIÇÃO \n \n4.1 A inscrição do(a) candidato(a) implicará no conhecimento e na tácita aceitação das normas e \ncondições estabelecidas neste edital, das quais não poderá se alegar desconhecimento; \n4.2 As inscrições ficarão abertas no período de 25/09/2026 até 23h59 de 29/09/2026 e deverão ser \nrealizadas mediante envio de mensagem eletrônica (e-mail) para (ggemmaufrn@gmail.com) com \ncópia para a Professora Helenice Vital (helenice.vital@ufrn.br) seguindo rigorosamente os \nprocedimentos abaixo: \n● \nPreencher o formulário com dados do(a) candidato (a) - ANEXO I; \n● \nPreencher a solicitação de inscrição, conforme modelo (Anexo II) deste Edital, devidamente datado \ne assinado (com assinatura eletrônica); \n● \nApresentar cópia digital dos seguintes documentos: \na) carteira de identidade constando o número de CPF, ou documento(s) equivalente(s); \nb) histórico escolar do curso de graduação; \nc) currículo vitae Lattes atualizado;\n\n[Página 10]\nMINISTÉRIO DA EDUCAÇÃO \n UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE \n \nP á g i n a 10 | 14 \n \nd) dados da conta corrente bancária; \ne) primeira página dos artigos publicados em que o(a) candidato(a) aparece como primeiro autor ou \ncoautor; páginas com identificação de título, autores e resumo/abstract de manuscritos científicos que \nse encontrem apenas submetidos ou em processo de revisão, devendo co \n4.3 O fornecimento de informações inverídicas implicará a desclassificação automática do(a) \ncandidato(a); \n4.4 Em hipótese nenhuma, os funcionários, colaboradores ou canais de contato da FUNPEC \nfornecerão informações sobre o processo seletivo, como datas, locais e horários das realizações das \netapas; \n4.5 Os(as) candidatos(as) são responsáveis pelos conhecimentos das normas do edital, bem como \npelo acompanhamento do andamento deste processo seletivo por meio do endereço eletrônico: \n(https://ggemma-ufrn.com/) ; \n4.6 As inscrições são gratuitas. \n \n5. DA SELEÇÃO E DA CLASSIFICAÇÃO \n \n5.1 A seleção será constituída de 2 etapas: \na) Análise classificatória de currículo vitae, levando-se em conta principalmente: (1) desempenho \nacadêmico no curso de graduação; (2) experiência prévia conforme especificações da vaga; (3) \nquantidade e qualidade das publicações científicas (se houver). \nb) Entrevista, realizada de forma remota, de caráter eliminatório a ser realizada nos dias 30 de setembro \ne 01 de outubro de 2026. Esta entrevista tratará das experiências e do interesse do candidato em \npesquisas e qualificações demandadas pelo projeto, além da disponibilidade de tempo. A ordem e \nhorários das entrevistas, bem como o link para acesso à sala, serão comunicados no dia 30 de setembro \nde 2026, por envio de e-mail aos candidatos inscritos; \n5.2 A ausência ou apresentação incompleta da documentação exigida implicará a desclassificação \ndo(a) candidato(a); \n5.3 O processo seletivo será regido por este Edital e executado pela Comissão Examinadora definida \npela Coordenação do projeto, cujos membros estão abaixo relacionados. A Banca para entrevista \ndeverá ser composta por pelo menos três (3) membros da Comissão Examinadora, e presidida pelo \nprimeiro membro: \n1o. Dra. Patricia Prinheiro Beck Eichler\n\n[Página 11]\nMINISTÉRIO DA EDUCAÇÃO \n UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE \n \nP á g i n a 11 | 14 \n \n2o. Profa. Dra. Helenice Vital \n3o. Dra. Evelyn da Rocha Mendes Pereira \n4o. Profa. Dra. Ana Paula Linhares Pereira \n5o. MSc. Dhulya Rafaelly das Chagas Rocha \n6o. MSc. Andressa Lima Ferreira \n \n5.4 A seleção seguirá o seguinte cronograma: \nETAPA \nINÍCIO \nFIM \nInscrições \n25/09/2026 \n29/09/2026 \nAnálise do currículo \n30/09/2026 \n30/09/2026 \nEntrevistas \n30/09/2026 \n01/10/2026 \nResultado final \n01/10/2026 \n02/10/2026 \n \n6. DA VEDAÇÃO \n \n6.1 \nPara os fins do art. 151 da Resolução 001/2022 - CONSPE/CONSAD ficam vedadas: \n \nI A concessão de bolsas para o cumprimento de atividades regulares de magistério de graduação e \npós-graduação; \nII A concessão de bolsas a servidores a título de retribuição pelo desempenho de funções \ncomissionadas; \nIII A concessão de bolsas a servidores técnico-administrativos a título de retribuição pelo \ndesempenho de atividades administrativas inerentes ao cargo; \nIV A concessão de bolsas a servidores pela participação nos conselhos das Fundações de Apoio; \n \nV A cumulatividade do pagamento da Gratificação por Encargo de Curso e Concurso, de que trata o \nart. 76-A da Lei no 8.112/90 com a concessão de bolsas para a mesma atividade; \n \nVI O pagamento de bolsas que caracterizem contraprestação de serviços (Solução de Consulta 140 - \nCOSIT - Receita Federal, de 21 de setembro de 2021); \n \nVII \nA concessão de bolsas a cônjuge, companheiro ou parente em linha reta, colateral ou por\n\n[Página 12]\nMINISTÉRIO DA EDUCAÇÃO \n UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE \n \nP á g i n a 12 | 14 \n \nafinidade do coordenador e vice-coordenador do projeto (Súmula Vinculante STF no 13); \nVIII \nO pagamento de bolsa para qualquer pessoa que tenha vínculo empregaticio com a Fundação \nde Apoio; \nIX O pagamento de bolsas para servidores de forma concomitante com a subcontratação irregular de \npessoas físicas e jurídicas que executem efetivamente o objeto do contrato; \n6.2 Além das vedações descritas no item 6.1 devem ser observadas, também, as normas contidas nas \nlegislações vigentes. \n \n7. DA DIVULGAÇÃO DO RESULTADO \n \nA lista de classificação dos(as) candidatos(as) selecionados(as) será publicada no endereço eletrônico: \n(https://ggemma-ufrn.com/); e também por envio de e-mail aos candidatos participantes da seleção. \n \n8. DA CONVOCAÇÃO \n \nOs candidatos aprovados no processo seletivo serão convocados na ordem de classificação, observando \no número de vagas, devendo se apresentar à coordenação do projeto no dia 02 de outubro de 2026. \n \n9. DA VIGÊNCIA \n \nEste processo seletivo se encerrará tão logo o candidato seja aprovado, a contar a partir da data da \ndivulgação do resultado. \n \n10. DAS DISPOSIÇÕES FINAIS \n \n10.1. Os casos não contemplados neste edital serão resolvidos mediante deliberação da comissão de \nseleção; \n10.2. Para informações adicionais, contatar (ggemmaufrn@gmail.com). \n \n \nNatal, 25 de setembro de 2026. \n \n \nProf. Helenice Vital \nMatrícula 2218779 \nCoordenadora do Projeto Ecologia de foraminíferos \nbentônicos do manguezal, plataforma, talude e sopé \ncontinentais da bacia Foz do Amazonas\n\n[Página 13]\nMINISTÉRIO DA EDUCAÇÃO \n UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE \n \nP á g i n a 13 | 14 \n \n \n \n \n \n \n \nANEXO I \n \nEDITAL DE PROCESSO SELETIVO PARA BOLSAS 01/2026 – ECOLOGIA DE FORAMINÍFEROS BENTÔNICOS \nDO MANGUEZAL, PLATAFORMA, TALUDE E SOPÉ CONTINENTAIS DA BACIA FOZ DO AMAZONAS. \n \nFORMULÁRIO PROCESSO SELETIVO PARA BOLSA DE PESQUISA \n \nO Projeto de Pesquisa “Ecologia de foraminíferos bentônicos do manguezal, plataforma, talude e sopé \ncontinentais da bacia Foz do Amazonas”, sob responsabilidade de sua coordenadora Profa. Helenice Vital \n(Departamento de Geologia da Universidade Federal do Rio Grande do Norte - UFRN), torna público a \nabertura de edital para o processo de seleção de bolsistas estudantes de graduação. \n \nNome completo: \n \nEmail: \n \nContato Telefônico/Whatsapp: \n \nEndereço completo: \n \nLink do CV Lattes: \n \nDescrever sua experiência, habilidades e conhecimentos sobre as atividades: \n \nLocal de atuação de bolsa que está concorrendo: \n( ) Museu Paraense Emílio Goeldi/PA \n( ) Laboratório de Geologia e Geofísica Marinha e Monitoramento Ambiental (GGEMMA) \n \nInformações adicionais:\n\n[Página 14]\nMINISTÉRIO DA EDUCAÇÃO \n UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE \n \nP á g i n a 14 | 14 \n \nANEXO II \n \nEDITAL DE PROCESSO SELETIVO PARA BOLSAS 01/2026 – ECOLOGIA DE FORAMINÍFEROS BENTÔNICOS \nDO MANGUEZAL, PLATAFORMA, TALUDE E SOPÉ CONTINENTAIS DA BACIA FOZ DO AMAZONAS. \n \nSolicitação de inscrição no Edital XX/2026 de Processo Seletivo para bolsista no Projeto de pesquisa e \ninovação “Ecologia de foraminíferos bentônicos do manguezal, plataforma, talude e sopé continentais da \nbacia Foz do Amazonas”. \n \n \n \n \n \n \nEu,_______________________________________________________________, solicito inscrição para o \nlocal de atuação ________________________________ no referido Edital. Declaro que tenho conhecimento \ndos termos do Edital e aceito as condições estabelecidas no mesmo. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n________________________________________________ \nLocal, data e assinatura eletrônica"
+}

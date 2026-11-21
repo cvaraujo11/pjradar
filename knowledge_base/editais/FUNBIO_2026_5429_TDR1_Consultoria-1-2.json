@@ -1,0 +1,245 @@
+{
+  "id": 5429,
+  "entity": "FUNBIO",
+  "year": "2026",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PJ",
+  "status_window": "RECENTE_2026",
+  "score": 16.9,
+  "title": "TDR1_Consultoria-1-2.pdf",
+  "filename": "TDR1_Consultoria-1-2.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNBIO/2026/TDR1_Consultoria-1-2.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:00",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "2026",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "Objetivo: Definir a arquitetura técnica e de integração. \n• \nDefinição da arquitetura do Camunda no Azure \n• \nProvisionamento para eventual aumento de capacidade de atendimento a processos. \n• \nDefinição de padrões de integração e modelo de segurança \n• \nDefinição de estratégia de versionamento e CI/CD \n• \nMapeamento de funcionalidades de IA do Camunda para subsidiar análise conjunta do \nFUNBIO \n• \nApresentação formal de decisões técnicas ao FUNBIO para aprovação \n \nFase 3 – Implantação da Plataforma \nObjetivo: Implantar o ambiente Camunda. \n• \nInstalação e configuração do Camunda 8 (distribuição Enterprise all-in-one) \n• \nConfiguração de ambientes (dev/hml/prd) \n• \nConfiguração de autenticação, segurança, logs e monitoramento \n• \nCapacitação inicial da equipe do C3 sobre arquitetura Camunda \n \nFase 4 – Modelagem de Processos e Documentação \nObjetivo: Modelar processos e produzir documentação para implementação. \n• \nRodadas de reuniões com diretoria, coordenações, equipe operacional e TI para \ndetalhamento dos processos \n• \nLevantamento detalhado com áreas (jurídico, financeiro, compras, etc.) e parceiros \n(beneficiários, fornecedores) \n• \nModelagem AS-IS e TO-BE em BPMN\n\n[Página 15]\nFUNBIO – TDR Consultoria | Camunda 8 + Cérebro 3 \nPágina 15 \n• \nDefinição de regras de negócio, SLAs e alçadas \n• \nElaboração das ETIs para cada processo modelado \n• \nElaboração do guia de implementação e",
+    "escopo_e_entregaveis": "entregáveis, com pagamento vinculado à aceitação dos marcos \nconforme critérios da Seção 8. \nSincronização de ritmo: Considerando que o C3 está em construção, o cronograma deverá ser \nflexível. Reuniões semanais de sincronização entre a contratada e a equipe do C3 serão \nobrigatórias.",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Projeto",
+          "Implantação de motor de workflow corporativo"
+        ],
+        [
+          "Sistema",
+          "Cérebro 3 (C3)"
+        ],
+        [
+          "Ambiente",
+          "Microsoft Azure"
+        ],
+        [
+          "Contratante",
+          "FUNBIO – Fundo Brasileiro para a Biodiversidade"
+        ],
+        [
+          "Escopo",
+          "Consultoria – Fases 1 a 4"
+        ],
+        [
+          "Versão",
+          "0.1 — Rascunho"
+        ],
+        [
+          "Data",
+          "[DD/MM/AAAA]"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "DOCUMENTO EM VERSÃO PRELIMINAR (RASCUNHO) — Este Termo de Referência"
+        ],
+        [
+          "encontra-se em fase de elaboração e poderá sofrer alterações antes da sua versão final."
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Termo",
+          "",
+          "",
+          "Definição",
+          "",
+          ""
+        ],
+        [
+          "C3 (Cérebro 3)",
+          "",
+          "",
+          "",
+          "Sistema corporativo principal do FUNBIO, em construção, que atuará como",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "interface única de interação dos usuários com os processos de negócio.",
+          ""
+        ],
+        [
+          "C2 (Cérebro 2)",
+          "",
+          "",
+          "Versão anterior do sistema corporativo, ainda em operação para determinados processos.",
+          "",
+          ""
+        ],
+        [
+          "Camunda 8",
+          "",
+          "",
+          "",
+          "Plataforma de orquestração de processos baseada em BPMN. Licença",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Non-Commercial para ONGs.",
+          ""
+        ],
+        [
+          "BPMN",
+          "",
+          "",
+          "Business Process Model and Notation – notação padrão para modelagem de processos.",
+          "",
+          ""
+        ],
+        [
+          "Worker",
+          "",
+          "",
+          "",
+          "Componente de software que executa tarefas automatizadas dentro de um",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "processo Camunda.",
+          ""
+        ],
+        [
+          "ETI",
+          "",
+          "",
+          "Especificação Técnica de Integração – documento que detalha os requisitos técnicos para integração de cada processo entre Camunda e os demais sistemas.",
+          "",
+          ""
+        ],
+        [
+          "",
+          "TOTVS RM",
+          "",
+          "",
+          "Sistema ERP utilizado pelo FUNBIO.",
+          ""
+        ],
+        [
+          "Fluig",
+          "",
+          "",
+          "Plataforma de gestão de documentos e processos.",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Paradigma Solutions",
+          "",
+          "",
+          "Plataforma de compras do FUNBIO.",
+          ""
+        ],
+        [
+          "N8N",
+          "",
+          "",
+          "Ferramenta de automação de fluxos.",
+          "",
+          ""
+        ],
+        [
+          "",
+          "AS-IS / TO-BE",
+          "",
+          "",
+          "Estado atual e estado futuro desejado de um processo.",
+          ""
+        ],
+        [
+          "CI/CD",
+          "",
+          "",
+          "Integração Contínua / Entrega Contínua.",
+          "",
+          ""
+        ],
+        [
+          "",
+          "SSO",
+          "",
+          "",
+          "Single Sign-On – autenticação única entre sistemas.",
+          ""
+        ],
+        [
+          "SLA",
+          "",
+          "",
+          "Service Level Agreement – acordo de nível de serviço.",
+          "",
+          ""
+        ],
+        [
+          "IDP",
+          "",
+          "",
+          "",
+          "Intelligent Document Processing – processamento inteligente de",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "documentos com IA.",
+          ""
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nFUNBIO – TDR Consultoria | Camunda 8 + Cérebro 3 \nPágina 1 \n \n \n \nTERMO DE REFERÊNCIA (TDR) \nConsultoria Técnica Camunda 8 + Cérebro 3 \n \n \nProjeto \nImplantação de motor de workflow \ncorporativo \nSistema \nCérebro 3 (C3) \nAmbiente \nMicrosoft Azure \nContratante \nFUNBIO – Fundo Brasileiro para a \nBiodiversidade \nEscopo \nConsultoria – Fases 1 a 4 \nVersão \n0.1 — Rascunho \nData \n[DD/MM/AAAA]\n\n[Página 2]\nFUNBIO – TDR Consultoria | Camunda 8 + Cérebro 3 \nPágina 2 \nDOCUMENTO EM VERSÃO PRELIMINAR (RASCUNHO) — Este Termo de Referência \nencontra-se em fase de elaboração e poderá sofrer alterações antes da sua versão final. \n1. GLOSSÁRIO \nPara fins deste documento, aplicam-se as seguintes definições: \nTermo \nDefinição \nC3 (Cérebro 3) \nSistema corporativo principal do FUNBIO, em construção, que atuará como \ninterface única de interação dos usuários com os processos de negócio. \nC2 (Cérebro 2) \nVersão anterior do sistema corporativo, ainda em operação para \ndeterminados processos. \nCamunda 8 \nPlataforma de orquestração de processos baseada em BPMN. Licença \nNon-Commercial para ONGs. \nBPMN \nBusiness Process Model and Notation – notação padrão para modelagem \nde processos. \nWorker \nComponente de software que executa tarefas automatizadas dentro de um \nprocesso Camunda. \nETI \nEspecificação Técnica de Integração – documento que detalha os requisitos \ntécnicos para integração de cada processo entre Camunda e os demais \nsistemas. \nTOTVS RM \nSistema ERP utilizado pelo FUNBIO. \nFluig \nPlataforma de gestão de documentos e processos. \nParadigma Solutions \nPlataforma de compras do FUNBIO. \nN8N \nFerramenta de automação de fluxos. \nAS-IS / TO-BE \nEstado atual e estado futuro desejado de um processo. \nCI/CD \nIntegração Contínua / Entrega Contínua. \nSSO \nSingle Sign-On – autenticação única entre sistemas. \nSLA \nService Level Agreement – acordo de nível de serviço. \nIDP \nIntelligent Document Processing – processamento inteligente de \ndocumentos com IA. \n \n2. CONTEXTO E JUSTIFICATIVA \nO FUNBIO possui processos institucionais distribuídos entre diversas áreas (gerência, jurídico, \ncompras, contratos, administração, contabilidade e financeiro) e que envolvem também parceiros \nexternos, como beneficiários e fornecedores. Parte significativa desses fluxos ocorre fora dos \nsistemas corporativos, principalmente por meio de troca de e-mails, o que gera baixa \nrastreabilidade, risco operacional elevado, dependência de comunicação informal e falta de \npadronização. \nAlém disso, um mesmo processo frequentemente tramita entre múltiplos sistemas (C2, C3, \nTOTVS RM, Paradigma Solutions, Fluig) sem que exista uma visão unificada de onde o processo \nse encontra, em qual tarefa está e qual sistema está executando a etapa atual. Essa falta de \ntransparência dificulta o acompanhamento por gestores e usuários, gera retrabalho e impede a \nidentificação de gargalos entre sistemas. \nA adoção do Camunda 8 permitirá transformar o C3 em uma plataforma integrada de \norquestração de processos, com visão ponta a ponta e controle centralizado.\n\n[Página 3]\nFUNBIO – TDR Consultoria | Camunda 8 + Cérebro 3 \nPágina 3 \n2.1 Equipe Interna \nO FUNBIO dispõe de equipe interna de desenvolvimento responsável pelos sistemas \ncorporativos. O sistema Cérebro 3 encontra-se em fase de construção. A equipe interna não \npossui experiência prévia com a arquitetura do Camunda nem com os requisitos técnicos \nnecessários para a integração entre os dois sistemas. Diante disso, a contratada deverá atuar de \nforma consultiva junto à equipe do C3, fornecendo especificações técnicas detalhadas e \norientação contínua. \n2.2 Premissa Arquitetural \n• \nC3: interface única de interação dos usuários. \n• \nCamunda: motor de orquestração, operando de forma transparente para o usuário final. \n2.3 Estrutura do Projeto \nEste TDR cobre as Fases 1 a 4 do projeto (Consultoria, Capacitação e Implantação da \nPlataforma). A fase de implementação dos processos (Fases 5 a 7: automação, integração, \nmonitoramento e capacitação avançada) será objeto de contratação específica (TDR de \nImplementação), que poderá ser executada pela mesma empresa ou por terceiro. Por esse \nmotivo, os entregáveis deste TDR deverão ter nível de detalhe suficiente para permitir a \ncontinuidade do projeto sem dependência da equipe original. \nImportante: A documentação técnica produzida nesta etapa (ETIs, guia de implementação, \nmapa de integrações) será utilizada pela equipe interna do FUNBIO para iniciar o \ndesenvolvimento das adaptações necessárias nas APIs e sistemas internos (C2, C3, TOTVS \nRM, Paradigma Solutions) antes do início da segunda etapa de contratação. Dessa forma, \nquando a fase de implementação (Fases 5 a 7) tiver início, os sistemas internos já estarão \npreparados para a integração com o Camunda, reduzindo riscos de atraso e dependências entre \nequipes.\n\n[Página 4]\nFUNBIO – TDR Consultoria | Camunda 8 + Cérebro 3 \nPágina 4 \n3. OBJETIVO \n3.1 Objetivo Geral \nContratar empresa especializada para consultoria técnica em Camunda 8, incluindo diagnóstico \ndo cenário atual, definição da arquitetura de integração com o C3, implantação da plataforma \nCamunda nos ambientes do FUNBIO e modelagem dos processos de negócio a serem \nautomatizados. \n3.2 Objetivos Específicos \n1. Realizar diagnóstico do cenário atual de processos e sistemas do FUNBIO. \n2. Definir e documentar a arquitetura de integração entre Camunda 8 e C3, incluindo \npadrões de integração, autenticação, resiliência e monitoramento. \n3. Implantar o Camunda 8 em ambiente Azure com ambientes de desenvolvimento, \nhomologação e produção. \n4. Modelar no mínimo 10 processos na primeira fase (AS-IS e TO-BE em BPMN), incluindo \nprocessos realizados por e-mail. \n5. Produzir documentação técnica e funcional em nível de detalhe suficiente para que a \nequipe interna do FUNBIO possa iniciar as adaptações nos sistemas internos antes da \nsegunda etapa, e para que a fase de implementação possa ser executada por equipe \ninterna ou terceira. \n6. Mapear funcionalidades de IA do Camunda e apresentar mapeamento detalhado para \nsubsidiar a análise conjunta do FUNBIO sobre o uso de IA no projeto. \n7. Capacitar a equipe interna nos conceitos fundamentais de Camunda e na arquitetura \ndefinida.\n\n[Página 5]\nFUNBIO – TDR Consultoria | Camunda 8 + Cérebro 3 \nPágina 5 \n4. ARQUITETURA FUNCIONAL (CAMUNDA + C3) \nEsta seção define os princípios arquiteturais que regem a integração entre Camunda e C3. Toda \nimplementação futura deverá respeitar estes princípios. \n4.1 Interface do Usuário \nPara os usuários finais, a única interface de interação com os processos será o Cérebro 3. O \nCamunda não será exposto diretamente a esses usuários. Todas as interações com tarefas \nhumanas (aprovações, preenchimento de formulários, consultas) ocorrerão exclusivamente no \nC3. \nO C3 poderá exibir componentes visuais do Camunda de forma embarcada, incluindo: \n• \nVisualização de fluxo BPMN, status de processo e outros componentes de \nacompanhamento. \n• \nFormulários do Camunda para preenchimento pelo usuário, desde que estejam \ntotalmente integrados ao C3 e com personalização visual para manter a identidade e \naparência do Cérebro. \n• \nRelatórios e dashboards gerados pelo Camunda (ex: Optimize), caso sejam criados na \nplataforma, exibidos de forma integrada no C3. \nA viabilidade técnica de cada componente embarcado deverá ser comprovada na Fase 2. A \ndecisão sobre quais componentes embutir será do FUNBIO. \nAcesso administrativo: As ferramentas administrativas e de operação do Camunda (Operate, \nOptimize, Identity e demais componentes de gestão) poderão ser acessadas diretamente pelos \nadministradores do Camunda, fora do C3. Esse acesso é restrito à equipe técnica/administrativa \ne não se aplica a usuários finais. \n4.2 Execução e Orquestração \n• \nO Camunda atuará como motor de orquestração, controlando fluxo, regras e estados. \n• \nProcessos suportarão execução híbrida: início por usuário (C3), API ou eventos; \nconclusão por usuário, sistemas ou automações. \n• \nSuporte a execução de tarefas em paralelo e com dependências. \n4.3 Acompanhamento de Processos \nPremissa fundamental: Um mesmo processo pode tramitar entre múltiplos sistemas (C2, C3, \nTOTVS RM, Paradigma Solutions, Fluig, serviços externos) ao longo da sua execução. O \nCamunda, como motor de orquestração, deverá fornecer ao C3 — por meio de seus \ncomponentes e APIs — transparência total sobre a localização e o status do processo em cada \nsistema. O usuário, acessando o C3, deve ser capaz de saber a qualquer momento onde seu \nprocesso está, em qual tarefa, em qual sistema e quem é o responsável — e essas informações \nserão providas pelo Camunda. \n \nDisponibilidade de dados: Além dos componentes visuais, os dados dos processos \ngerenciados pelo Camunda (status, histórico, variáveis, métricas, eventos) deverão estar \ndisponíveis para o FUNBIO por meio de APIs ou outros mecanismos de acesso a dados, de \nforma que possam ser consumidos pelo Cérebro 3 e por outras ferramentas do FUNBIO \nconforme necessidade. A solução não poderá limitar o acesso aos dados apenas a componentes \nvisuais do Camunda.\n\n[Página 6]\nFUNBIO – TDR Consultoria | Camunda 8 + Cérebro 3 \nPágina 6 \nAtravés dos componentes do Camunda integrados ao C3 e das APIs de dados, deverá ser \npossível a visualização completa dos processos com rastreabilidade ponta a ponta entre todos \nos sistemas e setores envolvidos, incluindo: \nVisão geral do processo: \n• \nStatus do processo (em andamento, concluído, erro, aguardando ação). \n• \nIdentificação clara de qual sistema está executando a tarefa atual (ex: C3, TOTVS RM, \nParadigma Solutions, Fluig, serviço externo). \n• \nQual a tarefa específica em execução naquele sistema e quem é o responsável. \n• \nCaminho completo que o processo já percorreu entre os sistemas (ex: iniciou no C3 → \npassou pelo TOTVS RM → está no Paradigma Solutions → voltará ao C3). \n• \nHistórico completo de execução com registro de cada sistema, setor e timestamp de \ntransição. \nControle de SLA e prazos: \n• \nSLA por etapa com indicação visual (no prazo, alerta, atrasado), tempo \ndecorrido/restante. \n• \nRegistro de onde ocorreu atraso (sistema e setor) e escalonamento automático. \nVisão de progresso: \n• \nEtapas concluídas e pendentes, em qual sistema/setor cada etapa pendente será \nexecutada. \nVisão por setor/área: \n• \nPainel por setor: processos em andamento, concluídos e atrasados no setor. \n• \nVolumetria por pessoa: carga de trabalho individual (tarefas pendentes, em andamento, \nconcluídas). \nVisualização do fluxo: \n• \nRepresentação visual do progresso. A forma de representação será definida na Fase 2. \n4.4 Sincronização e Responsabilidades de Dados \nA definição de responsabilidades de dados entre os sistemas envolvidos (C3, Camunda, C2, \nTOTVS RM, Paradigma Solutions, Fluig) deverá ser mapeada e formalizada durante a Fase 2 \n(Arquitetura da Solução). Não há premissa pré-definida sobre qual sistema é mestre de dados — \nessa definição será resultado da análise arquitetural. \nA contratada deverá apresentar proposta de divisão de responsabilidades de dados, incluindo: \n• \nQual sistema será mestre de dados para cada tipo de informação (formulários, variáveis \nde processo, estados, histórico, documentos). \n• \nDireção do fluxo de dados entre cada par de sistemas (quem escreve, quem lê). \n• \nEstratégia de sincronização (frequência, mecanismo, tratamento de conflitos). \n• \nRequisito de sincronização em tempo real ou próximo disso para dados críticos de \nacompanhamento de processos. \n• \nTratamento de consistência em caso de falha de comunicação entre sistemas. \n \nO mapeamento de responsabilidades de dados será formalizado como parte do Documento de \nArquitetura (entregável da Fase 2) e a decisão final será do FUNBIO. \n4.5 Identidade e Autenticação \n• \nAutenticação exclusivamente no C3. O Camunda reconhecerá a identidade de forma \ntransparente.\n\n[Página 7]\nFUNBIO – TDR Consultoria | Camunda 8 + Cérebro 3 \nPágina 7 \n• \nMecanismo técnico (SSO, token relay ou outro) a ser definido na Fase 2. \n4.6 Alçadas de Aprovação \nAlçadas baseadas em valor, papel/perfil, área e regras dinâmicas. Configuráveis, não fixas em \ncódigo. \n4.7 SLA por Etapa \n• \nDefinição de SLA por etapa, monitoramento de tempo, alertas e escalonamento \nautomático.\n\n[Página 8]\nFUNBIO – TDR Consultoria | Camunda 8 + Cérebro 3 \nPágina 8 \n5. ESCOPO DOS SERVIÇOS \n5.1 Arquitetura e Planejamento \n• \nDefinição da arquitetura da solução Camunda no Azure. \n• \nDefinição de padrões de integração, segurança e autenticação. \n• \nProvisionamento para eventual aumento de capacidade de atendimento a processos. \n• \nPlanejamento da adoção progressiva da plataforma. \n• \nApresentação formal das decisões técnicas ao FUNBIO para aprovação. \n5.2 Implantação do Camunda \n• \nInstalação e configuração do Camunda 8 Self-Managed Enterprise (distribuição all-in-\none), utilizando a licença Non-Commercial. \n• \nConfiguração de ambientes: desenvolvimento, homologação e produção. \n• \nConfiguração de monitoramento, observabilidade, logs e auditoria. \n• \nIntegração com identidade (Azure AD / Azure B2C). \nNota: Toda a implantação será realizada na infraestrutura do FUNBIO. \n5.3 Modelagem de Processos (Consultoria BPM) \nA contratada deverá conduzir diversas rodadas de reuniões e entrevistas com os diferentes \nníveis hierarquícos do FUNBIO para compreender a visão estratégica, as necessidades \noperacionais e as expectativas de cada área: \n• \nDiretoria e gerência: visão estratégica, prioridades institucionais, expectativas de \ngovernança e indicadores de resultado. \n• \nCoordenações e lideranças de área: processos sob sua responsabilidade, gargalos, \nregras de negócio, alçadas e SLAs. \n• \nEquipe operacional: rotina diária, dificuldades práticas, fluxos informais (e-mail), \ninterações com parceiros (beneficiários e fornecedores). \n• \nEquipe técnica (TI): sistemas atuais, integrações, limitações técnicas e requisitos de \nsegurança. \n \nAtividades de modelagem: \n• \nLevantamento de processos existentes (AS-IS), incluindo fluxos por e-mail. \n• \nDesenho de processos futuros (TO-BE) e modelagem em BPMN. \n• \nDefinição de regras de negócio, alçadas e SLAs por etapa. \n• \nQuantidade: mínimo de 10 processos na primeira fase. \n \nCritérios de priorização: \n• \nImpacto operacional, risco atual, complexidade de implementação e valor estratégico. \nA priorização será definida pelo FUNBIO, com apoio da contratada na elaboração da matriz \nimpacto x esforço como ferramenta de suporte à decisão. \n5.4 Especificações Técnicas para Implementação \nConsiderando que a fase de implementação poderá ser executada por empresa distinta, e que a \nequipe interna do FUNBIO utilizará esta documentação para desenvolver as adaptações nas \nAPIs e sistemas internos antes do início da segunda etapa, a contratada deverá produzir \ndocumentação técnica detalhada e autossuficiente:\n\n[Página 9]\nFUNBIO – TDR Consultoria | Camunda 8 + Cérebro 3 \nPágina 9 \n• \nEspecificações Técnicas de Integração (ETI) para cada processo: endpoints/APIs, \npayloads, eventos, modelo de dados, autenticação e fluxo de sincronização. \n• \nDocumento de arquitetura completo com diagramas, decisões técnicas justificadas e \npadrões. \n• \nGuia de implementação: padrões de desenvolvimento de workers, conectores e testes. \n• \nEspecificação funcional de cada processo: regras de negócio, SLAs, alçadas e exceções. \n• \nRequisitos técnicos para dashboards e relatórios: dados necessários, visões por \nsistema/setor/pessoa, KPIs. \n• \nMapa de integrações com todos os sistemas, responsabilidades e dependências. \n• \nMapa de tramitação entre sistemas para cada processo: quais sistemas são envolvidos \nem cada etapa, em que ordem, e quais informações de status cada sistema deve reportar \nao C3 para garantir transparência total. \n• \nEspecificação da divisão de responsabilidades nas integrações: o que deve ser feito no \nlado Camunda (workers, conectores) vs. adaptações nos sistemas internos do FUNBIO \nvs. integrações com serviços de terceiros (Adobe Sign, e-mail, APIs externas). \n5.5 Avaliação de Funcionalidades de Inteligência Artificial \nO Camunda 8 disponibiliza funcionalidades nativas de IA. O C3 também possui funcionalidades \npróprias de análise de documentos. A contratada deverá mapear as funcionalidades de IA \ndisponíveis no Camunda e apresentá-las ao FUNBIO. Com base nessa análise, e considerando \nas funcionalidades de IA já existentes no C3, o FUNBIO realizará uma avaliação conjunta para \ndecidir se e onde a IA será utilizada — no Camunda, no C3, em ambos ou em nenhum — de \nacordo com as necessidades de cada processo. \nFuncionalidades a serem avaliadas: \n• \nProcessamento Inteligente de Documentos (IDP): extração automatizada com IA. \nDescrição de capacidades e limitações para subsidiar análise conjunta do FUNBIO. \n• \nAgentes de IA (AI Agent Connector): automação de triagem, classificação e suporte. \n• \nFEEL Copilot: assistente de IA para regras de negócio. \nDiretrizes: \n• \nAdoção não obrigatória na primeira fase, mas avaliação de viabilidade é obrigatória. \n• \nApós a apresentação das funcionalidades de IA do Camunda pela contratada, o FUNBIO \nrealizará análise conjunta considerando também as capacidades do C3, para decidir se \nhaverá uso de IA e em qual plataforma. Essa decisão será exclusiva do FUNBIO. \n• \nCustos recorrentes de cloud para IA deverão ser estimados separadamente. \n5.6 Capacitação e Treinamento \nA contratada deverá realizar treinamentos ao longo das Fases 1 a 4, garantindo que a equipe do \nFUNBIO acompanhe a evolução do projeto e esteja preparada para a fase de implementação: \nFase 1 – Introdução: \n• \nTreinamento introdutório sobre BPMN, conceitos de orquestração de processos e visão \ngeral do Camunda 8. \nFase 2 – Arquitetura: \n• \nCapacitação técnica sobre a arquitetura do Camunda 8, seus componentes (Zeebe, \nOperate, Tasklist, Optimize, Identity, entre outros que se façam necessários ao projeto) e \nrequisitos de integração, direcionada à equipe do C3 e à equipe de TI. \n• \nTreinamento sobre os padrões de integração e a arquitetura definida. \nFase 3 – Plataforma:\n\n[Página 10]\nFUNBIO – TDR Consultoria | Camunda 8 + Cérebro 3 \nPágina 10 \n• \nTreinamento prático na operação e administração do ambiente Camunda implantado e \nseus componentes de monitoramento e gestão. \nFase 4 – Modelagem: \n• \nTreinamento em modelagem BPMN avançada e uso do Web Modeler/Desktop Modeler. \n• \nSessões de transferência de conhecimento sobre cada processo modelado, ETIs e guia \nde implementação. \n• \nCapacitação nas funcionalidades de IA avaliadas (se aplicável).\n\n[Página 11]\nFUNBIO – TDR Consultoria | Camunda 8 + Cérebro 3 \nPágina 11 \n6. RESPONSABILIDADES \n6.1 Contratada \n• \nDiagnóstico do cenário atual e levantamento de processos. \n• \nDefinição e documentação da arquitetura da solução. \n• \nImplantação e configuração do Camunda 8 nos ambientes do FUNBIO. \n• \nConsultoria BPM: modelagem AS-IS/TO-BE de processos. \n• \nElaboração de ETIs, guia de implementação e toda documentação técnica para a fase de \nimplementação. \n• \nApoio técnico consultivo contínuo à equipe de desenvolvimento do C3. \n• \nCapacitação e treinamento da equipe ao longo de todas as fases (BPMN, arquitetura, \noperação, modelagem avançada). \n6.2 FUNBIO \n• \nDisponibilização e gestão da infraestrutura Azure. \n• \nParticipação ativa nas decisões técnicas e arquiteturais. \n• \nValidação de entregáveis e aprovação de processos modelados. \n• \nAcesso aos sistemas internos e áreas de negócio para levantamento. \n• \nDisponibilização de profissionais dos diversos níveis hierárquicos (diretoria, \ncoordenações, equipe operacional e TI) para participação nas reuniões e entrevistas de \nlevantamento. \n• \nApoio na modelagem e validação de processos junto às áreas. \n7. LICENCIAMENTO DO CAMUNDA \nO FUNBIO já obteve a licença Camunda 8 Self-Managed Non-Commercial License junto à \nCamunda. Esta licença concede acesso completo a todas as funcionalidades Enterprise, sem \ncusto. \nA contratada deverá confirmar que a proposta técnica está integralmente aderente à licença \nNon-Commercial obtida pelo FUNBIO. \nContingência: Caso a licença seja revogada durante a vigência do contrato, a contratada \ndeverá apresentar análise de impacto e alternativas em até 15 dias úteis.\n\n[Página 12]\nFUNBIO – TDR Consultoria | Camunda 8 + Cérebro 3 \nPágina 12 \n8. ENTREGÁVEIS E CRITÉRIOS DE ACEITE \nFase \nEntregável \nCritério de Aceite \nFase 1 \nDocumento de diagnóstico (AS-\nIS) \nAprovado pelas áreas de negócio envolvidas \n \nRelatório de reuniões e \nentrevistas \nRegistro de todas as reuniões realizadas \n(diretoria, coordenações, operação, TI) com \nparticipantes, achados e visão estratégica \nconsolidada \n \nLista de processos priorizados \nMatriz impacto x esforço, aprovada pelo FUNBIO \n \nPlano de implantação e roadmap \nCronograma detalhado com marcos, aprovado \npelo FUNBIO \n \nMapeamento de oportunidades \nde IA \nLista de processos candidatos à IA, com \njustificativa \n \nTreinamento introdutório \nrealizado \nTreinamento em BPMN e Camunda para equipe \ninterna; material entregue \nFase 2 \nDocumento de arquitetura \nTodos os componentes, integrações e \nambientes; validado pela equipe técnica \n \nMapeamento de \nresponsabilidades de dados \nDefinição de sistema mestre por tipo de \ninformação, direção de fluxo de dados, \nestratégia de sincronização e consistência; \naprovado pelo FUNBIO \n \nDiagrama de arquitetura \nDiagrama com visão de contexto, componentes \ne integrações; validado pela equipe técnica \n \nPadrões técnicos definidos \nDocumento formal de padrões de integração, \nnomenclatura, segurança \n \nRegistro de decisões técnicas \nTodas as decisões arquiteturais com \njustificativas; aprovado pelo FUNBIO \n \nMapeamento de funcionalidades \nde IA do Camunda \nDocumento detalhando funcionalidades de IA do \nCamunda, capacidades, limitações, requisitos de \ninfraestrutura e custos estimados, para subsidiar \nanálise conjunta do FUNBIO \n \nCapacitação técnica em \narquitetura \nTreinamento sobre arquitetura Camunda e \npadrões de integração para equipe C3 e TI; \nmaterial entregue \nFase 3 \nAmbiente Camunda operacional \n3 ambientes (dev/hml/prd) funcionais, \nmonitoramento ativo, integração com AD \n \nTreinamento de operação e \nadministração \nTreinamento prático nos componentes de \noperação, monitoramento e gestão do Camunda; \nequipe apta a operar o ambiente \nFase 4 \nProcessos modelados em BPMN \nMínimo 10 processos com documentação; \naprovados pelas áreas de negócio \n \nETIs por processo \nEndpoints, payloads, eventos, fluxo de dados; \nsuficiente para implementação por terceiro \n \nGuia de implementação \nPadrões de workers, conectores, testes; \nvalidado pela equipe técnica \n \nRequisitos de dashboards \nVisões por sistema/setor/pessoa, KPIs; validado \npelas áreas de negócio \n \nMapa de integrações \nSistemas, responsabilidades e dependências; \nvalidado pela equipe técnica\n\n[Página 13]\nFUNBIO – TDR Consultoria | Camunda 8 + Cérebro 3 \nPágina 13 \n \nTransferência de conhecimento e \ntreinamento em modelagem \nTantas sessões quantas forem necessárias \nsobre processos modelados, ETIs e modelagem \nBPMN avançada, até que a equipe esteja apta a \nevoluir processos de forma autônoma\n\n[Página 14]\nFUNBIO – TDR Consultoria | Camunda 8 + Cérebro 3 \nPágina 14 \n9. ETAPAS DE EXECUÇÃO \nFase 1 – Diagnóstico e Planejamento \nObjetivo: Entendimento do cenário atual e definição da estratégia. \n• \nReuniões com diretoria e gerência para compreensão da visão estratégica e prioridades \ninstitucionais \n• \nEntrevistas com coordenações e lideranças de área para mapeamento de processos e \ngargalos \n• \nEntrevistas com equipe operacional para entendimento de rotinas, fluxos informais e \ninterações com parceiros \n• \nReuniões com equipe técnica (TI) para levantamento de sistemas, integrações e \nlimitações \n• \nLevantamento do ambiente atual, sistemas e integrações \n• \nLevantamento de processos existentes, incluindo fluxos por e-mail \n• \nIdentificação de oportunidades de centralização \n• \nDefinição de visão de adoção e priorização de processos \n• \nIdentificação preliminar de oportunidades de IA \n \nFase 2 – Arquitetura da Solução \nObjetivo: Definir a arquitetura técnica e de integração. \n• \nDefinição da arquitetura do Camunda no Azure \n• \nProvisionamento para eventual aumento de capacidade de atendimento a processos. \n• \nDefinição de padrões de integração e modelo de segurança \n• \nDefinição de estratégia de versionamento e CI/CD \n• \nMapeamento de funcionalidades de IA do Camunda para subsidiar análise conjunta do \nFUNBIO \n• \nApresentação formal de decisões técnicas ao FUNBIO para aprovação \n \nFase 3 – Implantação da Plataforma \nObjetivo: Implantar o ambiente Camunda. \n• \nInstalação e configuração do Camunda 8 (distribuição Enterprise all-in-one) \n• \nConfiguração de ambientes (dev/hml/prd) \n• \nConfiguração de autenticação, segurança, logs e monitoramento \n• \nCapacitação inicial da equipe do C3 sobre arquitetura Camunda \n \nFase 4 – Modelagem de Processos e Documentação \nObjetivo: Modelar processos e produzir documentação para implementação. \n• \nRodadas de reuniões com diretoria, coordenações, equipe operacional e TI para \ndetalhamento dos processos \n• \nLevantamento detalhado com áreas (jurídico, financeiro, compras, etc.) e parceiros \n(beneficiários, fornecedores) \n• \nModelagem AS-IS e TO-BE em BPMN\n\n[Página 15]\nFUNBIO – TDR Consultoria | Camunda 8 + Cérebro 3 \nPágina 15 \n• \nDefinição de regras de negócio, SLAs e alçadas \n• \nElaboração das ETIs para cada processo modelado \n• \nElaboração do guia de implementação e requisitos de dashboards \n• \nElaboração do mapa de integrações \n• \nSessões de transferência de conhecimento sobre arquitetura e processos \n \n10. MODELO DE EXECUÇÃO \nO projeto será executado por entregáveis, com pagamento vinculado à aceitação dos marcos \nconforme critérios da Seção 8. \nSincronização de ritmo: Considerando que o C3 está em construção, o cronograma deverá ser \nflexível. Reuniões semanais de sincronização entre a contratada e a equipe do C3 serão \nobrigatórias. \n11. PRAZO \nO prazo estimado para execução das Fases 1 a 4 é de 1 a 3 meses, a ser detalhado na proposta \ntécnica. \n12. CONDIÇÕES DE PAGAMENTO \nPagamento por marcos, vinculado à aprovação dos entregáveis: \nFase \n% do Valor Total \nFase 1 – Diagnóstico e Planejamento \n15% \nFase 2 – Arquitetura da Solução \n25% \nFase 3 – Implantação da Plataforma \n20% \nFase 4 – Modelagem e Documentação \n40%\n\n[Página 16]\nFUNBIO – TDR Consultoria | Camunda 8 + Cérebro 3 \nPágina 16 \n13. REQUISITOS TÉCNICOS DA CONTRATADA \n13.1 Experiência Obrigatória \n• \nExperiência comprovada com Camunda 8 (mínimo de 3 anos de experiência). \n• \nExperiência em BPMN e gestão de processos corporativos. \n• \nExperiência em integrações corporativas complexas. \n• \nExperiência em arquitetura em nuvem Azure. \n13.2 Diferenciais \n• \nExperiência com componentes Enterprise do Camunda 8 (Operate, Optimize, Tasklist, \nIdentity, entre outros). \n• \nExperiência com funcionalidades de IA do Camunda (IDP, AI Agent Connector). \n• \nExperiência com React, Next.js e .NET (tecnologias do Cérebro 3). \n• \nCertificações Camunda. \n14. SEGURANÇA E GOVERNANÇA \n• \nTodas as decisões técnicas e arquiteturais deverão ser formalmente apresentadas, \njustificadas e aprovadas pelo FUNBIO antes da implementação. Nenhuma decisão \nestruturante poderá ser implementada sem aprovação prévia por escrito. \n• \nAcesso aos ambientes compartilhado com a equipe interna desde o início. \n• \nConformidade com LGPD. \n• \nIntegração com identidade (Azure AD / Azure B2C). \n15. PROPRIEDADE INTELECTUAL \nTodos os artefatos desenvolvidos no âmbito deste contrato serão de propriedade exclusiva do \nFUNBIO e deverão ser entregues integralmente. Não será permitida dependência de \nferramentas, acessos ou ambientes exclusivos da contratada. \n \nA entrega deverá incluir, no mínimo: \n• \nModelos de processos (BPMN), documentação técnica e funcional, ETIs, configurações \ndo ambiente Camunda e guias de implementação. \n• \nTodo o código-fonte produzido, incluindo workers, conectores, scripts e automações, \nacompanhado de todas as bibliotecas e dependências necessárias ao pleno \nfuncionamento. \n• \nCredenciais e acessos dedicados e exclusivos do FUNBIO para todos os serviços, \ncomponentes e ferramentas utilizados no projeto. \n• \nDesign System, fluxos de processo e qualquer artefato produzido em ferramentas como \nFigma, Miro ou similares, entregues em formato aberto e editável pelo FUNBIO. \n• \nConfigurações de monitoramento, pipelines de CI/CD, dashboards e relatórios. \n• \nQuaisquer outras licenças, acessos ou componentes necessários ao pleno \nfuncionamento e à evolução da solução pelo FUNBIO. \n16. GARANTIA\n\n[Página 17]\nFUNBIO – TDR Consultoria | Camunda 8 + Cérebro 3 \nPágina 17 \nApós a conclusão da Fase 4 e aceite final, a contratada deverá prestar suporte por 30 dias para \nesclarecimento de dúvidas sobre a documentação entregue, garantindo que a equipe \nresponsável pela implementação (interna ou terceira) tenha condições de dar continuidade ao \nprojeto. \n17. PENALIDADES E RESCISÃO \n17.1 Qualidade \nEntregáveis rejeitados por não atenderem aos critérios de aceite deverão ser corrigidos \nconforme os prazos abaixo, sem custo adicional: \n• Crítico (produção impactada): Correção iniciada em até 4 horas úteis, com solução \ndefinitiva ou contorno funcional em até 2 dias úteis. \n• Alto (homologação bloqueada ou funcionalidade essencial comprometida): Correção \nem até 5 dias úteis. \n• Médio (funcionalidade parcialmente comprometida, sem bloqueio de homologação): \nCorreção em até 10 dias úteis. \n• Baixo (ajustes de documentação, melhorias cosméticas, não funcionais): Correção em \naté 15 dias úteis. \nA classificação de severidade será definida pelo FUNBIO. A reincidência em entregáveis \nrejeitados com severidade Crítica ou Alta poderá ensejar rescisão. \n17.2 Rescisão \nNotificação prévia de 30 dias. Em caso de rescisão, todos os artefatos produzidos serão \nentregues ao FUNBIO. \n18. ACOMPANHAMENTO \n• \nReuniões semanais de acompanhamento. \n• \nValidação formal ao término de cada fase. \n• \nRelatórios quinzenais de progresso. \n19. ESTRUTURA DA PROPOSTA \nProposta Técnica: \n1. Entendimento do escopo e abordagem metodológica. \n2. Cronograma detalhado por fase, com marcos. \n3. Equipe proposta com currículos e certificações. \n4. Confirmação de compatibilidade com licença Non-Commercial. \n5. Casos de referência (mínimo 2). \nProposta Comercial: \n1. Valor por fase. \n2. Detalhamento de custos por perfil profissional. \n3. Condições de reajuste (se aplicável)."
+}

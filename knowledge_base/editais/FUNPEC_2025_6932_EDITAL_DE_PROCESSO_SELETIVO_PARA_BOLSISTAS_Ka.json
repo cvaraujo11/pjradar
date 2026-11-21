@@ -1,0 +1,266 @@
+{
+  "id": 6932,
+  "entity": "FUNPEC",
+  "year": "2025",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PF_BOLSA_DTI",
+  "status_window": "HISTORICO_2025",
+  "score": 29.2,
+  "title": "EDITAL_DE_PROCESSO_SELETIVO_PARA_BOLSISTAS_Karoon_DECOMPilot_UFRN_GWL_assinado.pdf",
+  "filename": "EDITAL_DE_PROCESSO_SELETIVO_PARA_BOLSISTAS_Karoon_DECOMPilot_UFRN_GWL_assinado.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNPEC/2025/EDITAL_DE_PROCESSO_SELETIVO_PARA_BOLSISTAS_Karoon_DECOMPilot_UFRN_GWL_assinado.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:25",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 8000.0,
+    "max_value_formatted": "R$ 8.000,00",
+    "all_values_mentioned": [
+      "R$ 8.000,00",
+      "R$ 2.000,00"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "2025",
+    "all_dates_mentioned": [
+      "20/05/2025",
+      "25/05/2025"
+    ]
+  },
+  "sections": {
+    "objeto": "[Página 1]\nEDITAL DE PROCESSO SELETIVO PARA BOLSAS 01/2025 – Plataforma inteligente e \nautomatizada para identificar melhores práticas e dar suporte no projeto de abandono \npermanente de poços produtores de petróleo e gás \n \nO projeto acadêmico “Plataforma inteligente e automatizada para identificar melhores práticas \ne dar suporte no projeto de abandono permanente de poços produtores de petróleo e gás”, \nsob responsabilidade de seu(a) Coordenador(a), Rodrigo César Santiago, no uso de suas \natribuições legais, torna pública a abertura de edital para o processo de seleção de bolsistas. Os \nbolsistas selecionados integrarão o projeto no intuito de atender ao objetivo de desenvolver \numa plataforma analítica e inteligente capaz de processar dados técnicos, geológicos, \nregulatórios e operacionais para dar suporte na análise e na tomada de decisão relativa ao \nprojeto, dimensionamento e implantação de Conjunto Solidário de Barreiras (CSB), para o \nabandono permanente de poços produtores de petróleo e gás, considerando o cumprimento \nde normas e regulamentações vigentes, máxima segurança ambiental e operacional, bem como \nredução de custos. \n \n1.​DAS DISPOSIÇÕES INICIAIS \n \n1.1 O presen",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 2,
+      "rows": [
+        [
+          "CATEGORIA DO BOLSISTA NO PROJETO",
+          "Especialista Convidado"
+        ],
+        [
+          "NÚMERO DE VAGAS + cadastro de reserva",
+          "4 (quatro) + 4 CR"
+        ],
+        [
+          "VALOR MENSAL DA BOLSA (R$)",
+          "R$ 8.000,00"
+        ],
+        [
+          "QUANTIDADE DE BOLSAS (meses)",
+          "24"
+        ],
+        [
+          "CARGA HORÁRIA SEMANAL DEDICADA AO PROJETO",
+          "10 horas/semana"
+        ],
+        [
+          "PRÉ-REQUISITO",
+          "Graduação em Engenharia, Geologia, Geofísica ou área correlata"
+        ],
+        [
+          "DOCUMENTOS EXIGIDOS NA INSCRIÇÃO",
+          "Currículo Lattes, comprovações do currículo, cópia de documento com foto."
+        ],
+        [
+          "CONHECIMENTOS NECESSÁRIOS",
+          "Necessário conhecimento e experiência em tópicos relacionados à poços petrolíferos, descomissionamento de plataformas e/ou abandono de poços. Necessário conhecimento em normas técn"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "CATEGORIA DO BOLSISTA NO PROJETO",
+          "Iniciação Científica - Bolsista Desenvolvedor"
+        ],
+        [
+          "NÚMERO DE VAGAS + cadastro de reserva",
+          "3 (três) + 3 CR"
+        ],
+        [
+          "VALOR MENSAL DA BOLSA (R$)",
+          "R$ 2.000,00"
+        ],
+        [
+          "QUANTIDADE DE BOLSAS (meses)",
+          "24"
+        ],
+        [
+          "CARGA HORÁRIA SEMANAL DEDICADA AO PROJETO",
+          "20 horas/semana"
+        ],
+        [
+          "PRÉ-REQUISITO",
+          "Graduação em Ciência e Tecnologia, Engenharias, Tecnologia da Informação, Ciência da Computação, Inteligência Artificial ou área correlata"
+        ],
+        [
+          "DOCUMENTOS EXIGIDOS NA INSCRIÇÃO",
+          "Currículo Lattes, comprovações do currículo, cópia de documento com foto."
+        ],
+        [
+          "CONHECIMENTOS NECESSÁRIOS",
+          "Necessário conhecimento em tecnologias para desenvolvimento de software, incluindo linguagens de programação Python e/ou JavaScript, com experiência prévia no desenvolvimento de pr"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "CATEGORIA DO BOLSISTA NO PROJETO",
+          "Iniciação Científica - Bolsista Pesquisador"
+        ],
+        [
+          "NÚMERO DE VAGAS + cadastro de reserva",
+          "4 (quatro) + 4 CR"
+        ],
+        [
+          "VALOR MENSAL DA BOLSA (R$)",
+          "R$ 2.000,00"
+        ],
+        [
+          "QUANTIDADE DE BOLSAS (meses)",
+          "24"
+        ],
+        [
+          "CARGA HORÁRIA SEMANAL DEDICADA AO PROJETO",
+          "20 horas/semana"
+        ],
+        [
+          "PRÉ-REQUISITO",
+          "Graduação em Ciência e Tecnologia, Engenharias, Geologia, Geofísica ou área correlata"
+        ],
+        [
+          "DOCUMENTOS EXIGIDOS NA INSCRIÇÃO",
+          "Currículo Lattes, comprovações do currículo, cópia de documento com foto."
+        ],
+        [
+          "CONHECIMENTOS NECESSÁRIOS",
+          "Necessário conhecimento em lógica de programação / algoritmos e noções sobre poços petrolíferos e plataformas de petróleo."
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "rows": [
+        [
+          "ETAPA",
+          "DESCRIÇÃO",
+          "CARÁTER"
+        ],
+        [
+          "1",
+          "ANÁLISE DE CURRÍCULO",
+          "Eliminatório e classificatório."
+        ],
+        [
+          "2",
+          "ENTREVISTA TÉCNICA",
+          "Eliminatório e classificatório."
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "rows": [
+        [
+          "CRITÉRIOS DE PONTUAÇÃO PARA ESPECIALISTA CONVIDADO",
+          "",
+          "",
+          ""
+        ],
+        [
+          "INDICADOR DE PONTUAÇÃO",
+          "CRITÉRIOS DE PONTUAÇÃO",
+          "VALOR MÁXIMO DA PONTUAÇÃO",
+          "COMPROVAÇÃO"
+        ],
+        [
+          "Experiência profissional ou docente comprovada em área de atuação correlacionada com o projeto. OBS. Documentação de comprovação de experiência sem data de início e término não ser",
+          "0,5 ponto por cada semestre de experiência profissional.",
+          "5,0",
+          "Declaração original da instituição emitente em papel timbrado, carimbada e assinada pelo diretor ou preposto responsável, contendo dados do empregador (CNPJ), cargo do empregado, p"
+        ],
+        [
+          "Pós-graduação stricto sensu na área de descomissionamento, inteligência artificial, desenvolvimento de software, geologia, geofísica, engenharia de petróleo ou áreas correlatas",
+          "1,0 ponto por formação concluída",
+          "2,0",
+          "Diploma ou certificado de conclusão."
+        ],
+        [
+          "Curso de pós-graduação lato sensu na área de descomissionamento, inteligência artificial, desenvolvimento de software, geologia, geofísica, engenharia de petróleo ou áreas correlat",
+          "1,0 ponto por formação concluída",
+          "1,0",
+          "Diploma ou certificado de conclusão."
+        ],
+        [
+          "Participação em publicação de trabalhos em revista científica ou trabalhos completos em eventos na área de inteligência artificial, desenvolvimento de software, geologia,",
+          "1 ponto por trabalho publicado",
+          "2,0",
+          "Artigo publicado, link público para a página contendo o artigo publicado, declaração ou certificado de publicação."
+        ]
+      ]
+    },
+    {
+      "page": 10,
+      "rows": [
+        [
+          "geofísica, engenharia de petróleo ou áreas correlatas",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Participação em projetos de pesquisa na área de inteligência artificial, desenvolvimento de software, geologia, geofísica, petrofísica, sísmica, engenharia de petróleo ou áreas cor",
+          "1,0 ponto por projeto",
+          "2,0",
+          "Declaração ou comprovante de participação."
+        ]
+      ]
+    },
+    {
+      "page": 10,
+      "rows": [
+        [
+          "CRITÉRIOS DE PONTUAÇÃO PARA BOLSISTA DE INICIAÇÃO CIENTÍFICA",
+          "",
+          "",
+          ""
+        ],
+        [
+          "INDICADOR DE PONTUAÇÃO",
+          "CRITÉRIOS DE PONTUAÇÃO",
+          "VALOR MÁXIMO DA PONTUAÇÃO",
+          "COMPROVAÇÃO"
+        ],
+        [
+          "Experiência profissional ou estágio em área de atuação correlacionada com o projeto. OBS. Documentação de comprovação de experiência sem data de início e término não será pontuada.",
+          "1,0 ponto por cada semestre de experiência.",
+          "4,0",
+          "Cópia das páginas da Carteira de Trabalho que indiquem a experiência prévia ou certificado de estágio."
+        ],
+        [
+          "Pós-graduação stricto ou lato sensu, concluída ou em andamento, na área de descomissionamento, inteligência artificial, desenvolvimento de software, geologia, geofísica, engenharia",
+          "2,0 pontos por formação concluída ou em progresso",
+          "2,0",
+          "Diploma, certificado de conclusão ou comprovante de vínculo."
+        ],
+        [
+          "Curso de capacitação ou participação em evento na área de descomissionamento, abandono de poços, inteligência artificial, desenvolvimento de software, geologia, geofísica, engenhar",
+          "0,5 ponto por atividade comprovada.",
+          "3,0",
+          "Diploma, declaração ou certificado de conclusão."
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nEDITAL DE PROCESSO SELETIVO PARA BOLSAS 01/2025 – Plataforma inteligente e \nautomatizada para identificar melhores práticas e dar suporte no projeto de abandono \npermanente de poços produtores de petróleo e gás \n \nO projeto acadêmico “Plataforma inteligente e automatizada para identificar melhores práticas \ne dar suporte no projeto de abandono permanente de poços produtores de petróleo e gás”, \nsob responsabilidade de seu(a) Coordenador(a), Rodrigo César Santiago, no uso de suas \natribuições legais, torna pública a abertura de edital para o processo de seleção de bolsistas. Os \nbolsistas selecionados integrarão o projeto no intuito de atender ao objetivo de desenvolver \numa plataforma analítica e inteligente capaz de processar dados técnicos, geológicos, \nregulatórios e operacionais para dar suporte na análise e na tomada de decisão relativa ao \nprojeto, dimensionamento e implantação de Conjunto Solidário de Barreiras (CSB), para o \nabandono permanente de poços produtores de petróleo e gás, considerando o cumprimento \nde normas e regulamentações vigentes, máxima segurança ambiental e operacional, bem como \nredução de custos. \n \n1.​DAS DISPOSIÇÕES INICIAIS \n \n1.1 O presente edital destina-se à seleção de Especialistas Convidados e de Bolsistas de \nIniciação Científica para ocupar vaga remunerada no Projeto “Plataforma inteligente e \nautomatizada para identificar melhores práticas e dar suporte no projeto de abandono \npermanente de poços produtores de petróleo e gás”. \n1.2 Esse edital está disponível no site www.funpec.br \n1.3 A bolsa será remunerada de acordo com o Item 3. \n \n2.​DOS REQUISITOS PARA A SELEÇÃO \n \n2.1 As vagas de Especialista Convidados destinam-se aos pesquisadores com nível de \ngraduação, \nsendo \n4 \nvagas \ndestinadas \na \npesquisador \nda \nárea \nde \nDescomissionamento/Engenharia de Petróleo, e 7 vagas destinadas a bolsistas de Iniciação \nCientífica, aceitando candidaturas de estudantes vinculados aos cursos de Engenharia de \nEnergia / Petróleo, Eng. Química, Eng. Computação, Eng. Mecatrônica, Eng. Mecânica, Eng. \nMateriais, Eng. Ambiental, Tecnologia da Informação, Ciências e Tecnologia, Geologia, Geofísica \nou área correlata. As bolsas de Iniciação Científica destinam-se a discentes regularmente \nmatriculados em cursos de graduação da UFRN ou de outras Universidades brasileiras, desde \nque atendam os pré-requisitos apontados no item 3.\n\n[Página 2]\n2.2 Os(as) candidatos(as) servidores da UFRN devem observar se a soma de todos os valores a \ntítulo de remuneração, bolsas, retribuições pecuniárias, pensão, proventos de aposentadoria, \nsalário ou qualquer outra espécie remuneratória fica abaixo do limite previsto no Art. 37, XI da \nConstituição Federal de 1988; \n2.3 Os(as) candidatos(as) servidores da UFRN devem se limitar em atividades remuneradas \ncom bolsas de pesquisa, ensino e extensão a 20 (vinte) horas semanais. São também \ncontabilizadas para este limite a carga horária dedicada às atividades remuneradas com \nretribuição \npecuniárias. \n(Art. \n144 \nparágrafo \núnico \nda \nResolução \n001/2022 \n– \nCONSEPE/CONSAD); \n \n3.​DAS VAGAS E BOLSAS \n 3.1 Serão ofertadas as seguintes vagas e as respectivas bolsas: \n \nCATEGORIA DO BOLSISTA NO PROJETO \nEspecialista Convidado \nNÚMERO DE VAGAS + cadastro de reserva \n4 (quatro) + 4 CR \nVALOR MENSAL DA BOLSA (R$) \nR$ 8.000,00 \nQUANTIDADE DE BOLSAS (meses) \n24 \nCARGA HORÁRIA SEMANAL DEDICADA AO PROJETO \n10 horas/semana \nPRÉ-REQUISITO \nGraduação em Engenharia, Geologia, \nGeofísica ou área correlata \nDOCUMENTOS EXIGIDOS NA INSCRIÇÃO \nCurrículo Lattes, comprovações do \ncurrículo, cópia de documento com \nfoto. \nCONHECIMENTOS NECESSÁRIOS \nNecessário \nconhecimento \ne \nexperiência em tópicos relacionados à \npoços \npetrolíferos, \ndescomissionamento de plataformas \ne/ou abandono de poços. Necessário \nconhecimento em normas técnicas e \ndiretrizes, nacionais e internacionais \npara \nas \natividades \nde \ndescomissionamento e abandono de \npoços.\n\n[Página 3]\nATIVIDADES A SEREM DESENVOLVIDAS \nLevantamento e análises de referências \nnormativas e técnicas, estudo de caso \ndirecionados para ativos reais da \nindústria petrolífera, prospecção e \nanálise de dados, estudos técnicos \ndirecionados \npara \norganizar \no \nconhecimento técnico e científico em \nalgoritmos, que sejam utilizados para o \ndesenvolvimento \nde \nmodelos \nde \ninteligência artificial. \n \n \nCATEGORIA DO BOLSISTA NO PROJETO \nIniciação Científica - Bolsista \nDesenvolvedor \nNÚMERO DE VAGAS + cadastro de reserva \n3 (três) + 3 CR \nVALOR MENSAL DA BOLSA (R$) \nR$ 2.000,00 \nQUANTIDADE DE BOLSAS (meses) \n24 \nCARGA HORÁRIA SEMANAL DEDICADA AO PROJETO \n20 horas/semana \nPRÉ-REQUISITO \nGraduação em Ciência e Tecnologia, \nEngenharias, Tecnologia da \nInformação, Ciência da Computação, \nInteligência Artificial ou área correlata \nDOCUMENTOS EXIGIDOS NA INSCRIÇÃO \nCurrículo Lattes, comprovações do \ncurrículo, cópia de documento com \nfoto. \nCONHECIMENTOS NECESSÁRIOS \nNecessário \nconhecimento \nem \ntecnologias para desenvolvimento de \nsoftware, \nincluindo \nlinguagens de \nprogramação Python e/ou JavaScript, \ncom \nexperiência \nprévia \nno \ndesenvolvimento de projetos.\n\n[Página 4]\nATIVIDADES A SEREM DESENVOLVIDAS \nParticipará \nda \nequipe \nde \ndesenvolvimento \ndo \nprojeto, \ndesenvolvendo \ninterfaces \ne/ou \naplicações com modelos de IA para o \nprocessamento, análise e visualização \nde dados de acordo com os objetivos \ndo projeto. \n \nCATEGORIA DO BOLSISTA NO PROJETO \nIniciação Científica - Bolsista \nPesquisador \nNÚMERO DE VAGAS + cadastro de reserva \n4 (quatro) + 4 CR \nVALOR MENSAL DA BOLSA (R$) \nR$ 2.000,00 \nQUANTIDADE DE BOLSAS (meses) \n24 \nCARGA HORÁRIA SEMANAL DEDICADA AO PROJETO \n20 horas/semana \nPRÉ-REQUISITO \nGraduação em Ciência e Tecnologia, \nEngenharias, Geologia, Geofísica ou \nárea correlata \n \nDOCUMENTOS EXIGIDOS NA INSCRIÇÃO \nCurrículo Lattes, comprovações do \ncurrículo, cópia de documento com \nfoto. \nCONHECIMENTOS NECESSÁRIOS \nNecessário conhecimento em lógica de \nprogramação / algoritmos e noções \nsobre poços petrolíferos e plataformas \nde petróleo.\n\n[Página 5]\nATIVIDADES A SEREM DESENVOLVIDAS \nPesquisa e análise de referências \ncientíficas, técnicas e normativas, bem \ncomo se relacionando e colaborando \ncom o desenvolvimento de modelos e \ncom o time de desenvolvimento de \nsoftware. \n \n \n4.​DA INSCRIÇÃO \n \n4.1 A inscrição do(a) candidato(a) implicará no conhecimento e na tácita aceitação das normas \ne condições estabelecidas neste edital, das quais não poderá se alegar desconhecimento; \n4.2 As inscrições ficarão abertas no período de 20/05/2025 até 23h59 de 25/05/2025 e \ndeverão ser realizadas mediante preenchimento de formulário eletrônico disponível no link: \nhttps://forms.gle/3TJaYkxoAXBdyDf8A , seguindo rigorosamente os procedimentos abaixo: \n●​Responder às perguntas do formulário em sua totalidade; \n●​No formulário o(a) candidato(a) poderá manifestar interesse em se candidatar em mais de \numa das vagas ofertadas, sendo a sua pontuação calculada considerando os critérios \nestabelecidos para cada vaga referenciada neste edital, conforme Anexo I; \n●​Realizar o “upload” dos documentos: Currículo Lattes atualizado e documentos \ncomprobatórios do currículo; \n●​Não serão aceitas inscrições ou adendos após a data e horário limite acima especificados ou \nque não cumpram rigorosamente as orientações constantes deste edital. \n4.3​O fornecimento de informações inverídicas implicará a desclassificação automática \ndo(a) candidato(a); \n4.4​Em hipótese nenhuma, os funcionários, colaboradores ou canais de contato da \nfundação fornecerão informações sobre o processo seletivo, como datas, locais e \nhorários das realizações das etapas; \n4.5​Os(as) candidatos(as) são responsáveis pelos conhecimentos das normas do edital, \nbem como pelo acompanhamento do andamento deste processo seletivo por meio \ndo endereço eletrônico: www.funpec.br \n4.6​As inscrições são gratuitas.\n\n[Página 6]\n5.​DA SELEÇÃO E DA CLASSIFICAÇÃO \n \n5.1 A seleção será constituída de 2 etapas, conforme apresentado no quadro a seguir: \nETAPA \nDESCRIÇÃO \nCARÁTER \n1 \nANÁLISE DE CURRÍCULO \nEliminatório e classificatório. \n2 \nENTREVISTA TÉCNICA \nEliminatório e classificatório. \n \n5.1.1 A primeira etapa, Análise de Currículo, será aplicada a todos os candidatos cujas \ninscrições tenham sido deferidas e compreenderá a verificação dos atributos pontuáveis das \ninscrições deferidas, quando serão somadas as pontuações, atingidas por cada candidato, de \ncada quesito comprovado em conformidade com o Anexo I. \n5.1.1.1 No caso em que o candidato tenha manifestado interesse em mais de uma das bolsas \nofertadas, as pontuações da etapa de Análise de Currículo serão atribuídas considerando os \ncritérios de cada vaga, e a ordem classificatória de cada vaga será divulgada em listas separadas \nentre os candidatos aptos para etapa seguinte; \n5.1.2 A classificação final da Etapa 1 será definida pela pontuação total obtida na análise dos \natributos pontuáveis. \n5.1.3 Será atribuído o valor máximo de 10 (dez) pontos à análise curricular, de acordo com os \ncritérios de pontuação definidos no Anexo I. Caso a pontuação do candidato exceda este valor, \na pontuação máxima de 10 (dez) pontos será considerada. \n5.1.4 Na hipótese de igualdade de pontuação entre dois ou mais candidatos, dar-se-á \nprioridade na classificação ao candidato de mais idade. \n5.1.5 Será publicado no endereço www.funpec.br o Resultado Preliminar da Etapa 1 (Análise de \nCurrículo) de todos os candidatos. \n5.1.6 Os candidatos classificados na Etapa 1, serão convocados a realizar a Etapa 2 (Entrevista \nTécnica) em data, local e horário a serem divulgados junto ao resultado definitivo da fase \nanterior \n5.1.7 A Entrevista Técnica terá valor máximo de 10 (dez) pontos, distribuídos entre questões \nque versarão sobre os conhecimentos e habilidades específicas para o cargo e experiências \ntécnicas na área objeto da seleção, sendo eliminados os candidatos que obtiverem nota final \ninferior a 5 (cinco) pontos. \n5.1.8 Será publicado no endereço www.funpec.br o Resultado da Etapa 2 (Entrevista Técnica) \nde todos os candidatos. \n5.2 A ausência da documentação exigida implicará a desclassificação do(a) candidato(a); \n5.3 O processo seletivo será regido por este Edital e executado pela Banca Examinadora \ndefinida pela Coordenação do projeto. Esta Banca é composta por e presidida pelo primeiro \nmembro:\n\n[Página 7]\n- Rodrigo Santiago, Glauco Braga, Gilvandro Medeiros e Marcos Jacinto. \n5.4 A seleção obedecerá aos critérios de classificação: \n5.4.1 A Nota Final (NF) dos candidatos classificados será calculada mediante o emprego da \nseguinte fórmula: \nNF = (0,4 x NAC) + (0,6 x NET) \nem que, NAC é a nota da Análise de Currículo e NET é a nota da Entrevista Técnica. \n5.4.2 O valor da Nota Final será arredondado em duas casas decimais. \n5.4.3 Será publicado no endereço www.funpec.br, o Resultado Final do Processo Seletivo, \ndefinindo a ordem de classificação final dos candidatos. \n \n6.​DA VEDAÇÃO \n \n6.1 Para os fins do art. 151 da Resolução 001/2022 - CONSPE/CONSAD ficam vedadas: \nI​ - A concessão de bolsas para o cumprimento de atividades regulares de magistério de \ngraduação e pós-graduação; \nII​ - A concessão de bolsas a servidores a título de retribuição pelo desempenho de funções \ncomissionadas; \nIII​- A concessão de bolsas a servidores técnico-administrativos a título de retribuição pelo \ndesempenho de atividades administrativas inerentes ao cargo; \nIV​- A concessão de bolsas a servidores pela participação nos conselhos das Fundações de \nApoio; \nV​ - A cumulatividade do pagamento da Gratificação por Encargo de Curso e Concurso, de que \ntrata o art. 76-A da Lei no 8.112/90 com a concessão de bolsas para a mesma atividade; \nVI​- O pagamento de bolsas que caracterizem contraprestação de serviços (Solução de Consulta \n140 - COSIT - Receita Federal, de 21 de setembro de 2021); \nVII​\n- A concessão de bolsas a cônjuge, companheiro ou parente em linha reta, colateral ou \npor afinidade do coordenador e vice coordenador do projeto (Súmula Vinculante STF no 13); \nVIII​\n- O pagamento de bolsa para qualquer pessoa que tenha vínculo empregatício com a \nFundação de Apoio; \nIX​- O pagamento de bolsas para servidores de forma concomitante com a subcontratação \nirregular de pessoas físicas e jurídicas que executem efetivamente o objeto do contrato. \n6.2 Além das vedações descritas no item 6.1 devem ser observadas, também, as normas \ncontidas nas legislações vigentes.\n\n[Página 8]\n7.​DA DIVULGAÇÃO DO RESULTADO \n \n7.1 A lista de classificação dos(as) candidatos(as) selecionados(as) será publicada no endereço \neletrônico: www.funpec.br \n \n8.​DA CONVOCAÇÃO \n \n8.1. O candidato aprovado no processo seletivo será convocado na ordem de classificação, \nobservando a vigência do presente edital e os critérios de classificação apontados no item 5.4. \n \n9.​DA VIGÊNCIA \n \n9.1. Este processo seletivo terá validade de 1 ano, podendo ser prorrogado por mais 1 ano a \ncontar a partir da data da divulgação do resultado. \n \n10.​DAS DISPOSIÇÕES FINAIS \n \n10.1. Os candidatos selecionados e em cadastro de reserva deste edital podem ser \naproveitados em outros projetos, desde que obedecidas as mesmas características da vaga \nmediante justificativa do coordenador do projeto e demonstrado o não prejuízo ao direito de \noutros candidatos selecionados; \n10.2. Os casos não contemplados neste edital serão resolvidos mediante deliberação da \ncomissão de seleção; \n10.3. Para informações adicionais, contatar através do e-mail: rodrigo.santiago@ufrn.br \n \n \nNatal, 8 de maio de 2024. \n \n \n \nProf. Rodrigo César Santiago \nMatrícula: 1995142 \nCoordenador do Projeto\n\n[Página 9]\nAnexo I - Critérios de Pontuação para Análise Curricular \nCRITÉRIOS DE PONTUAÇÃO PARA ESPECIALISTA CONVIDADO \nINDICADOR DE PONTUAÇÃO \nCRITÉRIOS DE \nPONTUAÇÃO \nVALOR MÁXIMO \nDA PONTUAÇÃO \nCOMPROVAÇÃO \nExperiência profissional ou docente comprovada \nem área de atuação correlacionada com o \nprojeto. \n \nOBS. \nDocumentação de comprovação de \nexperiência sem data de início e término não \nserá pontuada. \n \n0,5 \nponto \npor \ncada \nsemestre de experiência \nprofissional. \n \n \n \n \n5,0 \nDeclaração original da instituição emitente \nem papel timbrado, carimbada e assinada \npelo diretor ou preposto responsável, \ncontendo dados do empregador (CNPJ), \ncargo do empregado, período trabalhado e \ndescrição \ndas \natividades \ntécnicas \ndesenvolvidas ou cópia das páginas da \nCarteira de Trabalho que indiquem a \nexperiência prévia. \nPós-graduação stricto sensu na área de \ndescomissionamento, inteligência artificial, \ndesenvolvimento de software, geologia, \ngeofísica, engenharia de petróleo ou áreas \ncorrelatas \n1,0 ponto por formação \nconcluída \n2,0 \n \nDiploma ou certificado de conclusão. \nCurso de pós-graduação lato sensu na área de \ndescomissionamento, inteligência artificial, \ndesenvolvimento de software, geologia, \ngeofísica, engenharia de petróleo ou áreas \ncorrelatas \n1,0 ponto por formação \nconcluída \n \n1,0 \n \n \nDiploma ou certificado de conclusão. \nParticipação em publicação de trabalhos em \nrevista científica ou trabalhos completos em \neventos na área de inteligência artificial, \ndesenvolvimento \nde \nsoftware, \ngeologia, \n \n \n1 ponto por trabalho \npublicado \n2,0 \nArtigo publicado, link público para a página \ncontendo o artigo publicado, declaração ou \ncertificado de publicação.\n\n[Página 10]\ngeofísica, engenharia de petróleo ou áreas \ncorrelatas \nParticipação em projetos de pesquisa na área de \ninteligência \nartificial, \ndesenvolvimento \nde \nsoftware, geologia, geofísica, petrofísica, sísmica, \nengenharia de petróleo ou áreas correlatas \n1,0 ponto por projeto \n2,0 \nDeclaração ou comprovante de participação. \n \n \n \nCRITÉRIOS DE PONTUAÇÃO PARA BOLSISTA DE INICIAÇÃO CIENTÍFICA \nINDICADOR DE PONTUAÇÃO \nCRITÉRIOS DE \nPONTUAÇÃO \nVALOR \nMÁXIMO DA \nPONTUAÇÃO \nCOMPROVAÇÃO \nExperiência profissional ou estágio em área de atuação \ncorrelacionada com o projeto. \n \nOBS. Documentação de comprovação de experiência sem data \nde início e término não será pontuada. \n \n1,0 ponto por \ncada semestre \nde experiência. \n \n \n \n \n4,0 \n \n \nCópia das páginas da Carteira de \nTrabalho que indiquem a experiência \nprévia ou certificado de estágio. \nPós-graduação stricto ou lato sensu, concluída ou em andamento, \nna área de descomissionamento, inteligência artificial, \ndesenvolvimento de software, geologia, geofísica, engenharia de \npetróleo ou áreas correlatas \n2,0 pontos por \nformação \nconcluída \nou \nem progresso \n2,0 \n \nDiploma, certificado de conclusão ou \ncomprovante de vínculo. \nCurso de capacitação ou participação em evento na área de \ndescomissionamento, abandono de poços, inteligência artificial, \ndesenvolvimento de software, geologia, geofísica, engenharia de \npetróleo ou áreas correlatas \n \n0,5 ponto por \natividade \ncomprovada. \n3,0 \nDiploma, declaração ou certificado de \nconclusão.\n\n[Página 11]\nParticipação em publicação de trabalhos em revista científica ou \ntrabalhos completos em eventos na área de inteligência artificial, \ndesenvolvimento de software, geologia, geofísica, engenharia de \npetróleo ou áreas correlatas \n \n \n1,0 ponto por \ntrabalho \npublicado \n3,0 \nArtigo publicado, link público para a \npágina contendo o artigo publicado, \ndeclaração ou certificado de publicação. \nParticipação em eventos, publicação de resumos, resumos \nexpandidos ou apresentação de trabalhos técnicos na área de \ninteligência artificial, desenvolvimento de software, geologia, \ngeofísica, engenharia de petróleo ou áreas correlatas. \n \n \n0,5 ponto por \ntrabalho \n \n2,0 \nLink público para a página contendo o \nresumo publicado ou apresentado, \ndeclaração ou certificado de publicação. \n \nParticipação em projetos de pesquisa na área de inteligência \nartificial, desenvolvimento de software, geologia, geofísica, \npetrofísica, sísmica, engenharia de petróleo ou áreas correlatas \n1,0 ponto por \nsemestre de \nvínculo com o \nprojeto \n3,0 \nDeclaração ou comprovante de \nparticipação."
+}

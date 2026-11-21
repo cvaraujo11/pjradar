@@ -1,0 +1,597 @@
+{
+  "id": 2826,
+  "entity": "FAPEX",
+  "year": "2025",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PF_BOLSA_DTI",
+  "status_window": "HISTORICO_2025",
+  "score": 21.5,
+  "title": "2025_–_Seleção_de_Bolsist.pdf",
+  "filename": "2025_–_Seleção_de_Bolsist.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FAPEX/2025/2025_–_Seleção_de_Bolsist.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:23",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 3100.0,
+    "max_value_formatted": "R$ 3.100,00",
+    "all_values_mentioned": [
+      "R$ 3.100,00",
+      "R$ 2.100,00",
+      "R$ 1.200,00"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "2025",
+    "all_dates_mentioned": [
+      "01/08/2025",
+      "05/06/2025",
+      "06/06/2025",
+      "10/06/2025",
+      "11/06/2025",
+      "12/06/2025",
+      "13/06/2025",
+      "17/06/2025",
+      "18/06/2025",
+      "26/05/2025",
+      "26/06/2025",
+      "27/06/2025"
+    ]
+  },
+  "sections": {
+    "objeto": "[Página 1]\nEDITAL INTERNO Nº 1/2025 – SELEÇÃO DE BOLSISTA DE GRADUAÇÃO E PÓS-GRADUAÇÃO \nSTRICTO SENSU DA UNIVERSIDADE FEDERAL DA BAHIA EM PARCERIA COM A \nFUNDAÇÃO DE APOIO À PESQUISA E À EXTENSÃO \n \nO Projeto de Pesquisa Inovadora em Gestão do Programa Nacional da Reforma Agrária (PINOVARA) da Escola \nde Administração da Universidade Federal da Bahia (EAUFBA), por intermédio da Fundação de Apoio à \nPesquisa e à Extensão (FAPEX), em apoio ao Projeto nº 220082.01, mediado pelo instrumento UFBA/FAPEX \nnº 106/2023, SIPAC nº 367/2022, torna público o Edital referente à seleção de bolsistas de Graduação e \npós-graduação Stricto Sensu da UFBA para o projeto: Pesquisa Inovadora em Gestão do Programa Nacional \nda Reforma Agrária (PINOVARA). \n \n1. DO OBJETIVO \n \nProporcionar a preparação do estudante para pesquisa e para o desenvolvimento da vida cidadã, por meio \ndo exercício de atividades correlatas à sua pretendida formação profissional por meio da inter-relação entre \nconhecimentos teóricos e práticas inerentes à formação acadêmica. \n \n2. DA NATUREZA, DA VIGÊNCIA E DA REMUNERAÇÃO \n \n2.1. DA NATUREZA \n2.1.1. O presente Edital torna pública a oferta de bolsas de Graduação e pós-graduação S",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "2.1. DA NATUREZA",
+          "",
+          ""
+        ],
+        [
+          "2.1.1.",
+          "O presente Edital torna pública a oferta de bolsas de Graduação e pós-graduação Stricto Sensu",
+          "para"
+        ],
+        [
+          "atendimento às atividades do Projeto 220082.01 apoiado pela Fundação de Apoio à Pesquisa e à Extensão –",
+          "",
+          ""
+        ],
+        [
+          "FAPEX, distribuídas conforme a seguir:",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Vaga",
+          "Formação Requerida",
+          "",
+          "",
+          "Vaga Imediata",
+          "",
+          "Cadastro de Reserva (quantidade)",
+          "",
+          "Orientação/",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "(quantidade)",
+          "",
+          "",
+          "",
+          "Supervisão",
+          ""
+        ],
+        [
+          "1.",
+          "Estudante de Graduação em Administração ou Sistema de Informação, cursando entre o 4º e 7º semestre. Ter conhecimento médio em mapeamento de processos na perspectiva do BPM (Busine",
+          "",
+          "02",
+          "",
+          "",
+          "04",
+          "Prof. Dr. Olivan da Silva Rabêlo",
+          "",
+          ""
+        ],
+        [
+          "2.",
+          "Estudante de Graduação em Engenharia de Agrimensura e Cartográfica.",
+          "",
+          "02",
+          "",
+          "",
+          "03",
+          "Prof. Dr. Artur Caldas Brandão",
+          "",
+          ""
+        ],
+        [
+          "3.",
+          "",
+          "Estudante de Graduação em Engenharias,",
+          "01",
+          "",
+          "",
+          "02",
+          "Prof. Dr. Artur Caldas Brandão",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Geociências e áreas afins, com habilidades",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "comprovadas em banco de dados geográficos,",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "programação computacional e uso de software de",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "geoprocessamento.",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "4.",
+          "",
+          "Estudante de Mestrado em Administração com",
+          "01",
+          "",
+          "",
+          "02",
+          "Prof. Dr. Olivan da Silva Rabêlo",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "habilidade comprovada em mapeamento de",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "processos",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "5.",
+          "",
+          "Estudante de Mestrado em Engenharia Civil,",
+          "01",
+          "",
+          "",
+          "01",
+          "Prof. Dr. Artur Caldas Brandão",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Geografia, Geologia, Arquitetura e Urbanismo",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "com habilidades em banco de dados geográficos,",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "programação computacional e uso de software de",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "geoprocessamento.",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "6.",
+          "",
+          "Estudante de Doutorado em Administração, com",
+          "--",
+          "",
+          "",
+          "02",
+          "Prof. Dr. Olivan da Silva Rabêlo",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "habilidade comprovada em mapeamento de",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "processos",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Estudante de Graduação em Administração ou"
+        ],
+        [
+          "Sistema de Informação, cursando entre o 4º e 7º"
+        ],
+        [
+          "semestre."
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Estudante de Graduação em Engenharia de"
+        ],
+        [
+          "Agrimensura e Cartográfica."
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "3.1. São requisitos gerais para a participação no presente Edital:"
+        ],
+        [
+          "3.1.1. Estar regularmente matriculado e frequentando o curso de graduação, mestrado ou doutorado da"
+        ],
+        [
+          "Universidade Federal da Bahia;"
+        ],
+        [
+          "3.1.2. Cumprir a carga horária exigida de 04 (quatro) horas diárias e 20 (vinte) horas semanais, de acordo"
+        ],
+        [
+          "com a modalidade da bolsa ofertada;"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Ter conhecimento médio-avançado de Excel;"
+        ],
+        [
+          "Ter conhecimento médio de Word e outras ferramentas do Pacote Office;"
+        ],
+        [
+          "Ter conhecimento em gerenciamento da plataforma virtual ZOOM©, Microsoft Teams© e Google"
+        ],
+        [
+          "Meet© e outras plataformas de webconferências para atividades remotas;"
+        ],
+        [
+          "Ter nível médio em língua inglesa, notadamente leitura de texto científicos."
+        ],
+        [
+          "Serão considerados como diferenciais as seguintes características: capacidade de comunicação, de"
+        ],
+        [
+          "organização, facilidade de trabalhar em equipe e habilidade de mapeamentos de processos;"
+        ],
+        [
+          "Disponibilidade para realizar viagens de campo nas áreas de atuação do Projeto PINOVARA."
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Ter conhecimento avançado de Excel;"
+        ],
+        [
+          "Ter conhecimento avançado de Word e outras ferramentas do Pacote Office;"
+        ],
+        [
+          "Ter conhecimento em gerenciamento da plataforma virtual ZOOM©, Microsoft Teams© e Google"
+        ],
+        [
+          "Meet© e outras plataformas de webconferências para atividades remotas;"
+        ],
+        [
+          "Ter conhecimento médio/avançado em Bases de Periódicos por exemplo: Scopus©, Web Of Science©"
+        ],
+        [
+          "(WOS) etc para a prospecção de documentos bibliográficos;"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Os bolsistas selecionados realizarão atividades relacionadas ao Plano de Trabalho do Projeto PINOVARA, em"
+        ],
+        [
+          "que os bolsistas terão planos de trabalhos específicos para desenvolver as suas atividades elaboradas pelo"
+        ],
+        [
+          "orientador."
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Parágrafo único. No ato da assinatura do Termo de Concessão de Pesquisa, o(a) BOLSISTA receberá o Código"
+        ],
+        [
+          "de Conduta, cujo conteúdo integrará a relação jurídica com a Fundação, e a sua violação implicará em sansão,"
+        ],
+        [
+          "cuja graduação dependerá da gravidade, culminando com a rescisão do contrato."
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "DATA",
+          "ATIVIDADE"
+        ],
+        [
+          "26/05/2025",
+          "Publicação do Edital"
+        ],
+        [
+          "27/05 a 05/06/2025",
+          "Inscrição dos candidatos"
+        ],
+        [
+          "06/06/2025",
+          "Homologação das inscrições"
+        ],
+        [
+          "09 e 10/06/2025",
+          "Etapa I"
+        ],
+        [
+          "11/06/2025",
+          "Divulgação do resultado preliminar"
+        ],
+        [
+          "12/06/2025",
+          "Fase Recursal"
+        ],
+        [
+          "13/06/2025",
+          "Divulgação do resultado Etapa I definitivo"
+        ],
+        [
+          "16 e 17/06/2025",
+          "Etapa II – Entrevistas Individuais"
+        ],
+        [
+          "18/06/2025",
+          "Divulgação do resultado Etapa II e Final preliminar"
+        ],
+        [
+          "26/06/2025",
+          "Fase Recursal"
+        ],
+        [
+          "27/06/2025",
+          "Divulgação do resultado Final definitivo"
+        ],
+        [
+          "01/08/2025",
+          "Previsão de Início das Atividades"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "",
+          "atividades de pesquisa poderão ser suspensas a qualquer tempo, bem como poderá ser rescindido o"
+        ],
+        [
+          "Termo de Concessão de Pesquisa, mediante comprovação do não cumprimento das normas previstas neste",
+          ""
+        ],
+        [
+          "Edital e/ou legislação vigente",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "rows": [
+        [
+          "1. DADOS PESSOAIS (legível)",
+          "",
+          ""
+        ],
+        [
+          "Nome:",
+          "",
+          ""
+        ],
+        [
+          "Sexo: ( ) Masculino ( ) Feminino",
+          "",
+          "Telefone Contato com DDD, Ex.: (XX) XXXXX-XXXX:"
+        ],
+        [
+          "E-mail:",
+          "",
+          ""
+        ],
+        [
+          "2. DADOS ACADÊMICOS",
+          "",
+          ""
+        ],
+        [
+          "Curso:",
+          "",
+          ""
+        ],
+        [
+          "Instituição de Ensino:",
+          "",
+          ""
+        ],
+        [
+          "3. VAGA QUE PRETENDE ATUAR",
+          "",
+          ""
+        ],
+        [
+          "VAGA 1 ( )",
+          "Estudante de Graduação em Administração ou Sistema de Informação",
+          ""
+        ],
+        [
+          "VAGA 2 ( )",
+          "Estudante de Graduação em Engenharia de Agrimensura e Cartográfica.",
+          ""
+        ],
+        [
+          "VAGA 3 ( )",
+          "Estudante de Graduação em Engenharias, Geociências e áreas afins.",
+          ""
+        ],
+        [
+          "VAGA 4 ( )",
+          "Estudante de Mestrado em Administração.",
+          ""
+        ],
+        [
+          "VAGA 5 ( )",
+          "Estudante de Mestrado em Engenharia Civil, Geografia, Geologia e Arquitetura e Urbanismo.",
+          ""
+        ],
+        [
+          "VAGA 6 ( )",
+          "Estudante de Doutorado em Administração",
+          ""
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nEDITAL INTERNO Nº 1/2025 – SELEÇÃO DE BOLSISTA DE GRADUAÇÃO E PÓS-GRADUAÇÃO \nSTRICTO SENSU DA UNIVERSIDADE FEDERAL DA BAHIA EM PARCERIA COM A \nFUNDAÇÃO DE APOIO À PESQUISA E À EXTENSÃO \n \nO Projeto de Pesquisa Inovadora em Gestão do Programa Nacional da Reforma Agrária (PINOVARA) da Escola \nde Administração da Universidade Federal da Bahia (EAUFBA), por intermédio da Fundação de Apoio à \nPesquisa e à Extensão (FAPEX), em apoio ao Projeto nº 220082.01, mediado pelo instrumento UFBA/FAPEX \nnº 106/2023, SIPAC nº 367/2022, torna público o Edital referente à seleção de bolsistas de Graduação e \npós-graduação Stricto Sensu da UFBA para o projeto: Pesquisa Inovadora em Gestão do Programa Nacional \nda Reforma Agrária (PINOVARA). \n \n1. DO OBJETIVO \n \nProporcionar a preparação do estudante para pesquisa e para o desenvolvimento da vida cidadã, por meio \ndo exercício de atividades correlatas à sua pretendida formação profissional por meio da inter-relação entre \nconhecimentos teóricos e práticas inerentes à formação acadêmica. \n \n2. DA NATUREZA, DA VIGÊNCIA E DA REMUNERAÇÃO \n \n2.1. DA NATUREZA \n2.1.1. O presente Edital torna pública a oferta de bolsas de Graduação e pós-graduação Stricto Sensu, para \natendimento às atividades do Projeto 220082.01 apoiado pela Fundação de Apoio à Pesquisa e à Extensão – \nFAPEX, distribuídas conforme a seguir: \n \nVaga \nFormação Requerida \nVaga Imediata \n(quantidade) \nCadastro de Reserva \n(quantidade) \nOrientação/\nSupervisão \n1. \nEstudante de Graduação em Administração ou \nSistema de Informação, cursando entre o 4º e 7º \nsemestre. \nTer \nconhecimento \nmédio \nem \nmapeamento de processos na perspectiva do \nBPM (Business Process Management) \n02 \n04 \nProf. Dr. \nOlivan da \nSilva Rabêlo \n2. \nEstudante de Graduação em Engenharia de \nAgrimensura e Cartográfica. \n02 \n03 \nProf. Dr. \nArtur Caldas \nBrandão \n3. \nEstudante de Graduação em Engenharias, \nGeociências e áreas afins, com habilidades \ncomprovadas em banco de dados geográficos, \nprogramação computacional e uso de software de \ngeoprocessamento. \n01 \n02 \nProf. Dr. \nArtur Caldas \nBrandão \n4. \nEstudante de Mestrado em Administração com \nhabilidade comprovada em mapeamento de \nprocessos. \n01 \n02 \nProf. Dr. \nOlivan da \nSilva Rabêlo \n5. \nEstudante de Mestrado em Engenharia Civil, \nGeografia, Geologia, Arquitetura e Urbanismo \ncom habilidades em banco de dados geográficos, \nprogramação computacional e uso de software de \ngeoprocessamento. \n01 \n01 \nProf. Dr. \nArtur Caldas \nBrandão \n6. \nEstudante de Doutorado em Administração, com \nhabilidade comprovada em mapeamento de \nprocessos. \n-- \n02 \nProf. Dr. \nOlivan da \nSilva Rabêlo\n\n[Página 2]\n2.1.2. As vagas que serão preenchidas através deste edital têm como fonte pagadora o Projeto nº \n220082.01, Contrato nº 106/2023, SIPAC nº 367/2022, com execução orçamentária lotada junto à FAPEX. \n \n2.2. DA VIGÊNCIA \n2.2.1. Os Termos de Compromisso de Pesquisa terão vigência de 09 (nove) meses, podendo ser prorrogados \nem conformidade às atividades e vigência do projeto em epígrafe. \n \n2.3. DA REMUNERAÇÃO \n2.3.1. O estudante de graduação receberá bolsa no valor de R$1.200,00 (mil e duzentos reais), equivalente \nà carga horária de 20 horas semanais. \n2.3.2. O estudante de pós-graduação stricto sensu de nível de mestrado receberá bolsa no valor de \nR$2.100,00 (dois mil e cem reais), equivalente à carga horária de 20 horas semanais. \n2.3.3. O estudante de pós-graduação stricto sensu de nível de doutorado receberá bolsa no valor de \nR$3.100,00 (três mil e cem reais), equivalente à carga horária de 20 horas semanais \n \n3. DOS REQUISITOS PARA SELEÇÃO DO(S) BOLSISTA(AS) \n \n3.1. São requisitos gerais para a participação no presente Edital: \n3.1.1. Estar regularmente matriculado e frequentando o curso de graduação, mestrado ou doutorado da \nUniversidade Federal da Bahia; \n3.1.2. Cumprir a carga horária exigida de 04 (quatro) horas diárias e 20 (vinte) horas semanais, de acordo \ncom a modalidade da bolsa ofertada; \n \n3.1.3. Requisitos específicos mínimos para estudantes de Graduação: \n• Ter conhecimento médio-avançado de Excel; \n• Ter conhecimento médio de Word e outras ferramentas do Pacote Office; \n• Ter conhecimento em gerenciamento da plataforma virtual ZOOM©, Microsoft Teams© e Google \nMeet© e outras plataformas de webconferências para atividades remotas; \n• Ter nível médio em língua inglesa, notadamente leitura de texto científicos. \n• Serão considerados como diferenciais as seguintes características: capacidade de comunicação, de \norganização, facilidade de trabalhar em equipe e habilidade de mapeamentos de processos; \n• Disponibilidade para realizar viagens de campo nas áreas de atuação do Projeto PINOVARA. \n \n3.1.4. Requisitos específicos para estudantes de Pós-Graduação (Mestrado ou Doutorado): \n• Ter conhecimento avançado de Excel; \n• Ter conhecimento avançado de Word e outras ferramentas do Pacote Office; \n• Ter conhecimento em gerenciamento da plataforma virtual ZOOM©, Microsoft Teams© e Google \nMeet© e outras plataformas de webconferências para atividades remotas; \n• Ter conhecimento médio/avançado em Bases de Periódicos por exemplo: Scopus©, Web Of Science© \n(WOS) etc para a prospecção de documentos bibliográficos; \n• Ter nível médio/avançado em língua inglesa, notadamente para leitura e escrita de texto científicos; \n• Ter Conhecimentos médio/avançado em métodos quantitativos e/ou qualitativos em pesquisa; \n• Serão considerados como diferenciais as seguintes características: capacidade de comunicação, de \norganização, facilidade de trabalhar em equipe; \n• Disponibilidade para realizar viagens de campo nas áreas de atuação do PINOVARA.\n\n[Página 3]\n3.1.5 Não serão selecionados pelo presente Edital estudantes (graduação/mestrado/doutorado) que \npossuam vínculos empregatícios ou mesmo acúmulos de bolsas, incluindo bolsa estágio. \n \n3.2. Por força do que dispõe a Lei Federal nº 8.958/94 e a Instrução Normativa FAPEX nº 0001/2018, é vedada \na participação neste certame de: \n3.2.1. Cônjuge, companheiro ou parente, em linha reta ou colateral, por consanguinidade ou afinidade, até \no terceiro grau, de servidor da UFBA que atue na direção desta Fundação de Apoio e ocupantes de cargo de \ndireção superior daquela instituição apoiada; \n3.2.2. Cônjuge, companheiro ou parente em linha reta ou colateral, por consanguinidade ou afinidade, até o \nterceiro grau do dirigente desta Fundação de Apoio ou de seus empregados; \n3.2.3. Prestadores - pessoas físicas- com contrato ainda vigente ou que se encontrem no período de \nquarentena, nos termos do artigo 6º da Instrução Normativa FAPEX nº 0001/2018, beneficiários de bolsa ou \nfuncionário celetista desta Fundação de Apoio. \n \n3.3. O(A) candidato(a) que possuir vínculo com órgão da Administração Pública de qualquer ente federativo, \nestará sujeito à análise da possibilidade jurídica de contratação com a FAPEX, em razão da fonte do recurso \nser de origem pública. \n \n4. DAS ATRIBUIÇÕES DO(A) BOLSISTA \n \nOs bolsistas selecionados realizarão atividades relacionadas ao Plano de Trabalho do Projeto PINOVARA, em \nque os bolsistas terão planos de trabalhos específicos para desenvolver as suas atividades elaboradas pelo \norientador. \n \n4.1 Não divulgar quaisquer informações, dados ou trabalhos reservados ou confidenciais de que tiver \nconhecimento em decorrência da pesquisa. \n \n4.2 Se comprometer a divulgar os resultados em eventos científicos da área. \n \n4.3 Manter assiduidade nas atividades de pesquisa. \n \n4.4 O não cumprimento dos deveres do bolsista implica na rescisão automática do termo de compromisso. \n \n4.5 Respeitar o Código de Conduta da Fundação, mantendo conduta irrepreensível no ambiente de \ndesenvolvimento das atividades, seguir criteriosamente os procedimentos de segurança no trabalho, bem \ncomo utilizar os Equipamentos de Proteção Individual (EPI) e os Equipamentos de Proteção Coletiva, quando \nfor necessário, constituindo-se em falta grave a inobservância do quanto aqui estabelecido, bem como nas \nlegislações aplicáveis. \n \nParágrafo único. No ato da assinatura do Termo de Concessão de Pesquisa, o(a) BOLSISTA receberá o Código \nde Conduta, cujo conteúdo integrará a relação jurídica com a Fundação, e a sua violação implicará em sansão, \ncuja graduação dependerá da gravidade, culminando com a rescisão do contrato.\n\n[Página 4]\n5. DAS FASES DO PROCESSO SELETIVO \n \n5.1. A seleção constará de duas etapas classificatórias: \n• Etapa I - constará de análise do currículo, do histórico escolar e do comprovante de matrícula, conforme \nBarema (Anexo I); \n• Etapa II- constará de entrevista individual, conforme critérios estabelecidos em Barema (Anexo II), a ser \nrealizada presencialmente ou on-line (será enviado anteriormente o link e a plataforma de acesso com \nindicação da data e horário agendados). \n5.1.1. O não comparecimento na data e horário determinado para a entrevista implicará na eliminação \ndo(a) candidato(a); \n \n5.2. Em caso de empate em qualquer das hipóteses, a nota de avaliação do currículo será utilizada como \nmétodo de desempate. Persistindo empate, será analisado a maior nota da entrevista e mantendo-se o \nempate, será aplicado o critério de maior idade. \n \n6. PROCEDIMENTOS PARA INSCRIÇÃO \n \n6.1. Os alunos interessados em participar do processo seletivo deverão inscrever-se no período indicado no \nCronograma através do envio dos documentos digitalizados e anexado em arquivo único “.pdf” para o e-mail \nnpgafinanceiro@ufba.br na seguinte ordem: \n \n(i) \nFicha de Inscrição; \n(ii) \nRG; \n(iii) \nCPF; \n(iv) \nCurrículo vitae ou currículo da Plataforma Lattes comprovado; \n(v) \nComprovante de matrícula atual; \n(vi) \nHistórico escolar da graduação (para vagas de Graduação); \n(vii) \nDiploma da graduação (para vagas de Pós-Graduação); \n(viii) \nComprovante de matrícula atual do curso de Mestrado ou Doutorado (para vagas de Pós-\nGraduação, conforme a modalidade); \n(ix) \nHistórico escolar atual do curso de Mestrado ou Doutorado (para vagas de Pós-Graduação); \n \n7. DA HOMOLOGAÇÃO DAS INSCRIÇÕES \n \n7.1. O resultado da homologação das inscrições será divulgado pela FAPEX no endereço eletrônico \nwww.fapex.org.br, conforme cronograma, constando a relação nominal dos candidatos homologados. \n \n7.2. As inscrições com documentação incompleta ou que não atendam aos requisitos mínimos para \nocupação das vagas serão indeferidas ainda no ato de homologação. \n \n8. DOS RECURSOS \n \n8.1 Caberá recurso contra o resultado da seleção, em até (01) dia útil, após a divulgação dos resultados \nparciais, conforme cronograma do Edital, somente no caso de irregularidades legais e de inobservância das \nnormas pertinentes ao processo de seleção constantes deste Edital, através do e-mail olivanrabelo@ufba.br. \n \n8.2 Os recursos ao resultado parcial serão apreciados pela Comissão de Seleção, que decidirá, \nsoberanamente, pelo seu deferimento ou indeferimento.\n\n[Página 5]\n8.3 Em hipótese alguma, será aceito pedido de revisão de recurso e/ou recurso de recurso. \n \n \n \n9. DO CRONOGRAMA \n \nDATA \nATIVIDADE \n26/05/2025 \nPublicação do Edital \n27/05 a 05/06/2025 \nInscrição dos candidatos \n06/06/2025 \nHomologação das inscrições \n09 e 10/06/2025 \nEtapa I \n11/06/2025 \nDivulgação do resultado preliminar \n12/06/2025 \nFase Recursal \n13/06/2025 \nDivulgação do resultado Etapa I definitivo \n16 e 17/06/2025 \nEtapa II – Entrevistas Individuais \n18/06/2025 \nDivulgação do resultado Etapa II e Final preliminar \n26/06/2025 \nFase Recursal \n27/06/2025 \nDivulgação do resultado Final definitivo \n01/08/2025 \nPrevisão de Início das Atividades \n \nO edital, resultados parciais e definitivo serão publicados no site da FAPEX, www.fapex.org.br, no link Editais. \n \n9.1 \nComissão de Seleção \n \n• Prof. Dr. Olivan da Silva Rabêlo \n• Prof. Dr. Artur Caldas Brandão \n• Prof. Dr. Guilherme Marback Neto \n \n10. DAS DISPOSIÇÕES GERAIS \n \n10.1 O início das atividades de pesquisa estará condicionado à emissão do TERMO DE COMPROMISSO DE \nBOLSA PESQUISA devidamente assinado e demais providências de admissão, tais como qualificação cadastral \njunto ao eSocial. \n \n10.2 As atividades de pesquisa poderão ser suspensas a qualquer tempo, bem como poderá ser rescindido o \nTermo de Concessão de Pesquisa, mediante comprovação do não cumprimento das normas previstas neste \nEdital e/ou legislação vigente, além de: \n10.2.1 Automaticamente, ao término do projeto; \n10.2.2 A qualquer tempo no interesse e conveniência do setor; \n10.2.3 A pedido do bolsista; \n10.2.4 Em decorrência do descumprimento de compromisso assumido com a UFBA; \n10.2.5 Pelo não comparecimento, sem motivo justificado, por mais de cinco dias, consecutivos ou não, no \nperíodo de um mês, ou por trinta dias durante todo o período da pesquisa; \n10.2.6 Pela interrupção do curso na instituição de ensino a que pertença o(a) bolsista; \n10.2.7 Por conduta incompatível com a exigida pela UFBA e FAPEX. \n \n10.3 O presente processo seletivo tem sua vigência atrelada a data de encerramento do instrumento nº\n\n[Página 6]\n106/2023, SIPAC 367/2022 firmado entre a FAPEX/UFBA. \n \n10.4 Esclarecimentos sobre este Edital e informações adicionais sobre o Projeto, poderão ser obtidas através \ndo e-mail olivanrabelo@ufba.br \n \n10.5 Os casos omissos neste edital serão analisados e resolvidos pela Coordenação/Comissão desta Seleção, \nno que couber. \n \nSalvador-BA, 26 de maio de 2025. \n \n \n \n \nProf. Dr. Olivan da Silva Rabêlo \nCoordenador do Projeto\n\n[Página 7]\nFICHA DE INSCRIÇÃO \n \n1. DADOS PESSOAIS (legível) \nNome: \nSexo: ( ) Masculino ( ) Feminino \nTelefone Contato com DDD, Ex.: (XX) XXXXX-XXXX: \n \nE-mail: \n2. DADOS ACADÊMICOS \nCurso: \nInstituição de Ensino: \n3. VAGA QUE PRETENDE ATUAR \nVAGA 1 ( ) \nEstudante de Graduação em Administração ou Sistema de Informação \nVAGA 2 ( ) \nEstudante de Graduação em Engenharia de Agrimensura e Cartográfica. \nVAGA 3 ( ) \nEstudante de Graduação em Engenharias, Geociências e áreas afins. \nVAGA 4 ( ) \nEstudante de Mestrado em Administração. \nVAGA 5 ( ) \nEstudante de Mestrado em Engenharia Civil, Geografia, Geologia e Arquitetura e \nUrbanismo. \nVAGA 6 ( ) \nEstudante de Doutorado em Administração \n \n \n____________________, _____ de ______________ de 2025. \nLocal e data. \n \n \n \n \n________________________________ \nAssinatura do (a) Canditato(a)\n\n[Página 8]\nANEXO I – BAREMA ETAPA I - Análise curricular \n \nCRITÉRIO \nPONTUAÇÃO \nPONTOS OBTIDOS \n(vaga Graduação) \nPONTOS OBTIDOS \n(vaga Pós-Graduação) \nCoeficiente de rendimento apenas \npara as vagas da Graduação \nAté 5,0: 1 ponto; \nDe 5,1 a 7,0: 5 pontos \nDe 7,1 a 9,0: 7 pontos \nDe 9,1 a 10,0: 10 pontos \n \n_________ \nFormação complementar (cursos, \noficinas, minicursos) na área da \npesquisa ou afins. \nAté 10 pontos (2 pontos \npara para cada formação \ncomplementar) \n \n \nExperiência em pesquisas com \nmétodos qualitativos e/ou \nquantitativos, apenas para as \nvagas de Pós-Graduação \n(Mestrado/Doutorado) \nAté 10 pontos (2 pontos \npara para cada pesquisa \ncomprovada) \n \n_________ \n \nVivências em campo de \natividades de extensão/pesquisa \nsimilares às atividades da bolsa \nAté 30 pontos (5 pontos \npara cada vivência) \n \n \nPontuação máxima \n50 pontos \n \n \n \n \n \n \nANEXO II – BAREMA ETAPA II - Entrevista \n \nCRITÉRIO \nPONTUAÇÃO \nPONTOS OBTIDOS \nCapacidade de comunicação e argumentação \nAté 10 pontos \n \nExperiências e atividades realizadas (profissionais, estágio, pesquisa, \nextensão) \nAté 15 pontos \n \nDisponibilidade de cumprimento de 20 horas presenciais e viagens de \ncampo \nAté 10 pontos \n \nApresentação pessoal, postura e capacidade de trabalho em equipe \nAté 15 pontos \n \nPontuação máxima \n50 pontos"
+}

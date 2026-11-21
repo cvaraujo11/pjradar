@@ -1,0 +1,219 @@
+{
+  "id": 4604,
+  "entity": "FINATEC",
+  "year": "2026",
+  "axis": "TI_DADOS",
+  "modality": "PJ",
+  "status_window": "RECENTE_2026",
+  "score": 22.7,
+  "title": "edital-no1 (2)",
+  "filename": "edital-no1-2.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FINATEC/2026/edital-no1-2.pdf",
+  "source_url": "https://www.finatec.org.br/wp-content/uploads/2026/01/edital-no1-2.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:37",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "10/03/2026",
+    "all_dates_mentioned": [
+      "06/03/2026",
+      "07/01/2026",
+      "08/01/2026",
+      "10/03/2026",
+      "20/02/2026",
+      "27/02/2026",
+      "28/02/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "assunto: “EDITAL DO\nLABORATÓRIO INOVA SUS DIGITAL - NOME DO PROPONENTE”.\n5.4. Anexar ao formulário eletrônico, em campo especíﬁco, o Termo de Compromisso (Anexo II) devidamente\npreenchido e assinado pelos representantes da instituição e no formato “PDF”. Indica-se que a assinatura seja em\nformato digital por meio do GOV.BR\n6. DO RESULTADO\n6.1. O resultado da qualiﬁcação dos proponentes que cumprirem os requisitos desse Edital será divulgado no sítio\neletrônico: https://www.gov.br/saude/pt-br/composicao/seidigi, conforme as datas informadas neste instrumento.\n6.2. A inclusão da eventual solução no banco de propostas aptas não confere ao proponente direito subjetivo à\nformalização de qualquer ajuste, ﬁcando a assinatura de instrumento jurídico de aliança estratégica de inovação ou\nde compra pública de inovação condicionada ao juízo discricionário de conveniência e oportunidade da\nAdministração Púb",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 2,
+      "rows": [
+        [
+          "CRITÉRIOS",
+          "PONTUAÇÃO"
+        ],
+        [
+          "Relevância institucional: aderência às Diretrizes do SUS, ao Programa SUS Digital do Ministério da Saúde, ao Programa Agora Tem Especialistas e em consonância com os Objetivos de D",
+          "Até 30 pontos"
+        ],
+        [
+          "Urgência do problema: necessidade de solução imediata dentro do SUS.",
+          "Até 20 pontos"
+        ],
+        [
+          "Escalabilidade: possibilidade de aplicação da solução em diferentes órgãos.",
+          "Até 15 pontos"
+        ],
+        [
+          "Viabilidade técnica: compatibilidade com os recursos tecnológicos e operacionais disponíveis.",
+          "Até 15 pontos"
+        ],
+        [
+          "Inovação: grau de inovação e maturidade das soluções apresentadas.",
+          "Até 20 pontos"
+        ],
+        [
+          "Pontuação Máxima: 100 pontos",
+          ""
+        ],
+        [
+          "Pontuação Mínima: 60 pontos",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "ETAPAS",
+          "PERÍODO"
+        ],
+        [
+          "Publicação e disponibilidade do Chamamento Público no D.O.U",
+          "07/01/2026"
+        ],
+        [
+          "Prazo para impugnação ao Edital",
+          "08/01/2026"
+        ],
+        [
+          "Envio da documentação para análise",
+          "08/01/2026 a 20/02/2026"
+        ],
+        [
+          "Resultado preliminar",
+          "27/02/2026"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "Interposição de recursos",
+          "De 28/02/2026 até 06/03/2026"
+        ],
+        [
+          "Análise e resposta aos recursos",
+          "10/03/2026"
+        ],
+        [
+          "Divulgação do resultado final",
+          "16/03/202"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "Nome no Proponente:",
+          ""
+        ],
+        [
+          "CNPJ da Unidade Proponente:",
+          ""
+        ],
+        [
+          "Dados de contato (telefone e e-mail):",
+          ""
+        ],
+        [
+          "Eixo(s) Temático (s) de Enquadramento:",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "SOLUÇÃO",
+          "DESCRIÇÃO"
+        ],
+        [
+          "Nome da solução",
+          "Descrição sucinta da solução: aplicação, especificações técnicas, se já está disponível no mercado ou em desenvolvimento, se é escalável, interoperável com os sistemas do SUS, etc."
+        ],
+        [
+          "Nome da solução",
+          "Descrição sucinta da solução: aplicação, especificações técnicas, se já está disponível no mercado ou em desenvolvimento, se é escalável, interoperável com os sistemas do SUS, etc."
+        ],
+        [
+          "Nome da solução",
+          "Descrição sucinta da solução: aplicação, especificações técnicas, se já está disponível no mercado ou em desenvolvimento, se é escalável, interoperável com os sistemas do SUS, etc."
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "( ) Nacional",
+          "Quais:"
+        ],
+        [
+          "( ) Estadual /Distrital",
+          "Quais:"
+        ],
+        [
+          "( ) Regional",
+          "Quais:"
+        ],
+        [
+          "( ) Intermunicipal",
+          "Quais:"
+        ],
+        [
+          "( ) Interestadual",
+          "Quais:"
+        ],
+        [
+          "( ) Municipal",
+          "Quais:"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "SOLUÇÃO",
+          "DESCRIÇÃO",
+          "ORÇAMENTO"
+        ],
+        [
+          "Nome da solução",
+          "Descrição sucinta da proposta: aplicação, especificações técnicas, se já está em desenvolvimento ou é uma proposta inicial, parcerias existentes e/ou estratégicas, impacto para a s",
+          "Descrição sucinta do orçamento necessário para o desenvolvimento da proposta, categorizando-o em capital e/ou consumo e da existência de contrapartidas financeiras."
+        ],
+        [
+          "Nome da solução",
+          "Descrição sucinta da proposta: aplicação, especificações técnicas, se já está em desenvolvimento ou é uma proposta inicial, parcerias existentes e/ou estratégicas, impacto para a s",
+          "Descrição sucinta do orçamento necessário para o desenvolvimento da proposta, categorizando-o em capital e/ou consumo e da existência de contrapartidas financeiras."
+        ],
+        [
+          "Nome da solução",
+          "Descrição sucinta da proposta: aplicação, especificações técnicas, se já está em desenvolvimento ou é uma proposta inicial, parcerias existentes e/ou estratégicas, impacto para a s",
+          "Descrição sucinta do orçamento necessário para o desenvolvimento da proposta, categorizando-o em capital e/ou consumo e da existência de contrapartidas financeiras."
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nMinistério da Saúde\nSecretaria de Informação e Saúde Digital\nGabinete\n \nEDITAL Nº 1/2026\nProcesso nº 25000.159735/2025-36\nO MINISTÉRIO DA SAÚDE - MS, por intermédio da SECRETARIA DE INFORMAÇÃO E SAÚDE DIGITAL - SEIDIGI/MS, torna\npúblico este edital de CHAMAMENTO PÚBLICO visando identiﬁcar parceiros e soluções tecnológicas inovadoras para\no fortalecimento da transformação digital no Sistema Único de Saúde – SUS e que atendam ao Programa SUS Digital\ne ao Programa Agora Tem Especialistas.\n 1. DO OBJETIVO\n1.1. Este chamamento público tem por objetivo identiﬁcar parceiros e soluções tecnológicas inovadoras, entre os\natores do ecossistema de saúde digital, com vistas à pesquisa, desenvolvimento e inovação tecnológica\nrelacionados aos desaﬁos prioritários do SUS no âmbito do Programa SUS Digital e do Programa Agora Tem\nEspecialistas.\n1.2. Este chamamento não implica necessariamente em contratação por parte do Ministério da Saúde.\n2. DOS CRITÉRIOS DE ELEGIBILIDADE E SELEÇÃO\n2.1. Podem participar do presente chamamento os atores afetos ao ecossistema de saúde digital, compreendendo:\nLaboratórios Públicos Oﬁciais (LPOs); Instituições de Ensino Superior (IES), públicas ou privadas sem ﬁns lucrativos;\nRede Federal de Educação Proﬁssional, Cientíﬁca e Tecnológica; Instituições Cientíﬁca, Tecnológica e de Inovação\n(ICTs); Entidades ou sociedades de direito privado sem ﬁns lucrativos; empresas e startups que atuam em saúde\ndigital.\n2.2. O proponente deverá cumprir com os seguintes requisitos, cumulativamente:\n2.2.1. Estar legalmente constituído e registrado no Cadastro Nacional de Pessoas Jurídicas (CNPJ);\n2.2.2. Demonstrar capacidade técnica e experiência em saúde digital:\ni. Para fins deste Edital, considera-se que o proponente possui capacidade técnica quando demonstrar:\na. Conhecimento especializado comprovado em pelo menos um dos eixos temáticos previstos neste edital (Item\n4);\nb. Equipe técnica qualificada com formação e experiência compatíveis com o objeto da proposta;\nc. Infraestrutura tecnológica adequada para execução das atividades propostas, incluindo recursos\ncomputacionais, laboratoriais ou operacionais necessários.\nii. Para ﬁns deste Edital, considera-se que o proponente possui experiência comprovada quando demonstrar pelo\nmenos um dos seguintes requisitos:\na. Atuação há pelo menos 3 (três) anos em atividades relacionadas à inovação tecnológica em saúde, saúde\ndigital ou áreas correlatas;\nb. Execução de pelo menos 2 (dois) projetos de pesquisa, desenvolvimento ou inovação em saúde, saúde digital\nou áreas correlatas;\nc. Pelo menos 2 (duas) publicações técnicas ou cientíﬁcas, patentes, registros de software ou outras produções\nintelectuais relacionadas aos eixos temáticos deste Edital.\niii. A capacidade técnica e experiência deverão ser comprovadas mediante:\na. Atestados ou declarações de capacidade técnica emitidos por órgãos públicos ou privados;\nb. Contratos, convênios ou instrumentos congêneres que comprovem a execução de projetos similares;\nc. Certificados de participação em eventos técnicos ou científicos na área;\nd. Currículo da equipe técnica (Lattes ou documento equivalente);\ne. Portfólio de projetos desenvolvidos;\nf. Publicações científicas indexadas;\ng. Registros de propriedade intelectual (patentes, software, marcas);\nh. Certificações técnicas ou prêmios de inovação recebidos.\niv. Os documentos comprobatórios deverão ser anexados ao formulário de submissão (Anexo I), sob pena de não\nreconhecimento da capacidade técnica e experiência alegadas.\n2.2.3. Apresentar regularidade fiscal e trabalhista, mediante apresentação de certidões atualizadas;\n2.2.4 Comprometer-se com princípios éticos, ambientais, sociais e de governança, segurança da informação e\nproteção de dados.\nEdital 1 (0052760362) SEI 25000.159735/2025-36 / pg. 1\n\n[Página 2]\n2.3. As propostas serão analisadas segundo os critérios:\nCRITÉRIOS\nPONTUAÇÃO\nRelevância institucional: aderência às Diretrizes do SUS, ao\nPrograma SUS Digital do Ministério da Saúde, ao Programa\nAgora Tem Especialistas e em consonância com os Objetivos\nde Desenvolvimento Sustentável.\nAté 30 pontos\nUrgência do problema: necessidade de solução imediata\ndentro do SUS.\nAté 20 pontos\nEscalabilidade: possibilidade de aplicação da solução em\ndiferentes órgãos.\nAté 15 pontos\nViabilidade técnica: compatibilidade com os recursos\ntecnológicos e operacionais disponíveis.\nAté 15 pontos\nInovação: grau de inovação e maturidade das soluções\napresentadas.\nAté 20 pontos\nPontuação Máxima: 100 pontos\nPontuação Mínima: 60 pontos\n2.3.1. Após a análise técnica, o Laboratório Inova SUS Digital poderá solicitar ao proponente sanar qualquer\nirregularidade ou imprecisão na proposta apresentada, sob pena de desistência no prosseguimento da proposta.\n2.3.2. As propostas que não atingirem a pontuação mínima serão rejeitadas.\n2.3.3. As propostas que atingirem a pontuação mínima serão selecionadas para integrarem o banco de propostas\naptas.\n2.3.4. A inclusão da eventual solução no banco de propostas aptas não confere ao proponente direito subjetivo à\nformalização do ajuste, ﬁcando a assinatura de instrumento jurídico de aliança estratégica de inovação ou de\ncompra pública de inovação condicionada ao juízo discricionário de conveniência e oportunidade da Administração\nPública, ao estrito cumprimento dos requisitos legais aplicáveis, à satisfatória conclusão do processo de negociação\ne à comprovada adequação do projeto às diretrizes institucionais e às prioridades estratégicas Ministério da Saúde.\n2.3.5. Os projetos desenvolvidos no âmbito deste Chamamento deverão observar a Lei nº 13.709, de 14 de agosto\nde 2018 (Lei Geral de Proteção de Dados Pessoais – LGPD), especialmente quanto ao tratamento, segurança e\ncompartilhamento de dados pessoais eventualmente envolvidos na execução das atividades.\n \n 3. DOS DISPOSITIVOS LEGAIS\n3.1. Este edital possui sua fundamentação em conformidade com os seguintes instrumentos normativos e de\nparceria:\n· Lei nº 10.973, de 2 de dezembro de 2004, que institui mecanismos de incentivo à inovação e à pesquisa\ncientífica e tecnológica no ambiente produtivo;\n· Lei nº 13.243, de 11 de janeiro de 2016, que dispõe sobre estímulos ao desenvolvimento cientíﬁco, à pesquisa,\nà capacitação científica e tecnológica e à inovação;\n· Decreto nº 9.283, de 7 de fevereiro de 2018, que estabelece medidas de incentivo à inovação e à pesquisa\ncientíﬁca e tecnológica no ambiente produtivo, com vistas à capacitação tecnológica, ao alcance da autonomia\ntecnológica e ao desenvolvimento do sistema produtivo nacional e regional;\n· Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais – LGPD).\n· Lei Complementar nº 182, de 1º de junho de 2021, que institui o Marco Legal das Startups e do\nEmpreendedorismo Inovador;\n· Lei nº 14.133, de 1º de abril de 2021, que dispõe sobre Licitações e Contratos Administrativos;\n· Lei nº 15.233 de 7 de outubro de 2025, que institui o Programa Agora Tem Especialistas;\n· Portaria Conjunta MGI/MF/CGU Nº 33, de 30 de agosto 2023, que dispõe sobre convênios e contratos de\nrepasse relativos às transferências de recursos da União;\n· Portaria GM/MS 2.261, de 8 de dezembro de 2023, que estabelece a Matriz de Desaﬁos Produtivos e\nTecnológicos em Saúde;\n· Portaria GM/MS nº 3.232, de 01 de março de 2024, que estabelece diretrizes para a transformação digital no\nâmbito do SUS e institui o Programa SUS Digital. Ressalta-se que as normativas e demais publicações referentes\nao Programa SUS Digital estão disponíveis no portal oﬁcial do Ministério da Saúde, por meio do link:\nhttps://www.gov.br/saude/pt-br/composicao/seidigi/sus-digital ;\n· Portaria GM/MS nº 3.564, de 18 de abril de 2024, que institui o Laboratório Inova SUS Digital do Ministério da\nSaúde para o fomento e desenvolvimento de soluções inovadoras para o fortalecimento do ecossistema de\nsaúde e transformação digital no SUS;\n· Portaria GM/MS nº 3.691, de 23 de maio de 2024, que deﬁne os serviços e os parâmetros operacionais para\nampliação da oferta de serviços de telessaúde no SUS;\n· Portaria GM/MS Nº 3.727, de 21 de maio de 2024, que altera a Portaria de Consolidação GM/MS nº 5, de 28 de\nsetembro de 2017, para dispor sobre o Índice Nacional de Maturidade em Saúde Digital (INMSD), no âmbito do\nPrograma SUS Digital;\n· Portarias GM/MS nº 4.472 e 4.473, de 20 de junho de 2024, para dispor sobre o Programa de Parcerias para o\nDesenvolvimento Produtivo – PDP e o Programa de Desenvolvimento e Inovação Local – PDIL, respectivamente;\nEdital 1 (0052760362) SEI 25000.159735/2025-36 / pg. 2\n\n[Página 3]\nLei nº 15.233 de 07 de outubro de 2025 que institui o Programa Agora Tem Especialistas. Ressalta-se que as\nnormativas e demais publicações referentes ao Programa Agora Tem Especialistas estão disponíveis no portal\noﬁcial do Ministério da Saúde, por meio do link: https://www.gov.br/saude/pt-br/composicao/saes/agora-tem-\nespecialistas/legislacao ;\n· Decreto nº 12.560, de 23 de julho de 2025, que dispõe sobre a Rede Nacional de Dados em Saúde e sobre as\nPlataformas SUS Digital;\n· Portaria GM/MS Nº 7.495, DE 4 de agosto de 2025, que dispõe sobre o Componente SUS Digital do Programa\nAgora Tem Especialistas, no âmbito do Sistema Único de Saúde - SUS.\n· Acordo de Cooperação Técnica nº 2/2025, que entre si celebram a Advocacia-Geral da União, por intermédio do\nLaboratório de Inovação da AGU (LABORI), e o Ministério da Saúde, por intermédio da Secretaria de Informação\ne Saúde Digital.\n4. EIXOS TEMÁTICOS\n4.1. As soluções tecnológicas propostas devem estar alinhadas aos desaﬁos prioritários do SUS no âmbito do\nPrograma SUS Digital e do Programa Agora Tem Especialistas, estando enquadradas em um ou mais dos seguintes\neixos temáticos:\n4.1.1. Interoperabilidade e Padrões\n4.1.2. Atenção ao Paciente, Serviços Digitais, Telessaúde, incluindo “Point of Care”\n4.1.3. Dispositivos Médicos e Internet das Coisas\n4.1.4. Engajamento e Empoderamento do Paciente\n4.1.5. Medicina de Precisão e Análise de Dados\n4.1.6. Gestão em Saúde, incluindo Gestão da Informação e Vigilância em Saúde\n4.1.7. Inteligência Artificial aplicada aos demais eixos\n5. FORMA DE PARTICIPAÇÃO\n5.1. A participação dar-se-á, obrigatoriamente, por meio do envio do formulário contido no Anexo I e o Termo de\nCompromisso - Anexo II - devidamente preenchido e assinado pelos representantes para o endereço eletrônico\nlab.inovasusdigital@saude.gov.br\n5.2. Toda a documentação deverá ser enviada em formato “PDF”.\n5.3. \nTodos \nos \ndocumentos \nconstantes \na \neste \nprocesso \ndeverão \nser \nencaminhados, \nUNICAMENTE \ne\nOBRIGATORIAMENTE, para o e-mail lab.inovasusdigital@saude.gov.br contendo como assunto: “EDITAL DO\nLABORATÓRIO INOVA SUS DIGITAL - NOME DO PROPONENTE”.\n5.4. Anexar ao formulário eletrônico, em campo especíﬁco, o Termo de Compromisso (Anexo II) devidamente\npreenchido e assinado pelos representantes da instituição e no formato “PDF”. Indica-se que a assinatura seja em\nformato digital por meio do GOV.BR\n6. DO RESULTADO\n6.1. O resultado da qualiﬁcação dos proponentes que cumprirem os requisitos desse Edital será divulgado no sítio\neletrônico: https://www.gov.br/saude/pt-br/composicao/seidigi, conforme as datas informadas neste instrumento.\n6.2. A inclusão da eventual solução no banco de propostas aptas não confere ao proponente direito subjetivo à\nformalização de qualquer ajuste, ﬁcando a assinatura de instrumento jurídico de aliança estratégica de inovação ou\nde compra pública de inovação condicionada ao juízo discricionário de conveniência e oportunidade da\nAdministração Pública, ao estrito cumprimento dos requisitos legais aplicáveis, à satisfatória conclusão do processo\nde negociação e à comprovada adequação do projeto às diretrizes institucionais e às prioridades estratégicas do\nMinistério da Saúde no âmbito dos Programas SUS Digital e Agora Tem Especialista.\n7. DOS RECURSOS\n7.1. Os proponentes que não obtiveram êxito na fase de seleção podem apresentar recurso administrativo partir da\ncomunicação formal de indeferimento.\n7.2. \nOs \nrecursos \ndeverão \nser \nencaminhados, \nUNICAMENTE \ne \nOBRIGATORIAMENTE, \npara \no \ne-mail:\nlab.inovasusdigital@saude.gov.br, contendo como assunto: “[RECURSO] EDITAL DO LABORATÓRIO INOVA SUS\nDIGITAL – NOME DO PROPONENTE”, no prazo informado no item 8 deste Edital.\n8. DOS PRAZOS E CRONOGRAMA\n8.1. Para todos os ﬁns deste edital e demais documentos relacionados, será considerado o horário oﬁcial de\nBrasília/DF. No quadro abaixo estão apresentados os prazos do edital: \nETAPAS\nPERÍODO\nPublicação e disponibilidade do Chamamento Público no D.O.U\n07/01/2026\nPrazo para impugnação ao Edital\n08/01/2026\nEnvio da documentação para análise\n08/01/2026 a\n20/02/2026\nResultado preliminar\n27/02/2026\nEdital 1 (0052760362) SEI 25000.159735/2025-36 / pg. 3\n\n[Página 4]\nInterposição de recursos\nDe 28/02/2026 até\n06/03/2026\nAnálise e resposta aos recursos\n10/03/2026\nDivulgação do resultado final\n16/03/202\n89. DISPOSIÇÕES FINAIS\n9.1. A SEIDIGI/MS é responsável pelo acolhimento e validação da documentação apresentada, conforme o\ncronograma estabelecido e divulgado no portal oficial do Ministério da Saúde, devendo, entre outras atribuições:\na) Realizar a análise preliminar das propostas submetidas, incluindo a veriﬁcação do cumprimento dos requisitos\nestabelecidos neste edital;\nb) Designação de Comissão Técnica de Avaliação;\n9.2. Os termos relacionados à propriedade intelectual, sigilo, proteção de dados e eventual cessão ou\ncompartilhamento de direitos sobre os resultados gerados no âmbito de parcerias serão deﬁnidos no instrumento\njurídico a ser celebrado entre as partes, observadas as disposições da Lei nº 10.973/2004, da Lei nº 9.279/1996 (Lei\nda Propriedade Industrial), da Lei nº 12.527/2011 (Lei de Acesso à Informação) e da Lei nº 13.709/2018 (LGPD).\n9.3. A solicitação de esclarecimentos acerca deste Edital e da elaboração das propostas deverá ser encaminhada\nexclusivamente por meio do endereço eletrônico: seidigi@saude.gov.br ou saudedigital@saude.gov.br.\n9.4. Este Chamamento Público não implica obrigação de celebração de parceria pelo Ministério da Saúde;\n9.5. Este Chamamento Público não implica obrigação de contratação ou repasse de recursos pelo Ministério da\nSaúde;\n9.6. O Ministério da Saúde se reserva ao direito de resolver os casos omissos e as situações não previstas neste\nEdital.\n9.7. Fica estabelecido o foro da Justiça Federal, Seção Judiciária do Distrito Federal, como competente para dirimir as\nquestões oriundas decorrentes da execução do presente Edital.\n9.8. O presente Chamamento entra em vigor na data de sua publicação.\n \nPaulo Eduardo Guedes Sellera\nSecretário de Informação e Saúde Digital Substituto\n \nAnexo I – Modelo do Formulário de Submissão\nInstruções Gerais:\nEste modelo deve ser preenchido de forma clara, concisa e completa, seguindo rigorosamente as orientações\nabaixo.\nTodas as informações fornecidas serão consideradas na análise e avaliação.\nUtilize linguagem formal e evite abreviações.\nAnexe todos os documentos comprobatórios necessários, conforme especificado em cada seção.\nA.1. DADOS CADASTRAIS\nNome no Proponente:\n \nCNPJ da Unidade Proponente:\n \nDados de contato (telefone e e-mail):\n \nEixo(s) Temático (s) de Enquadramento:\n \nA.2. SOLUÇÕES OFERTADAS\nSOLUÇÃO\nDESCRIÇÃO\nNome da solução\nDescrição sucinta da solução: aplicação, especificações técnicas, se já está disponível\nno mercado ou em desenvolvimento, se é escalável, interoperável com os sistemas do\nSUS, etc.\nNome da solução\nDescrição sucinta da solução: aplicação, especificações técnicas, se já está disponível\nno mercado ou em desenvolvimento, se é escalável, interoperável com os sistemas do\nSUS, etc.\nNome da solução\nDescrição sucinta da solução: aplicação, especificações técnicas, se já está disponível\nno mercado ou em desenvolvimento, se é escalável, interoperável com os sistemas do\nSUS, etc.\nB.2. COLABORAÇÕES E PARCERIAS (ATÉ 4.000 CARACTERES)\nDescrever as parcerias e colaborações estabelecidas especificamente para a execução deste projeto.\nB.3. ABRANGÊNCIA DOS SERVIÇOS REALIZADOS\nEdital 1 (0052760362) SEI 25000.159735/2025-36 / pg. 4\n\n[Página 5]\n( ) Nacional\nQuais:\n( ) Estadual /Distrital\nQuais:\n( ) Regional\nQuais:\n( ) Intermunicipal\nQuais:\n( ) Interestadual\nQuais:\n( ) Municipal\nQuais:\nC. INFORMAÇÕES ADICIONAIS (ATÉ 4.000 CARACTERES)\n \nD. PROPOSTAS DE DESENVOLVIMENTO DE SOLUÇÕES INOVADORAS\nSOLUÇÃO\nDESCRIÇÃO\nORÇAMENTO\nNome da solução\nDescrição sucinta da proposta: aplicação,\nespecificações técnicas, se já está em\ndesenvolvimento ou é uma proposta inicial,\nparcerias existentes e/ou estratégicas, impacto\npara a saúde digital e no SUS.\nDescrição sucinta do orçamento necessário para o\ndesenvolvimento da proposta, categorizando-o em\ncapital e/ou consumo e da existência de\ncontrapartidas financeiras.\nNome da solução\nDescrição sucinta da proposta: aplicação,\nespecificações técnicas, se já está em\ndesenvolvimento ou é uma proposta inicial,\nparcerias existentes e/ou estratégicas, impacto\npara a saúde digital e no SUS.\nDescrição sucinta do orçamento necessário para o\ndesenvolvimento da proposta, categorizando-o em\ncapital e/ou consumo e da existência de\ncontrapartidas financeiras.\nNome da solução\nDescrição sucinta da proposta: aplicação,\nespecificações técnicas, se já está em\ndesenvolvimento ou é uma proposta inicial,\nparcerias existentes e/ou estratégicas, impacto\npara a saúde digital e no SUS.\nDescrição sucinta do orçamento necessário para o\ndesenvolvimento da proposta, categorizando-o em\ncapital e/ou consumo e da existência de\ncontrapartidas financeiras.\nE. ANEXOS\n \nAnexo II - Termo de Compromisso\nA Instituição _________________, do Estado de ________________, inscrita no CNPJ _______________ vem, pelo presente,\nﬁrmar o interesse em contribuir com o Laboratório Inova SUS Digital no fortalecimento do Ecossistema de Saúde\nDigital, no âmbito dos desaﬁos apresentados, atendendo a todas as normas vigentes e no referido Edital. Por\nconstituir a expressão da verdade, ﬁrmamos o presente Termo de Compromisso, sob as penas da lei. Por estarem\nde pleno acordo, as partes assumem os compromissos elencados acima, sem prejuízo para quaisquer outros que\nvisem a uma melhor parceria de colaboração, e firmam o presente Termo de Compromisso.\n \n___________, _____ de ___________ de 2026.\n \n____________________________________________________\nAssinatura\nReferência: Processo nº 25000.159735/2025-36\nSEI nº 0052760362\n \nGabinete - GAB/SEIDIGI\nEsplanada dos Ministérios, Bloco G - Bairro Zona Cívico-Administrativa, Brasília/DF, CEP 70058-900\nSite - saude.gov.br\n \nEdital 1 (0052760362) SEI 25000.159735/2025-36 / pg. 5"
+}

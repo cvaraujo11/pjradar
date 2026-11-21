@@ -1,0 +1,374 @@
+{
+  "id": 5226,
+  "entity": "FUNBIO",
+  "year": "2026",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PJ",
+  "status_window": "RECENTE_2026",
+  "score": 19.0,
+  "title": "Boa-Vista-RR.zip",
+  "filename": "Boa-Vista-RR.zip",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNBIO/2026/Boa-Vista-RR.zip",
+  "source_url": "",
+  "parser_engine": "zip+pymupdf+docx+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:02",
+  "contained_files": [
+    "Anexo I - Especificação Técnica 2026.0427.00176-0_Quarentena RR.pdf",
+    "Anexo I-3 - Manual Técnico - Contêiner - Fundação.pdf",
+    "Anexo I.2 - Termo de compromisso quanto à subcontratação.docx",
+    "Anexo II - Modelo para detalhamento da qualificação e experiência da proponente.docx",
+    "Anexo III - Modelo para detalhamento da qualificação e experiência da equipe técnica.docx",
+    "Anexo IV - Ficha de Cadastro.docx",
+    "Carta-Convite nº 211_2026.pdf"
+  ],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "22/10/2026",
+    "all_dates_mentioned": [
+      "22/10/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "1. OBJETO \n \nServiço de Pessoa Jurídica para fornecimento, adaptação e instalação de 1 (um) contêiner \nmodular quarentenário em atendimento ao CETAS de Boa Vista (RR), conforme especificações \na seguir:",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "inner_file": "Anexo I.2 - Termo de compromisso quanto à subcontratação.docx",
+      "rows": [
+        [
+          "#",
+          "Empresa a ser subcontratada",
+          "CNPJ/ CPF",
+          "Atividade a ser subcontratada",
+          "% do valor da proposta a ser subcontratado",
+          "Item ou produto relacionado"
+        ],
+        [
+          "1",
+          "XXX",
+          "XX",
+          "XXX",
+          "X%",
+          "XXX"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo IV - Ficha de Cadastro.docx",
+      "rows": [
+        [
+          "Dados Gerais"
+        ],
+        [
+          "Nome/Razão Social:"
+        ],
+        [
+          "Atividade:"
+        ],
+        [
+          "CNPJ/CPF:"
+        ],
+        [
+          "Insc. Municipal:",
+          "",
+          "Insc. Estadual:"
+        ],
+        [
+          "Endereço: Bairro: Município:",
+          ""
+        ],
+        [
+          "CEP:",
+          "",
+          "Estado:",
+          ""
+        ],
+        [
+          "Telefone:",
+          "Fax:"
+        ],
+        [
+          "Email:",
+          "Website"
+        ],
+        [
+          "Contato:"
+        ],
+        [
+          "Representante Legal"
+        ],
+        [
+          "Nome:",
+          ""
+        ],
+        [
+          "Identidade:",
+          "",
+          "CPF:",
+          ""
+        ],
+        [
+          "Cargo:",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Dados Bancários"
+        ],
+        [
+          "Banco:",
+          "",
+          "Cód. do Banco:",
+          ""
+        ],
+        [
+          "Nome da Agência:",
+          "",
+          "Cód. Da Agência:",
+          ""
+        ],
+        [
+          "Endereço:",
+          ""
+        ],
+        [
+          "Cidade:",
+          "",
+          "Estado:",
+          ""
+        ],
+        [
+          "Nº da conta:",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo IV - Ficha de Cadastro.docx",
+      "rows": [
+        [
+          "Imposto",
+          "Aliquota",
+          "Código da Receita"
+        ],
+        [
+          "IRRF",
+          "",
+          ""
+        ],
+        [
+          "CSLL",
+          "",
+          ""
+        ],
+        [
+          "Cofins",
+          "",
+          ""
+        ],
+        [
+          "PIS",
+          "",
+          ""
+        ],
+        [
+          "INSS",
+          "",
+          ""
+        ],
+        [
+          "ISS",
+          "",
+          ""
+        ],
+        [
+          "Pis/Cofins/Csll (CSRF)",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Documento",
+          "Anexo"
+        ],
+        [
+          "Especificação Técnica nº 2026.0427.00176-0 - 1 (um) Contêiner Quarentenário – Boa Vista - RR",
+          "Anexo I"
+        ],
+        [
+          "Termo de compromisso quanto à subcontratação",
+          "Anexo I-2"
+        ],
+        [
+          "Manual Técnico - Contêiner – Fundação",
+          "Anexo I-3"
+        ],
+        [
+          "Modelo para detalhamento da qualificação e experiência da proponente",
+          "Anexo II"
+        ],
+        [
+          "Modelo para detalhamento da qualificação e experiência da equipe técnica",
+          "Anexo III"
+        ],
+        [
+          "Ficha de Cadastro",
+          "Anexo IV"
+        ]
+      ],
+      "inner_file": "Carta-Convite nº 211_2026.pdf"
+    },
+    {
+      "inner_file": "Anexo II - Modelo para detalhamento da qualificação e experiência da proponente.docx",
+      "rows": [
+        [
+          "Período do Serviço/Contrato (data de início – mês e ano - e data final – mês e ano)",
+          "Nome do serviço/contrato/Projeto e breve descrição",
+          "Nome e telefone do contato para verificação da informação",
+          "Nome do contratante",
+          "Região de atuação",
+          "Principais Produtos Entregues"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo II - Modelo para detalhamento da qualificação e experiência da proponente.docx",
+      "rows": [
+        [
+          "Período do Serviço/Contrato (data de início e data final)",
+          "Nome do serviço/contrato/Projeto e breve descrição",
+          "Nome e telefone do contato para verificação da informação",
+          "Nome do contratante",
+          "Região de atuação",
+          "Principais Produtos Entregues"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo II - Modelo para detalhamento da qualificação e experiência da proponente.docx",
+      "rows": [
+        [
+          "Período do Serviço/Contrato (data de início e data final)",
+          "Nome do serviço/contrato/Projeto e breve descrição",
+          "Nome e telefone do contato para verificação da informação",
+          "Nome do contratante",
+          "Região de atuação",
+          "Principais Produtos Entregues"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo III - Modelo para detalhamento da qualificação e experiência da equipe técnica.docx",
+      "rows": [
+        [
+          "Cargo",
+          ""
+        ],
+        [
+          "Nome",
+          ""
+        ],
+        [
+          "Data de Nascimento",
+          ""
+        ],
+        [
+          "Endereço residencial",
+          ""
+        ],
+        [
+          "Telefone fixo com DDD",
+          ""
+        ],
+        [
+          "Celular com DDD",
+          ""
+        ],
+        [
+          "E-mails",
+          ""
+        ],
+        [
+          "nº cédula identidade, órgão expedidor e data de expedição",
+          ""
+        ],
+        [
+          "CPF",
+          ""
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo III - Modelo para detalhamento da qualificação e experiência da equipe técnica.docx",
+      "rows": [
+        [
+          "Instituição",
+          ""
+        ],
+        [
+          "Nome do curso",
+          ""
+        ],
+        [
+          "Título (informando a linha de atuação de monografia, especialização, mestrado ou doutorado)",
+          ""
+        ],
+        [
+          "Data de graduação",
+          ""
+        ],
+        [
+          "(acrescente linhas em acordo à sua formação)",
+          ""
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo III - Modelo para detalhamento da qualificação e experiência da equipe técnica.docx",
+      "rows": [
+        [
+          "Nome do Projeto / Contrato / Serviço: Período: início (mês/ano) / fim (mês /ano) Cliente: Breve descrição objetiva do projeto / contrato / serviço: Atividades realizadas: Produtos entregues: Contato com telefone para verificação:"
+        ],
+        [
+          "(acrescente linhas em acordo à sua experiência)"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo III - Modelo para detalhamento da qualificação e experiência da equipe técnica.docx",
+      "rows": [
+        [
+          "Nome do Projeto / Contrato / Serviço: Período: início (mês/ano) / fim (mês /ano) Cliente: Breve descrição objetiva do projeto / contrato / serviço: Atividades realizadas: Produtos entregues: Contato com telefone para verificação:"
+        ],
+        [
+          "(acrescente linhas em acordo à sua experiência)"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo III - Modelo para detalhamento da qualificação e experiência da equipe técnica.docx",
+      "rows": [
+        [
+          "(acrescente linhas se necessário)"
+        ]
+      ]
+    }
+  ],
+  "full_text": "=== ARQUIVO INTERNO: Anexo I - Especificação Técnica 2026.0427.00176-0_Quarentena RR.pdf ===\n[Página 1]\nPágina 1 de 12 \n \nESPECIFICAÇÃO TÉCNICA nº 2026.0427.00176-0 \n \nEspecificação Técnica para serviço de fornecimento, adaptação e instalação de contêiner modular \nem atendimento ao Centro de Triagem de Animais Silvestres (Cetas), beneficiado pelo Projeto \nReabilita Rede Cetas, localizado em Boa Vista, RR. \n \n1 \nJustificativa \nA contratação visa implantar um espaço adequado à quarentena, triagem, observação clínica e manejo \ntemporário de aves e pequenos mamíferos atendidos pelo Centro de Triagem de Animais Silvestres de Boa \nVista/RR. O módulo deverá oferecer condições de biossegurança, higienização, conforto térmico, segurança \nestrutural e suporte às rotinas técnicas do CETAS. \n \n2 \nObjeto \nContratação de empresa especializada para fornecer, adaptar, transportar, instalar e comissionar 1 (um) \nmódulo de construção industrializada, doravante denominado contêiner, com dimensões externas \naproximadas de 2,40 m de largura, 12,00 m de comprimento e 2,60 m de altura, incluindo projetos, \nfundações, infraestrutura externa, interligações, acabamentos, testes e documentação técnica. \nO fornecimento deverá ser completo e funcional, abrangendo todos os materiais, mão de obra, \nequipamentos, transporte, içamento e serviços necessários à implantação do quarentenário, ainda que \nalgum componente indispensável ao funcionamento não esteja descrito de forma individualizada. \n \n3 \nCaracterísticas gerais do módulo \n• Pé-direito interno aproximado de 2,40 m e capacidade de carga mínima de 1.000 kg/m². \n• Setorização interna em dois ambientes, com espaço para recintos móveis ao longo das laterais e \ncirculação técnica central. \n• Superİcies internas lisas, conơnuas, impermeáveis, laváveis e resistentes aos produtos uƟlizados na \nlimpeza e desinfecção. \n• Ausência de inﬁltrações, arestas cortantes, frestas, pontos de acúmulo de sujidade e passagens \ndesprotegidas que favoreçam a entrada de pragas. \n• Acabamentos, materiais e instalações compaơveis com o uso como quarentenário animal e com as roƟnas \nde biossegurança do CETAS.\n\n[Página 2]\nPágina 2 de 12 \n \n3.1 \nTipo e condições do módulo \n \nSerá admitido módulo de construção industrializada ou contêiner marítimo do tipo dry ou reefer, \nnovo ou usado, desde que a solução atenda integralmente aos requisitos estruturais, térmicos, \nsanitários, funcionais e de segurança estabelecidos nesta especificação. \n \nQuando utilizado contêiner usado, a Contratada deverá comprovar sua integridade estrutural e a \nausência de corrosão prejudicial, deformações, vazamentos, resíduos ou contaminações \nincompatíveis com o uso como quarentenário. \n \nNo caso de contêiner reefer, o isolamento original poderá substituir os painéis e as camadas \nadicionais de isolamento, desde que sua integridade e seu desempenho térmico sejam comprovados \npor documentação técnica ou declaração do responsável técnico da Contratada. Permanecerão \nobrigatórias as adequações de layout, instalações, piso, pintura, revestimentos, vedações e \nacabamentos. \n \nCortes, aberturas, reforços e demais intervenções estruturais deverão ser detalhados e \nacompanhados por profissional habilitado, sem comprometer a estabilidade do módulo e com \nrecomposição da proteção anticorrosiva das áreas afetadas. \n \nAs instalações aparentes deverão utilizar eletrodutos, canaletas, tubulações e acessórios resistentes \nà umidade, devidamente fixados e vedados, sem criar frestas, saliências ou pontos de acúmulo de \nsujidade. Não serão aceitas soluções que dificultem a limpeza, a desinfecção ou a biossegurança dos \nambientes. \n \n3.2 \nLayout funcional \n• Acesso frontal por porta externa de duas folhas. \n• Dois ambientes internos, com distribuição dos recintos móveis e circulação técnica. \n• Janelas basculantes teladas para venƟlação natural e iluminação complementar. \n• Bancada em aço inoxidável com pia e gabinete lavável para apoio ao manejo e à higienização. \n• Infraestrutura para climaƟzação independente dos dois ambientes. \n \nFigura 1. Layout ilustraƟvo de referência. O projeto execuƟvo deverá ser desenvolvido e aprovado na Etapa 1.\n\n[Página 3]\nPágina 3 de 12 \n \n \n4 \nEspecificações construtivas \n4.1 \nParedes, cobertura e forro \n \nAs paredes externas e a cobertura deverão possuir isolamento térmico, vedação contra \ninfiltrações e acabamento compatível com a exposição às intempéries. \n \nPara módulos sem isolamento original, deverão ser utilizados painéis isotérmicos com faces \nmetálicas, acabamento externo branco RAL 9003 e núcleo isolante em PIR antichama, ou solução \nde desempenho equivalente ou superior. \n \nNo caso de contêiner reefer, o isolamento térmico original poderá ser mantido e substituir os \nnovos painéis e camadas adicionais de isolamento, desde que sua integridade e seu desempenho \nsejam comprovados e aprovados na Etapa 1. \n \nOs revestimentos internos e o forro deverão apresentar acabamento contínuo, liso, impermeável, \nlavável, resistente à umidade e adequado às rotinas de limpeza e desinfecção. \n \nA pintura interna deverá ser executada em tinta epóxi ou acabamento equivalente, permanecendo \nobrigatórias as adequações de revestimentos, pinturas, vedações e acabamentos, mesmo quando \nmantido o isolamento original do módulo. \n \nOs materiais isolantes, revestimentos e acabamentos deverão ser compatíveis com a segurança \ncontra incêndio, não sendo admitidos materiais que propaguem chamas ou liberem fibras e \npartículas no ambiente interno. \n \n4.2 \nPiso \n• Base estrutural resistente e estável, compaơvel com a carga prevista. \n• RevesƟmento cerâmico ou solução equivalente, impermeável, anƟderrapante, resistente e adequada à \nhigienização frequente. \n• Encontros entre piso e paredes executados de forma conơnua e vedada, com rodapé abaulado para \nevitar acúmulo de sujidade. \n4.3 \nEsquadrias e acessórios \n• 1 (uma) porta externa de duas folhas, com vão livre total mínimo de 1,60 m de largura por 2,10 m de \naltura, travamento seguro e acabamento lavável. \n• 4 (quatro) janelas basculantes, com dimensões aproximadas de 1,00 m x 0,60 m, dotadas de telas \nresistentes à corrosão, removíveis para higienização e adequadas à contenção de aves e pequenos \nmamíferos. \n• 1 (uma) bancada em aço inoxidável com pia integrada, dimensões aproximadas de 0,90 m x 0,60 m. \n• 1 (um) gabinete inferior em PVC expandido, polímero ou material equivalente, resistente à umidade e à \nlavagem frequente.\n\n[Página 4]\nPágina 4 de 12 \n \n• Suportes externos para as unidades condensadoras, dimensionados conforme os equipamentos \naprovados. \n \n5 \nInstalações técnicas \n5.1 \nInstalações elétricas \nA Contratada deverá fornecer, instalar e entregar integralmente pronta, identificada e testada toda a \ninstalação elétrica do módulo, incluindo quadro de distribuição interno, circuitos, dispositivos de proteção, \neletrodutos, cabeamento, iluminação, tomadas, pontos de climatização, aterramento e equipotencialização. \nA alimentação do quadro interno deverá partir de caixa blindada externa, fornecida e instalada pela \nContratada na parede do módulo, com grau de proteção compatível com a exposição ao tempo e dotada de \ndispositivo geral de proteção e seccionamento. \nA Contratada deverá executar toda a infraestrutura e o cabeamento entre a caixa externa e o quadro interno, \ndeixando o módulo pronto para energização. A ligação final da caixa externa à rede elétrica existente no \nCETAS não integrará o escopo da Contratada, salvo se expressamente prevista no projeto aprovado e na \nplanilha contratual. \n• 10 (dez) plafons LED de aproximadamente 30 cm x 30 cm, temperatura de cor de 4.000 K, distribuídos \nde forma homogênea. \n• 10 (dez) tomadas duplas de uso geral, sendo 8 (oito) em 127 V e 2 (duas) em 220 V, todas de 20 A. \n• 2 (dois) interruptores simples para acionamento independente dos circuitos de iluminação. \n• 1 (um) circuito exclusivo em 220 V para aparelho de ar-condicionado Ɵpo split, 24.000 BTUS, \ndimensionados conforme o cálculo de carga térmica. \n• 1 (um) quadro elétrico idenƟﬁcado, com circuitos segregados para iluminação, tomadas, equipamentos \ne climaƟzação. \n• Ao ﬁnal, deverá ser apresentado relatório de medição do aterramento e de conƟnuidade elétrica da \nestrutura metálica. \n5.2 \nSistema de Proteção contra Descargas Atmosféricas \n \nA Contratada deverá realizar análise de risco conforme a ABNT NBR 5419 e, quando necessário, \nprojetar e executar o SPDA. \n \nO módulo deverá possuir aterramento e equipotencialização, independentemente da necessidade de \nSPDA. \n \nA estrutura metálica somente poderá integrar o sistema após comprovação de sua conƟnuidade \nelétrica pelo responsável técnico.\n\n[Página 5]\nPágina 5 de 12 \n \n \nAo ﬁnal, deverão ser apresentados os relatórios de inspeção, conƟnuidade elétrica e medição do \naterramento. \n5.3 \nRede lógica \n \nA Contratada deverá instalar 1 (um) ponto de rede estruturada, incluindo canalização, cabeamento, \nconectores, tomada, idenƟﬁcação e teste de desempenho. \n \nDeverá ser previsto ponto externo protegido e idenƟﬁcado para futura interligação à rede de \ncomunicação do CETAS. \n \nA ligação ﬁnal à rede existente será de responsabilidade do Contratante. \n \nNão integram o escopo os equipamentos aƟvos de comunicação, como switches, roteadores, \nrepeƟdores, rádios, antenas e modems, salvo previsão expressa na planilha contratual. \n5.4 \nInstalações hidrossanitárias \nA Contratada deverá executar as instalações internas e as interligações externas de água e esgoto entre o \nmódulo e os pontos indicados pelo Ibama, incluindo escavações, tubulações, conexões, registros, caixas, \ntestes e recomposição das áreas afetadas. \n• Ponto de água fria e esgoto para a pia e para limpeza geral. \n• Ralo ou dreno para lavagem do piso e caixa sifonada para os eﬂuentes internos. \n• Dreno do aparelho de ar-condicionado direcionados para o exterior. \n• Registro geral de água em local acessível. \n• Selagem de todas as passagens de tubulação para evitar inﬁltrações e entrada de pragas. \n• Caso não exista rede de esgoto compaơvel, a Contratada deverá propor solução técnica para aprovação \nantes da execução. \n5.5 \nClimaƟzação \n \nA infraestrutura deverá prever 1 (um) aparelho de ar-condicionado tipo split, com capacidade \ndefinida por cálculo de carga térmica elaborado pela Contratada e aprovado pelo Ibama. \n \nO aparelho será fornecido pelo Funbio, cabendo à Contratada executar o circuito elétrico dedicado, \na tubulação frigorígena, os suportes, o dreno, as vedações, a instalação, os testes e o \ncomissionamento. \n \nO dreno deverá ser direcionado para o exterior ou para sistema de coleta adequado, sem lançamento \nsobre áreas de circulação, fundações ou locais sujeitos a empoçamento. \n \n6 \nLogística e local de instalação \nA Contratada será responsável por toda a logística, incluindo frete, licenças de transporte, descarga, \niçamento, movimentação, posicionamento, fixação e proteção do módulo até sua entrega definitiva. Todos \nos custos deverão estar incluídos na proposta.\n\n[Página 6]\nPágina 6 de 12 \n \nLocal de instalação: CETAS de Boa Vista/RR, Rua Andrômeda, s/nº, bairro Cidade Satélite, CEP 69317-450, \nBoa Vista/RR. O posicionamento indicado nas figuras é referencial e deverá ser confirmado na visita técnica \ne no layout aprovado. \n \nFigura 2. Área indicada para implantação do módulo. \n \nFigura 3. Vista aérea de referência do local de instalação.\n\n[Página 7]\nPágina 7 de 12 \n \n7 \nEtapas de execução \n7.1 \nEtapa 1 - Levantamentos, projetos e aprovação \nA Contratada deverá realizar visita técnica e desenvolver os levantamentos, projetos e documentos \nnecessários à implantação. A etapa deverá contemplar, no mínimo: \n• relatório de visita técnica com registro fotográﬁco, condições de acesso, terreno, interferências e redes \nexistentes; \n• levantamento das condições topográﬁcas, cotas, desníveis, drenagem, acessos e interferências da área \nde implantação; \n• levantamento planialƟmétrico, quando necessário à deﬁnição das cotas de implantação, ao \ndimensionamento das fundações, à solução de drenagem ou à compaƟbilização com redes e \ninterferências existentes; \n• avaliação das condições aparentes do solo e idenƟﬁcação da necessidade de invesƟgações geotécnicas \ncomplementares. \n• veriﬁcação da compaƟbilidade da solução proposta com o Anexo I e com os documentos técnicos de \nreferência, indicando eventuais ajustes necessários ao atendimento integral desta especiﬁcação; \n• layout arquitetônico detalhado, planta de implantação e memorial descriƟvo; \n• projeto e memória de cálculo das fundações e bases de apoio; \n• projetos elétrico, hidrossanitário, climaƟzação, drenagem e rede lógica, devidamente compaƟbilizados; \n• diagrama uniﬁlar, quadro de cargas, cálculo de carga térmica e análise da necessidade de SPDA; \n• relação de materiais e equipamentos, cronograma execuƟvo e matriz de responsabilidades para licenças \ne interligações; \n• ARTs ou RRTs dos levantamentos e projetos. \nOBS.: O Anexo I (Manual Técnico – Fundação para Contêineres) constitui referências mínimas para o \ndesenvolvimento da solução. Esses documentos não substituem o projeto específico da implantação nem \nafastam a responsabilidade da Contratada pelo dimensionamento das fundações, pela estabilidade do \nmódulo e pela adequação da solução às condições encontradas no local. \nOs documentos deverão ser submetidos à aprovação formal do Ibama antes do início da Etapa 2. A aprovação \nnão eximirá a Contratada da responsabilidade técnica pelas soluções propostas. \n7.2 \nEtapa 2 - Preparação do local e serviços de engenharia \nApós a aprovação da Etapa 1, a Contratada deverá preparar a área e executar as infraestruturas necessárias \nà implantação do módulo, incluindo: \n \nlimpeza, locação, nivelamento, sinalização e, quando necessário, movimentação e compactação \ndo solo; \n \nexecução das fundações, bases de apoio e ancoragens, conforme projeto aprovado;\n\n[Página 8]\nPágina 8 de 12 \n \n \ndrenagem superﬁcial e tratamento do entorno para evitar inﬁltrações e empoçamentos; \n \nexecução das redes externas de água, esgoto, energia e dados; \n \nexecução do aterramento, equipotencialização e SPDA, quando aplicável; \n \nfechamento lateral inferior, com aberturas para inspeção e manutenção; \n \nrecomposição das áreas afetadas e desƟnação adequada dos resíduos; \n \napresentação de registros fotográﬁcos, relatórios de ensaios e projetos atualizados conforme \nexecutado. \nNão há levantamento planialƟmétrico ou sondagem geotécnica previamente disponibilizados. A Contratada \ndeverá avaliar as condições do terreno e realizar, quando necessário, os levantamentos e as invesƟgações \ncomplementares para o dimensionamento seguro das fundações. \nA solução deverá considerar as cargas do módulo, a capacidade de suporte do solo, os recalques admissíveis, \na ancoragem, os desníveis, a drenagem e a estabilidade contra deslizamento, tombamento e arrancamento, \nem conformidade com a ABNT NBR 6122 e demais normas aplicáveis. \nO módulo deverá ser implantado, preferencialmente, na área mais plana e estável disponível, priorizando \nfundações pré-fabricadas, apoios pontuais ou soluções que reduzam a necessidade de cortes e aterros. \nMovimentações signiﬁcaƟvas de terra somente serão admiƟdas quando tecnicamente jusƟﬁcadas e previstas \nno projeto aprovado. \nControle tecnológico do concreto \n \nDeverá ser priorizada a uƟlização de elementos de fundação pré-fabricados, acompanhados de \ndocumentação que comprove sua rastreabilidade, resistência, dimensões, cobrimento das \narmaduras, controle de qualidade e responsabilidade técnica pela fabricação. \n \nQuando houver concreto estrutural moldado no local, a Contratada deverá realizar o controle \ntecnológico aplicável, incluindo moldagem, cura e ensaio de corpos de prova, com apresentação dos \nrespecƟvos relatórios. \n \nPara fundações em concreto armado, deverá ser adotada resistência caracterísƟca mínima de fck = \n20 MPa, ou valor superior deﬁnido pelo projeto. A execução deverá assegurar cobrimento das \narmaduras, adensamento, cura, acabamento, drenagem e impermeabilização adequados. \nCompactação do solo \n \nQuando houver aterro, reaterro ou regularização do subleito, a Contratada deverá executar a \ncompactação em camadas homogêneas, com controle de umidade e equipamento adequado. \n \nO grau de compactação deverá aƟngir, no mínimo, 95% da massa especíﬁca aparente seca máxima \nobƟda em laboratório, salvo exigência mais rigorosa do projeto ou da especiﬁcação geotécnica.\n\n[Página 9]\nPágina 9 de 12 \n \n \nNão serão admiƟdas fundações sobre aterros não controlados ou solos sem capacidade de suporte \ncomprovada. Os ensaios e laudos de compactação deverão integrar a documentação de entrega. \nIntervenções e soldagem estrutural \n \nCortes, aberturas, reforços e soldagens na estrutura do módulo deverão ser executados conforme \nprojeto elaborado por proﬁssional habilitado e acompanhado da respecƟva ART. \n \nEnsaios não destruƟvos complementares poderão ser exigidos quando previstos no projeto ou \nquando forem idenƟﬁcados indícios de desconƟnuidades. Após as intervenções, deverão ser \nrecompostos o acabamento e a proteção anƟcorrosiva das áreas afetadas. \nLicenças e responsabilidades técnicas \n \nA Contratada deverá idenƟﬁcar e providenciar as licenças, autorizações, aprovações, registros e ARTs \nou RRTs necessários à fabricação, adaptação, transporte, instalação e entrega do módulo, incluindo \nas despesas sob sua responsabilidade. \n \nQuando o requerimento somente puder ser apresentado pelo proprietário do imóvel, pelo Ibama ou \npelo Funbio, a Contratada deverá elaborar a documentação técnica e prestar o suporte necessário à \nobtenção da autorização. \n \nNenhum serviço sujeito a licença, autorização ou aprovação poderá ser iniciado antes da respecƟva \nregularização. \n \n7.3 \nEtapa 3 - Fabricação, transporte, instalação e comissionamento \n• fabricar ou adaptar o módulo conforme os projetos aprovados; \n• transportar, descarregar, içar, posicionar, ﬁxar e ancorar o módulo; \n• executar as interligações de água, esgoto, energia e dados; \n• instalar os aparelhos de ar-condicionado, acessórios, bancada, pia e demais componentes; \n• realizar limpeza ﬁnal, testes operacionais, correções e orientação básica à equipe do CETAS. \n \n8 \nTestes, documentação e recebimento \n8.1 \nTestes e comissionamento \n• instalações elétricas, disposiƟvos de proteção, conƟnuidade e equipotencialização; \n• resistência do sistema de aterramento e, quando aplicável, inspeção do SPDA; \n• instalações hidrossanitárias, estanqueidade e drenagem; \n• climaƟzação, iluminação e rede lógica;\n\n[Página 10]\nPágina 10 de 12 \n \n• portas, janelas, fechaduras, vedações, revesƟmentos e acabamentos. \nAs não conformidades identificadas deverão ser corrigidas antes da solicitação de recebimento definitivo. \n8.2 \nDocumentação de entrega \n• projetos aprovados e atualizados conforme executado, as built; \n• memoriais descriƟvos e de cálculo e ARTs ou RRTs de projeto e execução; \n• relatório fotográﬁco e relatório de comissionamento; \n• relatórios de testes elétricos, aterramento, hidrossanitários, climaƟzação, rede lógica e SPDA, quando \naplicável; \n• cerƟﬁcados e ensaios dos elementos de concreto, registros de soldagem e documentos de garanƟa; \n• comprovantes de desƟnação de resíduos e manual de operação e manutenção; \n• levantamento planialƟmétrico, quando executado; \n• documentos das invesƟgações geotécnicas complementares, quando realizadas; \n• relatório ou cerƟﬁcados do controle tecnológico do concreto; \n• laudos de compactação, quando houver aterro, reaterro ou regularização do subleito; \n• EPS/WPS, comprovação da qualiﬁcação dos soldadores e registros de inspeção das soldas estruturais; \n• análise de risco, projeto, relatório de inspeção e as built do SPDA, quando aplicável; \n• documentação das licenças, autorizações e aprovações obƟdas; \n• relatório de teste e idenƟﬁcação do ponto de rede lógica. \nA ausência de documento essencial à comprovação da conformidade técnica poderá impedir o recebimento \ndefinitivo e o pagamento da etapa. \n \n9 \nPrazos, medição e pagamento \nOs prazos de entrega, análise, ajustes e aprovação observarão a tabela abaixo. \nEtapa \nDescrição \nPrazo (após \nassinatura do \ncontrato) \nAnálise pelo \nIbama \nAjustes pela \nContratada \n% de \npagamento \n1 \nLayout, projetos \ne aprovação \n20 dias \ncorridos \n10 dias \ncorridos \n10 dias corridos\n25%\n2 \nPreparação do \nlocal e \nengenharia \n60 dias \ncorridos \n10 dias \ncorridos \n10 dias corridos\n35%\n\n[Página 11]\nPágina 11 de 12 \n \nEtapa \nDescrição \nPrazo (após \nassinatura do \ncontrato) \nAnálise pelo \nIbama \nAjustes pela \nContratada \n% de \npagamento \n3 \nFabricação, \ninstalação e \ncomissionamento\n90 dias \ncorridos \n10 dias \ncorridos \n10 dias corridos\n40%\nTOTAL \n90 dias \ncorridos \n \n100%\nO prazo total de execução dos serviços será de 90 dias corridos, contados a partir da assinatura do contrato. \nA vigência contratual será de 200 dias corridos, incluindo análises, ajustes, recebimento definitivo e \nencerramento administrativo. \nO pagamento dependerá da aprovação técnica do Ibama, da entrega da documentação, da correção das não \nconformidades, da emissão do Termo de Recebimento e Aceite e da apresentação da Nota Fiscal. O Funbio \nrealizará o pagamento em até 10 dias úteis após o recebimento da documentação correta. Não serão pagos \nserviços incompletos, recusados ou pendentes de correção. \n \n10 Capacidade técnica e responsabilidades \n10.1 Capacidade técnica mínima \nA Contratada deverá comprovar experiência compatível com o objeto e dispor de equipe multidisciplinar \nhabilitada para projetos e execução nas áreas de arquitetura, estruturas e fundações, instalações elétricas, \nhidrossanitárias, climatização e demais disciplinas aplicáveis, com emissão das respectivas ARTs ou RRTs. \n10.2 Obrigações da Contratada \n• executar integralmente o objeto conforme esta especiﬁcação, os projetos aprovados e as normas \naplicáveis; \n• fornecer materiais, mão de obra, equipamentos, transporte, içamento e demais recursos necessários; \n• cumprir o cronograma, manter comunicação com a ﬁscalização e corrigir as não conformidades; \n• fornecer a documentação técnica, ﬁscal, de garanƟa e de recebimento prevista; \n• responder pela segurança, qualidade, estabilidade e pleno funcionamento do módulo e de suas \ninstalações; \n• realizar os levantamentos topográﬁcos e as invesƟgações geotécnicas complementares quando \nnecessários ao desenvolvimento seguro dos projetos; \n• elaborar e executar os projetos de fundação e de SPDA, quando aplicável, assumindo integral \nresponsabilidade pelo dimensionamento das soluções; \n• executar os controles tecnológicos, ensaios, inspeções e medições previstos nesta especiﬁcação;\n\n[Página 12]\nPágina 12 de 12 \n \n• providenciar as licenças e autorizações de sua responsabilidade e prestar suporte técnico para aquelas \nque dependam do Ibama ou do Funbio; \n• entregar a instalação elétrica completa e testada até a caixa externa de interface; \n• manter a rastreabilidade dos materiais, elementos pré-fabricados, concretos, soldagens e componentes \nempregados. \n \n10.3 Obrigações do Funbio \n• formalizar e administrar o contrato, acompanhar prazos, medições e pagamentos; \n• fornecer 1 (um) aparelho de ar-condicionado Ɵpo split, na capacidade deﬁnida pelo cálculo de carga \ntérmica aprovado, em prazo compaơvel com o cronograma de instalação; \n• emiƟr as comunicações e autorizações contratuais e adotar as providências administraƟvas cabíveis. \n10.4 Obrigações do Ibama \n• disponibilizar acesso ao local e as informações existentes sobre terreno e redes; \n• indicar os pontos de conexão de água, energia, esgoto e dados; \n• analisar e aprovar projetos, acompanhar a execução e emiƟr o aceite técnico; \n• comunicar não conformidades ao Funbio e apoiar as autorizações que dependam do órgão; \n• apoiar formalmente os procedimentos de licenciamento e autorização que somente possam ser \nrequeridos pelo proprietário do imóvel ou pelo órgão beneﬁciário; \n• informar se o módulo estará abrangido pelo volume de proteção de eventual SPDA existente na unidade, \nquando houver documentação disponível. \n \n11 Garantia \nA Contratada deverá assegurar garantia mínima de 12 meses, contada do recebimento definitivo, para a \nestrutura, pintura, revestimentos, esquadrias, instalações, vedações, impermeabilizações e demais serviços \nexecutados, sem prejuízo das garantias legais e das garantias superiores oferecidas pelos fabricantes. \nDurante o período de garantia, a Contratada deverá reparar ou substituir, sem custos adicionais, \ncomponentes ou serviços com defeitos de fabricação, instalação, desempenho ou acabamento atribuíveis à \nexecução contratada.\n\n=== ARQUIVO INTERNO: Anexo I.2 - Termo de compromisso quanto à subcontratação.docx ===\nTERMO DE COMPROMISSO DE SUBCONTRATAÇÃO\nEsse termo de compromisso registra a informação prévia para fins de proposta no estágio de processo seletivo.\nPelo presente instrumento, [Nome do Fornecedor], inscrito no CNPJ sob nº [●], com sede em [endereço completo], doravante denominado PROPONENTE, compromete-se a cumprir integralmente as condições abaixo relacionadas, relativas ao processo/convite nº [●], cujo objeto é [descrever objeto]:\nCláusula 1 – Vedação à Subcontratação\nO PROPONENTE declara que não subcontratará, total ou parcialmente, serviços de terceiros para atendimento ao escopo do contrato, salvo expressa e prévia autorização por escrito da CONTRATANTE.\n1.2. Especificamente, o PROPONENTE se compromete a observar as seguintes condições:\nPessoa Jurídica MEI: É vedada a subcontratação de profissional, considerando que o objeto da contratação deverá ser executado exclusivamente pelo profissional contratado, podendo contar com o apoio de, no máximo, 1 (um) empregado.\nServiço Especializado de Pessoa Física: É vedada a subcontratação de profissional, devendo o objeto da contratação ser executado por uma única pessoa.\nServiço Especializado de Pessoa Jurídica (natureza intelectual): É vedada a subcontratação. Caso haja necessidade de prestação de serviço por outra empresa, deverão ser apresentadas propostas em regime de associação de instituições para análise e aprovação prévia.\nExceções a vedação de subcontratação:\nObras e Serviços: Caso parte do escopo seja executada por outro prestador pessoa jurídica, tal situação será considerada subcontratação e deverá seguir as regras de subcontratação, observando a necessidade de comunicação prévia e aceite expresso do FUNBIO emitido por Carta de Autorização de Subcontratação.\nApresentação de Informações:\nEm caso de estar já definida a proposta com subcontratação deverão ser encaminhadas neste termo de compromisso, as seguintes informações:\nA autorização da subcontratação pelo Funbio será emitida por Carta de Autorização concomitantemente com a emissão do Contrato para assinatura.\nCláusula 2 – Responsabilidade\n2.1. O PROPONENTE reconhece que a subcontratação, não o exime de suas obrigações contratuais, permanecendo este única e integralmente responsável perante o FUNBIO pelo cumprimento de todas as cláusulas e condições pactuadas, inclusive quanto à qualidade, prazos, confidencialidade e propriedade intelectual dos resultados.\n2.2. O PROPONENTE, enquanto Contratado, é integralmente responsável pela execução da totalidade do contrato, inclusive no que se refere ao respeito às políticas de ética e integridade aplicáveis à execução do contrato bem como a danos causados ao Funbio ou a terceiros, sendo da contratada a responsabilidade “in eligendo” e “in vigilando” quanto aos seus subcontratados.\n2.3. Uma vez autorizadas as subcontratações, o PROPONENTE, enquanto contratado, fica obrigado a qualquer tempo a apresentar ao Funbio, mediante solicitação, os contratos de subcontratação pactuados.\nCláusula 3 – Penalidades\n3.1. O PROPONENTE, enquanto CONTRATADO, responderá por quaisquer atos, omissões ou falhas de seus subcontratados como se fossem próprios, inclusive no que se refere a perdas e danos causados ao FUNBIO ou a terceiros.\n[Local], [Data]\n[Nome do Representante Legal]\n[Cargo][Nome da Contratada]\n\n=== ARQUIVO INTERNO: Anexo IV - Ficha de Cadastro.docx ===\nFicha de Cadastro de Fornecedor Pessoa Jurídica\nInformar Tributos\nData do cadastro:\nAssinatura:\n\n=== ARQUIVO INTERNO: Carta-Convite nº 211_2026.pdf ===\n[Página 1]\npág. 1 de 9 \nFundo Brasileiro para a Biodiversidade | Rua Voluntários da Pátria, 286 | 5º andar | 22270-014 | Rio de Janeiro | RJ | Brasil \nTel: (55 21) 2123 5300 | funbio@funbio.org.br | www.funbio.org.br \n \nCarta-Convite nº 211/2026 \nRio de Janeiro, 14 de outubro de 2026 \nReferência: Reabilita Rede CETAS \nAssunto: Serviço de Pessoa Jurídica para fornecimento, adaptação e instalação de 01 (um) \ncontêiner modular em atendimento ao CETAS de Boa Vista (RR) \n \nPrezados Senhores, \n \nO Funbio - Fundo Brasileiro para a Biodiversidade é a instituição responsável pela gestão dos \nrecursos financeiros do Projeto Reabilita CETAS e realiza as aquisições e contratações para este \nPrograma. \nNesse contexto, o Funbio convida empresas interessadas a apresentarem suas propostas \npara prestação de serviços conforme a seguir: \n \n1. OBJETO \n \nServiço de Pessoa Jurídica para fornecimento, adaptação e instalação de 1 (um) contêiner \nmodular quarentenário em atendimento ao CETAS de Boa Vista (RR), conforme especificações \na seguir: \n \n2. DOCUMENTAÇÃO QUE DISPONIBILIZAMOS \n \nDocumento \nAnexo \nEspecificação Técnica nº 2026.0427.00176-0 - 1 (um) Contêiner \nQuarentenário – Boa Vista - RR \nAnexo I \nTermo de compromisso quanto à subcontratação \nAnexo I-2 \nManual Técnico - Contêiner – Fundação \nAnexo I-3 \nModelo para detalhamento da qualificação e experiência da proponente \nAnexo II \nModelo para detalhamento da qualificação e experiência da equipe técnica Anexo III \nFicha de Cadastro \nAnexo IV \n \nNa Plataforma de Compras do Funbio este documento e os anexos relacionados acima estarão \ndisponíveis dentro da linha do item, no campo “Anexos do item da cotação”. \n \n3. FORMA DE APRESENTAÇÃO DA PROPOSTA\n\n[Página 2]\npág. 2 de 9 \nFundo Brasileiro para a Biodiversidade | Rua Voluntários da Pátria, 286 | 5º andar | 22270-014 | Rio de Janeiro | RJ | Brasil \nTel: (55 21) 2123 5300 | funbio@funbio.org.br | www.funbio.org.br \n \n \nA proposta e os seus documentos de habilitação técnica deverão ser entregues \nexclusivamente em meio eletrônico na plataforma de compras do Funbio, no endereço \neletrônico: https://compras.cerebro.org.br/Default.aspx. \n \n3.1. Por empresas NÃO cadastradas na Plataforma de Compras do Funbio \n \n \nA empresa que desejar participar do processo e ainda não for cadastrada na Plataforma de \nCompras deverá, primeiramente, cadastrar-se, clicando em “Cadastre-se no Sistema” ou \natravés do link: \nhttps://compras.cerebro.org.br/Empresa/CadastroExterno/ApresentacaoCadastro \n \nAo cadastrar a empresa interessada na plataforma, o participante deverá incluir os \ndocumentos Contrato Social e Cartão CNPJ no campo próprio da Plataforma em seu cadastro, \nidentificado como “DOCUMENTOS”. Os carregamentos/uploads dos arquivos são feitos no \ncampo “Associar documentos”. A empresa também deve se cadastrar na categoria de produtos \nidentificada como “INSTALAÇÕES E INFRA – CASA/SEDE/POSTO”. \n \nApós realizar o cadastro, encaminhar e-mail para jose.mauro@funbio.org.br, com cópia \npara obras@funbio.org.br informando a realização do mesmo para que haja a homologação e \ndirecionamento para a contratação referente ao objeto deste Convite \n \n3.2. Por empresas cadastradas na Plataforma de Compras do Funbio \n \n \nCaso a empresa já esteja cadastrada na Plataforma de Compras, a mesma terá acesso à \nnegociação imediatamente após publicação no portal. Caso isto não ocorra, basta atualizar as \ninformações cadastrando a categoria de produtos identificada como “INSTALAÇÕES E INFRA - \nCASA/SEDE/POSTO”. Após realizar esta atualização de cadastro é necessário encaminhar e-mail \npara o endereço jose.mauro@funbio.org.br, com cópia para obras@funbio.org.br para que o \nFunbio possa fazer seu direcionamento e acesso à negociação referente ao objeto desta Carta-\nConvite. \n \nNOTA IMPORTANTE: A exigência dos documentos jurídicos será feita apenas ao fornecedor que \napresentar a Proposta com o Menor Preço Global para a contratação. \n \n3.3. Identificação da Negociação na Plataforma de Compras \n \n \nA contratação deste serviço estará identificada na Plataforma de Compras conforme abaixo: \n \nProcesso: 0061-10/26- Serviço de Pessoa Jurídica para fornecimento, adaptação e instalação de \n6 (seis) contêineres modulares em atendimento a 5 (cinco) CETAS em estados diferentes, no \nâmbito do Projeto Reabilita Rede CETAS.\n\n[Página 3]\npág. 3 de 9 \nFundo Brasileiro para a Biodiversidade | Rua Voluntários da Pátria, 286 | 5º andar | 22270-014 | Rio de Janeiro | RJ | Brasil \nTel: (55 21) 2123 5300 | funbio@funbio.org.br | www.funbio.org.br \n \nNOTA IMPORTANTE: Favor inserir no campo “Observação” da proposta na plataforma de \ncompras o seguinte texto: “Serviço de Pessoa Jurídica para fornecimento, adaptação e \ninstalação de 1 (um) contêiner modular quarentenário em atendimento ao CETAS de Boa Vista \n(RR). \n \nOs proponentes terão login de identificação e senhas de acesso exclusivos. \nSugerimos que o acesso seja realizado através dos navegadores Google Chrome ou Edge. \n \nA negociação na plataforma será do tipo fechada, ou seja, propostas financeiras, prazos de \nentrega, condições e demais anexos informados pelos proponentes permanecerão inacessíveis \npara a contratante até o ato de abertura de propostas. \n \nO valor total da proposta deve ser apresentado em reais (R$) e incluir os custos com equipe, \nencargos sociais, EPIs, veículos, combustível, hospedagem, deslocamentos, viagens, \nalimentação, materiais, ferramentas e equipamentos de campo, equipamentos de escritório, \nmateriais de uso e consumo, instalações, benefícios, despesas indiretas, inclusive custos com \nseguros de vida e acidentário e emissão das Anotações de Responsabilidades Técnicas (ART’s) \njunto ao CREA com o nome da empresa contratada e do engenheiro responsável, além de \ndemais impostos e taxas, dentre outros. \n \nPropostas enviadas por e-mail, entregues em envelopes físicos ou fora do prazo para \napresentação serão desclassificadas. \n \n4. PRAZO PARA APRESENTAÇÃO DA PROPOSTA \n \n4.1. Do limite para apresentação de propostas: 05/11/26 – 17:000h (horário de Brasília). \n4.2. De validade da proposta: 75 (setenta e cinco) dias. \n4.3. As propostas e documentações dos participantes manter-se-ão invioladas no portal \neletrônico até que a Comissão de Avaliação de Proposta realize a reunião de abertura \ndas mesmas. \n \nNOTA IMPORTANTE: O acolhimento de propostas dos participantes será interrompido \nconforme data e horário do item 4.1. \n \n5. PEDIDOS DE ESCLARECIMENTOS COMPLEMENTARES \n \n5.1. Os pedidos de esclarecimentos referentes à esta solicitação poderão ser enviados até \n22/10/2026 para os e-mails jose.mauro@funbio.org.br, com cópia para \nobras@funbio.org.br.\n\n[Página 4]\npág. 4 de 9 \nFundo Brasileiro para a Biodiversidade | Rua Voluntár\n...[truncado para limite de contexto JSON]"
+}

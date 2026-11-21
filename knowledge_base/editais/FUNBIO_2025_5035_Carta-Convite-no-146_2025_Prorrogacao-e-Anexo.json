@@ -1,0 +1,488 @@
+{
+  "id": 5035,
+  "entity": "FUNBIO",
+  "year": "2025",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PJ",
+  "status_window": "HISTORICO_2025",
+  "score": 21.4,
+  "title": "Carta-Convite-no-146_2025_Prorrogacao-e-Anexos.zip",
+  "filename": "Carta-Convite-no-146_2025_Prorrogacao-e-Anexos.zip",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNBIO/2025/Carta-Convite-no-146_2025_Prorrogacao-e-Anexos.zip",
+  "source_url": "",
+  "parser_engine": "zip+pymupdf+docx+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:14",
+  "contained_files": [
+    "Carta Convite nº 146_2025_Prorrogação.pdf",
+    "Anexo I - TdR nº 2025.1027.00113-6.pdf",
+    "Anexo II - Critérios de avaliação.pdf",
+    "Anexo III - Modelo Experiência da Proponente.docx",
+    "Anexo IV - Modelo Proposição Técnica.docx",
+    "Anexo IX - Ficha de Cadastro.doc",
+    "Anexo V - Modelo qualificação equipe.docx",
+    "Anexo VI - Modelo para detalhamento da quantidade de horas mês.docx",
+    "Anexo VII - Modelo para composição de preços.docx",
+    "Anexo VIII - Preço por produto.docx"
+  ],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "2025",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "=== ARQUIVO INTERNO: Anexo I - TdR nº 2025.1027.00113-6.pdf ===\n[Página 1]\nProjeto CITinova II - Promovendo Planejamento Metropolitano Integrado e Investimentos \nInovadores em Tecnologias Urbanas no Brasil \n \n \n \n \n \n \n \nTERMO DE REFERÊNCIA PARA ELABORAÇÃO DO PLANO \nINTEGRADO DE MOBILIDADE SUSTENTÁVEL DA \nAGLOMERAÇÃO URBANA \n TERESINA(PI)-TIMON(MA) \n \n \n \n \n \n \n \n \n \n \n \nBrasília, 14 de outubro de 2025\n\n[Página 2]\n1. Glossário \nABC - Agência Brasileira de Cooperação \nANTT - Agência Nacional de Transportes Terrestres \nBNDES -Banco Nacional de Desenvolvimento \nCIMU - Consórcio Intermunicipal de Mobilidade Urbana \nFUNBIO – Fundo Brasileiro para a Biodiversidade \nGEE - Gases de Efeito Estufa \nGEF - Fundo Global para o Meio Ambiente \nMCTI – Ministério da Ciência, Tecnologia e Inovação \nMCID – Ministério das Cidades \nMMA – Ministério do Meio Ambiente e Mudança do Clima \nPNUMA – Programa das Nações Unidas para o Meio Ambiente \nparcerias público-privadas (PPP) \nRM Belém – Região Metropolitana de Belém \nRM Florianópolis – Região Metropolitana de Florianópolis \nRIDE Teresina – Região Integrada de Desenvolvimento de Teresina \nTdR - Termo de Referência \nTRA - Termo de Recebimento e Aceite",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 4,
+      "rows": [
+        [
+          "Nº",
+          "Rio",
+          "Nome Oficial",
+          "Nome Usual"
+        ],
+        [
+          "1",
+          "Parnaíba",
+          "João Luís Ferreira",
+          "Ponte Metálica"
+        ],
+        [
+          "2",
+          "Parnaíba",
+          "Governador José Sarney",
+          "Ponte da Amizade"
+        ],
+        [
+          "3",
+          "Parnaíba",
+          "Eng. Antônio Noronha",
+          "Ponte Nova"
+        ]
+      ],
+      "inner_file": "Anexo I - TdR nº 2025.1027.00113-6.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Descrição",
+          "Anexo"
+        ],
+        [
+          "Termo de Referência (TdR) n° 2025.1027.00113-6",
+          "Anexo I"
+        ],
+        [
+          "Critérios de Avaliação das Proposta",
+          "Anexo II"
+        ],
+        [
+          "Modelo para Experiência Específica da Consultora",
+          "Anexo III"
+        ],
+        [
+          "Modelo para “Proposição Técnica” (apresentação da abordagem técnica e metodológica e Plano de Trabalho detalhado)",
+          "Anexo IV"
+        ],
+        [
+          "Modelo para detalhamento da qualificação e experiência da equipe chave",
+          "Anexo V"
+        ],
+        [
+          "Modelo para detalhamento da quantidade de horas mês",
+          "Anexo VI"
+        ],
+        [
+          "Modelo para composição dos preços",
+          "Anexo VII"
+        ],
+        [
+          "Planilha de preço por produto",
+          "Anexo VIII"
+        ],
+        [
+          "Ficha de cadastro",
+          "Anexo IX"
+        ]
+      ],
+      "inner_file": "Carta Convite nº 146_2025_Prorrogação.pdf"
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "Consultoria especializada para a elaboração do Plano Integrado de Mobilidade Sustentável"
+        ],
+        [
+          "para a aglomeração urbana Teresina-Timon."
+        ]
+      ],
+      "inner_file": "Carta Convite nº 146_2025_Prorrogação.pdf"
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Qualidade da proposta técnica peso = 70% (setenta por cento);"
+        ],
+        [
+          "Valor financeiro da proposta peso = 30% (trinta por cento)."
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de avaliação.pdf"
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "ITEM",
+          "CRITÉRIOS DE AVALIAÇÃO DA QUALIDADE",
+          "Máximo de pontos possíveis"
+        ],
+        [
+          "A",
+          "Experiência da consultoria/instituição",
+          "40"
+        ],
+        [
+          "B",
+          "Adequação do plano de trabalho e metodologia proposta ao contido no Termo de Referência",
+          "30"
+        ],
+        [
+          "C",
+          "Qualificação da Equipe Técnica para o Serviço",
+          "30"
+        ],
+        [
+          "Total",
+          "",
+          "100"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de avaliação.pdf"
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Critério",
+          "Especificação",
+          "Tipo",
+          "Pontuação Máxima"
+        ],
+        [
+          "Experiência na elaboração de planos de mobilidade urbana com propostas de integração intermodal.",
+          "Mínimo de 2 experiências",
+          "Eliminatório",
+          "-"
+        ],
+        [
+          "",
+          "A partir de 2 experiências: 8 pontos Entre 3 e 5 experiências: 10 pontos Mais de 5 experiências: 12 pontos",
+          "Classificatório",
+          "12"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de avaliação.pdf"
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Experiência na assessoria técnica e/ou jurídica para a constituição de estruturas de governança aplicadas ao transporte metropolitano e/ou interfederativo.",
+          "1 experiência",
+          "Eliminatório",
+          ""
+        ],
+        [
+          "",
+          "1 experiência - 6 pontos 2 experiências –8 pontos 3 ou mais experiências - 10 pontos",
+          "Classificatório",
+          "10"
+        ],
+        [
+          "Experiência na elaboração de processos participativos, incluindo envolvimento da sociedade civil e organizações locais para o planejamento de políticas e/ou projetos de mobilidade ",
+          "1 experiência",
+          "Eliminatório",
+          "-"
+        ],
+        [
+          "",
+          "1 experiência - 4 pontos 2 experiências –6 pontos 3 ou mais experiências - 8 pontos",
+          "",
+          "8"
+        ],
+        [
+          "Experiência na elaboração de soluções voltadas à eficiência do transporte e à redução de emissões de carbono",
+          "1 experiência - 2 pontos Entre 2 e 4 - experiências - 4 pontos Mais de 4 experiências -6 pontos",
+          "classificatório",
+          "6"
+        ],
+        [
+          "Experiência comprovada na elaboração de planos ou estudos correlatos à mobilidade urbana nos municípios de Teresina ou Timon.",
+          "1 município – 2 pontos 2 municípios – 4 pontos",
+          "classificatório",
+          "4"
+        ],
+        [
+          "TOTAL PONTUAÇÃO",
+          "",
+          "",
+          "40"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de avaliação.pdf"
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Critérios",
+          "Pontuação máxima"
+        ],
+        [
+          "As atividades previstas foram apresentadas de forma detalhada, indicando que a consultoria compreendeu aspectos importantes do escopo do trabalho.",
+          "10"
+        ],
+        [
+          "O plano de trabalho considera peculiaridades",
+          "7"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de avaliação.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "locais, de gênero e de povos e comunidades tradicionais, quando necessário.",
+          ""
+        ],
+        [
+          "As metodologias de execução propostas são adequadas e flexíveis, permitindo sua adaptação a mudanças que podem ocorrer durante a execução dos serviços.",
+          "7"
+        ],
+        [
+          "O cronograma e prazos de entregas previstos no TdR são considerados na proposta da consultoria.",
+          "6"
+        ],
+        [
+          "TOTAL PONTUAÇÃO",
+          "30"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de avaliação.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "CRITÉRIOS",
+          "PONTUAÇÃO MÁX"
+        ],
+        [
+          "A equipe indicada pela proponente possui uma composição equilibrada entre integrantes homens e mulheres, evidenciando um compromisso com a equidade de gênero. Entende-se por equida",
+          "1 (classificatório)"
+        ],
+        [
+          "A equipe indicada pela proponente apresenta diversidade nos perfis contratados. Entende-se por diversidade profissionais autodeclarados1 negros(as), LGBTQIA+, indígenas e outras mi",
+          "1 (classificatório)"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de avaliação.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Critério",
+          "Especificação",
+          "Tipo",
+          "Pontuação Máx."
+        ],
+        [
+          "Formação Acadêmica em Arquitetura e Urbanismo, Geografia, ou áreas correlatas.",
+          "Em engenharia de transporte, Engenharia Civil ou Arquitetura e Urbanismo",
+          "Eliminatório",
+          "-"
+        ],
+        [
+          "Especialização, Mestrado ou doutorado em Planejamento Urbano com foco em transporte, Engenharia de Transportes, Mobilidade Urbana ou áreas",
+          "Especialização- 0,5 Mestrado – 0,75 ponto Doutorado – 1 ponto Não cumulativos",
+          "Classificatório",
+          "1"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de avaliação.pdf"
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "correlatas ao objeto deste Termo de Referência,",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Experiência profissional na Coordenação de Planos de Mobilidade Urbana.",
+          "Mínimo de 2 experiências",
+          "Eliminatório",
+          "-"
+        ],
+        [
+          "",
+          "Até 2 experiências - 2 Entre 3 e 5 experiências – 3 pontos Mais de 5 experiências - 4 pontos",
+          "Classificatório",
+          "4"
+        ],
+        [
+          "Experiência profissional em coordenação de equipes multidisciplinares em atividades relacionadas à elaboração de Planos Diretores.",
+          "Mínimo de 2 experiências",
+          "Eliminatório",
+          ""
+        ],
+        [
+          "",
+          "Até 2 experiências - 1 ponto Mais de 2 experiências - 2 pontos",
+          "Classificatório",
+          "2"
+        ],
+        [
+          "Experiência profissional na elaboração de planos mobilidade urbana em Teresina e/ou Timon.",
+          "1 município - 0,5 pontos 2 municípios - 1 ponto",
+          "Classificatório",
+          "1"
+        ],
+        [
+          "Total",
+          "",
+          "",
+          "8"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de avaliação.pdf"
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "Critério",
+          "Especificação",
+          "Tipo",
+          "Pontuação Máx."
+        ],
+        [
+          "Formação Acadêmica",
+          "Arquitetura e Urbanismo ou Geografia.",
+          "Eliminatório",
+          "-"
+        ],
+        [
+          "Especialização, Mestrado ou doutorado em planejamento urbano e/ou regional, geografia, mobilidade urbana, engenharia de tráfego ou áreas correlatas.",
+          "Especialização- 0,5 Mestrado – 0,75 ponto Doutorado – 1 ponto Não cumulativos",
+          "Classificatório",
+          "1"
+        ],
+        [
+          "Experiência profissional na elaboração de",
+          "Mínimo de 3 experiências",
+          "Eliminatório",
+          "-"
+        ],
+        [
+          "",
+          "Até 3 experiências– 0,5 ponto",
+          "",
+          ""
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de avaliação.pdf"
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "estudos técnicos na área de mobilidade urbana.",
+          "4 experiências – 1,5 ponto Mais de 4 experiências – 2 pontos",
+          "Classificatório",
+          "2"
+        ],
+        [
+          "Experiência profissional na elaboração estudos técnicos na área de mobilidade urbana em Teresina e/ou Timon.",
+          "1 ponto para experiência em um município 2 pontos para experiência em dois municípios",
+          "Classificatório",
+          "2"
+        ],
+        [
+          "Total",
+          "",
+          "",
+          "5"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de avaliação.pdf"
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "Critério",
+          "Especificação",
+          "Tipo",
+          "Pontuação Máx."
+        ],
+        [
+          "Formação Acadêmica",
+          "Engenharia de Transporte, Engenharia Civil, Arquitetura e Urbanismo, Geografia ou áreas correlatas",
+          "Eliminatório",
+          "-"
+        ],
+        [
+          "Especialização, mestrado ou doutorado em Planejamento Urbano com foco em transporte, Engenharia de Transportes, Gestão Pública, Mobilidade Urbana ou áreas correlatas",
+          "Especialização - 0,25 Mestrado – 0,5 ponto Doutorado – 1 ponto Não cumulativos",
+          "Classificatório",
+          "1"
+        ],
+        [
+          "Experiência em planejamento do sistema viário, com ênfase em análise de tráfego e integração entre modais.",
+          "Mínimo de 3 experiências",
+          "Eliminatório",
+          "-"
+        ],
+        [
+          "",
+          "A partir de 3 experiências – 3 pontos De 3 a 5 experiências – 4 pontos Mais de 5 experiencias – 5 pontos",
+          "Classificatório",
+          "3"
+        ],
+        [
+          "Experiência profissional na elaboração de planos urbanos e/ou regionais em Teresina ou em Timon",
+          "1 ponto – um município 2 pontos – 2 municípios",
+          "Classificatório",
+          "2"
+        ],
+        [
+          "Total",
+          "",
+          "",
+          "6"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de avaliação.pdf"
+    }
+  ],
+  "full_text": "=== ARQUIVO INTERNO: Anexo I - TdR nº 2025.1027.00113-6.pdf ===\n[Página 1]\nProjeto CITinova II - Promovendo Planejamento Metropolitano Integrado e Investimentos \nInovadores em Tecnologias Urbanas no Brasil \n \n \n \n \n \n \n \nTERMO DE REFERÊNCIA PARA ELABORAÇÃO DO PLANO \nINTEGRADO DE MOBILIDADE SUSTENTÁVEL DA \nAGLOMERAÇÃO URBANA \n TERESINA(PI)-TIMON(MA) \n \n \n \n \n \n \n \n \n \n \n \nBrasília, 14 de outubro de 2025\n\n[Página 2]\n1. Glossário \nABC - Agência Brasileira de Cooperação \nANTT - Agência Nacional de Transportes Terrestres \nBNDES -Banco Nacional de Desenvolvimento \nCIMU - Consórcio Intermunicipal de Mobilidade Urbana \nFUNBIO – Fundo Brasileiro para a Biodiversidade \nGEE - Gases de Efeito Estufa \nGEF - Fundo Global para o Meio Ambiente \nMCTI – Ministério da Ciência, Tecnologia e Inovação \nMCID – Ministério das Cidades \nMMA – Ministério do Meio Ambiente e Mudança do Clima \nPNUMA – Programa das Nações Unidas para o Meio Ambiente \nparcerias público-privadas (PPP) \nRM Belém – Região Metropolitana de Belém \nRM Florianópolis – Região Metropolitana de Florianópolis \nRIDE Teresina – Região Integrada de Desenvolvimento de Teresina \nTdR - Termo de Referência \nTRA - Termo de Recebimento e Aceite \n \n \n2. Introdução \n2.1. Projeto CITinova II \nO Projeto GEF-7 CITinova II - “Promovendo Planejamento Metropolitano Integrado e \nInvestimentos Inovadores em Tecnologias Urbanas no Brasil”, com financiamento do Fundo \nGlobal para o Meio Ambiente (GEF), foi celebrado entre a Agência Brasileira de Cooperação \n(ABC), o Ministério de Ciência, Tecnologia e Inovação (MCTI) e o Programa das Nações \nUnidas para o Meio Ambiente (PNUMA). O CITinova II tem como parceiros estratégicos o \nMinistério das Cidades (MCID) e o Ministério do Meio Ambiente e Mudança do Clima (MMA). \nO objetivo do projeto é a redução de emissão de gases de efeito estufa, o fortalecimento da \nconservação da biodiversidade e a obtenção de cobenefícios econômicos, sociais e \nambientais por meio de planejamento urbano integrado.\n\n[Página 3]\nAs ações do CITinova II estão sendo executadas pelo Programa das Nações Unidas para o \nMeio Ambiente Brasil (PNUMA-BR) e pelo Fundo Brasileiro para a Biodiversidade (FUNBIO), \nsob liderança do Ministério de Ciência, Tecnologia e Inovação (MCTI) e supervisão do \nPrograma de Meio Ambiente das Nações Unidas (PNUMA) como Agência Implementadora \ndo GEF. \nO Projeto inclui atividades no nível nacional e local, em três regiões brasileiras: Região \nMetropolitana de Belém, Região Metropolitana de Florianópolis e Região Integrada de \nDesenvolvimento da Grande Teresina. As atividades estão organizadas em quatro \ncomponentes, quais sejam: \nComponente 1: fortalecimento da governança metropolitana, desenvolvimento de planos \nmetropolitanos integrados e desenvolvimento de sistemas de informações geoespaciais. \nComponente 2: implementação de pilotos para teste de soluções de baixa emissão de \ncarbono e de gestão e conservação da biodiversidade. \nComponente 3: fortalecimento de mecanismos de financiamento para o desenvolvimento \nurbano sustentável e capacitação de entes federativos para acesso à financiamento. \nComponente 4: disseminação de conhecimento e capacitação para o planejamento urbano \nsustentável. \n3. Justificativa \nO crescimento e desenvolvimento das cidades e das regiões metropolitanas brasileiras \nocorreram majoritariamente de forma acelerada e desordenada, com alto grau de \nespraiamento urbano, de segregação socioespacial, de ocupação informal e precária de \náreas periféricas e de uso de transporte individual motorizado, além do baixo atendimento \nda rede de infraestrutura urbana. \n \nEssas características resultam na elevada emissão de gases de efeito estufa e de outros \npoluentes, na perda de biodiversidade, no aumento progressivo da pressão sobre os \necossistemas e na redução da qualidade de vida da população. Além disso, o planejamento \nurbano ocorre de forma setorial e com investimentos limitados frente aos desafios existentes. \n \nA transição para o desenvolvimento urbano sustentável requer, dentre outras ações, o \nfortalecimento do planejamento urbano integrado baseado em evidências, bem como a \nadoção de medidas voltadas à mitigação das emissões de gases de efeito estufa e à gestão \ne conservação da biodiversidade. Nesse contexto, a elaboração do Plano Integrado de \nMobilidade Urbana Sustentável da Aglomeração Urbana Teresina (PI)–Timon (MA) tem \ncomo objetivo apoiar o desenvolvimento urbano sustentável por meio da promoção de \nsoluções integradas de mobilidade que contribuam para a redução das emissões e a \nmelhoria da qualidade ambiental e de vida da população. \n \nA aglomeração urbana formada pelos municípios de Teresina-PI e Timon-MA caracteriza-se \npor uma ampla interdependência territorial. Separadas pelo rio Parnaíba e conectadas por \ntrês pontes (Quadro 01), as cidades registram fluxos diários intensos de pessoas, serviços\n\n[Página 4]\ne mercadorias. Embora Timon tenha expandido sua oferta de serviços, Teresina, como \ncapital estadual, permanece como principal polo de atendimento especializado, \nespecialmente nas áreas de saúde e educação. Paralelamente, Timon tem atraído \nmoradores de Teresina por oferecer imóveis mais acessíveis e bem localizados em relação \nao centro da capital. Essa dinâmica reforça a integração funcional entre os dois municípios \ne impõe desafios crescentes à mobilidade urbana. \n \nQuadro 01: Pontes que integram os municípios de Timon e Teresina \nNº \nRio \nNome Oficial \nNome Usual \n1 \nParnaíba \nJoão Luís Ferreira \nPonte Metálica \n2 \nParnaíba \nGovernador José Sarney \nPonte da Amizade \n3 \nParnaíba \nEng. Antônio Noronha \nPonte Nova \nFonte: Equipe do Projeto. \n \nOutra característica da mobilidade urbana entre Teresina e Timon é o fato de que, embora \na ligação entre as duas cidades tenha natureza essencialmente urbana, a travessia entre os \nestados do Piauí e Maranhão classifica o transporte coletivo tecnicamente como \ninterestadual. Essa classificação insere um ator chave no processo de consolidação da \nmobilidade entre os dois municípios: a Agência Nacional de Transportes Terrestres (ANTT), \nque, conforme a Lei nº 10.233/2001, tem competência legal para autorizar, regular e \nfiscalizar os serviços de transporte coletivo interestadual de passageiros. No entanto, essa \nmesma legislação permite que a ANTT delegue a operação à região por meio de convênios \nde cooperação com estados, municípios ou consórcios públicos. \nPara possibilitar a consolidação desta operação, no segundo semestre de 2015, foram \npublicadas leis municipais em Timon (Lei nº 1.996, de 23 de outubro de 2015) e em Teresina \n(Lei nº 4.857, de 29 de dezembro de 2015), viabilizando a constituição do Consórcio \nIntermunicipal de Mobilidade Urbana (CIMU/Timon-MA/Teresina-PI) e em março de 2016, \nfoi assinado o convênio de delegação entre a ANTT e o CIMU/Timon-MA/Teresina-PI, para \ngestão, planejamento, regulação e fiscalização do serviço de transporte rodoviário \ninterestadual semiurbano coletivo de passageiros, operado por ônibus do tipo urbano, no \nterritório dos municípios de Timon e Teresina. \nO Consórcio é constantemente atualizado pelos dois municípios, mas não conseguiu \nresolver ainda o problema do transporte intermunicipal. Vale destacar que sucessivas \nmudanças na gestão do órgão que regulamenta o consórcio, somadas à dificuldade de \npermanência das empresas prestadoras do serviço, aos entraves nos contratos com estas \nempresas e aos impactos da pandemia de COVID-19, comprometeram ainda mais a \ncontinuidade das ações. \nComo consequência, a população dos dois municípios que depende do transporte público \npassou a enfrentar sérios prejuízos em sua mobilidade cotidiana. A interrupção do transporte \nregular intermunicipal impulsionou a busca pela população por alternativas como aplicativos \nde transporte e vans, sobretudo em Timon, onde as empresas vinculadas ao Consórcio \ntambém iriam operar no âmbito urbano.\n\n[Página 5]\nEm meio a esse cenário de instabilidade e de ausência de transporte público urbano regular, \na gestão atual municipal de Timon, optou por criar a Empresa Pública de Transporte Coletivo \nde Timon - EPTT, como resposta emergencial à paralisação dos serviços intermunicipais e \nurbanos. A medida buscou também reorganizar o sistema que era prestado por vans, muitas \ndelas operando de forma irregular. \nNo âmbito municipal, Teresina atualizou o Plano Diretor de Mobilidade Urbana Sustentável \n- PDMUS em 2022, embora este ainda não tenha sido transformado em lei. O município \nelaborou, em 2015, o Plano Diretor Cicloviário Integrado que, após 10 anos de elaboração, \nteve poucas ações implementadas. Segundo o PDMUS, a mobilidade ativa em Teresina \nrepresenta 23% do total dos deslocamentos, sendo 18,5% caminhada e 4,5% uso de \nbicicletas. O município possui também o Plano de Arborização Urbana e o Plano de Ação \nClimática que apresentam ações integradas, cuja implementação contribuirá para o \nfortalecimento da mobilidade ativa. \n \nEm Timon, o Plano Diretor de Mobilidade Urbana e o Plano Setorial Básico de Transporte \nPúblico Coletivo Urbano e Rural de Passageiros foram elaborados em 2017. Apesar da \nimplantação pontual de ciclofaixas, o município ainda não possui um plano cicloviário \nestruturado, tampouco Plano de Arborização Urbana ou Plano de Ação Climática, \ninstrumentos fundamentais para a promoção da mobilidade ativa, especialmente em razão \ndas altas temperaturas registradas em ambos os municípios. Ressalta-se, ainda, que os \ntrechos das rodovias federais (BRs) atravessam áreas densamente urbanizadas em Timon, \no que acentua os desafios de integração entre o tráfego intermunicipal e a mobilidade local. \n \nQuanto aos demais modais, duas embarcações privadas realizam diariamente a travessia \nda população e de mercadorias pelo rio Parnaíba. Além disso, as três pontes que conectam \nTeresina e Timon contam com ciclofaixas compartilhadas entre pedestres e ciclistas. \nEntretanto, as ações relacionadas às travessias do rio Parnaíba, seja por via fluvial ou pelas \npontes, exigem maior articulação institucional, uma vez que ultrapassam os limites \nmunicipais e envolvem competências das esferas estadual e federal, considerando inclusive \na natureza federal do rio. \n \nCabe destacar que a Política Nacional de Mobilidade Urbana (Lei nº 12.587/2012) \nestabelece a necessidade de que os planos de mobilidade sejam articulados aos Planos \nDiretores Municipais. No caso da Aglomeração Urbana Teresina-Timon, esse desafio é \nampliado pela coexistência de dois municípios, com legislações, capacidades institucionais \ne graus de planejamento urbano e territorial distintos. \nOs tipos de arranjos institucionais e contratuais que podem surgir para a implementação do \nPlano Integrado de Mobilidade Sustentável da Aglomeração Urbana Teresina-Timon \ndepende de articulações intermunicipais e de possíveis novos contratos, convênios, \nconsórcios ou concessões e, para isso, é importante antecipar e compreender os riscos \ntécnicos, jurídicos, financeiros e operacionais que podem impactar a efetivação das ações. \nNesse contexto, o Plano Integrado de Mobilidade Urbana Sustentável da Aglomeração \nTeresina–Timon surge como uma oportunidade estratégica para requalificar o sistema de \nmobilidade, propondo alternativas integradas e sustentáveis que atendam às necessidades \nreais da população, considerando também as conexões fluviais, a arborização, a segurança\n\n[Página 6]\nviária e a qualificação do espaço público como elementos fundamentais para o incentivo à \nmobilidade ativa. \n \nAlém de promover maior qualidade de vida, a priorização de sistemas de transporte coletivo \neficientes e a ampliação das condições para a mobilidade ativa constituem estratégias \ncentrais para a mitigação das emissões de Gases de Efeito Estufa (GEE), na medida em \nque reduzem a demanda por transporte individual motorizado, promovem eficiência \nenergética nos deslocamentos urbanos e contribuem para a construção de uma matriz de \nmobilidade mais limpa. \n4. Objeto da Contratação \nO presente termo de referência tem por objeto a contratação de uma consultoria \nespecializada para a elaboração do Plano Integrado de Mobilidade Sustentável para a \naglomeração urbana Teresina-Timon. \n \n5. Objetivo Geral \nO objetivo da contratação é fortalecer o planejamento urbano integrado entre os municípios \nde Teresina-PI e Timon-MA por meio do desenvolvimento de um Plano Integrado de \nMobilidade Urbana Sustentável. O plano tem como foco desenvolver estratégias para o \ntransporte público não motorizado, para o transporte público motorizado e para o transporte \nfluvial. \n \nPara isso, o Plano deve analisar alternativas para que os municípios superem os obstáculos \nà mobilidade urbana, identificando soluções sustentáveis para o transporte coletivo e \npriorizando o transporte público não motorizado por meio de proposições de novas \ninfraestruturas, gestão de tráfego e planejamento de viagem multimodal. A mobilidade ativa \ndeverá ser abordada em todas as etapas do plano, incluindo levantamento de dados, escuta \nterritorial e proposição de ações integradas de incentivo ao caminhar e ao uso da bicicleta, \ncom atenção especial à segurança viária e à equidade territorial. \n \n6. Área de Abrangência \nA área de abrangência do Plano Integrado de Mobilidade Urbana Sustentável de Teresina \n(PI) e Timon (MA) está situada na zona de interface entre os dois municípios, incluindo \ntrechos urbanos e um segmento do Rio Parnaíba. O mapa abaixo ilustra essa área (poligonal \nna cor cinza), delimitada a partir do traçado das linhas da Empresa Pública de Transporte \nde Timon, ainda em fase inicial de operação (Figura 01). A poligonal inclui tanto um trecho \nda área urbana de Timon-MA quanto trechos das Zonas Sul, Centro e, em menor escala, \ntrechos das Zonas Norte e Leste de Teresina-PI.\n\n[Página 7]\nFigura 01 - Poligonal proposta de atuação direta do Plano de Mobilidade Urbana Integrado, com a \nrepresentação dos trajetos das linhas operadas pela Empresa Pública de Transporte Coletivo de Timon. \n \nFonte: Google My Maps, com adaptação da Equipe do Projeto. \nEssa delimitação tem como objetivo concentrar os esforços técnicos e operacionais nos \nterritórios com maior densidade de fluxos intermunicipais e com relevância estratégica para \na integração entre os dois municípios, especialmente no que se refere ao transporte público \ncoletivo, ao transporte fluvial, à circulação de caminhões e ao deslocamento de pedestres e \nciclistas nas áreas de conexão viária interestadual, como pontes e acessos às BRs. \nA escolha por um recorte territorial mais restrito se justifica pela necessidade de garantir a \nviabilidade técnica e financeira do plano, sem comprometer sua efetividade. A consultoria \ncontratada poderá propor ajustes pontuais a esse recorte territorial, identificado na imagem \nacima, desde que devidamente justificados e sem comprometer o foco funcional e integrado \ndo plano. A delimitação proposta deve estar de acordo com parâmetros definidos neste \nTermo de Referência e deve constar no Plano de Trabalho a ser aprovado pela Equipe \nTécnica do Projeto. \n7. Estratégia de Execução \n7.1. Diretrizes Gerais \nOs serviços de consultoria objeto deste contrato seguirão as orientações da Direção \nNacional do Projeto, do Ministério da Ciência, Tecnologia e Inovação (MCTI), e da Equipe \nTécnica do Projeto, composta por integrantes do Programa das Nações Unidas para o Meio \nAmbiente (PNUMA). Os pontos focais para a implementação das atividades no que se refere \nà parte técnica será a Coordenadora Técnica da RIDE da Grande Teresina e no que se \nrefere à gestão do contrato será a Gerente de Projeto do FUNBIO.\n\n[Página 8]\nA execução das atividades deverá seguir as diretrizes, atividades, indicadores, resultados \nesperados e demais informações constantes no Documento do Projeto1. Além disso, as \natividades deverão considerar leis, normas, estudos e documentos já existentes sobre os \nmunicípios de Teresina e Timon, dos estados do Piauí e do Maranhão, bem como outras \niniciativas aderentes nacionais previstas ou em andamento. \nA Política Nacional de Mobilidade Urbana, Lei nº 12.587/2012, traz uma série de princípios, \nobjetivos e diretrizes da política de desenvolvimento urbano que devem ser colocados em \nprática por meio da elaboração do Plano de Mobilidade Urbana. Assim, o Plano Integrado \nde Mobilidade Urbana Sustentável da Aglomeração Urbana Teresina-Timon, como \ninstrumento de efetivação dessa política, deverá contemplar os princípios, os objetivos e as \ndiretrizes da referida lei. \nPara a execução das atividades, deverá ser constituído um Grupo de Trabalho (GT) \ncomposto pela Coordenadora Técnica Metropolitana, pelos pontos focais da Rede Integrada \nde Desenvolvimento (RIDE) Grande Teresina e, sempre que possível, os técnicos dos \nmunicípios de Teresina e de Timon e dos estados do Piauí e do Maranhão como ações \nrelacionadas às temáticas do Plano deverão participar das atividades de levantamento, de \ncocriação, de processamento das informações e de desenvolvimento, buscando maior \nenvolvimento da equipe com as metodologias e resultados deste trabalho, para fins de \ngestão do conhecimento, monitoramento e futuras avaliações de produtos. \nA concepção metodológica a ser adotada para a realização dos serviços descritos neste \nTermo de Referência deverá considerar o caráter intermunicipal do plano, estruturando-se a \npartir de uma abordagem integrada do território, com ênfase nos fluxos de mobilidade entre \nos municípios de Teresina e Timon e nas suas interdependências físicas, funcionais e \ninstitucionais. Espera-se a construção de cenários, a proposição de diretrizes e soluções, a \nincorporação de mecanismos de escuta e participação qualificada, a previsão de \ninstrumentos de priorização e planejamento de ações, articulando-se aos instrumentos de \nplanejamento urbano e setorial vigentes. Deverá ainda contemplar uma proposta de \nimplementação e monitoramento do plano, com definição de metas, indicadores, prazos e \nsugestões de arranjos institucionais para a governança interfederativa. \nPara tanto, a metodologia deverá especificar procedimentos mínimos para pesquisas \norigem-destino, contagem de tráfego, levantamento do perfil de emissões e avaliação da \npercepção dos usuários, garantindo que os dados coletados sejam disponibilizados em \nformato aberto, de modo a subsidiar políticas futuras. \nAs atividades que envolvam comunidades locais devem assegurar o diálogo com a \npopulação, contemplando a participação de representantes da assistência social locais e \npromovendo debates sobre mudanças físicas nos logradouros públicos e sobre as práticas \nsociais de deslocamento, especialmente na malha viária e aquaviária. Essa abordagem \n \n1 Para fins deste edital, considera-se o Documento do Projeto o pacote endossado pelo CEO do GEF no dia 18 de dezembro de 2021, \nconsiderando suas revisões posteriores.\n\n[Página 9]\nbusca compreender como o planejamento urbano integrado pode favorecer os modais \nsustentáveis e responder às necessidades da população. \nAs atividades descritas no termo de referência articulam-se também com outras atividades \ndo Projeto CITinova II. Portanto, a CONTRATADA deverá estar disponível para participar de \natividades de troca de experiência com outras atividades do Projeto. \nAo longo do desenvolvimento das atividades, a CONTRATADA deverá documentar as lições \naprendidas, as boas práticas e as experiências do processo de gestão e implementação das \natividades descritas no presente termo de referência, conforme orientações da Equipe \nTécnica do Projeto. \n7.2. Diretrizes de Gênero e Inclusão \nPara a realização dos serviços descritos no presente Termo de Referência a CONTRATADA \ndeverá considerar uma abordagem que considere a perspectiva de equidade de gênero e, \nsempre que possível, de grupos minoritários, da juventude e de populações tradicionais. \nPara tanto, a CONTRATADA deverá: \na. Assegurar que os princípios da igualdade de gênero e do empoderamento de \nmulheres fundamentem o planejamento, a formulação, a priorização, a \nimplementação e o monitoramento das atividades e ações, conforme as diretrizes do \nObjetivo de Desenvolvimento Sustentável 5 das Nações Unidas e demais acordos \ninternacionais vigentes; \nb. Compreender os usos e impactos diferenciados das áreas urbanas por gênero, para \ngrupos minoritários, para a juventude e para populações tradicionais, levando em \nconta o contexto de mudança do clima; \nc. Tornar visíveis como as condições estruturais e as situações conjunturais afetam de \nmaneira diferenciada cada gênero, grupo minoritário, juventude e populações \ntradicionais para garantir que os produtos, as intervenções e as atividades realizadas \nnão aumentem as desigualdades e as inequidades; \nd. Garantir que haja uma participação equitativa na tomada de decisão sobre os serviços \nrealizados no âmbito do presente termo de referência, especialmente no que tange a \ndistribuição dos benefícios econômicos, sociais e ambientais das ações e \nintervenções propostas ou realizadas; \ne. Realizar avaliações e análises que considerem a perspectiva de gênero e, sempre \nque possível, de grupos minoritários, da juventude e de populações tradicionais, para \nobter informações sobre as diferentes condições sociais, econômicas e políticas que \ncada grupo enfrenta; \nf. Realizar coleta de dados desagregados por sexo; \ng. Incluir o uso de indicadores de gênero; \nh. Realizar a sensibilização e capacitação das equipes de trabalho sobre a perspectiva \nde gênero, de grupos minoritários, da juventude e de populações tradicionais; \ni. Desenvolver metodologias que integrem a perspectiva de gênero, de grupos \nminoritários, da juventude e de populações tradicionais; \nj. Promover participação sensível ao gênero, para garantir que as oficinas, comitês, \nestruturas de participação, grupos de trabalho, consultas, tomadas de decisão,\n\n[Página 10]\ntreinamentos de capacitação etc., assumam o compromisso de envolver igualmente \nmulheres e homens e sempre que possível, integrantes de grupos minoritários, da \njuventude e de populações tradicionais, levando em consideração suas perspectivas; \nk. Trazer soluções e promover atividades que estejam em conformidade com os critérios \ndos indicadores do Plano de Gênero do Projeto CITinova II e que integrem um ou \nmais dos 16 impulsionadores do conjunto de integração de gênero (material será \ncompartilhado posteriormente em reunião); \nl. Documentar em relatório técnico as boas práticas, lições aprendidas e experiências \nna implementação das ações que integram a abordagem de gênero, de grupos \nminoritários, da juventude e de populações tradicionais. \n8. Atividades Propostas \nAs atividades relativas ao objeto do Termo de Referência serão desenvolvidas em 9 (nove) \netapas. O quadro abaixo apresenta um resumo das etapas, atividades e produtos: \n \nNº \nEtapa \nProdutos \n1 \nElaboração do plano de \ntrabalho \n1 – Documento contendo Plano de Trabalho \n2 \nElaboração do plano de \ncomunicação e \nengajamento e \n2– Documento contendo Plano de Comunicação e \nEngajamento \n \n \n3 \nLançamento do Plano e \nelaboração do diagnóstico \nda mobilidade urbana \n3.1 - Relatório do Seminário de lançamento do Plano, \ndas oficinas e das reuniões técnicas. \n3.2 - Documento com o diagnóstico da mobilidade \nurbana da aglomeração urbana Teresina- Timon. \n \n4 \nElaboração do Prognóstico \nda mobilidade urbana, \nconstrução da visão, e \ndefinição de metas e \nproposição de acordo \npolítico-operacional \n \n4.1 - Relatório das oficinas participativas com as \ncontribuições das partes interessadas. \n4.2 - Documento contendo o prognóstico da mobilidade \nurbana da Aglomeração Urbana Teresina-Timon. \n4.3 - Documento contendo a visão, as metas, os \nindicadores e os acordos institucionais para assegurar \na implantação das ações. \n5 \nIdentificação, priorização e \nestratégias de \nfinanciamento de ações da \nmobilidade urbana \n5.1. Relatório da reunião de compatibilização com as \npartes interessadas, contendo comentários, sugestões \ne ajustes acordados, que servirão de base para a \nconsolidação final do Plano.\n\n[Página 11]\n5.2. Documento contendo a identificação, priorização \ndas ações e a estratégia de financiamento das ações \nde mobilidade urbana integrada. \n5.3. \nDocumento \ncontendo \na \nestratégia \nde \nfinanciamento e mecanismos para viabilizar as ações \ndo Plano. \n6 \nElaboração da versão \nPreliminar Plano Integrado \nde Mobilidade Urbana \nSustentável \n6 – Documento contendo a versão preliminar do Plano \nIntegrado de Mobilidade Sustentável da Aglomeração \nUrbana Teresina-Timon \n7 \nConsulta Pública e \nConsolidação do Plano \n7.1 – Relatório técnico contendo a sistematização das \ncontribuições recebidas na Consulta Pública, com \njustificativas para as não incorporadas. \n7.2 – Versão final do Plano Integrado de Mobilidade \nSustentável da Aglomeração Urbana Teresina–Timon. \n7.3 – Resumo Executivo do Plano Integrado de \nMobilidade Sustentável da Aglomeração Urbana \nTeresina–Timon (versões digital e impressa). \n8 \nProposta de minutas \nnormativas do Plano \nIntegrado de Mobilidade \nUrbana Sustentável e \nmapa de risco. \n8 – Documentos contendo a proposta das minutas do \nProjeto de Lei do Plano Integrado de Mobilidade \nSustentável da Aglomeração Urbana Teresina-Timon e \nmapa de risco. \n9 \n Sistematização de Boas \nPráticas e Lições \nAprendidas \n \n9 - Relatório consolidado com as experiências, boas \npráticas e lições aprendidas alcançadas durante o \nprocesso de elaboração do Plano de Mobilidade \nIntegrada da Aglomeração Urbana Teresina-Timon. \n \nA seguir a descrição detalhada as etapas: \n \nEtapa 1 – Elaboração do Plano de Trabalho \nA CONTRATADA deverá detalhar em um Plano de Trabalho para a elaboração do Plano de \nMobilidade Integrada da Aglomeração Urbana Teresina-Timon, abrangendo todas as etapas \nprevistas neste Termo de Referência. Esse Plano de Trabalho deverá informar o \ndetalhamento das atividades, o cronograma físico-financeiro, os valores alocados e os \nprofissionais envolvidos no desenvolvimento de cada etapa, bem como as técnicas \nutilizadas, as metodologias e as fontes de informações a serem utilizadas. \nProduto 1: Documento contendo o Plano de Trabalho para a elaboração do Plano Integrado \nde Mobilidade Urbana Sustentável\n\n[Página 12]\nEtapa 2 – Elaboração do Plano de Comunicação e Engajamento \nA CONTRATADA deverá elaborar e executar a estratégia de comunicação e de engajamento \ndas partes interessadas de todas as etapas e atividades do Plano Integrado de Mobilidade \nSustentável da Aglomeração Urbana Teresina-Timon. \nEsta etapa deverá incluir canais de informação, consulta pública, e contemplar o formato e \na estratégia de divulgação das oficinas e dos seminários, incluindo o Seminário de \nLançamento do Plano, a ser realizado no início da etapa de diagnóstico, garantindo ampla \nmobilização dos atores envolvidos e a efetiva participação social no processo. \nA CONTRATADA deverá descrever de forma clara todas as etapas e cronograma de \nexecução com produtos e atividades, inserindo a modalidade das reuniões/oficinas \n(presenciais, virtuais ou híbridas) com as devidas temáticas e o formato de comunicação em \nredes sociais e demais meios de comunicação virtuais potenciais, referente à divulgação e \nengajamento das diferentes etapas de elaboração do Plano. Além disso, deve detalhar os \nmecanismos de engajamento do corpo técnico para a participação ativa nas definições \nestratégicas do Plano e de populações vulneráveis para garantir que os processos \nparticipativos contemplem horários, formatos e acessibilidade adequados. \nA divulgação das atividades do Plano em mídia externa, como jornais, rádio e televisão, será \nresponsabilidade da Equipe Técnica do Projeto, em alinhamento com a CONTRATADA. Em \ncasos de eventos ou contatos com a mídia, a consultoria deverá comunicar previamente a \nEquipe Técnica do Projeto, garantindo a presença de um representante da equipe durante \na cobertura ou interação. \n \nProduto 2: Documento contendo o Plano de Comunicação e Engajamento. \n. \nEtapa 3 – Lançamento do Plano e elaboração do Diagnóstico da \nMobilidade Urbana \nComo ação inicial, a CONTRATADA deverá realizar um seminário de abertura, com \naproximadamente 30 a 50 participantes - número que deve ser revisado pela contratada a \npartir do levantamento de partes interessadas - para mobilizar os atores envolvidos dos dois \nmunicípios, apresentar os objetivos, a metodologia e o plano de trabalho, promover o \nalinhamento institucional e iniciar o processo de engajamento por meio da introdução de \ntemáticas estratégicas, como transporte coletivo, mobilidade cicloviária, transporte fluvial, \ncirculação de pedestres, acessibilidade e governança interfederativa. Ressalta-se o \nlançamento do Plano não deverá apresentar dados ou diagnósticos sobre a realidade local \nantes de sua validação técnica. A organização do seminário deverá ser articulada com a \nEquipe Técnica do Projeto e o Grupo de Trabalho de Mobilidade da Aglomeração Urbana \nTeresina-Timon.\n\n[Página 13]\nA CONTRATADA deverá realizar um diagnóstico técnico da mobilidade da Aglomeração \nUrbana Teresina-Timon, com base em levantamento e análise de dados quantitativos e \nqualitativos. Este processo deverá envolver uma segunda etapa de engajamento, com \naproximadamente 50 participantes, número que deve ser revisado pela contratada a partir \ndo levantamento de partes interessadas, para consolidar o diagnóstico, coletar contribuições \ne validar informações preliminares. O diagnóstico deve contemplar a coleta e análise de \ndados da mobilidade urbana, com identificação de desafios, padrões de deslocamento e \noportunidades, considerando a abordagem em diferentes escalas (urbana e metropolitana) \ne os condicionantes territoriais. Deverá incluir uma análise preliminar das emissões de GEE \nassociadas ao setor de transportes, os pontos críticos de segurança e os níveis de \nintegração entre modais. \n \nAlém disso, devem ser analisados os planos e as ações dos órgãos públicos e privados \nrelacionados à mobilidade urbana existentes em ambos os municípios, incluindo o CIMU e \na EPTT, considerando suas atribuições, projetos em andamento nas escalas municipal, \nestadual e federal e interfaces com o planejamento da mobilidade integrada. \n \nA pesquisa de campo deverá ser realizada em toda a área de abrangência e incluir, no \nmínimo, os seguintes aspectos, podendo ser ampliados conforme a complexidade e as \nespecificidades de fluxos identificados: \n(i) os fluxos e rotas de deslocamento, incluindo a circulação de veículos motorizados, \nincluindo transporte sobre trilhos, bicicletas, pedestres e embarcações na travessia fluvial do \nRio Parnaíba, com análise de capacidade, volume, tempo de percurso, pontos críticos de \nsegurança e fluidez; \n(ii) os deslocamentos pendulares e a acessibilidade aos principais polos geradores de \nviagem, com levantamento de perfil dos usuários, origem-destino, modais utilizados, \nintermodalidade, frequência, tempo, custo, segurança e os obstáculos à mobilidade entre os \ndois municípios; \n(iii) o transporte informal e os novos padrões de mobilidade, com mapeamento de serviços \nnão regulamentados, como mototáxis, vans e transporte fluvial informal, além do uso de \naplicativos de transporte individual, considerando sua distribuição territorial, regularidade, \nintegração com o sistema formal e impactos na mobilidade local; \n(iv) a infraestrutura de transporte e de mobilidade ativa, contemplando faixas exclusivas de \nônibus, terminais de ônibus, barcos e metrô, rede cicloviária, calçadas, zonas pedonais e \nintervenções de urbanismo tático, com análise de qualidade, continuidade, acessibilidade \nuniversal e conectividade com pontos de interesse; \n(v) a sinalização e o mobiliário urbano, incluindo sinalização horizontal e vertical, iluminação \npública nas rotas de mobilidade ativa e elementos como abrigos em pontos de ônibus, \nbancos, lixeiras e bicicletários, a serem avaliados quanto ao estado de conservação, \nsuficiência e adequação às demandas dos usuários;\n\n[Página 14]\n(vi) o transporte de carga urbana e intermunicipal, com identificação das principais rotas \nutilizadas por veículos de carga, horários predominantes, pontos de carga e descarga em \náreas comerciais e industriais, e avaliação do impacto na fluidez e segurança viária, \nespecialmente nas pontes e acessos urbanos, considerando ainda a eventual necessidade \nde soluções de logística urbana; e \n(vii) a análise das ilhas de calor urbano na área de abrangência do Plano e sua relação com \nmobilidade ativa, de forma a reforçar a conexão entre arborização, infraestrutura verde e \nincentivo à caminhada/ciclo mobilidade. \nA pesquisa deve abranger os deslocamentos diários de trabalho entre os municípios e na \nacessibilidade dos passeios públicos. A CONTRATADA deverá realizar levantamento e \nanálise das bases de dados e informações georreferenciadas disponíveis, tais como base \ncartográfica e dados cadastrais sobre aspectos urbanos e territoriais, características \nespaciais relevantes (bairros, corredores viários, terminais, pontos de parada de transporte \nintermunicipal), projetos arquitetônicos e equipamentos urbanos em implantação, além de \npolos geradores de tráfego existentes e previstos. \nO diagnóstico deve incorporar as diretrizes do Plano de Ação Climática de Teresina (2023) \ne considerações da Comissão de Justiça Climática (2024), buscando integrar mobilidade \nurbana, adaptação climática e justiça socioambiental. Adicionalmente, deve considerar os \nresultados do estudo de viabilidade da eletrificação do transporte coletivo de Teresina, em \nfase de conclusão e do Estudo Nacional de Mobilidade Urbana, iniciativa do Banco Nacional \nde Desenvolvimento (BNDES) em parceria com o Ministério das Cidades. \nOs planos e projetos referidos neste Termo de Referência serão disponibilizados à \nCONTRATADA pelos pontos focais do Projeto designados nos respectivos municípios, \nconforme orientações da Equipe Técnica do Projeto. \nA CONTRATADA deverá identificar as principais bases de dados relacionados e \ncorrelacionados à mobilidade, apresentando uma leitura integrada do cenário atual da \nAglomeração Urbana Teresina-Timon. Todos os dados coletados deverão ser \nsistematizados e apresentados em formato georreferenciado, de forma a subsidiar o \ndesenvolvimento das próximas etapas do plano. \nA metodologia deve contemplar a realização de seminários, oficinas participativas e reuniões \ntécnicas com as partes interessadas. Os resultados dessa etapa servirão como base para a \nformulação do prognóstico integrado e para o fortalecimento do engajamento contínuo dos \natores envolvidos \nProdutos: \n3.1. Relatório do Seminário de Lançamento do Plano, das oficinas e reuniões técnicas. \n3.2. Documento com o diagnóstico da mobilidade urbana.\n\n[Página 15]\nEtapa 4 - Elaboração do Prognóstico da Mobilidade, construção da \nvisão, definição de metas e proposição de acordo político-\noperacional. \nA CONTRATADA deverá desenvolver o prognóstico da mobilidade urbana da Aglomeração \nUrb\n...[truncado para limite de contexto JSON]"
+}

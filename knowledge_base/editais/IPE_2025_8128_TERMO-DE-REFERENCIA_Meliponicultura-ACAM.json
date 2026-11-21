@@ -1,0 +1,117 @@
+{
+  "id": 8128,
+  "entity": "IPE",
+  "year": "2025",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PJ",
+  "status_window": "HISTORICO_2025",
+  "score": 52.9,
+  "title": "TERMO DE REFERÊNCIA_Meliponicultura ACAM",
+  "filename": "TERMO-DE-REFERENCIA_Meliponicultura-ACAM.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/IPE/2025/TERMO-DE-REFERENCIA_Meliponicultura-ACAM.pdf",
+  "source_url": "https://ipe.org.br/images/TERMO-DE-REFERENCIA_Meliponicultura-ACAM.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:09",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "16/08/2025",
+    "all_dates_mentioned": [
+      "08/08/2025",
+      "15/08/2025",
+      "16/08/2025"
+    ]
+  },
+  "sections": {
+    "objeto": "1. OBJETIVO \nContratação de pessoa jurídica, para realizar: \n• \nCurso teórico e prático sobre manejo, extração e beneficiamento de",
+    "escopo_e_entregaveis": "ESCOPO DA CONTATAÇÃO \n \nLocal do trabalho: Manaus e região metropolitana. \nServiço: contrato de prestação de serviço especializado em apicultura e meliponicultura. \nModalidade: preço e qualidade \nDesejado: \n• Mínimo de 2 anos de atuação comprovada com apicultura/meliponicultura; \n• Experiência em capacitações com comunidades rurais ou tradicionais; \n• Conhecimento técnico em beneficiamento de mel, própolis, pólen e hidromel; \n• Atuação prévia em projetos socioambientais na Amazônia; \n• Conhecimento sobre melhoramento genético de abelhas (Apis e Meliponas); \n• Disponibilidade para reuniões periódicas com equipe do projeto. \n \n \nNº \nAtividades \nEntregas \n1 \nCurso – Parte teórica \n➢ Capacitação sobre manejo e \nbeneficiamento de mel, própolis, \ncera e pólen. Temas: melhores \népocas de produção, higiene, \nboas práticas, técnicas de \ncomercialização. \n2 \nCurso – Parte prática \n➢ Prática \nde \nextração \ne \nmanipulação de mel, propólis \ncera e pólen; \n➢ Melhores \népocas \npara \na \nprodução \ndos \nprodutos \ne \nsubprodutos; \n➢ Estratégias de comercialização e \narmazenamento.\n\n[Página 4]\n3 \nLevantamento \n \n➢ Realizar \nlevantamento \nda \nquantidade \nde \ncolônias \nde \nabelhas (melíponas e apis) que \nsão de posse dos associados da \nACAM. \n➢ Fazer levantamento da média de \nprodução anual de mel e própolis \n(melíponas e apis). \n \n3. INSUMOS NECESSÁRIOS. \n• A empresa contratada será responsável por garantir a qualidade técnica do curso e \ndo diagnóstico, cumprindo os prazos e metas acordadas, sob supervisão da equipe \ndo IPÊ. \n• A empresa contratada terá a responsabilidade de entregar: Plano de curso com \nestratégia pedagógica e conteúdo; Programação; lista de presença e cronograma. \nO IPÊ fornecerá: \n• \nApoio logístico nas comunidades; \n• \nParticipação de técnicos locais; \n• \nSuporte na mobilização de participantes \n \n4. COMO SE CANDIDATAR A VAGA \n \nEncaminhar o cadastro nacional de pessoa jurídica (cartão CNPJ), proposta comercial, \nconforme modelo (anexo 2), além de currículo do profissional indicado para a vaga e de \nlink de portfólio para o e-mail: jessica.soares@ipe.org.br até às 23:00 horas (Horário de \nBrasília) do dia 08 de agosto de 2025. \nAssunto do e-mail: Seleção de serviço pessoa jurídica especializada em Meliponicultura \n- Projeto Agroecologia \nObs. 1: Não será considerado o corpo do e-mail. Toda e qualquer informação requerida \nà seleção deve estar contida nos an",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 3,
+      "rows": [
+        [
+          "1",
+          "Curso – Parte teórica",
+          "➢ Capacitação sobre manejo e beneficiamento de mel, própolis, cera e pólen. Temas: melhores épocas de produção, higiene, boas práticas, técnicas de comercialização."
+        ],
+        [
+          "2",
+          "Curso – Parte prática",
+          "➢ Prática de extração e manipulação de mel, propólis cera e pólen; ➢ Melhores épocas para a produção dos produtos e subprodutos; ➢ Estratégias de comercialização e armazenamento."
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "Critérios",
+          "Pontuação"
+        ],
+        [
+          "Ter CNAE compatível com as atividades a serem realizadas",
+          "Eliminatório"
+        ],
+        [
+          "Demonstrar experiência profissional: mínimo 2 anos",
+          "1 a 2"
+        ],
+        [
+          "Demonstrar experiência relacionada com as atividades",
+          "1 a 4"
+        ],
+        [
+          "Ter experiência com socioambientalismo da Amazônia",
+          "1"
+        ],
+        [
+          "Ter prestado serviço em OSC (Organizações da Sociedade Civil) com processos similares",
+          "1"
+        ],
+        [
+          "Menor preço da proposta técnica",
+          "1"
+        ],
+        [
+          "Identificar-se com as políticas afirmativas do IPÊ (item 8)",
+          "1"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "Encaminhamento da proposta comercial, currículo e link de portfólio até às 23:00 (Horário de Brasília)",
+          "08/08/2025"
+        ],
+        [
+          "Habilitação e análise das propostas",
+          "até o dia 15/08/2025"
+        ],
+        [
+          "Comunicação dos resultados",
+          "A partir do dia 15/08/2025"
+        ],
+        [
+          "Envio dos documentos para formalização da contratação",
+          "A partir do dia 16/08/2025"
+        ],
+        [
+          "Iniciar os trabalhos",
+          "A partir da assinatura do contrato"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nTERMO DE REFERÊNCIA \nContratação de Pessoa Jurídica Especializada em Meliponicultura e Apicultura \nProjeto Agroecologia em Rede – IPÊ / ACAM \n23 de julho de 2025 \n \n1. OBJETIVO \nContratação de pessoa jurídica, para realizar: \n• \nCurso teórico e prático sobre manejo, extração e beneficiamento de produtos \noriundos da apicultura e meliponicultura (mel, própolis e pólen) e derivados; \n• \nLevantamento da quantidade de colônias de abelhas e da produção anual de mel, \nprópolis e pólen (Apis e Meliponas) em posse dos associados da ACAM; \n \n1. CONTEXTO \n \nInstitucional \n \nO IPÊ - Instituto de Pesquisas Ecológicas é uma organização brasileira sem fins \nlucrativos que trabalha pela conservação da biodiversidade do país, por meio de ciência, \neducação e negócios sustentáveis. Fundado em 1992, tem sede em Nazaré Paulista \n(São Paulo), onde também fica o seu centro de educação, a ESCAS - Escola Superior \nde Conservação Ambiental e Sustentabilidade. \nPara o IPÊ, a conservação da biodiversidade é central para a transformação \nsocioeconômica e o enfrentamento dos desafios climáticos. Nos biomas Mata Atlântica, \nAmazônia, Pantanal e Cerrado, realiza cerca de 30 projetos ao ano, além de trabalhos \nrelacionados a Áreas Protegidas, Voluntariado para a Conservação e Pesquisa & \nDesenvolvimento. As ações do Instituto já foram reconhecidas por meio de 50 \npremiações nacionais e internacionais, entre elas o Whitley Awards, considerado o Oscar \nda conservação ambiental. \n \nO IPÊ é responsável pelo plantio de mais de 7 milhões de árvores na Mata Atlântica,\n\n[Página 2]\ncontribui diretamente para a conservação de seis espécies de fauna, realiza educação \nambiental e capacitação para 15 mil pessoas por ano. Os projetos beneficiam mais de \n200 famílias com ações sustentáveis, conhecimento sobre conservação socioambiental \ne geração de renda. A organização conta com parceiros de todos os setores e trabalha \ncomo articuladora em frentes que promovem o engajamento e o fortalecimento mútuo \nentre organizações socioambientais, iniciativa privada e instituições governamentais. \n \nProjeto Agroecologia em Rede \n \nEste projeto visa consolidar a cadeia de valor da agroecologia e produção orgânica no \nestado do Amazonas, promover a melhoria da qualidade de vida dos agricultores \nfamiliares e comunidades tradicionais e a conservação da biodiversidade, por meio de \nassessoria e capacitação, fortalecimento das organizações locais, estruturação das \nunidades de produção, certificação orgânica e apoio à comercialização. \n \nRegião de Atuação \n \nO Agroecologia em Rede atua em nove municípios do Amazonas: Manaus, Apuí, Iranduba, \nRio Preto da Eva, Careiro da Várzea, Borba, Manicoré, Urucurituba e Tefé. Estima-se que o \nimpacto de conservação alcance 12,5 milhões de hectares de floresta, em uma Unidade de \nConservação Estadual e cinco assentamentos rurais. Este TDR prevê ações focadas na \nregião metropolitana de Manaus e no municipio de Manaus. \n \nSobre a ACAM \nA Associação dos Criadores de Abelhas do Amazonas (ACAM) é uma organização \ncomunitária sem fins lucrativos que reúne apicultores e meliponicultores de Manaus e região \nmetropolitana, no Amazonas. Sua missão é promover a conservação da biodiversidade \namazônica por meio da criação sustentável de abelhas nativas e africanizadas, fortalecendo \na geração de renda, a segurança alimentar e os saberes tradicionais associados à apicultura \ne meliponicultura.\n\n[Página 3]\nA ACAM atua com foco na valorização dos produtos da sociobiodiversidade como mel, \nprópolis, pólen e derivados, incentivando práticas agroecológicas e promovendo formações \ntécnicas, trocas de saberes e parcerias com instituições públicas, privadas e da sociedade \ncivil. \n \n2. ESCOPO DA CONTATAÇÃO \n \nLocal do trabalho: Manaus e região metropolitana. \nServiço: contrato de prestação de serviço especializado em apicultura e meliponicultura. \nModalidade: preço e qualidade \nDesejado: \n• Mínimo de 2 anos de atuação comprovada com apicultura/meliponicultura; \n• Experiência em capacitações com comunidades rurais ou tradicionais; \n• Conhecimento técnico em beneficiamento de mel, própolis, pólen e hidromel; \n• Atuação prévia em projetos socioambientais na Amazônia; \n• Conhecimento sobre melhoramento genético de abelhas (Apis e Meliponas); \n• Disponibilidade para reuniões periódicas com equipe do projeto. \n \n \nNº \nAtividades \nEntregas \n1 \nCurso – Parte teórica \n➢ Capacitação sobre manejo e \nbeneficiamento de mel, própolis, \ncera e pólen. Temas: melhores \népocas de produção, higiene, \nboas práticas, técnicas de \ncomercialização. \n2 \nCurso – Parte prática \n➢ Prática \nde \nextração \ne \nmanipulação de mel, propólis \ncera e pólen; \n➢ Melhores \népocas \npara \na \nprodução \ndos \nprodutos \ne \nsubprodutos; \n➢ Estratégias de comercialização e \narmazenamento.\n\n[Página 4]\n3 \nLevantamento \n \n➢ Realizar \nlevantamento \nda \nquantidade \nde \ncolônias \nde \nabelhas (melíponas e apis) que \nsão de posse dos associados da \nACAM. \n➢ Fazer levantamento da média de \nprodução anual de mel e própolis \n(melíponas e apis). \n \n3. INSUMOS NECESSÁRIOS. \n• A empresa contratada será responsável por garantir a qualidade técnica do curso e \ndo diagnóstico, cumprindo os prazos e metas acordadas, sob supervisão da equipe \ndo IPÊ. \n• A empresa contratada terá a responsabilidade de entregar: Plano de curso com \nestratégia pedagógica e conteúdo; Programação; lista de presença e cronograma. \nO IPÊ fornecerá: \n• \nApoio logístico nas comunidades; \n• \nParticipação de técnicos locais; \n• \nSuporte na mobilização de participantes \n \n4. COMO SE CANDIDATAR A VAGA \n \nEncaminhar o cadastro nacional de pessoa jurídica (cartão CNPJ), proposta comercial, \nconforme modelo (anexo 2), além de currículo do profissional indicado para a vaga e de \nlink de portfólio para o e-mail: jessica.soares@ipe.org.br até às 23:00 horas (Horário de \nBrasília) do dia 08 de agosto de 2025. \nAssunto do e-mail: Seleção de serviço pessoa jurídica especializada em Meliponicultura \n- Projeto Agroecologia \nObs. 1: Não será considerado o corpo do e-mail. Toda e qualquer informação requerida \nà seleção deve estar contida nos anexos. \nObs. 2: A seleção utiliza-se dos critérios do item 6. Importante que as informações \nestejam explicitas e sintéticas.\n\n[Página 5]\n5. CRITÉRIOS DE SELEÇÃO \n \n \nCritérios \nPontuação \nTer CNAE compatível com as atividades a serem realizadas \nEliminatório \nDemonstrar experiência profissional: mínimo 2 anos \n1 a 2 \nDemonstrar experiência relacionada com as atividades \n1 a 4 \nTer experiência com socioambientalismo da Amazônia \n1 \nTer prestado serviço em OSC (Organizações da Sociedade \nCivil) com processos similares \n1 \nMenor preço da proposta técnica \n1 \nIdentificar-se com as políticas afirmativas do IPÊ (item 8) \n1 \n \n \n6. CRONOGRAMA DE CONTRATAÇÃO \n \n \nEncaminhamento da proposta comercial, currículo e link \nde portfólio até às 23:00 (Horário de Brasília) \n08/08/2025 \nHabilitação e análise das propostas \naté o dia 15/08/2025 \nComunicação dos resultados \nA partir do dia 15/08/2025 \nEnvio dos documentos para formalização da \ncontratação \nA partir do dia 16/08/2025 \nIniciar os trabalhos \nA partir da assinatura do \ncontrato \n \n \n7. POLÍTICAS AFIRMATIVAS \n \nQuando a pessoa jurídica for Empresa Individual ou Microempreendedor Individual, \nvisando à ampliação da diversidade de nossos prestadores de serviço, o IPÊ estimula a \ncandidatura de mulheres, pessoas negras, indígenas e membros da comunidade\n\n[Página 6]\nLGBTQIA+. O(A) candidato(a) que tiver a intenção de concorrer através da política de \nações afirmativas deverá, no momento da sua inscrição, declarar-se pertencente aos \ngrupos sociais conforme modelo de autodeclaração anexo, a saber: autodeclarados \n(pretos ou pardos); mulheres; membros da comunidade LGBTQIA+; e indígenas. \nSerão acrescidas notas bônus sobre as médias finais: 1,0 (um ponto) para mulheres \nnegras; \n1,0 (um ponto) para membros da comunidade LGBTQIA; \n1,0 (um ponto) para mulheres indígenas; \n0,6 (seis décimos) para homens negros; \n0,6 (seis décimos) para homens indígenas. \n \n \nConfira o modelo de autodeclaração no Anexo I\n\n[Página 7]\nANEXO I \nAUTODECLARAÇÃO \n \nEu \n \n, abaixo assinado, de nacionalidade \n \n, nascido(a) em / / , no município de \n \n, Estado \nde \n \n \n, filho(a) de \n \n e de \n \n \n, estado civil \n \n, residente e domiciliado(a) \nà \n \n ,CEP \n, portador(a) da cédula de \nidentidade \n \n ,expedida em / / , órgão expedidor \n, \nCPF \n,declaro, que sou \n \n . \n \n \n, \nde xxxx de 2025. \n \n \n \n \n \nAssinatura do(a) declarante por meio do aplicativo MeuGov\n\n[Página 8]\nANEXO II \nModelo Proposta Comercial \n(Colocar papel timbrado da empresa) \n \nLocal, xx de xxxx de 2025 \nAo \nIPÊ - Instituto de Pesquisas Ecológicas \n \nRef: contratação de serviço pessoa jurídica especializada em Meliponicultura e \nApicultura, no âmbito do Projeto Agroecologia em Rede. \n \n1. Descritivo da empresa e valor do serviço - texto com no máximo 500 caracteres com \nespaço. \n \n2. Descrever experiência relacionada com agroecologia e/ou agricultura familiar - texto \ncom no máximo 800 caracteres com espaço. \n \n3. Experiência profissional de preferência relacionada às atividades - /currículo- com link \npara portfólio (pode ser documento anexo - ou texto com no máximo 800 caracteres com \nespaço)."
+}

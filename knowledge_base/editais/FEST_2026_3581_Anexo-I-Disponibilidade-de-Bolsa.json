@@ -1,0 +1,227 @@
+{
+  "id": 3581,
+  "entity": "FEST",
+  "year": "2026",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "INDEFINIDO",
+  "status_window": "RECENTE_2026",
+  "score": 67.3,
+  "title": "Anexo-I-Disponibilidade-de-Bolsa.pdf",
+  "filename": "Anexo-I-Disponibilidade-de-Bolsa.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FEST/2026/Anexo-I-Disponibilidade-de-Bolsa.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:00",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 8000.0,
+    "max_value_formatted": "R$ 8.000,00",
+    "all_values_mentioned": [
+      "R$ 8.000,00"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "2026",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "[Página 1]\nANEXO I \nDISPONIBILIDADE DAS BOLSAS \n \nBolsa - Desenvolvimento Tecnológico em TICS aplicados à Conservação da Flora e Funga Nacional – DTI – Valor R$ 8.000,00 \nCoordenação de Projetos de Estratégias para Conservação de Espécies Ameaçadas - CoESC \nVAGA \nQUANT. \nVIGÊNCIA\nESTIMADA\nLOCAL DE\nATUAÇÃO\nCARGA \nHORÁRIA* \nREQUISITO E ATIVIDADES PREVISTAS \n \n \n \n \n \n \n \n \n \n \n \nDTI-B \nCNCFlora/CoESC-\nA \n \n \n \n \n \n \n \n \n \n \n \n1 \n \n \n \n \n \n \n \n \n \n \n \n04 meses \n \n \n \n \n \n \n \n \n \n \n \nRio de \nJaneiro/RJ \n \n \n \n \n \n \n \n \n \n \n \n 40 horas \nsemanais \n(presencial) \nObjetivo relacionado ao Projeto de Pesquisa: Apoiar a avaliação do estado de conservação da flora brasileira nos biomas \nCaatinga, Pampa e Pantanal, aprimorando constantemente o sistema de informação ProFlora, desenvolvendo um módulo \nde análise de sobreposição para o componente de avaliação de risco de extinção, visando a ampliação da capacidade de \navaliar e quantificar os vetores de pressão e ameaças que afetam a flora durante esse processo. Fortalecer ainda mais \nnossa capacidade de análise e entrega de relatórios, trabalhando na criação de um painel de informações integrada de \ndados sobre espécies ameaçadas de extinção nos t",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Bolsa - Desenvolvimento Tecnológico em TICS aplicados à Conservação da Flora e Funga Nacional – DTI – Valor R$ 8.000,00",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Coordenação de Projetos de Estratégias para Conservação de Espécies Ameaçadas - CoESC",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "VAGA",
+          "QUANT.",
+          "VIGÊNCIA",
+          "LOCAL DE",
+          "CARGA",
+          "REQUISITO E ATIVIDADES PREVISTAS"
+        ],
+        [
+          "",
+          "",
+          "ESTIMADA",
+          "ATUAÇÃO",
+          "HORÁRIA*",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Objetivo relacionado ao Projeto de Pesquisa: Apoiar a avaliação do estado de conservação da flora brasileira nos biomas"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Caatinga, Pampa e Pantanal, aprimorando constantemente o sistema de informação ProFlora, desenvolvendo um módulo"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "de análise de sobreposição para o componente de avaliação de risco de extinção, visando a ampliação da capacidade de"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "avaliar e quantificar os vetores de pressão e ameaças que afetam a flora durante esse processo. Fortalecer ainda mais"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "nossa capacidade de análise e entrega de relatórios, trabalhando na criação de um painel de informações integrada de"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "dados sobre espécies ameaçadas de extinção nos três biomas, através do sistema ProFlora, a fim de garantir uma visão"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "abrangente e eficiente do estado de conservação da biodiversidade."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Qualificação mínima exigida e requisitos da vaga: Formação superior completa em Ciência da Computação, Ciência da"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Informação, Sistema de Informação, Análise e Desenvolvimento de Sistemas, Engenharia de Software, Design Gráfico ou"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "áreas correlatas."
+        ],
+        [
+          "DTI-B",
+          "1",
+          "04 meses",
+          "Rio de",
+          "40 horas",
+          "Conhecimento em inglês: comunicação oral, leitura e escrita."
+        ],
+        [
+          "CNCFlora/CoESC-",
+          "",
+          "",
+          "Janeiro/RJ",
+          "semanais",
+          "Atividades previstas:"
+        ],
+        [
+          "A",
+          "",
+          "",
+          "",
+          "(presencial)",
+          "1) Desenvolver componentes de tela para os módulos do sistema conectando com o webservice;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "2) Participar e documentar reuniões;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "3) Desenvolver relatórios gerenciais e painel de gestão;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "4) Desenvolver testes unitários e testes de integração;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "5) Criar e atualizar a documentação existente do sistema e dos novos módulos desenvolvidos;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "6) Desenvolver script’s de ETL (Extract Transform and Load) e limpeza de dados para interoperabilidade entre"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "sistemas."
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nANEXO I \nDISPONIBILIDADE DAS BOLSAS \n \nBolsa - Desenvolvimento Tecnológico em TICS aplicados à Conservação da Flora e Funga Nacional – DTI – Valor R$ 8.000,00 \nCoordenação de Projetos de Estratégias para Conservação de Espécies Ameaçadas - CoESC \nVAGA \nQUANT. \nVIGÊNCIA\nESTIMADA\nLOCAL DE\nATUAÇÃO\nCARGA \nHORÁRIA* \nREQUISITO E ATIVIDADES PREVISTAS \n \n \n \n \n \n \n \n \n \n \n \nDTI-B \nCNCFlora/CoESC-\nA \n \n \n \n \n \n \n \n \n \n \n \n1 \n \n \n \n \n \n \n \n \n \n \n \n04 meses \n \n \n \n \n \n \n \n \n \n \n \nRio de \nJaneiro/RJ \n \n \n \n \n \n \n \n \n \n \n \n 40 horas \nsemanais \n(presencial) \nObjetivo relacionado ao Projeto de Pesquisa: Apoiar a avaliação do estado de conservação da flora brasileira nos biomas \nCaatinga, Pampa e Pantanal, aprimorando constantemente o sistema de informação ProFlora, desenvolvendo um módulo \nde análise de sobreposição para o componente de avaliação de risco de extinção, visando a ampliação da capacidade de \navaliar e quantificar os vetores de pressão e ameaças que afetam a flora durante esse processo. Fortalecer ainda mais \nnossa capacidade de análise e entrega de relatórios, trabalhando na criação de um painel de informações integrada de \ndados sobre espécies ameaçadas de extinção nos três biomas, através do sistema ProFlora, a fim de garantir uma visão \nabrangente e eficiente do estado de conservação da biodiversidade. \nQualificação mínima exigida e requisitos da vaga: Formação superior completa em Ciência da Computação, Ciência da \nInformação, Sistema de Informação, Análise e Desenvolvimento de Sistemas, Engenharia de Software, Design Gráfico ou \náreas correlatas. \nConhecimento em inglês: comunicação oral, leitura e escrita. \nAtividades previstas: \n1) Desenvolver componentes de tela para os módulos do sistema conectando com o webservice; \n2) Participar e documentar reuniões; \n3) Desenvolver relatórios gerenciais e painel de gestão; \n4) Desenvolver testes unitários e testes de integração; \n5) Criar e atualizar a documentação existente do sistema e dos novos módulos desenvolvidos; \n6) Desenvolver script’s de ETL (Extract Transform and Load) e limpeza de dados para interoperabilidade entre \nsistemas."
+}

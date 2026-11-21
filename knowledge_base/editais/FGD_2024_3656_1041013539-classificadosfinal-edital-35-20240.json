@@ -1,0 +1,491 @@
+{
+  "id": 3656,
+  "entity": "FGD",
+  "year": "2024",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PJ",
+  "status_window": "HISTORICO_2024",
+  "score": 16.4,
+  "title": "ACESSAR - 📃 Clique aqui",
+  "filename": "1041013539-classificadosfinal-edital-35-202409-pdfb13d1071fa136cf0b1b9bfee90aa870cdcf0ca8703f231514f84acf39eb220a8d117773ac66879014de75bb479.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FGD/2024/1041013539-classificadosfinal-edital-35-202409-pdfb13d1071fa136cf0b1b9bfee90aa870cdcf0ca8703f231514f84acf39eb220a8d117773ac66879014de75bb479.pdf",
+  "source_url": "https://fgduque.org.br/komunixmnt/editais/1041013539-classificadosfinal-edital-35-202409-pdfb13d1071fa136cf0b1b9bfee90aa870cdcf0ca8703f231514f84acf39eb220a8d117773ac66879014de75bb479333445a6b0c513470a1d5c496fb3a759ffa035.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:30",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "2024",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "[Página 1]\nAv. Francisco Mota, 572, Campus UFERSA, Bairro: Presidente Costa e Silva, Mossoró/RN - CEP: 59.625-900 \nFone/Fax (84) 3312-0503 – E-mail: fgd@fgduque.org.br \nCNPJ: 08.350.241/0001-72 – Insc. Municipal: 006.299-5 – Insc. Estadual: Isenta \nUtilidade Pública: Lei Municipal no 1.538/01 e Lei Estadual no 7.982/01 \nFundação de Apoio à Universidade Federal Rural do Semi-Árido – UFERSA \nRegistro de Credenciamento MEC/MCT no 091/2023 em 04/07/2023. \n \n \nNUCLEO DE EDUCAÇÃO A DISTÂNCIA (NEaD) DA UNIVERSIDADE \nFEDERAL RURAL DO SEMIÁRIDO (UFERSA). \nFINANCIAMENTO DOS CURSOS NO AMBITO DO SISTEMA \nUNIVERSIDADE ABERTA DO BRASIL – NEaD UAB \n \nEDITAL Nº 035/2024 \n \n \nCLASSIFICAÇÃO FINAL PARA ENTREVISTAS \n \n \n \nEstagiário(a) de Administração / Ciência e Tecnologia / Licenciaturas \nSexta-feira, 20 de setembro · 08:00 até 09:15 \nFuso horário: América/Fortaleza \nLocal: Auditório do NEaD no prédio da Reitoria, campus UFERSA Mossoró \n \nEstagiário(a) de Administração / Ciência e Tecnologia / Licenciaturas \nCLASSIFICAÇÃO \nNOME \nSITUAÇÃO \nPONTUAÇÃO \nHORARIO \n01 \nARIELLY RAIANY DA SILVA \nNOGUEIRA GOMES \nHOMOLOGADO(A) \n(CLASSIFICADO(A) \nPARA ENTREVISTA) \n10 \n08:00 \n02 \nDANIEL MONTEIRO GOMES \nDOS SANT",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Estagiário(a) de Administração / Ciência e Tecnologia / Licenciaturas",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "CLASSIFICAÇÃO",
+          "NOME",
+          "SITUAÇÃO",
+          "PONTUAÇÃO",
+          "HORARIO"
+        ],
+        [
+          "01",
+          "ARIELLY RAIANY DA SILVA NOGUEIRA GOMES",
+          "HOMOLOGADO(A) (CLASSIFICADO(A) PARA ENTREVISTA)",
+          "10",
+          "08:00"
+        ],
+        [
+          "02",
+          "DANIEL MONTEIRO GOMES DOS SANTOS",
+          "HOMOLOGADO(A) (CLASSIFICADO(A) PARA ENTREVISTA)",
+          "10",
+          "08:15"
+        ],
+        [
+          "03",
+          "FRANCISCA JAMILE DE OLIVEIRA COSTA",
+          "HOMOLOGADO(A) (CLASSIFICADO(A) PARA ENTREVISTA)",
+          "10",
+          "08:30"
+        ],
+        [
+          "04",
+          "ITALO RAMON OLIVEIRA LOPES",
+          "HOMOLOGADO(A) (CLASSIFICADO(A) PARA ENTREVISTA)",
+          "10",
+          "08:45"
+        ],
+        [
+          "05",
+          "IVO CAMARGO ANDRÉ ALVES",
+          "HOMOLOGADO(A) (CLASSIFICADO(A) PARA ENTREVISTA)",
+          "10",
+          "09:00"
+        ],
+        [
+          "06",
+          "ALICE EDUARDA FERNANDES DA COSTA",
+          "HOMOLOGADO(A)",
+          "9",
+          "-"
+        ],
+        [
+          "07",
+          "SANZIA DE FREITAS MARTINS DIÓGENES",
+          "HOMOLOGADO(A)",
+          "9",
+          "-"
+        ],
+        [
+          "08",
+          "WESLEY MONTEIRO PAIVA",
+          "HOMOLOGADO(A)",
+          "9",
+          "-"
+        ],
+        [
+          "09",
+          "WESLEY VIEIRA ALFREDO",
+          "HOMOLOGADO(A)",
+          "9",
+          "-"
+        ],
+        [
+          "10",
+          "GABRIEL SOUZA ALMEIDA",
+          "HOMOLOGADO(A)",
+          "8",
+          "-"
+        ],
+        [
+          "11",
+          "ALINE KELLY MARTINS",
+          "HOMOLOGADO(A)",
+          "8",
+          "-"
+        ],
+        [
+          "12",
+          "ALLYSON RICHARDSON FERREIRA DE QUEIROZ E OLIVEIRA",
+          "HOMOLOGADO(A)",
+          "8",
+          "-"
+        ],
+        [
+          "13",
+          "ANGELA MARIA DOS SANTOS",
+          "HOMOLOGADO(A)",
+          "8",
+          "-"
+        ],
+        [
+          "14",
+          "BÁRBARA LORENY ALENCAR DE OLIVEIRA",
+          "HOMOLOGADO(A)",
+          "8",
+          "-"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Av. Francisco Mota, 572, Campus UFERSA, Bairro: Presidente Costa e Silva, Mossoró/RN - CEP: 59.625-900"
+        ],
+        [
+          "Fone/Fax (84) 3312-0503 – E-mail: fgd@fgduque.org.br"
+        ],
+        [
+          "CNPJ: 08.350.241/0001-72 – Insc. Municipal: 006.299-5 – Insc. Estadual: Isenta"
+        ],
+        [
+          "Utilidade Pública: Lei Municipal no 1.538/01 e Lei Estadual no 7.982/01"
+        ],
+        [
+          "Fundação de Apoio à Universidade Federal Rural do Semi-Árido – UFERSA"
+        ],
+        [
+          "Registro de Credenciamento MEC/MCT no 091/2023 em 04/07/2023."
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "15",
+          "GUSTAVO JEFFERSON PEREIRA FERREIRA",
+          "HOMOLOGADO(A)",
+          "8",
+          "-"
+        ],
+        [
+          "16",
+          "HELLEN VITORIA ARAÚJO COSTA",
+          "HOMOLOGADO(A)",
+          "8",
+          "-"
+        ],
+        [
+          "17",
+          "KARINE DAVID ROZENDO DA SILVA",
+          "HOMOLOGADO(A)",
+          "8",
+          "-"
+        ],
+        [
+          "18",
+          "THALISSON MEDEIROS LOPES",
+          "HOMOLOGADO(A)",
+          "8",
+          "-"
+        ],
+        [
+          "19",
+          "ALINE DE ALMEIDA NOGUEIRA",
+          "HOMOLOGADO(A)",
+          "5",
+          "-"
+        ],
+        [
+          "20",
+          "THAYSA RAFAELA DE LIMA ALVES",
+          "HOMOLOGADO(A)",
+          "5",
+          "-"
+        ],
+        [
+          "21",
+          "VALDESSANDRO FARIAS DANTAS",
+          "HOMOLOGADO(A)",
+          "5",
+          "-"
+        ],
+        [
+          "22",
+          "RAFAEL MOREIRA DE ARAÚJO",
+          "NÃO HOMOLOGADO(A)*",
+          "-",
+          "-"
+        ],
+        [
+          "23",
+          "DEBORA CRISTINA ALVES MARQUES",
+          "NÃO HOMOLOGADO(A)*",
+          "-",
+          "-"
+        ],
+        [
+          "24",
+          "JEFFERSON REBOUÇAS SILVA",
+          "NÃO HOMOLOGADO(A)*",
+          "-",
+          "-"
+        ],
+        [
+          "25",
+          "CAROLINE DE LIMA LOPES",
+          "INDEFERIDO(A)**",
+          "-",
+          "-"
+        ],
+        [
+          "26",
+          "CRISTIAN EMANUEL MENDONÇA DE OLIVEIRA",
+          "INDEFERIDO(A)**",
+          "-",
+          "-"
+        ],
+        [
+          "27",
+          "RAFAELLA MORAIS DA CRUZ",
+          "INDEFERIDO(A)**",
+          "-",
+          "-"
+        ],
+        [
+          "28",
+          "THAMILLYS THAINAN DA SILVA OLIVERIA",
+          "INDEFERIDO(A)**",
+          "-",
+          "-"
+        ],
+        [
+          "29",
+          "GUILHERME FERNANDES TAVERNARD",
+          "INDEFERIDO(A)**",
+          "-",
+          "-"
+        ],
+        [
+          "30",
+          "BEATRIZ FERNANDES DE NEGREIROS",
+          "INDEFERIDO(A)**",
+          "-",
+          "-"
+        ],
+        [
+          "31",
+          "MÁRCIO FABIANO NOGUEIRA DE FREITAS FILHO",
+          "INDEFERIDO(A)**",
+          "-",
+          "-"
+        ],
+        [
+          "32",
+          "MARIA APARECIDA NASCIMENTO DE SOUZA",
+          "INDEFERIDO(A)**",
+          "-",
+          "-"
+        ],
+        [
+          "33",
+          "MARIA APARECIDA NASCIMENTO DE SOUZA",
+          "INDEFERIDO(A)**",
+          "-",
+          "-"
+        ],
+        [
+          "34",
+          "MARIA DANIELLY PEREIRA DA SILVA",
+          "INDEFERIDO(A)**",
+          "-",
+          "-"
+        ],
+        [
+          "35",
+          "MICHAEL CARLOS DE ARAÚJO MAIA",
+          "INDEFERIDO(A)**",
+          "-",
+          "-"
+        ],
+        [
+          "36",
+          "PEDRO NÍCOLAS OLIVEIRA MONTENEGRO",
+          "INDEFERIDO(A)**",
+          "-",
+          "-"
+        ],
+        [
+          "37",
+          "VIVIAN VALENTIN DOS SANTOS",
+          "INDEFERIDO(A)**",
+          "-",
+          "-"
+        ],
+        [
+          "38",
+          "CINTIA MOREIRA DA SILVA",
+          "INDEFERIDO(A)**",
+          "-",
+          "-"
+        ],
+        [
+          "39",
+          "THALLYS ARAÚJO DE MORAIS",
+          "INDEFERIDO(A)**",
+          "-",
+          "-"
+        ],
+        [
+          "40",
+          "RUTH ANNE PAXELE DE SOUSA",
+          "INDEFERIDO(A)**",
+          "-",
+          "-"
+        ],
+        [
+          "41",
+          "STEFANIE FRANCISCA DE SOUZA CIRIACO",
+          "INDEFERIDO(A)**",
+          "-",
+          "-"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Av. Francisco Mota, 572, Campus UFERSA, Bairro: Presidente Costa e Silva, Mossoró/RN - CEP: 59.625-900"
+        ],
+        [
+          "Fone/Fax (84) 3312-0503 – E-mail: fgd@fgduque.org.br"
+        ],
+        [
+          "CNPJ: 08.350.241/0001-72 – Insc. Municipal: 006.299-5 – Insc. Estadual: Isenta"
+        ],
+        [
+          "Utilidade Pública: Lei Municipal no 1.538/01 e Lei Estadual no 7.982/01"
+        ],
+        [
+          "Fundação de Apoio à Universidade Federal Rural do Semi-Árido – UFERSA"
+        ],
+        [
+          "Registro de Credenciamento MEC/MCT no 091/2023 em 04/07/2023."
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Estagiário(a) de Tecnologia da Informação (TI)",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "CLASSIFICAÇÃO",
+          "NOME",
+          "SITUAÇÃO",
+          "PONTUAÇÃO",
+          "HORARIO"
+        ],
+        [
+          "01",
+          "YAN BALBINO NOGUEIRA",
+          "HOMOLOGADO(A) (CLASSIFICADO(A) PARA ENTREVISTA)",
+          "10",
+          "14:00"
+        ],
+        [
+          "02",
+          "INGRIDY DUARTE COSTA",
+          "HOMOLOGADO(A) (CLASSIFICADO(A) PARA ENTREVISTA)",
+          "9",
+          "14:15"
+        ],
+        [
+          "03",
+          "MATHEUS HENRIQUE DA COSTA",
+          "HOMOLOGADO(A) (CLASSIFICADO(A) PARA ENTREVISTA)",
+          "9",
+          "14:30"
+        ],
+        [
+          "04",
+          "MIRELLY NOGUEIRA DA SILVA",
+          "HOMOLOGADO(A) (CLASSIFICADO(A) PARA ENTREVISTA)",
+          "9",
+          "14:45"
+        ],
+        [
+          "05",
+          "SEBASTIÃO BRUNNO DA COSTA GOMES",
+          "NÃO HOMOLOGADO(A)*",
+          "-",
+          "-"
+        ],
+        [
+          "06",
+          "FRANCISCO EUFRANOR SOUZA DE MELO FILHO",
+          "NÃO HOMOLOGADO(A)*",
+          "-",
+          "-"
+        ],
+        [
+          "07",
+          "BRUNO WELLINGTON DA SILVA LIMA",
+          "INDEFERIDO(A)**",
+          "-",
+          "-"
+        ],
+        [
+          "08",
+          "IGOR EDUARDO CRUZ DAMASCENO",
+          "INDEFERIDO(A)**",
+          "-",
+          "-"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Av. Francisco Mota, 572, Campus UFERSA, Bairro: Presidente Costa e Silva, Mossoró/RN - CEP: 59.625-900"
+        ],
+        [
+          "Fone/Fax (84) 3312-0503 – E-mail: fgd@fgduque.org.br"
+        ],
+        [
+          "CNPJ: 08.350.241/0001-72 – Insc. Municipal: 006.299-5 – Insc. Estadual: Isenta"
+        ],
+        [
+          "Utilidade Pública: Lei Municipal no 1.538/01 e Lei Estadual no 7.982/01"
+        ],
+        [
+          "Fundação de Apoio à Universidade Federal Rural do Semi-Árido – UFERSA"
+        ],
+        [
+          "Registro de Credenciamento MEC/MCT no 091/2023 em 04/07/2023."
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nAv. Francisco Mota, 572, Campus UFERSA, Bairro: Presidente Costa e Silva, Mossoró/RN - CEP: 59.625-900 \nFone/Fax (84) 3312-0503 – E-mail: fgd@fgduque.org.br \nCNPJ: 08.350.241/0001-72 – Insc. Municipal: 006.299-5 – Insc. Estadual: Isenta \nUtilidade Pública: Lei Municipal no 1.538/01 e Lei Estadual no 7.982/01 \nFundação de Apoio à Universidade Federal Rural do Semi-Árido – UFERSA \nRegistro de Credenciamento MEC/MCT no 091/2023 em 04/07/2023. \n \n \nNUCLEO DE EDUCAÇÃO A DISTÂNCIA (NEaD) DA UNIVERSIDADE \nFEDERAL RURAL DO SEMIÁRIDO (UFERSA). \nFINANCIAMENTO DOS CURSOS NO AMBITO DO SISTEMA \nUNIVERSIDADE ABERTA DO BRASIL – NEaD UAB \n \nEDITAL Nº 035/2024 \n \n \nCLASSIFICAÇÃO FINAL PARA ENTREVISTAS \n \n \n \nEstagiário(a) de Administração / Ciência e Tecnologia / Licenciaturas \nSexta-feira, 20 de setembro · 08:00 até 09:15 \nFuso horário: América/Fortaleza \nLocal: Auditório do NEaD no prédio da Reitoria, campus UFERSA Mossoró \n \nEstagiário(a) de Administração / Ciência e Tecnologia / Licenciaturas \nCLASSIFICAÇÃO \nNOME \nSITUAÇÃO \nPONTUAÇÃO \nHORARIO \n01 \nARIELLY RAIANY DA SILVA \nNOGUEIRA GOMES \nHOMOLOGADO(A) \n(CLASSIFICADO(A) \nPARA ENTREVISTA) \n10 \n08:00 \n02 \nDANIEL MONTEIRO GOMES \nDOS SANTOS \nHOMOLOGADO(A) \n(CLASSIFICADO(A) \nPARA ENTREVISTA) \n10 \n08:15 \n03 \nFRANCISCA JAMILE DE \nOLIVEIRA COSTA \nHOMOLOGADO(A) \n(CLASSIFICADO(A) \nPARA ENTREVISTA) \n10 \n08:30 \n04 \nITALO RAMON OLIVEIRA \nLOPES \nHOMOLOGADO(A) \n(CLASSIFICADO(A) \nPARA ENTREVISTA) \n10 \n08:45 \n05 \nIVO CAMARGO ANDRÉ \nALVES \nHOMOLOGADO(A) \n(CLASSIFICADO(A) \nPARA ENTREVISTA) \n10 \n09:00 \n06 \nALICE EDUARDA \nFERNANDES DA COSTA \nHOMOLOGADO(A) \n9 \n- \n07 \nSANZIA DE FREITAS \nMARTINS DIÓGENES \nHOMOLOGADO(A) \n9 \n- \n08 \nWESLEY MONTEIRO PAIVA \nHOMOLOGADO(A) \n9 \n- \n09 \nWESLEY VIEIRA ALFREDO \nHOMOLOGADO(A) \n9 \n- \n10 \nGABRIEL SOUZA ALMEIDA \nHOMOLOGADO(A) \n8 \n- \n11 \nALINE KELLY MARTINS \nHOMOLOGADO(A) \n8 \n- \n12 \nALLYSON RICHARDSON \nFERREIRA DE QUEIROZ E \nOLIVEIRA \nHOMOLOGADO(A) \n8 \n- \n13 \nANGELA MARIA DOS \nSANTOS \nHOMOLOGADO(A) \n8 \n- \n14 \nBÁRBARA LORENY \nALENCAR DE OLIVEIRA \nHOMOLOGADO(A) \n8 \n-\n\n[Página 2]\nAv. Francisco Mota, 572, Campus UFERSA, Bairro: Presidente Costa e Silva, Mossoró/RN - CEP: 59.625-900 \nFone/Fax (84) 3312-0503 – E-mail: fgd@fgduque.org.br \nCNPJ: 08.350.241/0001-72 – Insc. Municipal: 006.299-5 – Insc. Estadual: Isenta \nUtilidade Pública: Lei Municipal no 1.538/01 e Lei Estadual no 7.982/01 \nFundação de Apoio à Universidade Federal Rural do Semi-Árido – UFERSA \nRegistro de Credenciamento MEC/MCT no 091/2023 em 04/07/2023. \n \n15 \nGUSTAVO JEFFERSON \nPEREIRA FERREIRA \nHOMOLOGADO(A) \n8 \n- \n16 \nHELLEN VITORIA ARAÚJO \nCOSTA \nHOMOLOGADO(A) \n8 \n- \n17 \nKARINE DAVID ROZENDO \nDA SILVA \nHOMOLOGADO(A) \n8 \n- \n18 \nTHALISSON MEDEIROS \nLOPES \nHOMOLOGADO(A) \n8 \n- \n19 \n \nALINE DE ALMEIDA \nNOGUEIRA \nHOMOLOGADO(A) \n5 \n- \n20 \nTHAYSA RAFAELA DE LIMA \nALVES \nHOMOLOGADO(A) \n5 \n- \n21 \nVALDESSANDRO FARIAS \nDANTAS \nHOMOLOGADO(A) \n5 \n- \n22 \nRAFAEL MOREIRA DE \nARAÚJO \nNÃO HOMOLOGADO(A)* \n- \n- \n23 \nDEBORA CRISTINA ALVES \nMARQUES \nNÃO HOMOLOGADO(A)* \n- \n- \n24 \nJEFFERSON REBOUÇAS \nSILVA \nNÃO HOMOLOGADO(A)* \n- \n- \n25 \nCAROLINE DE LIMA LOPES \nINDEFERIDO(A)** \n- \n- \n26 \nCRISTIAN EMANUEL \nMENDONÇA DE OLIVEIRA \nINDEFERIDO(A)** \n- \n- \n27 \nRAFAELLA MORAIS DA \nCRUZ \nINDEFERIDO(A)** \n- \n- \n28 \nTHAMILLYS THAINAN DA \nSILVA OLIVERIA \nINDEFERIDO(A)** \n- \n- \n29 \nGUILHERME FERNANDES \nTAVERNARD \nINDEFERIDO(A)** \n- \n- \n30 \nBEATRIZ FERNANDES DE \nNEGREIROS \nINDEFERIDO(A)** \n- \n- \n31 \nMÁRCIO FABIANO \nNOGUEIRA DE FREITAS \nFILHO \nINDEFERIDO(A)** \n- \n- \n32 \nMARIA APARECIDA \nNASCIMENTO DE SOUZA \nINDEFERIDO(A)** \n- \n- \n33 \nMARIA APARECIDA \nNASCIMENTO DE SOUZA \nINDEFERIDO(A)** \n- \n- \n34 \nMARIA DANIELLY PEREIRA \nDA SILVA \nINDEFERIDO(A)** \n- \n- \n35 \nMICHAEL CARLOS DE \nARAÚJO MAIA \nINDEFERIDO(A)** \n- \n- \n36 \nPEDRO NÍCOLAS OLIVEIRA \nMONTENEGRO \nINDEFERIDO(A)** \n- \n- \n37 \nVIVIAN VALENTIN DOS \nSANTOS \nINDEFERIDO(A)** \n- \n- \n38 \nCINTIA MOREIRA DA SILVA \nINDEFERIDO(A)** \n- \n- \n39 \nTHALLYS ARAÚJO DE \nMORAIS \nINDEFERIDO(A)** \n- \n- \n40 \nRUTH ANNE PAXELE DE \nSOUSA \nINDEFERIDO(A)** \n- \n- \n41 \nSTEFANIE FRANCISCA DE \nSOUZA CIRIACO \nINDEFERIDO(A)** \n- \n- \n*não cumpre os requisitos de acordo com o disposto no item 2.2 d). \n**não anexou ou anexou incompletamente os documentos comprobatórios descritos no item \n2.4.\n\n[Página 3]\nAv. Francisco Mota, 572, Campus UFERSA, Bairro: Presidente Costa e Silva, Mossoró/RN - CEP: 59.625-900 \nFone/Fax (84) 3312-0503 – E-mail: fgd@fgduque.org.br \nCNPJ: 08.350.241/0001-72 – Insc. Municipal: 006.299-5 – Insc. Estadual: Isenta \nUtilidade Pública: Lei Municipal no 1.538/01 e Lei Estadual no 7.982/01 \nFundação de Apoio à Universidade Federal Rural do Semi-Árido – UFERSA \nRegistro de Credenciamento MEC/MCT no 091/2023 em 04/07/2023. \n \n \n \n \nEstagiário(a) de Tecnologia da Informação (TI) \nSexta-feira, 20 de setembro · 14:00 até 15:00 \nFuso horário: América/Fortaleza \nLocal: Auditório do NEaD no prédio da Reitoria, campus UFERSA Mossoró \n \nEstagiário(a) de Tecnologia da Informação (TI) \nCLASSIFICAÇÃO \nNOME \nSITUAÇÃO \nPONTUAÇÃO \nHORARIO \n01 \nYAN BALBINO \nNOGUEIRA \nHOMOLOGADO(A) \n(CLASSIFICADO(A) \nPARA ENTREVISTA) \n10 \n14:00 \n02 \nINGRIDY DUARTE COSTA \nHOMOLOGADO(A) \n(CLASSIFICADO(A) \nPARA ENTREVISTA) \n9 \n14:15 \n03 \nMATHEUS HENRIQUE DA \nCOSTA \nHOMOLOGADO(A) \n(CLASSIFICADO(A) \nPARA ENTREVISTA) \n9 \n14:30 \n04 \nMIRELLY NOGUEIRA DA \nSILVA \nHOMOLOGADO(A) \n(CLASSIFICADO(A) \nPARA ENTREVISTA) \n9 \n14:45 \n05 \nSEBASTIÃO BRUNNO DA \nCOSTA GOMES \nNÃO \nHOMOLOGADO(A)* \n- \n- \n06 \nFRANCISCO EUFRANOR \nSOUZA DE MELO FILHO \nNÃO \nHOMOLOGADO(A)* \n- \n- \n07 \nBRUNO WELLINGTON DA \nSILVA LIMA \nINDEFERIDO(A)** \n- \n- \n08 \nIGOR EDUARDO CRUZ \nDAMASCENO \nINDEFERIDO(A)** \n- \n- \n*não cumpre os requisitos de acordo com o disposto no item 2.2 d). \n**não anexou ou anexou incompletamente os documentos comprobatórios descritos no item \n2.4. \n \n \n \nMossoró, RN - 18 de setembro de 2024. \n \n \n \n \n \n \nCoordenação Geral do NEaD"
+}

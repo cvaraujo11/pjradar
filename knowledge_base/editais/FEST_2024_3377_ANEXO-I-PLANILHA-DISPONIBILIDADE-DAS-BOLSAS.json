@@ -1,0 +1,1185 @@
+{
+  "id": 3377,
+  "entity": "FEST",
+  "year": "2024",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "INDEFINIDO",
+  "status_window": "HISTORICO_2024",
+  "score": 95.0,
+  "title": "ANEXO-I-PLANILHA-DISPONIBILIDADE-DAS-BOLSAS.pdf",
+  "filename": "ANEXO-I-PLANILHA-DISPONIBILIDADE-DAS-BOLSAS.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FEST/2024/ANEXO-I-PLANILHA-DISPONIBILIDADE-DAS-BOLSAS.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:34",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 10400.0,
+    "max_value_formatted": "R$ 10.400,00",
+    "all_values_mentioned": [
+      "R$ 10.400,00",
+      "R$ 7.800,00",
+      "R$ 5.200,00",
+      "R$ 3.900,00"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "2024",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "[Página 1]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.arpa@funbio.org.br \n \n \nANEXO I – PLANILHA DE DISPONIBILIDADE DAS BOLSAS \n \n \n \nVAGA \nQUANT \nDURAÇÃO \nESTIMADA \n(Meses) \nLOCAL \nATUAÇÃO \nCARGA \nHORÁRIA \nREQUISITO E ATIVIDADES PREVISTAS \nDesenvolvimento Tecnológico em TICs - DTC-A - Nível Superior - Valor R$ 10.400,00 \n \n \n \n \n \n \n \n \n \n \n \n \n \nTICs-A-COMOB- \nARPA \n1 \n15 \nSede do \nICMBio - \nBrasília/DF \n(possibilidade \nde trabalho \nremoto) \n40 horas \nsemanais \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégia 13 - Modernização da gestão pública. \nProjeto de Pesquisa: Projeto Gestão do Conhecimento e Monitoramento da Biodiversidade em Unidades de Conservação \nFederais – Programa MONITORA. \nQualificação mínima exigida e requisitos da vaga: \nProfissional com nível superior completo com conhecimento em ciência de dados, gestão de dados, gestão da informação ou \ngestão de projetos de desenvolvimento de sistemas ou de inovação tecnológica. Preferencialmente com experiência em \nmonitoramento, análise e gestão de dados de biodiversidade. Desejável conhecimento em estatística, Open Data K",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "",
+          "",
+          "DURAÇÃO",
+          "LOCAL",
+          "CARGA",
+          ""
+        ],
+        [
+          "VAGA",
+          "QUANT",
+          "ESTIMADA",
+          "",
+          "",
+          "REQUISITO E ATIVIDADES PREVISTAS"
+        ],
+        [
+          "",
+          "",
+          "",
+          "ATUAÇÃO",
+          "HORÁRIA",
+          ""
+        ],
+        [
+          "",
+          "",
+          "(Meses)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Desenvolvimento Tecnológico em TICs - DTC-A - Nível Superior - Valor R$ 10.400,00",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "TICs-A-COMOB- ARPA",
+          "1",
+          "15",
+          "Sede do ICMBio - Brasília/DF (possibilidade de trabalho remoto)",
+          "40 horas semanais",
+          "Objetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: Estratégia 13 - Modernização da gestão pública. Projeto de Pesquisa: Projeto Gestão do Con"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Apoio Científico A - Nível Doutorado - Valor R$ 7.800,00",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Objetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio:"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Estratégia 13 - Modernização da gestão pública."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Projeto de Pesquisa: Projeto Gestão do Conhecimento e Monitoramento da Biodiversidade em Unidades de Conservação"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Federais – Programa MONITORA."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Qualificação mínima exigida e requisitos da vaga:"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Doutor em botânica e/ou ecologia vegetal, preferencialmente com experiência em executar e/ou coordenar projetos de flora"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "e de inventário florestal na Amazônia. É desejável a experiência com manejo de herbário e identificação de amostras vegetais,"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "especialmente arbóreas e disponibilidade para viagens."
+        ],
+        [
+          "",
+          "",
+          "",
+          "Herbário RB",
+          "",
+          "Atividades previstas:"
+        ],
+        [
+          "A-COMOB-JBRJ-",
+          "",
+          "",
+          "",
+          "40 horas",
+          ""
+        ],
+        [
+          "",
+          "1",
+          "16",
+          "(JBRJ) - Rio",
+          "",
+          ""
+        ],
+        [
+          "ARPA",
+          "",
+          "",
+          "",
+          "semanais",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "de Janeiro/RJ",
+          "",
+          "1) Realizar ou participar dos cursos de capacitação;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "2) Elaborar ou revisar materiais de apoio dos cursos de capacitação;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "3) Identificar, curar e digitalizar as amostras coletadas no protocolo avançado de plantas;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "4) Elaborar ou revisar materiais de apoio para implementação do monitoramento;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "5) Realizar ou participar de reuniões e oficinas para discussão das etapas de monitoramento;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "6) Realizar ou participar de reuniões e oficinas com a comunidade, parceiros locais e especialistas;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "7) Efetuar a atualização taxonômica dos espécimes de plantas, coletadas no Programa Monitora e depositadas no herbário"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "do Jardim Botânico do Rio de Janeiro (JBRJ) nas planilhas de dados e/ou no Sismonitora;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "8) Elaborar ou revisar materiais de divulgação dos resultados do monitoramento, podendo ser relatórios, documentos"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "técnicos, artigos científicos, materiais pedagógicos e audiovisuais."
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Objetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio:"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Estratégia 13 - Modernização da gestão pública."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Projeto de Pesquisa: Projeto Gestão do Conhecimento e Monitoramento da Biodiversidade em Unidades de Conservação"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Federais – Programa MONITORA."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Qualificação mínima exigida e requisitos da vaga:"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Doutorado em Ciências Biológicas, Ciências Sociais ou áreas afins (Ex. Botânica, Ecologia, Etnobiologia, Antropologia etc.). É"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "desejável que o(a) candidato(a) esteja atualizado(a) com a literatura na área de atuação, possua envolvimento em trabalhos"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "com monitoramento da biodiversidade, extrativismo de produtos florestais não madeireiros (PFNMs) e populações tradicionais"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "em ambiente florestal amazônico, que tenha interesse e disponibilidade para redigir documentos técnicos e trabalhos"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "científicos a serem publicados com os resultados das análises e em parceria. Também é desejável o conhecimento de métodos"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "participativos e desejável o conhecimento sobre a ecologia e extrativismo da castanha-da-amazônia em castanhais nativos,"
+        ],
+        [
+          "",
+          "",
+          "",
+          "BAV CNPT",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "bem como a experiência com: geoprocessamento, uso da linguagem de programação “R” e disponibilidade para viagens."
+        ],
+        [
+          "",
+          "",
+          "",
+          "Rio Branco/AC",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Valorar-se-á também a experiência profissional, domínio de redator de textos, publicações científicas, análises de dados,"
+        ],
+        [
+          "A-COMOB-",
+          "",
+          "",
+          "(possibilidade",
+          "40 horas",
+          ""
+        ],
+        [
+          "",
+          "1",
+          "16",
+          "",
+          "",
+          "programas de banco de dados, ferramentas de internet, conhecimento de ferramentas de modelagem de biodiversidade, bem"
+        ],
+        [
+          "CNPT-ARPA",
+          "",
+          "",
+          "de trabalho",
+          "semanais",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "como conhecimento voltado para as três dimensões da sustentabilidade (ambiental, social e econômica)."
+        ],
+        [
+          "",
+          "",
+          "",
+          "remoto)",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Atividades previstas:"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "1) Revisar e validar o protocolo e os formulários de monitoramento da castanha-da-amazônia;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "2) Revisar o roteiro metodológico para o monitoramento castanha-da-amazônia;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "3) Propor fluxos para validação, análise e divulgação de dados de coleta do monitoramento da castanha-da-amazônia;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "4) Analisar dados coletados entre 2017 e 2023;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "5) Contribuir com as capacitações;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "6) Acompanhar campanhas de monitoramento;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "7) Elaborar relatórios referentes à participação dos PCTs no monitoramento;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "8) Participar de reuniões;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "9) Elaborar artigos científicos e documentos técnicos e elaborar relatórios semestrais das atividades desenvolvidas."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "10) Possibilidade de trabalho remoto."
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "Apoio Científico B - Nível Mestrado - Valor R$ 5.200,00",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "B-COMOB-CBC- ARPA",
+          "1",
+          "16",
+          "Porto Velho- RO (possibilidade de trabalho remoto)",
+          "40 horas semanais",
+          "Objetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: Estratégia 13 - Modernização da gestão pública. Projeto de Pesquisa: Projeto Gestão do Con"
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Objetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio:"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Estratégia 13 - Modernização da gestão pública."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Projeto de Pesquisa: Projeto Gestão do Conhecimento e Monitoramento da Biodiversidade em Unidades de Conservação"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Federais – Programa MONITORA."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Qualificação mínima exigida e requisitos da vaga:"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Mestrado em Ciências Biológicas, Ecologia ou áreas afins, preferencialmente com experiência em pesquisa, e em"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "monitoramento da biodiversidade em ecossistemas terrestres. É desejável a experiência em análise de dados no ambiente “R”,"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "bem como a experiência com geoprocessamento, e o conhecimento de língua inglesa e capacidade de redação clara e concisa"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "em português e disponibilidade para viagens."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Atividades previstas:"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Atuar nas atividades de monitoramento do Subprograma Terrestre de acordo com as diretrizes do Programa Monitora,"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "desenvolvendo atividades como:"
+        ],
+        [
+          "",
+          "",
+          "",
+          "Atibaia/SP",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "1) Realizar ou participar de cursos de capacitação;"
+        ],
+        [
+          "B-COMOB-",
+          "",
+          "",
+          "(possibilidade",
+          "40 horas",
+          ""
+        ],
+        [
+          "",
+          "1",
+          "16",
+          "",
+          "",
+          "2) Elaborar ou revisar materiais de apoio de cursos de capacitação;"
+        ],
+        [
+          "CENAP-ARPA",
+          "",
+          "",
+          "de trabalho",
+          "semanais",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "3) Elaborar ou revisar materiais de apoio para implementação do monitoramento;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "remoto)",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "4) Realizar ou participar de oficinas para discussão das etapas de monitoramento;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "5) Realizar ou participar de oficinas com comunidade, parceiros locais e especialistas;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "6) Elaborar ou revisar materiais de divulgação dos resultados do monitoramento, podendo ser relatórios, documentos"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "técnicos, artigos científicos, materiais pedagógicos e audiovisuais;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "7) Participar de expedições para coleta de dados do Componente Florestal, Alvo mamíferos terrestres de médio e grande"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "porte no bioma Amazônia;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "8) Processar e validar dados do Componente Florestal, Alvo mamíferos terrestres de médio e grande porte no bioma"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Amazônia, nas plataformas Sismonitora e Wildlife Insights;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "9) Atuar em projetos de pesquisa para produção de conhecimento técnico-científico:"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "• revisar literatura e demais publicações técnico-científicas;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "• produzir relatórios técnicos que subsidiem a gestão de UCs e o processo de avaliação do estado de conservação da"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "biodiversidade;"
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "rows": [
+        [
+          "Apoio Científico C - Nível Especialização - Valor R$ 3.900,00",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C-COMOB- CEMAVE-ARPA",
+          "1",
+          "16",
+          "Cabedelo/PB (possibilidade de trabalho remoto)",
+          "40 horas semanais",
+          "Objetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: Estratégia 13 - Modernização da gestão pública. Projeto de Pesquisa: Projeto Gestão do Con"
+        ]
+      ]
+    },
+    {
+      "page": 8,
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Objetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio:"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Estratégia 13 - Modernização da gestão pública."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Projeto de Pesquisa: Projeto Gestão do Conhecimento e Monitoramento da Biodiversidade em Unidades de Conservação"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Federais – Programa MONITORA."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Qualificação mínima exigida e requisitos da vaga:"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Graduação em Ciências biológicas, Ecologia, Oceanografia, Engenharia Ambiental, Engenharia de Pesca ou áreas afins e"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "formação complementar com especialização em Computação ou áreas afins. Preferencialmente com experiência em pesquisa"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "e atividades de monitoramento da biodiversidade, especialmente no ambiente marinho, ou ainda relacionadas a atividades"
+        ],
+        [
+          "C-COMOB-",
+          "",
+          "",
+          "",
+          "40 horas",
+          "pesqueiras. É desejável a experiência no uso de programas para edição de textos, planilhas e/ou banco de dados, apresentações,"
+        ],
+        [
+          "",
+          "1",
+          "16",
+          "Belém/PA",
+          "",
+          ""
+        ],
+        [
+          "CEPNOR-ARPA",
+          "",
+          "",
+          "",
+          "semanais",
+          "bem como capacidade para realizar análises preliminares dos dados supervisionada. É desejável a experiência com"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "geoprocessamento e disponibilidade para viagens, e o conhecimento de língua inglesa (pelo menos leitura) e capacidade"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "de redação clara e concisa em português."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Atividades previstas:"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Desenvolver atividades de pesquisa como:"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "1) Atuar nos cursos de capacitação dos protocolos do componente manguezal e pesca/biodiversidade associada;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "2) Contribuir na elaboração ou revisar materiais de apoio para implementação do monitoramento;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "3) Participar de reuniões e oficinas com a comunidade, parceiros locais e especialistas;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "4) Elaborar, facilitar ou revisar materiais de divulgação dos resultados do monitoramento;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "5) Tabular e analisar dados e informações coletadas para subsidiar processos de gestão e ordenamento pesqueiro em UCs."
+        ]
+      ]
+    },
+    {
+      "page": 10,
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Objetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio:"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Estratégia 13 - Modernização da gestão pública."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Projeto de Pesquisa: Projeto Gestão do Conhecimento e Monitoramento da Biodiversidade em Unidades de Conservação"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Federais – Programa MONITORA."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Qualificação mínima exigida e requisitos da vaga:"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Graduação em Ciências Biológicas ou Ecologia, com especialização em botânica, ecologia ou ecologia vegetal. É desejável a"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "experiência em projetos de flora e habilidade para tratar coleções botânicas, bem como a experiência com identificação de"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "amostras vegetais, especialmente arbóreas e a disponibilidade para viagens."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Atividades previstas:"
+        ],
+        [
+          "C-COMOB-JBRJ-",
+          "",
+          "",
+          "ICMBio -",
+          "40 horas",
+          ""
+        ],
+        [
+          "",
+          "1",
+          "16",
+          "",
+          "",
+          ""
+        ],
+        [
+          "ARPA",
+          "",
+          "",
+          "Prado/BA",
+          "semanais",
+          "No âmbito do Programa Monitora:"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "1) Participar das atividades de capacitação;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "2) Auxiliar na elaboração de materiais de apoio dos cursos;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "3) Receber as amostras botânicas coletadas e processá-las (secar, triar, montar);"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "4) Efetuar a atualização taxonômica dos espécimes de plantas coletadas e depositadas no herbário do Jardim Botânico do"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Rio de Janeiro (JBRJ) nas planilhas de dados e/ou no Sismonitora;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "5) Conferir as identificações de campo junto à coleção do herbário do JBRJ;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "6) Distribuir as amostras botânicas coletadas junto aos especialistas taxonômicos;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "7) Assessorar os especialistas taxonômicos para identificação definitiva das amostras botânicas coletadas;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "8) Participar de reuniões;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "9) Elaborar relatório semestral de atividades."
+        ],
+        [
+          "Total Vagas:",
+          "10",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.arpa@funbio.org.br \n \n \nANEXO I – PLANILHA DE DISPONIBILIDADE DAS BOLSAS \n \n \n \nVAGA \nQUANT \nDURAÇÃO \nESTIMADA \n(Meses) \nLOCAL \nATUAÇÃO \nCARGA \nHORÁRIA \nREQUISITO E ATIVIDADES PREVISTAS \nDesenvolvimento Tecnológico em TICs - DTC-A - Nível Superior - Valor R$ 10.400,00 \n \n \n \n \n \n \n \n \n \n \n \n \n \nTICs-A-COMOB- \nARPA \n1 \n15 \nSede do \nICMBio - \nBrasília/DF \n(possibilidade \nde trabalho \nremoto) \n40 horas \nsemanais \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégia 13 - Modernização da gestão pública. \nProjeto de Pesquisa: Projeto Gestão do Conhecimento e Monitoramento da Biodiversidade em Unidades de Conservação \nFederais – Programa MONITORA. \nQualificação mínima exigida e requisitos da vaga: \nProfissional com nível superior completo com conhecimento em ciência de dados, gestão de dados, gestão da informação ou \ngestão de projetos de desenvolvimento de sistemas ou de inovação tecnológica. Preferencialmente com experiência em \nmonitoramento, análise e gestão de dados de biodiversidade. Desejável conhecimento em estatística, Open Data Kit (ODK) ou \nXLSForm, Power BI ou outras plataformas de Business Intelligence (BI) equivalentes, Gestão Ágil de Projetos, Redmine ou outras \nplataformas de Gestão de Projetos equivalentes, Gestão de Qualidade de Software, Teste de Software, banco de dados \nPostgreSQL ou outros bancos de dados Structured Query Language (SQL) equivalentes, linguagens de programação PHP, \nPython, R ou outras estruturas e linguagens de programação equivalentes. \nAtividades previstas: \n1) Gestão dos dados e informações do Programa Monitora, tanto por meio do Sistema de Gestão de Dados do Programa \nMonitora - SISMonitora, quanto por meio de planilhas e documentos; \n2) Elaboração de planilha para acompanhamento do status da coleta e validação dos dados obtidos em campo para todos \nos alvos do monitoramento nas UCs; \n3) Atividades vinculadas ao SISMonitora: \n4) Gerir o Sistema; \n5) Elaborar ou revisar materiais de apoio às capacitações e materiais informativos; \n6) Planejar e monitorar as atividades de desenvolvimento de funcionalidades, manutenção evolutiva e corretiva; \n7) Participar do treinamento e capacitação de usuários e auxiliá-los no uso do sistema; \n8) Elaborar, corrigir ou auxiliar na criação de formulários digitais (XLSForm)/ODK utilizados para coleta de dados do \nmonitoramento; \n9) Realizar testes e orientação aos usuários; \n10) Elaborar relatório semestral para acompanhamento das atividades desenvolvidas. \n11) Possibilidade de trabalho remoto.\n\n[Página 2]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.arpa@funbio.org.br \n \n \n \nApoio Científico A - Nível Doutorado - Valor R$ 7.800,00 \n \n \n \n \n \n \n \n \n \n \nA-COMOB-JBRJ- \nARPA \n1 \n16 \nHerbário RB \n(JBRJ) - Rio \nde Janeiro/RJ \n40 horas \nsemanais \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégia 13 - Modernização da gestão pública. \nProjeto de Pesquisa: Projeto Gestão do Conhecimento e Monitoramento da Biodiversidade em Unidades de Conservação \nFederais – Programa MONITORA. \nQualificação mínima exigida e requisitos da vaga: \nDoutor em botânica e/ou ecologia vegetal, preferencialmente com experiência em executar e/ou coordenar projetos de flora \ne de inventário florestal na Amazônia. É desejável a experiência com manejo de herbário e identificação de amostras vegetais, \nespecialmente arbóreas e disponibilidade para viagens. \nAtividades previstas: \n1) Realizar ou participar dos cursos de capacitação; \n2) Elaborar ou revisar materiais de apoio dos cursos de capacitação; \n3) Identificar, curar e digitalizar as amostras coletadas no protocolo avançado de plantas; \n4) Elaborar ou revisar materiais de apoio para implementação do monitoramento; \n5) Realizar ou participar de reuniões e oficinas para discussão das etapas de monitoramento; \n6) Realizar ou participar de reuniões e oficinas com a comunidade, parceiros locais e especialistas; \n7) Efetuar a atualização taxonômica dos espécimes de plantas, coletadas no Programa Monitora e depositadas no herbário \ndo Jardim Botânico do Rio de Janeiro (JBRJ) nas planilhas de dados e/ou no Sismonitora; \n8) Elaborar ou revisar materiais de divulgação dos resultados do monitoramento, podendo ser relatórios, documentos \ntécnicos, artigos científicos, materiais pedagógicos e audiovisuais.\n\n[Página 3]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.arpa@funbio.org.br \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nA-COMOB- \nCEPAM-ARPA \n1 \n16 \nManaus/AM \n(possibilidade \nde trabalho \nremoto) \n40 horas \nsemanais \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégia 13 - Modernização da gestão pública. \nProjeto de Pesquisa: Projeto Gestão do Conhecimento e Monitoramento da Biodiversidade em Unidades de Conservação \nFederais – Programa MONITORA. \nQualificação mínima exigida e requisitos da vaga: \nDoutorado em Ciências Biológicas, Oceanografia, Engenharia de Pesca, Ecologia, Veterinária, Engenharia Ambiental ou áreas \nafins, preferencialmente com experiência profissional em temas correlatos à atividade a ser desempenhada. É necessária a \ndisponibilidade para viagens e desejável experiência no uso de programas para edição de textos, planilhas eletrônicas e/ou \nbanco de dados, bem como capacidade para realizar análises dos dados para a elaboração de relatórios. Tenha interesse e \ndisponibilidade para redigir documentos técnicos e trabalhos científicos a serem publicados com os resultados das análises. \nAtividades previstas: \n1) Realizar ou participar dos cursos de capacitação; \n2) Elaborar ou revisar materiais de apoio dos cursos de capacitação; \n3) Elaborar ou revisar materiais de apoio para implementação do monitoramento; \n4) Realizar ou participar de reuniões e oficinas para discussão das etapas de monitoramento; \n5) Realizar ou participar de reuniões e oficinas com a comunidade, parceiros locais e especialistas; \n6) Elaborar ou revisar materiais associados a implementação do subprograma aquático continental, podendo ser notas, \nrelatórios, pareceres; \n7) Elaborar ou revisar materiais de divulgação dos resultados do monitoramento, podendo ser relatórios, documentos \ntécnicos, artigos científicos, materiais pedagógicos e audiovisuais; \n8) Processar e validar dados dos componentes Área alagável e Igarapé/Riacho, na plataforma Sismonitora; \n9) Elaborar e acompanhar o planejamento do CEPAM em relação as atividades do Programa Monitora; \n10) Atender as demandas do subprograma Aquático Continental. \n11) Possibilidade de trabalho remoto.\n\n[Página 4]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.arpa@funbio.org.br \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nA-COMOB- \nCNPT-ARPA \n1 \n16 \nBAV CNPT \nRio Branco/AC \n(possibilidade \nde trabalho \nremoto) \n40 horas \nsemanais \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégia 13 - Modernização da gestão pública. \nProjeto de Pesquisa: Projeto Gestão do Conhecimento e Monitoramento da Biodiversidade em Unidades de Conservação \nFederais – Programa MONITORA. \nQualificação mínima exigida e requisitos da vaga: \nDoutorado em Ciências Biológicas, Ciências Sociais ou áreas afins (Ex. Botânica, Ecologia, Etnobiologia, Antropologia etc.). É \ndesejável que o(a) candidato(a) esteja atualizado(a) com a literatura na área de atuação, possua envolvimento em trabalhos \ncom monitoramento da biodiversidade, extrativismo de produtos florestais não madeireiros (PFNMs) e populações tradicionais \nem ambiente florestal amazônico, que tenha interesse e disponibilidade para redigir documentos técnicos e trabalhos \ncientíficos a serem publicados com os resultados das análises e em parceria. Também é desejável o conhecimento de métodos \nparticipativos e desejável o conhecimento sobre a ecologia e extrativismo da castanha-da-amazônia em castanhais nativos, \nbem como a experiência com: geoprocessamento, uso da linguagem de programação “R” e disponibilidade para viagens. \nValorar-se-á também a experiência profissional, domínio de redator de textos, publicações científicas, análises de dados, \nprogramas de banco de dados, ferramentas de internet, conhecimento de ferramentas de modelagem de biodiversidade, bem \ncomo conhecimento voltado para as três dimensões da sustentabilidade (ambiental, social e econômica). \nAtividades previstas: \n1) Revisar e validar o protocolo e os formulários de monitoramento da castanha-da-amazônia; \n2) Revisar o roteiro metodológico para o monitoramento castanha-da-amazônia; \n3) Propor fluxos para validação, análise e divulgação de dados de coleta do monitoramento da castanha-da-amazônia; \n4) Analisar dados coletados entre 2017 e 2023; \n5) Contribuir com as capacitações; \n6) Acompanhar campanhas de monitoramento; \n7) Elaborar relatórios referentes à participação dos PCTs no monitoramento; \n8) Participar de reuniões; \n9) Elaborar artigos científicos e documentos técnicos e elaborar relatórios semestrais das atividades desenvolvidas. \n10) Possibilidade de trabalho remoto.\n\n[Página 5]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.arpa@funbio.org.br \n \n \n \nApoio Científico B - Nível Mestrado - Valor R$ 5.200,00 \n \n \n \n \n \n \n \n \n \n \n \n \nB-COMOB-CBC- \nARPA \n1 \n16 \nPorto Velho- \nRO \n(possibilidade \nde trabalho \nremoto) \n40 horas \nsemanais \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégia 13 - Modernização da gestão pública. \nProjeto de Pesquisa: Projeto Gestão do Conhecimento e Monitoramento da Biodiversidade em Unidades de Conservação \nFederais – Programa MONITORA. \nQualificação mínima exigida e requisitos da vaga: \nMestrado em Ciências Biológicas, Ecologia ou áreas afins, preferencialmente com experiência em monitoramento da \nbiodiversidade da flora. É desejável a experiência de campo em campanhas amostrais de levantamentos fitossociológicos e na \nsistematização e análise de dados em biodiversidade, bem como na coordenação de projetos de pesquisa, na atuação \n(coordenação, tutoria, instrução ou monitoria) em eventos de capacitação do monitoramento da biodiversidade, na \nelaboração e/ou revisão de materiais pedagógicos incluindo apostilas e/ou materiais audiovisuais e na utilização de \nferramentas de geoprocessamento. É desejável o conhecimento de língua inglesa, capacidade de redação clara e concisa \nem português, além de disponibilidade para viagens. \nAtividades previstas: \n1) Apoiar a implementação das etapas do monitoramento: pré-amostragem, amostragem e pós amostragem; \n2) Realizar ou participar de reuniões e oficinas para discussão das etapas de monitoramento; \n3) Realizar ou participar de reuniões e oficinas com a comunidade, parceiros locais e especialistas; \n4) Realizar ou participar de campanhas amostrais; \n5) Realizar ou participar de demais atividades de campo correlatas ao Programa Monitora; \n6) Capacitar monitores da biodiversidade, gestores e todos os envolvidos nas atividades de monitoramento; \n7) Realizar ou participar dos cursos de capacitação; \n8) Elaborar ou revisar materiais de apoio dos cursos de capacitação; \n9) Elaborar ou revisar materiais de apoio para implementação do monitoramento; \n10) Elaborar ou revisar materiais de divulgação dos resultados do monitoramento, podendo ser relatórios, documentos \ntécnicos, artigos científicos, materiais pedagógicos e audiovisuais. \n11) Possibilidade de trabalho remoto.\n\n[Página 6]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.arpa@funbio.org.br \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nB-COMOB- \nCENAP-ARPA \n1 \n16 \nAtibaia/SP \n(possibilidade \nde trabalho \nremoto) \n40 horas \nsemanais \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégia 13 - Modernização da gestão pública. \nProjeto de Pesquisa: Projeto Gestão do Conhecimento e Monitoramento da Biodiversidade em Unidades de Conservação \nFederais – Programa MONITORA. \nQualificação mínima exigida e requisitos da vaga: \nMestrado em Ciências Biológicas, Ecologia ou áreas afins, preferencialmente com experiência em pesquisa, e em \nmonitoramento da biodiversidade em ecossistemas terrestres. É desejável a experiência em análise de dados no ambiente “R”, \nbem como a experiência com geoprocessamento, e o conhecimento de língua inglesa e capacidade de redação clara e concisa \nem português e disponibilidade para viagens. \nAtividades previstas: \nAtuar nas atividades de monitoramento do Subprograma Terrestre de acordo com as diretrizes do Programa Monitora, \ndesenvolvendo atividades como: \n1) Realizar ou participar de cursos de capacitação; \n2) Elaborar ou revisar materiais de apoio de cursos de capacitação; \n3) Elaborar ou revisar materiais de apoio para implementação do monitoramento; \n4) Realizar ou participar de oficinas para discussão das etapas de monitoramento; \n5) Realizar ou participar de oficinas com comunidade, parceiros locais e especialistas; \n6) Elaborar ou revisar materiais de divulgação dos resultados do monitoramento, podendo ser relatórios, documentos \ntécnicos, artigos científicos, materiais pedagógicos e audiovisuais; \n7) Participar de expedições para coleta de dados do Componente Florestal, Alvo mamíferos terrestres de médio e grande \nporte no bioma Amazônia; \n8) Processar e validar dados do Componente Florestal, Alvo mamíferos terrestres de médio e grande porte no bioma \nAmazônia, nas plataformas Sismonitora e Wildlife Insights; \n9) Atuar em projetos de pesquisa para produção de conhecimento técnico-científico: \n• \nrevisar literatura e demais publicações técnico-científicas; \n• \nproduzir relatórios técnicos que subsidiem a gestão de UCs e o processo de avaliação do estado de conservação da \nbiodiversidade; \n• \nelaborar manuscritos científicos; \n10) Elaborar relatórios semestrais consolidados das atividades. \n11) Possibilidade de trabalho remoto.\n\n[Página 7]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.arpa@funbio.org.br \n \n \n \nApoio Científico C - Nível Especialização - Valor R$ 3.900,00 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nC-COMOB- \nCEMAVE-ARPA \n1 \n16 \nCabedelo/PB \n(possibilidade \nde trabalho \nremoto) \n40 horas \nsemanais \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégia 13 - Modernização da gestão pública. \nProjeto de Pesquisa: Projeto Gestão do Conhecimento e Monitoramento da Biodiversidade em Unidades de Conservação \nFederais – Programa MONITORA. \nQualificação mínima exigida e requisitos da vaga: \nGraduação em Ciências Biológicas, Ecologia ou áreas afins e formação complementar com especialização em biologia, zoologia, \necologia ou áreas afins. Preferencialmente com experiência profissional em pesquisa ou monitoramento da biodiversidade \naviária. É necessário: disponibilidade para viagens, disposição para participar de expedições de campo no bioma amazônico e \nexperiência no uso de programas para edição de textos, planilhas, bancos de dados, pacotes estatísticos e apresentações. \nTambém é desejável o conhecimento de língua inglesa (boa leitura, no mínimo) e experiência com: geoprocessamento, uso da \nlinguagem de programação R e de métodos participativos. Serão consideradas publicações em periódicos científicos, \nexperiência como revisor de artigos, trabalhos realizados no bioma Amazônia e junto ao ICMBio, em especial ao \nPrograma Monitora. \nAtividades previstas: \nDesenvolver atividades como: \n1) Organizar e/ou participar dos cursos de capacitação de pontos focais e monitores da biodiversidade, sob supervisão do \norientador; \n2) Elaborar e/ou revisar materiais de apoio dos cursos de capacitação; \n3) Elaborar e/ou revisar materiais de apoio para implementação do monitoramento; \n4) Organizar e/ou participar de reuniões e oficinas para discussão das etapas de monitoramento; \n5) Organizar e/ou participar de reuniões e oficinas com a comunidade, parceiros locais e especialistas; \n6) Elaborar e/ou revisar materiais de divulgação dos resultados do monitoramento, como relatórios, documentos técnicos, \nartigos científicos, materiais pedagógicos e audiovisuais; \n7) Participar de expedições, no bioma Amazônia, para coleta de dados de alvos do Programa Monitora sob a \nresponsabilidade do CEMAVE; \n8) Sistematizar, validar e analisar dados do Programa Monitora que estejam sob responsabilidade do CEMAVE; \n9) Apoiar a organização de eventos relacionados ao Programa Monitora; \n10) Alimentar o SISMonitora conforme demanda do CEMAVE; \n11) Revisar literatura e demais publicações técnico-científicas para subsidiar análises do Programa Monitora; \n12) Produzir ou apoiar a produção de relatórios técnicos e manuscritos científicos relacionados ao Programa Monitora. \n13) Possibilidade de trabalho remoto.\n\n[Página 8]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.arpa@funbio.org.br \n \n \n \n \n \n \n \n \n \n \n \n \n \nC-COMOB- \nCEPNOR-ARPA \n1 \n16 \nBelém/PA \n40 horas \nsemanais \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégia 13 - Modernização da gestão pública. \nProjeto de Pesquisa: Projeto Gestão do Conhecimento e Monitoramento da Biodiversidade em Unidades de Conservação \nFederais – Programa MONITORA. \nQualificação mínima exigida e requisitos da vaga: \nGraduação em Ciências biológicas, Ecologia, Oceanografia, Engenharia Ambiental, Engenharia de Pesca ou áreas afins e \nformação complementar com especialização em Computação ou áreas afins. Preferencialmente com experiência em pesquisa \ne atividades de monitoramento da biodiversidade, especialmente no ambiente marinho, ou ainda relacionadas a atividades \npesqueiras. É desejável a experiência no uso de programas para edição de textos, planilhas e/ou banco de dados, apresentações, \nbem como capacidade para realizar análises preliminares dos dados supervisionada. É desejável a experiência com \ngeoprocessamento e disponibilidade para viagens, e o conhecimento de língua inglesa (pelo menos leitura) e capacidade \nde redação clara e concisa em português. \nAtividades previstas: \nDesenvolver atividades de pesquisa como: \n1) Atuar nos cursos de capacitação dos protocolos do componente manguezal e pesca/biodiversidade associada; \n2) Contribuir na elaboração ou revisar materiais de apoio para implementação do monitoramento; \n3) Participar de reuniões e oficinas com a comunidade, parceiros locais e especialistas; \n4) Elaborar, facilitar ou revisar materiais de divulgação dos resultados do monitoramento; \n5) Tabular e analisar dados e informações coletadas para subsidiar processos de gestão e ordenamento pesqueiro em UCs.\n\n[Página 9]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.arpa@funbio.org.br \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nC-COMOB-CPB- \nARPA \n1 \n15 \nCabedelo/PB \n40 horas \nsemanais \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégia 13 - Modernização da gestão pública. \nProjeto de Pesquisa: Projeto Gestão do Conhecimento e Monitoramento da Biodiversidade em Unidades de Conservação \nFederais – Programa MONITORA. \nQualificação mínima exigida e requisitos da vaga: \nGraduação em Ciências Biológicas, Ecologia ou áreas afins e formação complementar com especialização, preferencialmente, \nem Zoologia, Ecologia ou áreas afins. É desejável a experiência em pesquisa, preferencialmente em monitoramento da \nbiodiversidade em ecossistemas terrestres. É desejável que o(a) candidato(a) tenha experiência em mastozoologia \n(especialmente com as Ordens Primates, Pilosa e Cingulata), análise de dados na linguagem de programação “R” e em aplicação \ndo método e análise de dados de transecção linear, bem como em noções (leitura) de língua inglesa e capacidade de redação \nclara e concisa em português além de disponibilidade para viagens. \nAtividades previstas: \nAtuar nas atividades de monitoramento do Subprograma Terrestre de acordo com as diretrizes do Programa Monitora, \ndesenvolvendo atividades como: \n1) Realizar ou participar de cursos de capacitação; \n2) Elaborar ou revisar materiais de apoio dos cursos de capacitação; \n3) Elaborar ou revisar materiais de apoio para implementação do monitoramento; \n4) Realizar ou participar de reuniões e oficinas para discussão das etapas de monitoramento; \n5) Realizar ou participar de reuniões e oficinas com a comunidade, parceiros locais e especialistas; \n6) Elaborar ou revisar materiais de divulgação dos resultados do monitoramento, podendo ser relatórios, documentos \ntécnicos, artigos científicos, materiais pedagógicos e audiovisuais; \n7) Participar de expedições para coleta de dados, no bioma Amazônia; \n8) Processar e participar da validação de dados do Programa Monitora que estejam sob responsabilidade do ICMBio/CPB; \n9) Alimentar o SisMonitora conforme demanda do CPB/ICMBio; \n10) Revisar literatura e demais publicações técnico-científicas para subsidiar análises do Programa Monitora.\n\n[Página 10]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.arpa@funbio.org.br \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nC-COMOB-JBRJ- \nARPA \n1 \n16 \nICMBio \n- \nPrado/BA \n40 horas \nsemanais \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégia 13 - Modernização da gestão pública. \nProjeto de Pesquisa: Projeto Gestão do Conhecimento e Monitoramento da Biodiversidade em Unidades de Conservação \nFederais – Programa MONITORA. \nQualificação mínima exigida e requisitos da vaga: \nGraduação em Ciências Biológicas ou Ecologia, com especialização em botânica, ecologia ou ecologia vegetal. É desejável a \nexperiência em projetos de flora e habilidade para tratar coleções botânicas, bem como a experiência com identificação de \namostras vegetais, especialmente arbóreas e a disponibilidade para viagens. \nAtividades previstas: \nNo âmbito do Programa Monitora: \n1) Participar das atividades de capacitação; \n2) Auxiliar na elaboração de materiais de apoio dos cursos; \n3) Receber as amostras botânicas coletadas e processá-las (secar, triar, montar); \n4) Efetuar a atualização taxonômica dos espécimes de plantas coletadas e depositadas no herbário do Jardim Botânico do \nRio de Janeiro (JBRJ) nas planilhas de dados e/ou no Sismonitora; \n5) Conferir as identificações de campo junto à coleção do herbário do JBRJ; \n6) Distribuir as amostras botânicas coletadas junto aos especialistas taxonômicos; \n7) Assessorar os especialistas taxonômicos para identificação definitiva das amostras botânicas coletadas; \n8) Participar de reuniões; \n9) Elaborar relatório semestral de atividades. \nTotal Vagas: \n10 \n \n \nAssinado digitalmente por \nARMANDO BIONDO \nFILHO:37671740730\nND: C=BR, O=ICP-Brasil, OU=\nSecretaria da Receita Federal do \nBrasil - RFB, OU=RFB e-CPF A3, \nOU=AC SERASA RFB, OU=\n08598360000149, OU=\nPRESENCIAL, CN=ARMANDO \nBIONDO FILHO:37671740730\nRazão: Eu sou o autor deste \ndocumento\nLocalização: \nData: 2024.09.16 15:24:31-03'00'\nFoxit PDF Reader Versão: 2024.2.0\nARMAND\nO BIONDO \nFILHO:376\n71740730"
+}

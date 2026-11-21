@@ -1,0 +1,227 @@
+{
+  "id": 5407,
+  "entity": "FUNBIO",
+  "year": "2026",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "INDEFINIDO",
+  "status_window": "RECENTE_2026",
+  "score": 16.5,
+  "title": "Length-weight-relationship-of-twelve-mesopelagic-fishes-from-the-western-Tropical-Atlantic.pdf",
+  "filename": "Length-weight-relationship-of-twelve-mesopelagic-fishes-from-the-western-Tropical-Atlantic.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNBIO/2026/Length-weight-relationship-of-twelve-mesopelagic-fishes-from-the-western-Tropical-Atlantic.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:10",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "2026",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "[Página 1]\nJ Appl Ichthyol. 2020;36:845–848. \nwileyonlinelibrary.com/journal/jai \n  |  845\n© 2020 Wiley-VCH GmbH\n1 | INTRODUCTION\nMesopelagic fishes (0–1,000 m depth) are major components of \nthe oceans usually presenting global distribution, vertical migratory \nbehavior, and a diverse array of morphological adaptations (Priede, \n2017). These species are crucial for several ecosystem processes, \nsuch as carbon sequestration, nutrient regeneration, fisheries pro-\nduction, and waste absorption (Mengerink et al., 2014; Cavan et al., \n2019; Eduardo et al., 2020). However, despite their importance, \nmesopelagic species remain mostly understudied and increasingly \nthreatened by anthropogenic impacts (e.g. seabed mining, plas-\ntic pollution, ocean warming, and deoxygenation) (Steinberg et al., \n2012; Mengerink et al., 2014; Levin & Bris, 2015). Given the diffi-\nculty of sampling in the deep-sea, even basic biological knowledge \nis lacking for many species, hampering the sustainable management \nof mesopelagic species as well as the comprehension of their numer-\nous functions in the ecosystem (e.g. transport of carbon between \noceanic layers).\nOne of the key basic knowledge concerns the len",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Taxa",
+          "n",
+          "SL (cm)",
+          "",
+          "TW (g)",
+          "",
+          "Regression parameters",
+          "",
+          "r2"
+        ],
+        [
+          "",
+          "",
+          "Min",
+          "Max",
+          "Min",
+          "Max",
+          "a (95% CI)",
+          "b (95% CI)",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Myctophiformes",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Myctophidae",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Bolinichthys distofax Johnson, 1975",
+          "85",
+          "3.2",
+          "9.1",
+          "0.3",
+          "10.1",
+          "0.0126 (0.0104–0.0153)",
+          "3.03 (2.92–3.14)",
+          "0.974"
+        ],
+        [
+          "Diaphus lucidus (Goode & Bean, 1896)",
+          "40",
+          "3.1",
+          "9.6",
+          "0.3",
+          "9.5",
+          "0.0161 (0.0129–0.0200)",
+          "2.82 (2.71–2.93)",
+          "0.986"
+        ],
+        [
+          "Diaphus splendidus (Brauer, 1904)",
+          "232",
+          "2.0",
+          "8.5",
+          "0.1",
+          "5.8",
+          "0.0079 (0.0073–0.0083)",
+          "3.10 (3.06–3.14)",
+          "0.991"
+        ],
+        [
+          "Electrona risso (Cocco, 1829)*",
+          "67",
+          "5.0",
+          "8.0",
+          "3.4",
+          "12.2",
+          "0.0365 (0.0256–0.0519)",
+          "2.78 (2.60–2.97)",
+          "0.952"
+        ],
+        [
+          "Hygophum taaningi Becker, 1965",
+          "78",
+          "2.6",
+          "6.6",
+          "0.2",
+          "3.5",
+          "0.0180 (0.0134–0.0242)",
+          "2.86 (2.68–3.05)",
+          "0.957"
+        ],
+        [
+          "Taaningichthys bathyphilus (Tåning, 1928)",
+          "10",
+          "5.4",
+          "7.1",
+          "1.0",
+          "2.4",
+          "0.0113 (0.0059–0.0214)",
+          "2.73 (2.52–2.92)",
+          "0.976"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Stomiiformes",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Gonostomatidae",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Diplophos taenia Günther, 1873*",
+          "23",
+          "4.2",
+          "12.9",
+          "0.8",
+          "14.9",
+          "0.0161 (0.0090–0.0287)",
+          "2.80 (2.69–2.91)",
+          "0.952"
+        ],
+        [
+          "Stomiidae",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Astronesthes similus Parr, 1927*",
+          "9",
+          "3.6",
+          "7.5",
+          "0.2",
+          "1.7",
+          "0.0107 (0.0058–0.0119)",
+          "2.55 (2.43–2.67)",
+          "0.976"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "How to cite this article: Eduardo LN, Mincarone MM, Lucena-Frédou F, et al. Length-weight relationship of twelve mesopelagic fishes from the western Tropical Atlantic. J Appl"
+        ],
+        [
+          "Ichthyol. 2020;36:845–848. https://doi.org/10.1111/jai.14084"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nJ Appl Ichthyol. 2020;36:845–848. \nwileyonlinelibrary.com/journal/jai \n  |  845\n© 2020 Wiley-VCH GmbH\n1 | INTRODUCTION\nMesopelagic fishes (0–1,000 m depth) are major components of \nthe oceans usually presenting global distribution, vertical migratory \nbehavior, and a diverse array of morphological adaptations (Priede, \n2017). These species are crucial for several ecosystem processes, \nsuch as carbon sequestration, nutrient regeneration, fisheries pro-\nduction, and waste absorption (Mengerink et al., 2014; Cavan et al., \n2019; Eduardo et al., 2020). However, despite their importance, \nmesopelagic species remain mostly understudied and increasingly \nthreatened by anthropogenic impacts (e.g. seabed mining, plas-\ntic pollution, ocean warming, and deoxygenation) (Steinberg et al., \n2012; Mengerink et al., 2014; Levin & Bris, 2015). Given the diffi-\nculty of sampling in the deep-sea, even basic biological knowledge \nis lacking for many species, hampering the sustainable management \nof mesopelagic species as well as the comprehension of their numer-\nous functions in the ecosystem (e.g. transport of carbon between \noceanic layers).\nOne of the key basic knowledge concerns the length-weight \nrelationships (LWR), which is widely applied in the management of \nfish populations (Froese & Binohlan, 2000; Froese, 2006; Froese \net al., 2011). For example, LWR is an effective approach for as-\nsessing fish biomass based on the conveniently obtained length \ndata (Froese, 2006). Additionally, this parameter may be used for \n \nReceived: 11 March 2020  |  Revised: 23 April 2020  |  Accepted: 30 April 2020\nDOI: 10.1111/jai.14084 \nT E C H N I C A L C O N T R I B U T I O N\nLength-weight relationship of twelve mesopelagic fishes from \nthe western Tropical Atlantic\nLeandro Nolé Eduardo1,2\n | Michael Maia Mincarone3\n | Flávia Lucena-Frédou1\n | \nJúlia Rodrigues Martins3\n | Gabriel Vinícius Felix Afonso3\n | Bárbara Teixeira Villarins3\n | \nThierry Frédou1\n | Alex Souza Lira1\n | Arnaud Bertrand1,2,4\n1Departamento de Pesca e Aquicultura, \nUniversidade Federal Rural de Pernambuco, \nRecife, Brazil\n2Institut de Recherche pour le \nDéveloppement (IRD), MARBEC (Université \nMontpellier, CNRS, Ifremer, IRD), Sète, \nFrance\n3Instituto de Biodiversidade e \nSustentabilidade, Universidade Federal do \nRio de Janeiro, Macaé, Brazil\n4Departamento de Oceanografia, \nUniversidade Federal de Pernambuco, \nRecife, Brazil\nCorrespondence\nLeandro Nolé Eduardo, Departamento de \nPesca e Aquicultura, Universidade Federal \nRural de Pernambuco, Recife, PE, Brazil.\nEmail: leandronole@hotmail.com\nFunding information\nFUNBIO/HUMANIZE, Grant/Award \nNumber: 2018 (011/2019); CAPES/\nCOFECUB, Grant/Award Number: \n88881.142689/2017-01; EU H2020 \nTRIATLAS, Grant/Award Number: 817578; \nMULTIPESCA (FUNBIO), Grant/Award \nNumber: 104/2016\nAbstract\nLength-weight relationship parameters were calculated for twelve mesopelagic fish \nspecies from the western Tropical Atlantic: Diretmus argenteus, Melamphaes polylepis, \nBolinichthys distofax, Diaphus lucidus, Diaphus splendidus, Electrona risso, Hygophum \ntaaningi, Taaningichthys bathyphilus, Melanolagus bericoides, Winteria telescopa, \nDiplophos taenia, Astronesthes similus. Data was collected off northeastern Brazil from \nApril 9th to May 6th, 2017. Hauls were conducted during day and night at 47 stations \nby using a micronekton trawl (body mesh: 40 mm, cod-end mesh: 10 mm) from 10 to \n1,113 m depth. The material was fixed in a 4% formalin solution for 1 month and then \npreserved in a 70% alcohol solution for proximally 6 months before processing for \nlength (nearest 0.1 cm of standard length) and weight (nearest 0.01 g of total weight). \nA new maximum standard length for Winteria telescopa is also provided.\nK E Y W O R D S\nBrazil, deep-sea, lanternfish, oceanic islands, seamounts\n\n[Página 2]\n846  |    \nEDUARDO Et Al.\necological modeling, infer body condition indices, and estimating \nfish growth patterns as a part of stock assessment and conserva-\ntion strategies (Froese, 2006; Eduardo et al., 2018a). Nevertheless, \navailable information on LWR of many mesopelagic species from \nthe western Tropical Atlantic is still lacking (Catelani et al., 2017; \nEduardo et al., 2018a, 2018b). In this study, we take advantage of \na large-scale deep-sea expedition to provide new LWRs for twelve \nmesopelagic fish species. Data were acquired along the western \nTropical Atlantic, a poorly studied area with a high biodiversity, \nwhere MPAs (Marine Protected Area) and EBSAs (Ecologically or \nBiologically Significant Marine Area) have been established (CBD, \n2014; Eduardo et al., 2018c). Information provided herein aims to \nimprove general knowledge and biological data on mesopelagic \nspecies.\n2 | MATERIAL AND METHODS\nSamples were collected off northeast Brazil, including Rocas \nAtoll (3°52′S, 33°49′W), Fernando de Noronha Archipelago \n(3°50′S, 32°25′W) and adjacent seamounts. Data were collected \nduring the ABRACOS 2 (Acoustics along the BRAzilian COaSt) \nexpedition, carried out from April 9th to May 6th, 2017, onboard \nthe French RV Antea (Bertrand, 2017). Sampling of mesopelagic \nfishes was conducted during day and night at 47 stations by \nusing a micronekton trawl (body mesh: 40 mm, cod-end mesh: \n10 mm) from 10 to 1,113 m depth. After capture, the material \nwas fixed in a 4% formalin solution for 1 month and then pre-\nserved in a 70% alcohol solution for proximally 6 months before \nprocessing for length and weight. At the laboratory, specimens \nwere identified, measured (nearest 0.1 cm of standard length, \nSL) and weighed (nearest 0.01 g of total weight, TW). Voucher \nspecimens were deposited in the NPM - Fish Collection of the \nInstituto de Biodiversidade e Sustentabilidadae, Universidade \nFederal do Rio de Janeiro (UFRJ).\nThe LWR values were estimated using the equation: TW = a × SLb, \nwhere TW is the total weight (g); SL is the standard length (cm); a is \nthe intercept of the regression curve (intercept of TW when SL is \nzero or initial growth coefficient) and b is the regression slope (co-\nefficient indicating isometric or allometric growth) (Froese, 2006; \nFroese et al., 2011). Prior to calculation of the LWR, outliers for each \nspecies were graphically identified using SL versus TW plots (Froese \n& Binohlan, 2000) and removed. The fit of the model to the data was \nmeasured by the coefficient of determination r-squared (r2).\n3 | RESULTS\nThe study presents LWRs for twelve species, representing seven \nfamilies and four orders (Table 1). Myctophidae is represented by \nsix species, while the remaining families are represented by just \none species. All regressions were highly significant (p < 0.01), with \nthe coefficient of determination (r2) ranging from 0.952 to 0.991. \nThe value of b varied between 2.55 and 3.12, while the parameter \na ranged between 0.0038 and 0.0436. Summarized additional data \nincluding sample size (n), measurement range (SL and TW), regres-\nsion parameters a and b, and associated statistics are presented in \nTable 1.\n4 | DISCUSSION\nThe present study provides the highest standard length value for \nWinteria telescopa and novel LWRs information for twelve species. \nAll estimated values of the parameter b fell within the expected \nrange (2.5–3.5) predicted by Froese (2006). Thus, estimated values \ncan be used within the referred length range. These equation param-\neters are the reflection of not only local environmental variations, \nbut also intrinsic characteristics and adaptative processes of each \nspecies like ontogenetic reproductive and variations between sexes \n(Froese, 2006; Eduardo et al., 2018a). Since fixation in formaldehyde \nand preservation in alcohol can affect length and weight measure-\nments through the shrinking and dehydration of specimens, LWRs \npresented here may be slightly different than those found for fresh \nspecimens. For that reason, we thus recommend consider the pa-\nrameters presented here as being tentative. Moreover, since shrink-\ning in preservatives is time dependent, we indicated the storage time \nbefore measurement. This is important as later studies, measuring \nfreshly caught fish and preserving them for re measurement after \ncertain time intervals would offer an opportunity to provide a cor-\nrection factor. Hence, data from previous studies who identified the \ntime window under preservation can be re calculated and incorpo-\nrated in a time series analysis. We strongly recommend that all stud-\nies that need to preserve the samples before measurement register \nthe time elapsed from preservation to measurement.\nIn conclusion, information provided here contributes to fill gaps \nin elementary biological knowledge and may, thus, give support to a \nsustainable management for the conservation of deep-sea species.\nACKNOWLEDGMENTS\nWe acknowledge the French oceanographic fleet for funding the \nat-sea survey ABRACOS 2 (http://dx.doi.org/10.17600/ 17004100) \nand the officers and crew of the RV Antea for their contribution \nto the success of the operations. The present study was also sup-\nported by the lab assistance of the BIOIMPACT (UFRPE) and LIZ \n(UFRJ) students. We thank the CNPq (Brazilian National Council \nfor Scientific and Technological Development), which provided re-\nsearch grant to Flávia Lucena Frédou. The first author is supported \nby CAPES (88882.436215/2019-01) and FUNBIO/Humanize under \nthe grant “Programa Bolsas Funbio - Conservando o Futuro 2018 \n(011/2019)”. This study is a contribution to the LMI TAPIOCA, \nprogram CAPES/COFECUB (88881.142689/2017-01), EU H2020 \nTRIATLAS project under Grant Agreement 817578. The NPM \nFish Collection has been supported by the project MULTIPESCA \n(FUNBIO) under the grant ‘Pesquisa Marinha e Pesqueira’, contract \n104/2016.\n\n[Página 3]\n|  847\nEDUARDO Et Al.\nCONFLICT OF INTEREST\nThe authors declare no conflict of interest.\nDATA AVAILABILITY STATEMENT\nThe data that support the findings of this study are available from \nthe corresponding author upon request.\nORCID\nLeandro Nolé Eduardo \n https://orcid.org/0000-0003-2369-4175 \nMichael Maia Mincarone \n https://orcid.org/0000-0003-0780-7854 \nFlávia Lucena-Frédou \n https://orcid.org/0000-0001-5492-7205 \nJúlia Rodrigues Martins \n https://orcid.org/0000-0002-8544-2697 \nGabriel Vinícius Felix Afonso \n https://orcid.org/0000-0002-2985-9607 \nBárbara Teixeira Villarins \n https://orcid.org/0000-0002-2824-5224 \nThierry Frédou \n https://orcid.org/0000-0002-0510-6424 \nAlex Souza Lira \n https://orcid.org/0000-0003-1734-1875 \nArnaud Bertrand \n https://orcid.org/0000-0003-4723-179X \nREFERENCES\nBertrand, A. (2017). ABRACOS 2 cruise, RV Antea. https://doi.\norg/10.17600/ 17004100.\nTA B LE 1 Descriptive statistics and parameters of LWRs for twelve mesopelagic fishes caught using a micronekton trawl (from 10 to \n1,113 m depth) at the western Tropical Atlantic, from April 9th to May 6th, 2017\nTaxa\nn\nSL (cm)\nTW (g)\nRegression parameters\nr2\nMin\nMax\nMin\nMax\na (95% CI)\nb (95% CI)\nBeryciformes\nDiretmidae\nDiretmus argenteus \nJohnson, 1864*\n116\n1.4\n7.5\n0.1\n17.9\n0.0436 (0.0370–0.0513)\n3.01 (2.91–3.10)\n0.971\nMelamphaidae\nMelamphaes polylepis \nEbeling, 1962\n37\n3.6\n6.9\n0.8\n6.4\n0.0163 (0.0103–0.0257)\n3.06 (2.93–3.19)\n0.958\nMyctophiformes\nMyctophidae\nBolinichthys distofax \nJohnson, 1975\n85\n3.2\n9.1\n0.3\n10.1\n0.0126 (0.0104–0.0153)\n3.03 (2.92–3.14)\n0.974\nDiaphus lucidus \n(Goode & Bean, 1896)\n40\n3.1\n9.6\n0.3\n9.5\n0.0161 (0.0129–0.0200)\n2.82 (2.71–2.93)\n0.986\nDiaphus splendidus \n(Brauer, 1904)\n232\n2.0\n8.5\n0.1\n5.8\n0.0079 (0.0073–0.0083)\n3.10 (3.06–3.14)\n0.991\nElectrona risso \n(Cocco, 1829)*\n67\n5.0\n8.0\n3.4\n12.2\n0.0365 (0.0256–0.0519)\n2.78 (2.60–2.97)\n0.952\nHygophum taaningi \nBecker, 1965\n78\n2.6\n6.6\n0.2\n3.5\n0.0180 (0.0134–0.0242)\n2.86 (2.68–3.05)\n0.957\nTaaningichthys bathyphilus \n(Tåning, 1928)\n10\n5.4\n7.1\n1.0\n2.4\n0.0113 (0.0059–0.0214)\n2.73 (2.52–2.92)\n0.976\nArgentiniformes\nBathylagidae\nMelanolagus bericoides \n(Borodin, 1929)*\n9\n12.8\n16.7\n12\n26\n0.0038 (0.0012–0.0063)\n3.12 (2.77–3.47)\n0.963\nOpisthoproctidae\nWinteria telescopa \nBrauer, 1901*\n26\n5.1\n11.8\n1.0\n10.4\n0.0081 (0.0036–0.0178)\n2.92 (2.58–3.28)\n0.964\nStomiiformes\nGonostomatidae\nDiplophos taenia \nGünther, 1873*\n23\n4.2\n12.9\n0.8\n14.9\n0.0161 (0.0090–0.0287)\n2.80 (2.69–2.91)\n0.952\nStomiidae\nAstronesthes similus \nParr, 1927*\n9\n3.6\n7.5\n0.2\n1.7\n0.0107 (0.0058–0.0119)\n2.55 (2.43–2.67)\n0.976\nAbbreviations: a, initial growth index; b, slope of the regression; r2, determination coefficient; SL, Standard Length; TW, Total Weight.\n*Estimative based on a limited size range and thus considered as tentative.\n\n[Página 4]\n848  |    \nEDUARDO Et Al.\nCatelani, P. A., Bauer, A. B., & Petry, A. C. (2017). Length-weight relation-\nships of fishes from the estuary of the Macaé River, Southeastern \nBrazil. Journal of Applied Ichthyology, 33(6), 1251–1253. https://doi.\norg/10.1111/jai.13443.\nCavan, E. L., Laurenceau-Cornec, E. C., Bressac, M., & Boyd, P. W. \n(2019). Exploring the ecology of the mesopelagic biological pump. \nProgress in Oceanography, 176, 102–125. https://doi.org/10.1016/j.\npocean.2019.102125.\nCBD (2014). Ecologically or Biologically Significant Marine Areas (EBSAs). \nSpecial places in the world’s oceans. Wider Caribbean and western Mid-\nAtlantic, (2nd ed). Recife, Brazil: Secretariat of the Convention on \nBiological Diversity.\nEduardo, L. N., Frédou, T., Lira, A. S., Silva, L. V. S., Ferreira, B. P., Bertrand, \nA., … Lucena-Frédou, F. (2018a). Length–weight relationship of thir-\nteen demersal fishes from the tropical Brazilian continental shelf. \nJournal of Applied Ichthyology, 35, 590–593. https://doi.org/10.1111/\njai.13831.\nEduardo, L. N., Mincarone, M. M., Villarins, B. T., Frédou, T., Lira, A. \nS., Bertrand, A., & Lucena-Frédou, F. (2018b). Length–weight rela-\ntionships of eleven mesopelagic fishes from oceanic islands of the \nSouthwestern Tropical Atlantic. Journal of Applied Ichthyology, 35(2), \n1–3. https://doi.org/10.1111/jai.13840.\nEduardo, L. N., Frédou, T., Lira, A. S., Ferreira, B. P., Bertrand, A., Ménard, \nF., & Lucena-Frédou, F. (2018c). Identifying key habitat and spatial \npatterns of fish biodiversity in the tropical Brazilian continental shelf. \nContinental Shelf Research, 166, 108–118. https://doi.org/10.1016/j.\ncsr.2018.07.002.\nEduardo, L. N., Bertrand, A., Mincarone, M. M., Santos, L., Frédou, T., \nAssunção, R. V., Silva, A., Ménard, F., Schwamborn, R., … Lucena-\nFrédou, F. (2020). Hatchetfishes (Stomiiformes: Sternoptychidae) \nbiodiversity, trophic ecology, vertical niche partitioning and func-\ntional roles in the western Tropical Atlantic. Progress in Oceanography, \n187, 102389. https://doi.org/10.1016/j.pocean.2020.102389.\nFroese, R. (2006). Cube law, condition factor and weight-length \nrelationships: \nhistory, \nmeta-analysis \nand \nrecommendations. \nJournal \nof \nApplied \nIchthyology, \n22(4), \n241–253. \nhttps://doi.\norg/10.1111/j.1439-0426.2006.00805.x.\nFroese, R., & Binohlan, C. (2000). Empirical relationships to estimate \nasymptotic length, length at first maturity and length at maximum \nyield per recruit in fishes, with a simple method to evaluate length \nfrequency data. Journal of Fish Biology, 56(4), 758–773. https://doi.\norg/10.1006/jfbi.1999.1194.\nFroese, R., Tsikliras, A. C., & Stergiou, K. I. (2011). Editorial note on \nweight-length relations of fishes. Acta Ichthyologica et Piscatoria, \n41(4), 261–263. https://doi.org/10.3750/AIP20 11.41.4.01.\nLevin, L. A., & Bris, N. L. (2015). The deep ocean under climate change. \nScience, \n350(6262), \n766–768. \nhttps://doi.org/10.1126/scien \nce.aad0126.\nMengerink, K. J., Van Dover, C. L., Ardron, J., Baker, M., Escobar-Briones, \nE., Gjerde, K., … Levin, L. A. (2014). A call for deep-ocean steward-\nship. Science, 344(6185), 696–698. https://doi.org/10.1126/scien \nce.1251458.\nPriede, I. G. (2017). Deep-sea fishes: Biology, diversity, ecology and fisheries. \nCambridge: Cambridge University Press.\nSteinberg, D. K., Martinson, D. G., & Costa, D. P. (2012). Sustentabilty in \ndeep water: the challenges of cimate change, human pressures, and \nbiodiversity conservation. Oceanography, 25(3), 56–67. https://doi.\norg/10.5670/ocean og.2011.65.\nHow to cite this article: Eduardo LN, Mincarone MM, \nLucena-Frédou F, et al. Length-weight relationship of twelve \nmesopelagic fishes from the western Tropical Atlantic. J Appl \nIchthyol. 2020;36:845–848. https://doi.org/10.1111/jai.14084"
+}

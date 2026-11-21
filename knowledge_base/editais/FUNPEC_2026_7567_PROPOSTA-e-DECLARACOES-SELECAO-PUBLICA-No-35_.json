@@ -1,0 +1,192 @@
+{
+  "id": 7567,
+  "entity": "FUNPEC",
+  "year": "2026",
+  "axis": "TI_DADOS",
+  "modality": "PJ",
+  "status_window": "RECENTE_2026",
+  "score": 14.5,
+  "title": "PROPOSTA-e-DECLARACOES-SELECAO-PUBLICA-No-35.2026-FUNPEC.pdf",
+  "filename": "PROPOSTA-e-DECLARACOES-SELECAO-PUBLICA-No-35.2026-FUNPEC.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNPEC/2026/PROPOSTA-e-DECLARACOES-SELECAO-PUBLICA-No-35.2026-FUNPEC.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:37",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 4800000.0,
+    "max_value_formatted": "R$ 4.800.000,00",
+    "all_values_mentioned": [
+      "R$ 4.800.000,00",
+      "R$ 369.600,00",
+      "R$ 360.000,00",
+      "R$ 42.280,00",
+      "R$ 11.200,00",
+      "R$ 755,00"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "2026",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "do objeto; \ne) o conteúdo da proposta apresentada não foi, no todo ou em parte, informado, discutido ou recebido de\nqualquer integrante relacionado, direta ou indiretamente, ao órgão licitante antes da abertura oficial das\npropostas; e \nf) o representante legal do licitante está plenamente ciente do teor e da extensão desta declaração e que\ndetém plenos poderes e informações para firmá-la. \nDECLARO, ainda, que a pessoa jurídica que represento conduz seus negócios de forma a coibir fraudes,\ncorrupção e a prática de quaisquer outros atos lesivos à Administração Pública, nacional ou estrangeira, em\natendimento a Lei Federal nº 1",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 2,
+      "rows": [
+        [
+          "item",
+          "ESPECIFICAÇÃO",
+          "QTD.",
+          "Valor unitário",
+          "Valor total"
+        ],
+        [
+          "01",
+          "MARCA: HP",
+          "33",
+          "R$ 11.200,00",
+          "R$ 369.600,00"
+        ],
+        [
+          "",
+          "MODELO:",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Computador. 1. Processador: Arquitetura x86- 64, geração atual ou"
+        ],
+        [
+          "imediatamente anterior (ex: Intel Core i5 de 14a Geração ou superior /"
+        ],
+        [
+          "AMD equivalente); Mínimo de 10 (dez) núcleos físicos e memória cache"
+        ],
+        [
+          "total (L2+L3) de, no mínimo, 24MB; Deverá possuir controladora de"
+        ],
+        [
+          "vídeo integrada; Desempenho (Benchmark): O processador ofertado"
+        ],
+        [
+          "deverá atingir pontuação mínima de 25.000 pontos no índice CPU Mark"
+        ],
+        [
+          "(Desempenho Global) da plataforma PassMark Software"
+        ],
+        [
+          "(cpubenchmark.net). Ficam vedados processadores de linhas de baixo"
+        ],
+        [
+          "consumo (sufixos \"T\", \"U\" ou similares). 2. Placa-Mãe e Gerenciamento:"
+        ],
+        [
+          "Placa-mãe de padrão corporativo (OEM - Original Equipment"
+        ],
+        [
+          "Manufacturer), desenvolvida pelo próprio fabricante do computador ou"
+        ],
+        [
+          "fabricada exclusivamente para ele; BIOS/UEFI customizada com a"
+        ],
+        [
+          "logomarca do fabricante do equipamento gravada na ROM (exibida na"
+        ],
+        [
+          "inicialização); O fabricante deve fornecer, de forma nativa e gratuita,"
+        ],
+        [
+          "software de gerenciamento próprio para atualização centralizada de"
+        ],
+        [
+          "drivers e BIOS (ex: ferramentas corporativas de Client Management); A"
+        ],
+        [
+          "BIOS deve suportar boot pela rede. 3. Memória RAM: Capacidade"
+        ],
+        [
+          "mínima de 16 GB, arquitetura DDR5, com"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "",
+          "desgaste por abrasão ou uso prolongado; Mouse com tecnologia óptica ou laser, capaz de operar com precisão em superfícies de madeira, metal ou plástico, sem necessidade de mousepad",
+          "",
+          "",
+          ""
+        ],
+        [
+          "02",
+          "MARCA: TS SHARA",
+          "56",
+          "R$ 755,00",
+          "R$ 42.280,00"
+        ],
+        [
+          "",
+          "MODELO: NB CONCEPT 1200VA",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "CATÁLOGO DO FRABRICANTE:"
+        ],
+        [
+          "https://support.hp.com/br-pt/product/product-specs/hp-prodesk-2-"
+        ],
+        [
+          "sff-g1i-e-desktop-pc/2102686188"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Nobreak 1200 VA, Line Interactive, Senoidal por aproximação"
+        ],
+        [
+          "(retangular PWM), bivolt automático e saída 115V"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "CATÁLOGO DO FRABRICANTE:",
+          "https://tsshara.com.br/produto/nobreak-"
+        ],
+        [
+          "ts-1200va-universal-1bs-7ah/",
+          ""
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nNatal/RN, 19 de Outubro de 2026\nÀ \nFUNPEC – RN \nComissão de Seleção Pública\nSELEÇÃO PÚBLICA N° 35/2026 - FUNPEC \nPROPOSTA COMERCIAL\nPrezados, \nVimos por meio desta, apresentar nossa proposta comercial para atender à aquisição de equipamentos,\nconforme nossa planilha no ANEXO I. Colocamo-nos à disposição para eventuais esclarecimentos. \nDADOS:\nEMPRESA: TIC MAKER COMERCIO E SERVICOS DE TI LTDA – CNPJ: 28.622.432/0001-53\nENDEREÇO: Rua Jacarandá, 7822, Pitimbu - Cep: 59067-530, Natal/RN.\nE-mail – Vendas: Comercial@ticmaker.com.br\n \n / Empenhos/OD: Fabyano@ticmaker.com.br/ Financeiro: financeiro@ticmaker.com.br \nTelefone para contato:\n(84) 99683-8974 \nSITE: www.ticmaker.com.br \nANEXO I – PLANILHA DE PREÇOS\nTIC MAKER COMERCIO E SERVICOS DE TI LTDA – CNPJ: 28.622.432/0001-53\nRua Jacarandá, 7822, Pitimbu - Cep: 59067-530 Natal/RN. Fone: (84) 99683-8974\n\n[Página 2]\nitem\nESPECIFICAÇÃO \nQTD.\nValor unitário \nValor total\n01\nMARCA: HP\nMODELO: HP ProDesk 2 SFF G1i \nComputador. 1. Processador: Arquitetura x86- 64, geração atual ou\nimediatamente anterior (ex: Intel Core i5 de 14a Geração ou superior /\nAMD equivalente); Mínimo de 10 (dez) núcleos físicos e memória cache\ntotal (L2+L3) de, no mínimo, 24MB; Deverá possuir controladora de\nvídeo integrada; Desempenho (Benchmark): O processador ofertado\ndeverá atingir pontuação mínima de 25.000 pontos no índice CPU Mark\n(Desempenho Global) da plataforma PassMark Software\n(cpubenchmark.net). Ficam vedados processadores de linhas de baixo\nconsumo (sufixos \"T\", \"U\" ou similares). 2. Placa-Mãe e Gerenciamento:\nPlaca-mãe de padrão corporativo (OEM - Original Equipment\nManufacturer), desenvolvida pelo próprio fabricante do computador ou\nfabricada exclusivamente para ele; BIOS/UEFI customizada com a\nlogomarca do fabricante do equipamento gravada na ROM (exibida na\ninicialização); O fabricante deve fornecer, de forma nativa e gratuita,\nsoftware de gerenciamento próprio para atualização centralizada de\ndrivers e BIOS (ex: ferramentas corporativas de Client Management); A\nBIOS deve suportar boot pela rede. 3. Memória RAM: Capacidade\nmínima de 16 GB, arquitetura DDR5, com velocidade mínima de 4800\nMHz; A placa-mãe deverá suportar expansão futura para, no mínimo, 64\nGB. 4. Armazenamento: Unidade SSD de no mínimo 512 GB, padrão M.2\nNVMe PCIe 4.0 ou superior. 5. Gabinete e Fonte de Alimentação:\nGabinete de formato compacto tipo SFF (Small Form Factor), com\nvolume máximo de 13 (Treze) litros; Segurança física (gabinetes\nultracompactos): Para gabinetes com volume externo ≤ 5 litros, o\nequipamento deverá possuir slot de trava de segurança (Kensington ou\nequivalente). Na ausência de slot, será aceita solução de\nancoragem/lock fornecida pelo fabricante (ou homologada por ele),\ncompatível com cabo de segurança, com comprovação em\ndocumentação técnica; Abertura do chassi tool-less (sem necessidade\nde ferramentas) e sensor de intrusão integrado à BIOS; Fonte de\nalimentação interna com certificação de eficiência 80 PLUS (mínimo\nBronze) e PFC Ativo. 6. Conectividade e Rede: Interface de rede cabeada\n(Ethernet) com velocidade Gigabit (10/100/1000 Mbps) integrada à\nplaca-mãe; Gerenciamento de Rede: A interface de rede e a BIOS/UEFI\ndeverão possuir suporte obrigatório e nativo às tecologias Wake-on-LAN\n(WoL) e PXE Boot para gerenciamento e clonagem remota;\nConectividade de Vídeo: O equipamento deverá suportar,\nsimultaneamente, saídas de vídeo para as tecnologias HDMI e\nDisplayPort. 7. Periféricos: Teclado padrão ABNT2 (USB). A impressão\nsobre as teclas deverá ser do tipo permanente, não podendo apresentar\n33\nR$ 11.200,00\nR$ 369.600,00\nTIC MAKER COMERCIO E SERVICOS DE TI LTDA – CNPJ: 28.622.432/0001-53\nRua Jacarandá, 7822, Pitimbu - Cep: 59067-530 Natal/RN. Fone: (84) 99683-8974\n\n[Página 3]\ndesgaste por abrasão ou uso prolongado; Mouse com tecnologia óptica\nou laser, capaz de operar com precisão em superfícies de madeira, metal\nou plástico, sem necessidade de mousepad, de conformação\nambidestra, com botões esquerdo, direito e central próprio para\nrolagem; O teclado e o mouse deverão, obrigatoriamente, estampar a\nmesma marca do fabricante do microcomputador; Todos os\nequipamentos ofertados (gabinete, teclado, mouse e monitor) devem\npossuir gradações neutras das cores, preta ou cinza, e manter o mesmo\npadrão de cor. 8. Sistema operacional: Compatível com os principais\nsistemas operacionais livres e proprietários (Linux, Windows); Sistema\noperacional Microsoft Windows 11 Professional, versão 64 bits em\nportuguês (Brasil), com licenciamento do tipo OEM (Original Equipment\nManufacturer). 9. Monitor de Vídeo: Tamanho de 21 polegadas, painel\ntipo LED (tecnologia IPS ou VA) com tratamento antirreflexo; Resolução\nmínima Full HD (1920x1080); Base com ajuste ergonômico de altura e\ninclinação: Conexões de Vídeo: O monitor deverá possuir suporte para\nconexões HDMI e DisplayPort; O monitor deverá, obrigatoriamente,\nostentar a mesma marca do fabricante do microcomputador (para fins\nde atendimento da garantia do conjunto “computador+monitor”). Para\ncada monitor fornecido, deverão ser entregues, obrigatoriamente, os\nseguintes cabos: 01 (um) cabo de alimentação elétrica, padrão brasileiro\n(NBR 14136), com comprimento mínimo de 1,5 metro; 01 (um) cabo de\nconexão de vídeo digital (preferencialmente DisplayPort), compatível\ncom as resoluções nativas do monitor e do computador ofertado, com\ncomprimento mínimo de 1,5 metro. O fornecedor deverá garantir a total\ncompatibilidade física e lógica entre as saídas de vídeo do computador e\nas entradas do monitor. 10. Certificações de Qualidade e\nSustentabilidade: O equipamento ofertado (desktop) deve constar no\nregistro da certificação EPEAT (mínimo nível Silver ou superior) e possuir\ncertificação Energy Star vigente. 11. Garantia e Suporte: Garantia\nintegral (peças e mão de obra) de no mínimo 60 (sessenta) meses;\nAtendimento na modalidade On-Site (no local de instalação do\nequipamento); A garantia deverá contemplar defeitos de hardware e de\ntodos os softwares vendidos junto com a solução. \nCATÁLOGO\n \nDO\n \nFRABRICANTE:\nhttps://support.hp.com/br-pt/product/product-specs/hp-prodesk-2-\nsff-g1i-e-desktop-pc/2102686188 \n02\nMARCA: TS SHARA\nMODELO: NB CONCEPT 1200VA\nNobreak 1200 VA, Line Interactive, Senoidal por aproximação\n(retangular PWM), bivolt automático e saída 115V \n56\nR$ 755,00\nR$ 42.280,00\nTIC MAKER COMERCIO E SERVICOS DE TI LTDA – CNPJ: 28.622.432/0001-53\nRua Jacarandá, 7822, Pitimbu - Cep: 59067-530 Natal/RN. Fone: (84) 99683-8974\n\n[Página 4]\nCATÁLOGO DO FRABRICANTE: https://tsshara.com.br/produto/nobreak-\nts-1200va-universal-1bs-7ah/ \nCondições comerciais:\nPrazo de validade da proposta de preços: Nossa proposta tem validade de 90 (Noventa) dias corridos,\nconforme disposto no instrumento convocatório.\nPrazo de Entrega: Conforme disposto no instrumento convocatório.\nForma de pagamento: Conforme empenho e instrumento convocatório.\nAlíquota interna do RN: 20%\nDeclaramos inteira submissão à Legislação em vigor, especialmente ao Decreto nº 8.241/2014 e à Lei n.º\n14.133/21, aos termos desta proposta e do instrumento convocatório desta seleção.\nDeclaramos que estamos de pleno acordo com todas as condições estabelecidas no instrumento convocatório\ne seus Anexos, bem como aceitamos todas as obrigações e responsabilidades especificadas no Termo de\nReferência.\nDeclaramos que caso nos seja adjudicado o objeto da seleção, comprometemo-nos a entregá-lo no prazo\ndeterminado no documento de convocação.\nGarantia dos equipamentos: Conforme disposto no instrumento convocatório.\nAcompanham a nossa Proposta de Preços os documentos previstos no instrumento convocatório, bem como\ntodos os demais julgados oportunos à perfeita compreensão e avaliação da proposta.\nDeclaramos que atendemos aos requisitos do art. 3º da Lei Complementar nº. 123/2006.\nDeclaramos que nos preços ofertados já estão inclusos todos os custos decorrentes da operação de venda dos\nprodutos, objeto desta licitação, tais como transporte, mão-de-obra, impostos, encargos sociais, trabalhistas,\nprevidenciários, fiscais e comerciais, embalagens, prêmios de seguro, fretes, taxas, assistência técnica e outras\ndespesas incidentes ou necessárias à efetivação do cumprimento das obrigações decorrentes do presente\ninstrumento convocatório.\nCordialmente, \nFabyano Brilhante\nCPF: 069.202.004-73\nRG: 002.622.250 -SSP/RN\nDiretor Comercial\nTIC MAKER COMERCIO E SERVICOS DE TI LTDA – CNPJ: 28.622.432/0001-53\nRua Jacarandá, 7822, Pitimbu - Cep: 59067-530 Natal/RN. Fone: (84) 99683-8974 \nTIC MAKER \nCOMERCIO E \nSERVICOS DE TI \nLTDA:28622432\n000153\nAssinado de forma \ndigital por TIC \nMAKER COMERCIO E \nSERVICOS DE TI \nLTDA:286224320001\n53 \nDados: 2026.10.19 \n09:44:04 -03'00'\n\n[Página 5]\nNatal/RN, 19 de Outubro de 2026\nÀ \nFUNPEC – RN \nComissão de Seleção Pública\nSELEÇÃO PÚBLICA N° 35/2026 - FUNPEC \nCARTA DE APRESENTAÇÃO DOS DOCUMENTOS DE HABILITAÇÃO \nPrezados Senhores:\nEm cumprimento aos ditames do Instrumento Convocatório, utilizamo-nos da presente para submeter à\napreciação de V.S. os documentos necessários para a seleção pública referenciada, os quais seguem em\nanexo.\nDECLARAÇÃO DO PORTE DA EMPRESA\nTIC MAKER COMÉRCIO E SERVIÇOS DE TI LTDA, estabelecida na rua jacarandá, 7822, bairro Pitimbu - Cep:\n59067-530, Natal/RN, inscrita no CNPJ sob o nº 28.622.432/0001-53, neste ato representada por seu\nrepresentante legal infra-assinado, no uso de suas atribuições legais, vem DECLARAR, para fins de participação\nno processo em pauta, sob as penas da lei, que se enquadra como Microempresa, nos termos do art. 3º da Lei\nComplementar nº 123, de 14 de Dezembro de 2006, estando apta a fruir os benefícios e vantagens legalmente\ninstituídas por não se enquadrar em nenhuma das vedações legais impostas pelo § 4º do art. 3º da Lei\nComplementar nº 123, de 14 de dezembro de 2006.\nDeclaro, para fins da LC 123/2006 e suas alterações, e sob as penalidades desta, ser:\n( ) MICROEMPRESA – Receita bruta anual igual ou inferior a R$ 360.000,00 e estando apta a fruir os\nbenefícios e vantagens legalmente instituídas por não se enquadrar em nenhuma das vedações legais\nimpostas pelo § 4º do art. 3º da Lei Complementar nº 123/06.\n( x ) EMPRESA DE PEQUENO PORTE– Receita bruta anual superior a R$ 360.000,00 e igual ou inferior a R$\n4.800.000,00, estando apta a fruir os benefícios e vantagens legalmente instituídas por não se enquadrar em\nnenhuma das vedações legais impostas pelo § 4º do art. 3º da Lei Complementar nº 123/06.\nTIC MAKER COMERCIO E SERVICOS DE TI LTDA – CNPJ: 28.622.432/0001-53\nRua Jacarandá, 7822, Pitimbu - Cep: 59067-530 Natal/RN. Fone: (84) 99683-8974\n\n[Página 6]\nDECLARAÇÃO DE ELABORAÇÃO INDEPENDENTE DE PROPOSTA E ATUAÇÃO CONFORME AO MARCO LEGAL\nANTICORRUPÇÃO \nTIC MAKER COMÉRCIO E SERVIÇOS DE TI LTDA, estabelecida na rua jacarandá, 7822, bairro Pitimbu -\nCep: 59067-530, Natal/RN, inscrita no CNPJ sob o nº 28.622.432/0001-53, neste ato representada por seu\nrepresentante legal infra-assinado, no uso de suas atribuições legais, vem DECLARAR, para fins de\nparticipação no processo em pauta, sob as penas da Lei, especialmente o artigo 299 do Código Penal\nBrasileiro, que: \na) a proposta apresentada foi elaborada de maneira independente e o seu conteúdo não foi, no todo ou em\nparte, direta ou indiretamente, informado ou discutido com qualquer outro licitante ou interessado, em\npotencial ou de fato, no presente procedimento licitatório; \nb) a intenção de apresentar a proposta não foi informada ou discutida com qualquer outro licitante ou\ninteressado, em potencial ou de fato, no presente procedimento licitatório; \nc) o licitante não tentou, por qualquer meio ou por qualquer pessoa, influir na decisão de qualquer outro\nlicitante ou interessado, em potencial ou de fato, no presente procedimento licitatório; \nd) o conteúdo da proposta apresentada não será, no todo ou em parte, direta ou indiretamente, comunicado\nou discutido com qualquer outro licitante ou interessado, em potencial ou de fato, no presente procedimento\nlicitatório antes da adjudicação do objeto; \ne) o conteúdo da proposta apresentada não foi, no todo ou em parte, informado, discutido ou recebido de\nqualquer integrante relacionado, direta ou indiretamente, ao órgão licitante antes da abertura oficial das\npropostas; e \nf) o representante legal do licitante está plenamente ciente do teor e da extensão desta declaração e que\ndetém plenos poderes e informações para firmá-la. \nDECLARO, ainda, que a pessoa jurídica que represento conduz seus negócios de forma a coibir fraudes,\ncorrupção e a prática de quaisquer outros atos lesivos à Administração Pública, nacional ou estrangeira, em\natendimento a Lei Federal nº 12.846/2013, tais como: \nI – prometer, oferecer ou dar, direta ou indiretamente, vantagem indevida a agente público, ou a terceira\npessoa a ele relacionada; \nII – comprovadamente, financiar, custear, patrocinar ou de qualquer modo subvencionar a prática dos atos\nilícitos previstos em Lei; \nIII – comprovadamente, utilizar-se de interposta pessoa física ou jurídica para ocultar ou dissimular seus reais\ninteresses ou a identidade dos beneficiários dos atos praticados; \nIV – no tocante a licitações e contratos: \na) frustrar ou fraudar, mediante ajuste, combinação ou qualquer outro expediente, o caráter competitivo de\nprocedimento licitatório público; \nb) impedir, perturbar ou fraudar a realização de qualquer ato de procedimento licitatório público; \nc) afastar ou procurar afastar licitante, por meio de fraude ou oferecimento de vantagem de qualquer tipo; \nTIC MAKER COMERCIO E SERVICOS DE TI LTDA – CNPJ: 28.622.432/0001-53\nRua Jacarandá, 7822, Pitimbu - Cep: 59067-530 Natal/RN. Fone: (84) 99683-8974\n\n[Página 7]\nd) fraudar licitação pública ou contrato dela decorrente; \ne) criar, de modo fraudulento ou irregular, pessoa jurídica para participar de licitação pública ou celebrar\ncontrato administrativo; \nf) obter vantagem ou benefício indevido, de modo fraudulento, de modificações ou prorrogações de\ncontratos celebrados com a administração pública, sem autorização em lei, no ato convocatório da licitação\npública ou nos respectivos instrumentos contratuais; \nou \ng) manipular ou fraudar o equilíbrio econômico-financeiro dos contratos celebrados com a administração\npública; \nV – dificultar atividade de investigação ou fiscalização de órgãos, entidades ou agentes públicos, ou intervir\nem sua atuação, inclusive no âmbito das agências reguladoras e dos órgãos de fiscalização do sistema\nfinanceiro nacional. \nDECLARAÇÃO DE SUSTENTABILIDADE AMBIENTAL\nTIC MAKER COMÉRCIO E SERVIÇOS DE TI LTDA, estabelecida na rua jacarandá, 7822, bairro Pitimbu -\nCep: 59067-530, Natal/RN, inscrita no CNPJ sob o nº 28.622.432/0001-53, neste ato representada por seu\nrepresentante legal infra-assinado, no uso de suas atribuições legais, vem DECLARAR, para fins de\nparticipação no processo em pauta, sob as penas da lei, que: \n(X) atende a legislação ambiental - em face da política governamental do desenvolvimento nacional\nsustentável - naquilo que aplicável a prestação dos serviços contratados por via deste certame licitatório,\nbem como atenderá as políticas de desenvolvimento sustentável de acordo com a legislação específica que\nvier a ser estabelecida pelo Governo Federal;\n(X) promoverá em suas dependências, de acordo com a natureza dos serviços internos, a aplicação da\nInstrução Normativa nº 01/2010 (práticas de sustentabilidade ambiental), no tocante, em especial, ao\ndisposto no Art. 6º desta referida instrução;\n(X) atenderá, sem reservas, aos seguintes princípios relativos ao direito ambiental: Princípio do\nDesenvolvimento Sustentável (art. 170, VI cc. art 225, V, da CF e arts. 4º e 5º da Lei 6.938/81), Princípio do\nPoluidor Pagador (art. 225, § 3º da CF e arts. 4º, VII e 14, § 1º da Lei 6.938/81) e Princípio da\nPrevenção/Precaução (art. 225, IV, e art. 9º, I, III, V da Lei 6.938/81).\nDECLARAÇÕES DIVERSAS\nTIC MAKER COMÉRCIO E SERVIÇOS DE TI LTDA, estabelecida na rua jacarandá, 7822, bairro Pitimbu -\nCep: 59067-530, Natal/RN, inscrita no CNPJ sob o nº 28.622.432/0001-53, neste ato representada por seu\nrepresentante legal infra-assinado, no uso de suas atribuições legais, vem DECLARAR, para fins de\nparticipação no processo em pauta, sob as penas da lei, que:\n\nEstou ciente e concordo com as condições contidas no instrumento convocatório e seus anexos, bem como de\nTIC MAKER COMERCIO E SERVICOS DE TI LTDA – CNPJ: 28.622.432/0001-53\nRua Jacarandá, 7822, Pitimbu - Cep: 59067-530 Natal/RN. Fone: (84) 99683-8974\n\n[Página 8]\nque cumpro plenamente os requisitos de habilitação definidos no instrumento convocatório.\n\nAté a presente data inexistem fatos impeditivos para a minha habilitação na presente seleção pública, ciente da\nobrigatoriedade de declarar ocorrências posteriores. \n\nPara fins do disposto no art. 7º, inciso XXXIII da Constituição Federal, de acordo com a Lei nº 9.854/99, não\nempregamos menor de 18 (dezoito) anos em trabalho noturno, perigoso ou insalubre e não empregamos\nmenor de 16 (dezesseis) anos, salvo na condição de aprendiz a partir de 14 (quatorze) anos.\n\nNão possuo, em minha cadeia produtiva, empregados executando trabalho degradante ou forçado, observando\no disposto nos incisos III e IV do art.1º e no inciso III do art.5º da Constituição Federal. \n\nConforme disposto no art. 93 da Lei nº 8.213, de 24 de julho de 1991, estou ciente do cumprimento da reserva\nde cargos prevista em lei para pessoa com deficiência ou para reabilitado da Previdência Social e que, se\naplicado ao número de funcionários da minha empresa, atendo às regras de acessibilidade previstas na\nlegislação. \n\nCumpro a cota de aprendizagem nos termos estabelecidos no art. 429 da CLT. \nDECLARAÇÃO DE RECEBIMENTO DE DOCUMENTOS\nTIC MAKER COMÉRCIO E SERVIÇOS DE TI LTDA, estabelecida na rua jacarandá, 7822, bairro Pitimbu -\nCep: 59067-530, Natal/RN, inscrita no CNPJ sob o nº 28.622.432/0001-53, neste ato representada por seu\nrepresentante legal infra-assinado, no uso de suas atribuições legais, por este documento e na melhor forma\nde direito, vem DECLARAR, para fins de participação no processo em pauta, sob as penas da lei, que:\n\nRecebeu toda a documentação relativa à Licitação em referência, tendo tomado conhecimento de\ntodas as informações para o cumprimento das obrigações objeto do contrato dela decorrente.\nDECLARAÇÃO DE REGULARIDADE FISCAL\nTIC MAKER COMÉRCIO E SERVIÇOS DE TI LTDA, estabelecida na rua jacarandá, 7822, bairro Pitimbu -\nCep: 59067-530, Natal/RN, inscrita no CNPJ sob o nº 28.622.432/0001-53, neste ato representada por seu\nrepresentante legal infra-assinado, no uso de suas atribuições legais, por este documento e na melhor forma\nde direito, vem DECLARAR, para fins de participação no processo em pauta, sob as penas da lei, que:\n\nSe encontra em situação regular perante as Fazendas Nacional, Estadual e Municipal, a Seguridade\nSocial (FGTS e INSS), bem como atende a todas as demais exigências de habilitação constante do edital\npróprio.\nDECLARAÇÃO\nTIC MAKER COMERCIO E SERVICOS DE TI LTDA – CNPJ: 28.622.432/0001-53\nRua Jacarandá, 7822, Pitimbu - Cep: 59067-530 Natal/RN. Fone: (84) 99683-8974\n\n[Página 9]\nTIC MAKER COMÉRCIO E SERVIÇOS DE TI LTDA, estabelecida na rua jacarandá, 7822, bairro Pitimbu -\nCep: 59067-530, Natal/RN, inscrita no CNPJ sob o nº 28.622.432/0001-53, neste ato representada por seu\nrepresentante legal infra-assinado, no uso de suas atribuições legais, vem DECLARAR, para fins de participação\nno processo em pauta, sob as penas da lei, nos termos do arts. 3º e 4º da Instrução Normativa nº 3, de 26 de\nabril de 2018, que os documentos pessoais (RG DIRETOR) necessários foram devidamente inseridos no SICAF.\nDECLARAÇÃO DE DISPONIBILIDADE DOS RECURSOS NECESSÁRIOS PARA EXECUÇÃO DO OBJETO\nTIC MAKER COMÉRCIO E SERVIÇOS DE TI LTDA, estabelecida na rua jacarandá, 7822, bairro Pitimbu -\nCep: 59067-530, Natal/RN, inscrita no CNPJ sob o nº 28.622.432/0001-53, neste ato representada por seu\nrepresentante legal infra-assinado, no uso de suas atribuições legais, vem DECLARAR, para fins de participação\nno processo em pauta, sob as penas da lei, que:\n1. Disporá até o ato da assinatura do contrato de toda a estrutura e recursos necessários para execução\ndo objeto especificado no processo licitatório em pauta, em especial os seguintes:\n1.1. Dos equipamentos necessários para execução do objeto; e\n1.2. Mão de obra qualificada.\n2. Dessa forma, encontra-se apta à perfeita execução das atividades especificadas contratualmente.\nDeclaramos ainda que, não possuímos compromissos que importem diminuição da capacidade operativa\nou absorção da disponibilidade financeira.\nDECLARAÇÃO\nTIC MAKER COMÉRCIO E SERVIÇOS DE TI LTDA, estabelecida na rua jacarandá, 7822, bairro Pitimbu -\nCep: 59067-530, Natal/RN, inscrita no CNPJ sob o nº 28.622.432/0001-53, neste ato representada por seu\nrepresentante legal infra-assinado, no uso de suas atribuições legais, vem DECLARAR, para fins de participação\nno processo em pauta, sob as penas da lei, que: Não está inscrita em cadastros nacionais de empresas\npunidas pela Administração Pública.\nDECLARAÇÃO DE ELABORAÇÃO INDEPENDENTE DE PROPOSTA E ATUAÇÃO CONFORME AO MARCO\nLEGAL ANTICORRUPÇÃO\nTIC MAKER COMÉRCIO E SERVIÇOS DE TI LTDA, estabelecida na rua jacarandá, 7822, bairro Pitimbu -\nCep: 59067-530, Natal/RN, inscrita no CNPJ sob o nº 28.622.432/0001-53, neste ato representada por seu\nTIC MAKER COMERCIO E SERVICOS DE TI LTDA – CNPJ: 28.622.432/0001-53\nRua Jacarandá, 7822, Pitimbu - Cep: 59067-530 Natal/RN. Fone: (84) 99683-8974\n\n[Página 10]\nrepresentante legal infra-assinado, no uso de suas atribuições legais, vem DECLARAR, para fins de participação\nno processo em pauta, sob as penas da Lei, especialmente o artigo 299 do Código Penal Brasileiro, que:\na) a proposta apresentada foi elaborada de maneira independente e o seu conteúdo não foi, no todo ou em\nparte, direta ou indiretamente, informado ou discutido com qualquer outro licitante ou interessado, em\npotencial ou de fato, no presente procedimento licitatório;\nb) a intenção de apresentar a proposta não foi informada ou discutida com qualquer outro licitante ou\ninteressado, em potencial ou de fato, no presente procedimento licitatório;\nc) o licitante não tentou, por qualquer meio ou por qualquer pessoa, influir na decisão de qualquer outro\nlicitante ou interessado, em potencial ou de fato, no presente procedimento licitatório;\nd) o conteúdo da proposta apresentada não será, no todo ou em parte, direta ou indiretamente,\ncomunicado ou discutido com qualquer outro licitante ou interessado, em potencial ou de fato, no\npresente procedimento licitatório antes da adjudicação do objeto;\ne) o conteúdo da proposta apresentada não foi, no todo ou em parte, informado, discutido ou recebido\nde qualquer integrante relacionado, direta ou indiretamente, ao órgão licitante antes da abertura oficial\ndas propostas; e\nf) o representante legal do licitante está plenamente ciente do teor e da extensão desta declaração e que\ndetém plenos poderes e informações para firmá-la.\nDECLARO, ainda, que a pessoa jurídica que represento conduz seus negócios de forma a coibir fraudes,\ncorrupção e a prática de quaisquer outros atos lesivos à Administração Pública, nacional ou estrangeira,\nem atendimento a Lei Federal nº 12.846/2013, tais como:\nI – prometer, oferecer ou dar, direta ou indiretamente, vantagem indevida a agente público, ou a terceira\npessoa a ele relacionada;\nII – comprovadamente, financiar, custear, patrocinar ou de qualquer modo subvencionar a prática dos atos\nilícitos previstos em Lei;\nIII – comprovadamente, utilizar-se de interposta pessoa física ou jurídica para ocultar ou dissimular seus\nTIC MAKER COMERCIO E SERVICOS DE TI LTDA – CNPJ: 28.622.432/0001-53\nRua Jacarandá, 7822, Pitimbu - Cep: 59067-530 Natal/RN. Fone: (84) 99683-8974\n\n[Página 11]\nreais interesses ou a identidade dos beneficiários dos atos praticados;\nIV – no tocante a licitações e contratos:\na) frustrar ou fraudar, mediante ajuste, combinação ou qualquer outro expediente, o caráter competitivo\nde procedimento licitatório público;\nb) impedir, perturbar ou fraudar a realização de qualquer ato de procedimento licitatório público;\nc) afastar ou procurar afastar licitante, por meio de fraude ou oferecimento de vantagem de qualquer\ntipo;\nd) fraudar licitação pública ou contrato dela decorrente;\ne) criar, de modo fraudulento ou irregular, pessoa jurídica para participar de licitação pública ou celebrar\ncontrato administrativo;\nf) obter vantagem ou benefício indevido, de modo fraudulento, de modificações ou prorrogações de\ncontratos celebrados com a administração pública, sem autorização em lei, no ato convocatório da\nlicitação pública ou nos respectivos instrumentos contratuais; ou\ng) manipular ou fraudar o equilíbrio econômico-financeiro dos contratos celebrados com a administração\npública;\nV – dificultar atividade de investigação ou fiscalização de órgãos, entidades ou agentes públicos, ou\nintervir em sua atuação, inclusive no âmbito das agências reguladoras e dos órgãos de fiscalização do\nsistema financeiro nacional.\nDECLARAÇÃO\nTIC MAKER COMÉRCIO E SERVIÇOS DE TI LTDA, estabelecida na rua jacarandá, 7822, bairro Pitimbu -\nCep: 59067-530, Natal/RN, inscrita no CNPJ sob o nº 28.622.432/0001-53, neste ato representada por seu\nrepresentante legal infra-assinado, no uso de suas atribuições legais, vem DECLARAR, para fins de participação\nno processo em pauta, sob as penas da Lei, que:\nCaso nos seja adjudicado o objeto da Seleção Pública acima referenciada, nos comprometemos a assinar o\nContrato no prazo determinado no documento de convocação, indicando para esse fim o Sr. Francisco Fabyano \nTIC MAKER COMERCIO E SERVICOS DE TI LTDA – CNPJ: 28.622.432/0001-53\nRua Jacarandá, 7822, Pitimbu - Cep: 59067-530 Natal/RN. Fone: (84) 99683-8974\n\n[Página 12]\nBrilhante Nunes, Carteira de Identidade nº. 002.622.250 SSP/RN e CPF nº 069.202.004-73, Fone: (84) 99683-8974,\ncomercial@ticmaker.com.br, como representante desde empresa.\nCordialmente, \nFabyano Brilhante\nCPF: 069.202.004-73\nRG: 002.622.250 -SSP/RN\nDiretor Comercial\nTIC MAKER COMERCIO E SERVICOS DE TI LTDA – CNPJ: 28.622.432/0001-53\nRua Jacarandá, 7822, Pitimbu - Cep: 59067-530 Natal/RN. Fone: (84) 99683-8974 \nTIC MAKER \nCOMERCIO \nE SERVICOS \nDE TI \nLTDA:28622\n432000153\nAssinado de forma \ndigital por TIC \nMAKER COMERCIO \nE SERVICOS DE TI \nLTDA:2862243200\n0153 \nDados: 2026.10.19 \n09:44:21 -03'00'"
+}

@@ -1,0 +1,142 @@
+{
+  "id": 2867,
+  "entity": "FAPEX",
+  "year": "2026",
+  "axis": "TI_DADOS",
+  "modality": "PJ",
+  "status_window": "RECENTE_2026",
+  "score": 7.6,
+  "title": "FAPEX_2026_nbaInaY-_RESPOSTAS_AOS_PEDIDOS_DE_ESCLARECIMENTOS_.pdf",
+  "filename": "FAPEX_2026_nbaInaY-_RESPOSTAS_AOS_PEDIDOS_DE_ESCLARECIMENTOS_.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FAPEX/2026/FAPEX_2026_nbaInaY-_RESPOSTAS_AOS_PEDIDOS_DE_ESCLARECIMENTOS_.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:44",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "17/11/2026",
+    "all_dates_mentioned": [
+      "10/11/2026",
+      "16/11/2026",
+      "17/11/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "[Página 1]\nEsclarecimentos - Processo SPE 057/2026 - FUNDACAO DE APOIO A\nPESQUISA E A EXTENSAO\nRequerimento\nCriado em\nTexto\nArq.\nescl.\nEndereço\n10/11/2026\n11:31\nPrezados, bom dia. Ao cadastrar a proposta para a Seleção Pública SPE 057/2026 na plataforma BLL, verifiquei que os campos de\ninformações detalhadas e upload de arquivos não estão habilitados para o item. Considerando a exigência de descrição detalhada\nprevista no item 12.5 do edital, poderiam confirmar se, nesta etapa, é suficiente o cadastro do valor da proposta, ficando a\napresentação da documentação técnica para após a fase de lances? Agradeço desde já.\nNão há\narquivo\nanexado.\nResposta\nCriado em\nTexto\nArq.\nresp.\nEndereço\n10/11/2026\n13:25\nEm atenção ao pedido de esclarecimento, apresentado no âmbito da Seleção Pública Eletrônica n° 057/2026, informamos que, nesta\netapa do certame, não é necessário anexar arquivos contendo a proposta comercial ou a documentação técnica e de habilitação. O\ncadastramento da proposta inicial ocorre diretamente na plataforma BLL Compras, mediante o preenchimento dos campos\nobrigatórios disponibilizados pelo sistema, incluindo o valor ofertado e as demais informações exigíveis, observadas as d",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "habilitação. O\ncadastramento da proposta inicial ocorre diretamente na plataforma BLL Compras, mediante o preenchimento dos campos\nobrigatórios disponibilizados pelo sistema, incluindo o valor ofertado e as demais informações exigíveis, observadas as disposições do\nitem 12 do Edital. Esclarecemos que, após o encerramento da etapa competitiva de lances, a licitante melhor classificada será\nconvocada para apresentar a proposta comercial atualizada e detalhada, acompanhada da documentação técnica pertinente, conforme\nprevisto nos itens 18.1, 18.4 e 18.8 do Edital. Na oportunidade, também será solicitada a documentação de habilitação e as declarações\nexigidas no instrumento convocatório, nos termos do item 19 do Edital, observando-se os prazos estabelecidos para atendimento às\nrespectivas convocações. Ressaltamos que todas as propostas deverão observar integralmente as especificações técnicas e demais\ncondições estabelecidas no Edital e em seus anexos.\nNão há\narquivo\nanexado.\nRequerimento\nCriado em\nTexto\nArq.\nescl.\nEndereço\n16/11/2026\n09:51\nPedido de esclarecimento — SPE nº 057/2026 — Hospital Ana Nery Prezados, Para a correta elaboração da proposta e do planejamento\nde execução, solicitamos os seguintes esclarecimentos:",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Requerimento"
+        ],
+        [
+          "Arq. Criado em Texto Endereço escl. Prezados, bom dia. Ao cadastrar a proposta para a Seleção Pública SPE 057/2026 na plataforma BLL, verifiquei que os campos de Não há 10/11/2026 "
+        ],
+        [
+          "Resposta"
+        ],
+        [
+          "Arq. Criado em Texto Endereço resp. Em atenção ao pedido de esclarecimento, apresentado no âmbito da Seleção Pública Eletrônica n° 057/2026, informamos que, nesta etapa do certame,"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Criado em",
+          "Texto",
+          "Arq. escl.",
+          "Endereço"
+        ],
+        [
+          "10/11/2026 11:31",
+          "Prezados, bom dia. Ao cadastrar a proposta para a Seleção Pública SPE 057/2026 na plataforma BLL, verifiquei que os campos de informações detalhadas e upload de arquivos não estão ",
+          "",
+          "Não há arquivo anexado."
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Criado em",
+          "Texto",
+          "Arq. resp.",
+          "Endereço"
+        ],
+        [
+          "10/11/2026 13:25",
+          "Em atenção ao pedido de esclarecimento, apresentado no âmbito da Seleção Pública Eletrônica n° 057/2026, informamos que, nesta etapa do certame, não é necessário anexar arquivos co",
+          "",
+          "Não há arquivo anexado."
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Requerimento"
+        ],
+        [
+          "Arq. Criado em Texto Endereço escl. Pedido de esclarecimento — SPE nº 057/2026 — Hospital Ana Nery Prezados, Para a correta elaboração da proposta e do planejamento de execução, so"
+        ],
+        [
+          "Resposta"
+        ],
+        [
+          "Criado em Texto Arq. resp. Endereço Em atenção aos questionamentos apresentados acerca dos prazos de implantação, do RESPOSTA AO PEDIDO https://lanceeletronico.blob.core.windo 17/1"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Criado em",
+          "Texto",
+          "Arq. escl.",
+          "Endereço"
+        ],
+        [
+          "16/11/2026 09:51",
+          "Pedido de esclarecimento — SPE nº 057/2026 — Hospital Ana Nery Prezados, Para a correta elaboração da proposta e do planejamento de execução, solicitamos os seguintes esclareciment",
+          "",
+          "Não há arquivo anexado."
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Criado em",
+          "Texto",
+          "Arq. resp.",
+          "Endereço"
+        ],
+        [
+          "17/11/2026 14:39",
+          "Em atenção aos questionamentos apresentados acerca dos prazos de implantação, do atendimento às funcionalidades exigidas e da vigência contratual da solução informatizada objeto da",
+          "RESPOSTA AO PEDIDO DE ESCLARECIMENTO_SPE _057_2026.pdf",
+          "https://lanceeletronico.blob.core.windo ws.net/impeachmentanswers/3dc5d448 74934153b596d13829fc0619.pdf"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nEsclarecimentos - Processo SPE 057/2026 - FUNDACAO DE APOIO A\nPESQUISA E A EXTENSAO\nRequerimento\nCriado em\nTexto\nArq.\nescl.\nEndereço\n10/11/2026\n11:31\nPrezados, bom dia. Ao cadastrar a proposta para a Seleção Pública SPE 057/2026 na plataforma BLL, verifiquei que os campos de\ninformações detalhadas e upload de arquivos não estão habilitados para o item. Considerando a exigência de descrição detalhada\nprevista no item 12.5 do edital, poderiam confirmar se, nesta etapa, é suficiente o cadastro do valor da proposta, ficando a\napresentação da documentação técnica para após a fase de lances? Agradeço desde já.\nNão há\narquivo\nanexado.\nResposta\nCriado em\nTexto\nArq.\nresp.\nEndereço\n10/11/2026\n13:25\nEm atenção ao pedido de esclarecimento, apresentado no âmbito da Seleção Pública Eletrônica n° 057/2026, informamos que, nesta\netapa do certame, não é necessário anexar arquivos contendo a proposta comercial ou a documentação técnica e de habilitação. O\ncadastramento da proposta inicial ocorre diretamente na plataforma BLL Compras, mediante o preenchimento dos campos\nobrigatórios disponibilizados pelo sistema, incluindo o valor ofertado e as demais informações exigíveis, observadas as disposições do\nitem 12 do Edital. Esclarecemos que, após o encerramento da etapa competitiva de lances, a licitante melhor classificada será\nconvocada para apresentar a proposta comercial atualizada e detalhada, acompanhada da documentação técnica pertinente, conforme\nprevisto nos itens 18.1, 18.4 e 18.8 do Edital. Na oportunidade, também será solicitada a documentação de habilitação e as declarações\nexigidas no instrumento convocatório, nos termos do item 19 do Edital, observando-se os prazos estabelecidos para atendimento às\nrespectivas convocações. Ressaltamos que todas as propostas deverão observar integralmente as especificações técnicas e demais\ncondições estabelecidas no Edital e em seus anexos.\nNão há\narquivo\nanexado.\nRequerimento\nCriado em\nTexto\nArq.\nescl.\nEndereço\n16/11/2026\n09:51\nPedido de esclarecimento — SPE nº 057/2026 — Hospital Ana Nery Prezados, Para a correta elaboração da proposta e do planejamento\nde execução, solicitamos os seguintes esclarecimentos: 1. Prazo de implantação: o item 13.1 do Termo de Referência estabelece até 60\ndias da emissão da Ordem de Fornecimento para implantação, parametrização e disponibilização da solução, enquanto a cláusula 3.2 da\nminuta contratual prevê entrega em 30 dias. Qual prazo deverá ser considerado? Se corresponderem a etapas distintas, quais entregas\nsão exigidas em cada uma? 2. Momento de atendimento integral: considerando os itens 12.1 e 12.2 do Termo de Referência e a análise\ndocumental prevista nos itens 18.8 a 18.11 do edital, em qual etapa será exigido que todas as funcionalidades estejam implementadas e\noperacionais: na apresentação da proposta técnica ou na conclusão da implantação? O prazo de implantação admite adequações\nfuncionais da solução ofertada ou se restringe à instalação, configuração e parametrização de funcionalidades já disponíveis? 3.\nVigência: o item 13.2 do Termo de Referência prevê 12 meses, enquanto a cláusula 3.1 da minuta menciona 60 dias. Solicitamos\nconfirmar a vigência aplicável, seu marco inicial e se o período de implantação integra os 12 meses. Agradecemos os esclarecimentos.\nNão há\narquivo\nanexado.\nResposta\nCriado em\nTexto\nArq. resp.\nEndereço\n17/11/2026\n14:39\nEm atenção aos questionamentos apresentados acerca dos prazos de implantação, do\natendimento às funcionalidades exigidas e da vigência contratual da solução\ninformatizada objeto da Seleção Pública Eletrônica em epígrafe, apresentamos, em\nanexo, os esclarecimentos pertinentes.\nRESPOSTA AO PEDIDO\nDE\nESCLARECIMENTO_SPE\n_057_2026.pdf\nhttps://lanceeletronico.blob.core.windo\nws.net/impeachmentanswers/3dc5d448\n74934153b596d13829fc0619.pdf\n17/11/2026, 14:40\nEsclarecimentos SPE 057/2026 FUNDACAO DE APOIO A PESQUISA E A EXTENSAO - BLLCOMPRAS\nhttps://bllcompras.com/Process/ProcessClarifyReport?param1=%5Bgkz%5DnFfBddsEMurpB%2F0juRvc1wJbsyFAwAItAynfNaFfOwAUG0_ZVxAb%2FwoJ07TNQ8e4V9RLIcPneIRZsf6mBXgqHaTIG%2FzW_i6UqsD…\n1/1"
+}

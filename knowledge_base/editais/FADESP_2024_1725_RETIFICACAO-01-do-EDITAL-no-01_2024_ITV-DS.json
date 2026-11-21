@@ -1,0 +1,451 @@
+{
+  "id": 1725,
+  "entity": "FADESP",
+  "year": "2024",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PF_BOLSA_DTI",
+  "status_window": "HISTORICO_2024",
+  "score": 71.9,
+  "title": "RETIFICAÇÂO 01 do EDITAL nº 01_2024_ITV DS",
+  "filename": "RETIFICACAO-01-do-EDITAL-no-01_2024_ITV-DS.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FADESP/2024/RETIFICACAO-01-do-EDITAL-no-01_2024_ITV-DS.pdf",
+  "source_url": "https://portalfadesp.org.br/wp-content/uploads/2024/12/RETIFICACAO-01-do-EDITAL-no-01_2024_ITV-DS.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:31",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 9320.0,
+    "max_value_formatted": "R$ 9.320,00",
+    "all_values_mentioned": [
+      "R$ 9.320,00",
+      "R$ 7.080,00",
+      "R$ 4.320,00",
+      "R$ 3.300,00"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "2024",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "[Página 1]\nRETIFICAÇÂO 01 do EDITAL nº 01/2024 – ITV DS \n \nOnde se lê: \n \n6.1. O resultado final deste Processo Seletivo será publicado no portal da Fadesp \n(https://portalfadesp.org.br), quando os candidatos contemplados com as bolsas serão convocados \npara comparecimento, apresentação dos comprovantes de participações em eventos acadêmicos, \nconstantes no Currículo Lattes e realizados nos últimos 3 (três) anos, além da entrega dos \ndocumentos necessários à contratação dos bolsistas. \n \nLeia-se: \n \n6.1. O resultado final deste Processo Seletivo será publicado no portal da FADESP \n(https://portalfadesp.org.br). Os candidatos contemplados com as bolsas serão convocados para \napresentação dos comprovantes do Currículo Lattes (artigos, patentes, registros de software, \nlivros, capítulos de livros, resumos expandidos, resumos simples, participação em eventos, \niniciação científica, docência, experiência profissional) realizados nos últimos 3 (três) anos, além \nda entrega dos documentos necessários à contratação dos bolsistas. \n \nOnde se lê: \n \nProjeto: Plataforma Web para recuperação de informações de espécies \nprioritárias nas áreas de interesse da Vale \nBOLSA 1 \nModalidade: Treinamen",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "",
+          "Currículo Lattes (artigos, patentes, registros de software,"
+        ],
+        [
+          "livros, capítulos de livros, resumos expandidos, resumos simples, participação em eventos,",
+          ""
+        ],
+        [
+          "iniciação científica, docência, experiência profissional)",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "",
+          "Projeto: Plataforma Web para recuperação de informações de espécies",
+          ""
+        ],
+        [
+          "",
+          "prioritárias nas áreas de interesse da Vale",
+          ""
+        ],
+        [
+          "",
+          "BOLSA 1",
+          ""
+        ],
+        [
+          "Modalidade: Treinamento Técnico V (TT-V) Valor: R$ 9.320,00 Duração: 12 meses Regime: Híbrido Vagas: 02 Supervisor: Nikolas Carneiro",
+          "",
+          ""
+        ],
+        [
+          "Requisitos Obrigatórios Graduação na área de computação (Ciência da Computação, Sistemas de Informação, Engenharia da Computação ou correlatos). 5 anos de experiência ou doutorado ",
+          "",
+          ""
+        ],
+        [
+          "Requisitos Desejáveis Programação em JavaScript (D3, PlotlyJS e TypeScript). Experiência com motores de mapas (como OpenLayers ou Leaflet). Experiência com sistemas GIS (QGIS ou Ar",
+          "",
+          ""
+        ],
+        [
+          "Atividades e responsabilidades",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "",
+          "Projeto: Plataforma Web para recuperação de informações de espécies",
+          ""
+        ],
+        [
+          "",
+          "prioritárias nas áreas de interesse da Vale",
+          ""
+        ],
+        [
+          "",
+          "BOLSA 1",
+          ""
+        ],
+        [
+          "Modalidade: Treinamento Técnico V (TT-V) Valor: R$ 9.320,00 Duração: 12 meses Regime: Híbrido Vagas: 02 Supervisor: Nikolas Carneiro",
+          "",
+          ""
+        ],
+        [
+          "Requisitos Obrigatórios Graduação na área de computação (Ciência da Computação, Sistemas de Informação, Engenharia da Computação ou correlatos). 5 anos de experiência ou doutorado ",
+          "",
+          ""
+        ],
+        [
+          "Requisitos Desejáveis Programação em JavaScript (D3, PlotlyJS e TypeScript). Experiência com motores de mapas (como OpenLayers ou Leaflet). Experiência com sistemas GIS (QGIS ou Ar",
+          "",
+          ""
+        ],
+        [
+          "Atividades e responsabilidades Elaboração de relatórios, documentação de software, textos técnicos e artigos científicos. Desenvolvimento, aprimoramento e implantação de processos ",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "",
+          "Projeto: Radar meteorológico para o desenvolvimento de novas técnicas de",
+          ""
+        ],
+        [
+          "",
+          "previsão de curtíssimo prazo e aprimoramento da modelagem numérica regional",
+          ""
+        ],
+        [
+          "",
+          "do ITV",
+          ""
+        ],
+        [
+          "",
+          "BOLSA 3",
+          ""
+        ],
+        [
+          "Modalidade: Treinamento Técnico V (TT-V) Valor: R$ 9.320,00 Duração: 12 meses Regime: Híbrido Vagas: 01 Supervisor: Eduardo Carvalho",
+          "",
+          ""
+        ],
+        [
+          "Requisitos Obrigatórios Graduação na área de computação (Ciência da Computação, Sistemas de Informação, Engenharia da Computação ou correlatos). 5 anos de experiência ou doutorado ",
+          "",
+          ""
+        ],
+        [
+          "Requisitos Desejáveis Doutorado completo ou em finalização. Experiência com CI/CD (preferencialmente Git Actions). Experiência com dados meteorológicos (h5 ou netCDF). Experiência ",
+          "",
+          ""
+        ],
+        [
+          "Atividades e responsabilidades Elaboração de relatórios, documentação de software, textos técnicos e artigos científicos. Desenvolvimento, aprimoramento e implantação de processos ",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "",
+          "Projeto: Radar meteorológico para o desenvolvimento de novas técnicas de",
+          ""
+        ],
+        [
+          "",
+          "previsão de curtíssimo prazo e aprimoramento da modelagem numérica regional",
+          ""
+        ],
+        [
+          "",
+          "do ITV",
+          ""
+        ],
+        [
+          "",
+          "BOLSA 3",
+          ""
+        ],
+        [
+          "Modalidade: Treinamento Técnico V (TT-V) Valor: R$ 9.320,00 Duração: 12 meses Regime: Híbrido Vagas: 01 Supervisor: Eduardo Carvalho",
+          "",
+          ""
+        ],
+        [
+          "Requisitos Obrigatórios Graduação na área de computação (Ciência da Computação, Sistemas de Informação, Engenharia da Computação ou correlatos). 5 anos de experiência ou doutorado ",
+          "",
+          ""
+        ],
+        [
+          "Requisitos Desejáveis Doutorado completo ou em finalização. Experiência com CI/CD (preferencialmente Git Actions). Experiência com dados meteorológicos (h5 ou netCDF). Experiência ",
+          "",
+          ""
+        ],
+        [
+          "Atividades e responsabilidades Elaboração de relatórios, documentação de software, textos técnicos e artigos científicos. Desenvolvimento, aprimoramento e implantação de processos ",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "",
+          "Projeto: DatalakeDS: Ciência de dados para o desenvolvimento sustentável",
+          ""
+        ],
+        [
+          "",
+          "BOLSA 1",
+          ""
+        ],
+        [
+          "Modalidade: Treinamento Técnico V (TT-V) Valor: R$ 9.320,00 Duração: 12 meses",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "Regime: Híbrido Vagas: 01 Supervisor: Vitor Santos"
+        ],
+        [
+          "Requisitos Obrigatórios Graduação na área de computação (Ciência da Computação, Sistemas de Informação, Engenharia da Computação ou correlatos). 4 anos de experiência ou mestrado n"
+        ],
+        [
+          "Requisitos Desejáveis Cursando/iniciando Doutorado. Experiência com sistemas GIS (QGIS ou ArcGIS). Experiência com CI/CD (preferencialmente Git Actions). Experiência com Data Lake."
+        ],
+        [
+          "Atividades e responsabilidades Elaboração de relatórios, documentação de software, textos técnicos e artigos científicos. Desenvolvimento, aprimoramento e implantação de processos "
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "",
+          "Projeto: DatalakeDS: Ciência de dados para o desenvolvimento sustentável",
+          ""
+        ],
+        [
+          "",
+          "BOLSA 1",
+          ""
+        ],
+        [
+          "Modalidade: Treinamento Técnico V (TT-V) Valor: R$ 9.320,00 Duração: 12 meses Regime: Híbrido Vagas: 01 Supervisor: Vitor Santos",
+          "",
+          ""
+        ],
+        [
+          "Requisitos Obrigatórios Graduação na área de computação (Ciência da Computação, Sistemas de Informação, Engenharia da Computação ou correlatos). 5 anos de experiência ou doutorado ",
+          "",
+          ""
+        ],
+        [
+          "Requisitos Desejáveis Cursando/iniciando Doutorado. Experiência com sistemas GIS (QGIS ou ArcGIS). Experiência com CI/CD (preferencialmente Git Actions). Experiência com Data Lake.",
+          "",
+          ""
+        ],
+        [
+          "Atividades e responsabilidades Elaboração de relatórios, documentação de software, textos técnicos e artigos científicos. Desenvolvimento, aprimoramento e implantação de processos ",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "rows": [
+        [
+          "",
+          "Projeto: Levantamento taxonômico e caracterização molecular da herpetofauna",
+          ""
+        ],
+        [
+          "",
+          "do Sudeste do Pará",
+          ""
+        ],
+        [
+          "",
+          "BOLSA 2",
+          ""
+        ],
+        [
+          "Modalidade: Treinamento Técnico V (TT-V) Valor: R$ 9.320,00 Duração: 12 meses Regime: Híbrido Vagas: 01 Supervisor: Gisele Nunes",
+          "",
+          ""
+        ],
+        [
+          "Requisitos Obrigatórios Mestrado ou Doutorado em Bioinformática, com qualificação comprovada de pelo menos quatro anos na área. Fluência com as linguagens de programação R, Python ",
+          "",
+          ""
+        ],
+        [
+          "Requisitos Desejáveis Experiência na área de herpetologia é um diferencial; Experiência com montagem de genomas nucleares e organelares; trabalhar com dados de PacBio/Illumina/Nano",
+          "",
+          ""
+        ],
+        [
+          "Atividades e responsabilidades Mineração de dados biológicos. Desenvolvimento de pipelines em snakemake, singularity e dockerhub. Montagem, anotação e curadoria de genomas nucleare",
+          "",
+          ""
+        ],
+        [
+          "",
+          "BOLSA 3",
+          ""
+        ],
+        [
+          "Modalidade: Treinamento Técnico V (TT-V) Valor: R$ 9.320,00 Duração: 12 meses Regime: Presencial Vagas: 01 Supervisor: Gisele Nunes",
+          "",
+          ""
+        ],
+        [
+          "Requisitos Obrigatórios Mestrado ou doutorado em Ciências Biológicas ou áreas afins, com qualificação comprovada de pelo menos quatro anos com biologia molecular; Experiência em ba",
+          "",
+          ""
+        ],
+        [
+          "Requisitos Desejáveis Experiência na área de herpetologia é um diferencial; Artigos científicos publicados em revistas indexadas; Experiência com análise de dados genômicos.",
+          "",
+          ""
+        ],
+        [
+          "Atividades e responsabilidades",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "rows": [
+        [
+          "Trabalhar na produção de dados genômicos. Extração de DNA, preparo de bibliotecas e sequenciamento NGS (Illumina, Nanopore, PacBio) etc. Análise de dados de DNA metabarcoding e gen",
+          "",
+          ""
+        ],
+        [
+          "",
+          "BOLSA 4",
+          ""
+        ],
+        [
+          "Modalidade: Treinamento Técnico IV A (TT-IV-A) Valor: R$ 7.080,00 Duração: 12 meses Regime: Presencial Vagas: 01 Supervisor: Gisele Nunes",
+          "",
+          ""
+        ],
+        [
+          "Requisitos Obrigatórios Mestrado ou Doutorado em Ciências Biológicas ou áreas afins, com qualificação comprovada de pelo menos 3 anos com biologia molecular e Herpetologia; Experiê",
+          "",
+          ""
+        ],
+        [
+          "Requisitos Desejáveis Experiência na área de herpetologia é um diferencial.",
+          "",
+          ""
+        ],
+        [
+          "Atividades e responsabilidades Análise de genomas organelares e delimitação de espécies. Análise de DNA metabarcoding. Produção científica (artigos e relatórios técnicos).",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "rows": [
+        [
+          "Mestrado ou Doutorado em Ciências Biológicas ou áreas afins, com qualificação"
+        ],
+        [
+          "comprovada de"
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "rows": [
+        [
+          "",
+          "Projeto: Levantamento taxonômico e caracterização molecular da herpetofauna",
+          ""
+        ],
+        [
+          "",
+          "do Sudeste do Pará",
+          ""
+        ],
+        [
+          "",
+          "BOLSA 2",
+          ""
+        ],
+        [
+          "Modalidade: Treinamento Técnico V (TT-V) Valor: R$ 9.320,00 Duração: 12 meses Regime: Híbrido Vagas: 01 Supervisor: Gisele Nunes",
+          "",
+          ""
+        ],
+        [
+          "Requisitos Obrigatórios Mestrado ou doutorado em Bioinformática, com qualificação comprovada de pelo menos cinco anos na área. Fluência com as linguagens de programação R, Python e",
+          "",
+          ""
+        ],
+        [
+          "Requisitos Desejáveis Experiência na área de herpetologia é um diferencial; Experiência com montagem de genomas nucleares e organelares; trabalhar com dados de PacBio/Illumina/Nano",
+          "",
+          ""
+        ],
+        [
+          "Atividades e responsabilidades Mineração de dados biológicos. Desenvolvimento de pipelines em snakemake, singularity e dockerhub. Montagem, anotação e curadoria de genomas nucleare",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nRETIFICAÇÂO 01 do EDITAL nº 01/2024 – ITV DS \n \nOnde se lê: \n \n6.1. O resultado final deste Processo Seletivo será publicado no portal da Fadesp \n(https://portalfadesp.org.br), quando os candidatos contemplados com as bolsas serão convocados \npara comparecimento, apresentação dos comprovantes de participações em eventos acadêmicos, \nconstantes no Currículo Lattes e realizados nos últimos 3 (três) anos, além da entrega dos \ndocumentos necessários à contratação dos bolsistas. \n \nLeia-se: \n \n6.1. O resultado final deste Processo Seletivo será publicado no portal da FADESP \n(https://portalfadesp.org.br). Os candidatos contemplados com as bolsas serão convocados para \napresentação dos comprovantes do Currículo Lattes (artigos, patentes, registros de software, \nlivros, capítulos de livros, resumos expandidos, resumos simples, participação em eventos, \niniciação científica, docência, experiência profissional) realizados nos últimos 3 (três) anos, além \nda entrega dos documentos necessários à contratação dos bolsistas. \n \nOnde se lê: \n \nProjeto: Plataforma Web para recuperação de informações de espécies \nprioritárias nas áreas de interesse da Vale \nBOLSA 1 \nModalidade: Treinamento Técnico V (TT-V) \nValor: R$ 9.320,00 \nDuração: 12 meses \nRegime: Híbrido \nVagas: 02 \nSupervisor: Nikolas Carneiro \nRequisitos Obrigatórios \nGraduação na área de computação (Ciência da Computação, Sistemas de \nInformação, Engenharia da Computação ou correlatos). 5 anos de experiência ou \ndoutorado na área. Programação em Python e experiência com bibliotecas de \ntratamento de dados e processamento geográfico (como pandas, numpy, geopandas \ne H3). Programação em Java (experiência com Spring, Spring Boot e JPA). \nConhecimento em PostgreSQL (incluindo PostGIS). Conhecimento em aprendizado \nde máquinas (principalmente aprendizado não supervisionado e por reforço). \nDedicação de 40 horas semanais, sendo 24 horas presencialmente e 16 horas remoto. \nRequisitos Desejáveis \nProgramação em JavaScript (D3, PlotlyJS e TypeScript). Experiência com motores de \nmapas (como OpenLayers ou Leaflet). Experiência com sistemas GIS (QGIS ou \nArcGIS). Experiência com CI/CD (preferencialmente Git Actions). Experiência com \nambiente Azure. \nAtividades e responsabilidades\n\n[Página 2]\nElaboração de relatórios, documentação de software, textos técnicos e artigos \ncientíficos. Desenvolvimento, aprimoramento e implantação de processos de ETL \nsobre dados de biodiversidade a partir de fontes públicas e internas no ITV DS. \nDesenvolvimento e implantação de softwares e pipelines de dados relacionados à \nbiodiversidade e processos no suporte a análises sobre biodiversidade de áreas de \ninteresse. Desenvolver, aprimorar e implantar pipelines para seleção de subáreas \nbaseada na criticidade de espécies ocorrentes em uma determinada área. \nLevantamento bibliográfico, desenvolvimento e avaliação de métodos de machine \nlearning para seleção ou aprimoramento da seleção de subáreas em áreas de \ninteresse. Aquisição e tratamento de dados estruturados, não-estruturados, \ntabulares e multimodais. Análise de dados, configuração e desenvolvimento de \nferramentas computacionais para suporte a mesma, relacionados à análise de \nriqueza de biodiversidade e espacialização de ocorrências. Configuração de \nambientes para 82 desenvolvimento, testes e prototipagem de soluções de software. \nImplementação e disponibilização de dados de biodiversidade, e correlatos, de áreas \nde interesse via DataLakeDS. \n \nLeia-se: \n \nProjeto: Plataforma Web para recuperação de informações de espécies \nprioritárias nas áreas de interesse da Vale \nBOLSA 1 \nModalidade: Treinamento Técnico V (TT-V) \nValor: R$ 9.320,00 \nDuração: 12 meses \nRegime: Híbrido \nVagas: 02 \nSupervisor: Nikolas Carneiro \nRequisitos Obrigatórios \nGraduação na área de computação (Ciência da Computação, Sistemas de \nInformação, Engenharia da Computação ou correlatos). 5 anos de experiência ou \ndoutorado na área. Programação em Python e experiência com bibliotecas de \ntratamento de dados e processamento geográfico (como pandas, numpy, geopandas \ne H3). Programação em Java (experiência com Spring, Spring Boot e JPA). \nConhecimento em PostgreSQL (incluindo PostGIS). Conhecimento em aprendizado \nde máquinas (principalmente aprendizado não supervisionado e por reforço). \nRequisitos Desejáveis \nProgramação em JavaScript (D3, PlotlyJS e TypeScript). Experiência com motores de \nmapas (como OpenLayers ou Leaflet). Experiência com sistemas GIS (QGIS ou \nArcGIS). Experiência com CI/CD (preferencialmente Git Actions). Experiência com \nambiente Azure. \nAtividades e responsabilidades \nElaboração de relatórios, documentação de software, textos técnicos e artigos \ncientíficos. Desenvolvimento, aprimoramento e implantação de processos de ETL \nsobre dados de biodiversidade a partir de fontes públicas e internas no ITV \nDS. Desenvolvimento e implantação de softwares e pipelines de dados relacionados \nà biodiversidade e processos no suporte a análises sobre biodiversidade de áreas de\n\n[Página 3]\ninteresse. Desenvolver, aprimorar e implantar pipelines para seleção de subáreas \nbaseada \nna \ncriticidade \nde \nespécies \nocorrentes \nem \numa \ndeterminada \nárea. Levantamento bibliográfico, desenvolvimento e avaliação de métodos de \nmachine learning para seleção ou aprimoramento da seleção de subáreas em áreas \nde interesse. Aquisição e tratamento de dados estruturados, não-estruturados, \ntabulares e multimodais. Análise de dados, configuração e desenvolvimento de \nferramentas computacionais para suporte a mesma, relacionados à análise de \nriqueza de biodiversidade e espacialização de ocorrências. Configuração de \nambientes para desenvolvimento, testes e prototipagem de soluções de \nsoftware. Implementação e disponibilização de dados de biodiversidade, e \ncorrelatos, de áreas de interesse via DataLakeDS. \n \nOnde se lê: \n \nProjeto: Radar meteorológico para o desenvolvimento de novas técnicas de \nprevisão de curtíssimo prazo e aprimoramento da modelagem numérica regional \ndo ITV \nBOLSA 3 \nModalidade: Treinamento Técnico V (TT-V) \nValor: R$ 9.320,00 \nDuração: 12 meses \nRegime: Híbrido \nVagas: 01 \nSupervisor: Eduardo Carvalho \nRequisitos Obrigatórios \nGraduação na área de computação (Ciência da Computação, Sistemas de \nInformação, Engenharia da Computação ou correlatos). 5 anos de experiência ou \ndoutorado em finalização na área. Programação em Python e experiência com \nbibliotecas de tratamento de dados e processamento geográfico (como pandas, \nnumpy, geopandas e/ou H3). Conhecimento em aprendizado de máquinas \n(principalmente aprendizado não supervisionado, supervisionado e por reforço). \nRequisitos Desejáveis \nDoutorado completo ou em finalização. Experiência com CI/CD (preferencialmente \nGit Actions). Experiência com dados meteorológicos (h5 ou netCDF). Experiência \ncom ambiente Azure. \nAtividades e responsabilidades \nElaboração de relatórios, documentação de software, textos técnicos e artigos \ncientíficos. Desenvolvimento, aprimoramento e implantação de processos de ETL \nsobre dados de meteorologia a partir de fontes públicas e/ou internas no ITV-DS. \nDesenvolvimento e implantação de softwares e pipelines de dados relacionados à \nmeteorologia e processos no suporte a análises sobre meteorologia em áreas de \ninteresse. Levantamento bibliográfico, desenvolvimento e avaliação de métodos de \nmachine learning para previsões de nowcasting em áreas de interesse. Análise de \ndados, configuração e desenvolvimento de ferramentas computacionais para 90 \nprevisão, relacionados à precipitação de chuvas/tempestades em áreas de interesse. \nConfiguração de ambientes para desenvolvimento, testes e prototipagem de\n\n[Página 4]\nsoluções de software. Implementação e disponibilização de dados de meteorologia, \ne correlatos, de áreas de interesse via DataLakeDS. \n \nLeia-se: \n \nProjeto: Radar meteorológico para o desenvolvimento de novas técnicas de \nprevisão de curtíssimo prazo e aprimoramento da modelagem numérica regional \ndo ITV \nBOLSA 3 \nModalidade: Treinamento Técnico V (TT-V) \nValor: R$ 9.320,00 \nDuração: 12 meses \nRegime: Híbrido \nVagas: 01 \nSupervisor: Eduardo Carvalho \nRequisitos Obrigatórios \nGraduação na área de computação (Ciência da Computação, Sistemas de \nInformação, Engenharia da Computação ou correlatos). 5 anos de experiência ou \ndoutorado na área. Programação em Python e experiência com bibliotecas de \ntratamento de dados e processamento geográfico (como pandas, numpy, geopandas \ne/ou H3). Conhecimento em aprendizado de máquinas (principalmente aprendizado \nnão supervisionado, supervisionado e por reforço). \nRequisitos Desejáveis \nDoutorado completo ou em finalização. Experiência com CI/CD (preferencialmente \nGit Actions). Experiência com dados meteorológicos (h5 ou netCDF). Experiência \ncom ambiente Azure. \nAtividades e responsabilidades \nElaboração de relatórios, documentação de software, textos técnicos e artigos \ncientíficos. Desenvolvimento, aprimoramento e implantação de processos de ETL \nsobre dados de meteorologia a partir de fontes públicas e/ou internas no ITV-DS. \nDesenvolvimento e implantação de softwares e pipelines de dados relacionados à \nmeteorologia e processos no suporte a análises sobre meteorologia em áreas de \ninteresse. Levantamento bibliográfico, desenvolvimento e avaliação de métodos de \nmachine learning para previsões de nowcasting em áreas de interesse. Análise de \ndados, configuração e desenvolvimento de ferramentas computacionais para 90 \nprevisão, relacionados à precipitação de chuvas/tempestades em áreas de \ninteresse. Configuração de ambientes para desenvolvimento, testes e prototipagem \nde soluções de software. Implementação e disponibilização de dados de \nmeteorologia, e correlatos, de áreas de interesse via DataLakeDS. \n \nOnde se lê: \n \nProjeto: DatalakeDS: Ciência de dados para o desenvolvimento sustentável \nBOLSA 1 \nModalidade: Treinamento Técnico V (TT-V) \nValor: R$ 9.320,00 \nDuração: 12 meses\n\n[Página 5]\nRegime: Híbrido \nVagas: 01 \nSupervisor: Vitor Santos \nRequisitos Obrigatórios \nGraduação na área de computação (Ciência da Computação, Sistemas de \nInformação, Engenharia da Computação ou correlatos). 4 anos de experiência ou \nmestrado na área. Programação em Python e experiência com bibliotecas de \ntratamento de dados e processamento geográfico (como pandas, numpy e \ngeopandas). Experiência com o Microsoft Azure. Experiência com a confecção de \ndashboards (D3, PlotlyJS e Power BI). Conhecimento em aprendizado de máquinas. \nRequisitos Desejáveis \nCursando/iniciando Doutorado. Experiência com sistemas GIS (QGIS ou ArcGIS). \nExperiência com CI/CD (preferencialmente Git Actions). Experiência com Data Lake. \nAtividades e responsabilidades \nElaboração de relatórios, documentação de software, textos técnicos e artigos \ncientíficos. Desenvolvimento, aprimoramento e implantação de processos de ETL \nsobre dados a partir de fontes públicas e/ou internas no ITV-DS. Desenvolvimento, \nmanutenção e implantação de softwares e pipelines de dados. Levantamento \nbibliográfico, desenvolvimento, criação e avaliação de métodos de machine learning. \nUtilização das tecnologias e serviços existentes na plataforma Microsoft Azure. \n \nLeia-se: \n \nProjeto: DatalakeDS: Ciência de dados para o desenvolvimento sustentável \nBOLSA 1 \nModalidade: Treinamento Técnico V (TT-V) \nValor: R$ 9.320,00 \nDuração: 12 meses \nRegime: Híbrido \nVagas: 01 \nSupervisor: Vitor Santos \nRequisitos Obrigatórios \nGraduação na área de computação (Ciência da Computação, Sistemas de \nInformação, Engenharia da Computação ou correlatos). 5 anos de experiência ou \ndoutorado na área. Programação em Python e experiência com bibliotecas de \ntratamento de dados e processamento geográfico (como pandas, numpy e \ngeopandas). Experiência com o Microsoft Azure. Experiência com a confecção de \ndashboards (D3, PlotlyJS e Power BI). Conhecimento em aprendizado de máquinas. \nRequisitos Desejáveis \nCursando/iniciando Doutorado. Experiência com sistemas GIS (QGIS ou ArcGIS). \nExperiência com CI/CD (preferencialmente Git Actions). Experiência com Data Lake. \nAtividades e responsabilidades \nElaboração de relatórios, documentação de software, textos técnicos e artigos \ncientíficos. Desenvolvimento, aprimoramento e implantação de processos de ETL \nsobre dados a partir de fontes públicas e/ou internas no ITV-DS. Desenvolvimento, \nmanutenção e implantação de softwares e pipelines de dados. Levantamento\n\n[Página 6]\nbibliográfico, desenvolvimento, criação e avaliação de métodos de machine learning. \nUtilização das tecnologias e serviços existentes na plataforma Microsoft Azure. \n \nOnde se lê: \n \nProjeto: Levantamento taxonômico e caracterização molecular da herpetofauna \ndo Sudeste do Pará \nBOLSA 2 \nModalidade: Treinamento Técnico V (TT-V) \nValor: R$ 9.320,00 \nDuração: 12 meses \nRegime: Híbrido \nVagas: 01 \nSupervisor: Gisele Nunes \nRequisitos Obrigatórios \nMestrado ou Doutorado em Bioinformática, com qualificação comprovada de pelo \nmenos quatro anos na área. Fluência com as linguagens de programação R, Python e \nno uso de repositórios github, snakemake e dockerhub; Familiaridade com \nferramentas bioinformáticas de código aberto e bancos de dados biológicos; \nExperiência com desenvolvimento de pipelines na área de genômica. \nRequisitos Desejáveis Experiência na área de herpetologia é um diferencial; \nExperiência com montagem de genomas nucleares e organelares; trabalhar com \ndados de PacBio/Illumina/Nanopore. \nAtividades e responsabilidades \nMineração de dados biológicos. Desenvolvimento de pipelines em snakemake, \nsingularity e dockerhub. Montagem, anotação e curadoria de genomas nucleares \nutilizando dados Illumina, HiFi, HiC e Nanopore. Montagem, anotação e curadoria de \ngenomas organelares. Análises e interpretação de dados de DNA metabarcoding. \nProdução científica (artigos e relatórios técnicos). Realização de capacitação em \nbioinformática. \nBOLSA 3 \nModalidade: Treinamento Técnico V (TT-V) \nValor: R$ 9.320,00 \nDuração: 12 meses \nRegime: Presencial \nVagas: 01 \nSupervisor: Gisele Nunes \nRequisitos Obrigatórios \nMestrado ou doutorado em Ciências Biológicas ou áreas afins, com qualificação \ncomprovada de pelo menos quatro anos com biologia molecular; Experiência em \nbancada com as plataformas de sequenciamento PacBio, Illumina e Nanopore; \nExperiência com geração e análise de dados de DNA metabarcoding, genomas \nnucleares e organelares. \nRequisitos Desejáveis \nExperiência na área de herpetologia é um diferencial; Artigos científicos publicados \nem revistas indexadas; Experiência com análise de dados genômicos. \nAtividades e responsabilidades\n\n[Página 7]\nTrabalhar na produção de dados genômicos. Extração de DNA, preparo de \nbibliotecas e sequenciamento NGS (Illumina, Nanopore, PacBio) etc. Análise de \ndados de DNA metabarcoding e genomas organelares. \nBOLSA 4 \nModalidade: Treinamento Técnico IV A (TT-IV-A) \nValor: R$ 7.080,00 \nDuração: 12 meses \nRegime: Presencial \nVagas: 01 \nSupervisor: Gisele Nunes \nRequisitos Obrigatórios \nMestrado ou Doutorado em Ciências Biológicas ou áreas afins, com qualificação \ncomprovada de pelo menos 3 anos com biologia molecular e Herpetologia; \nExperiência com análise de dados de DNA metabarcoding e genomas organelares. \nRequisitos Desejáveis \nExperiência na área de herpetologia é um diferencial. \nAtividades e responsabilidades \nAnálise de genomas organelares e delimitação de espécies. Análise de DNA \nmetabarcoding. Produção científica (artigos e relatórios técnicos). \n \nLeia-se: \n \nProjeto: Levantamento taxonômico e caracterização molecular da herpetofauna \ndo Sudeste do Pará \nBOLSA 2 \nModalidade: Treinamento Técnico V (TT-V) \nValor: R$ 9.320,00 \nDuração: 12 meses \nRegime: Híbrido \nVagas: 01 \nSupervisor: Gisele Nunes \nRequisitos Obrigatórios \nMestrado ou doutorado em Bioinformática, com qualificação comprovada de pelo \nmenos cinco anos na área. Fluência com as linguagens de programação R, Python e \nno uso de repositórios github, snakemake e dockerhub; Familiaridade com \nferramentas bioinformáticas de código aberto e bancos de dados biológicos; \nExperiência com desenvolvimento de pipelines na área de genômica. \nRequisitos Desejáveis \nExperiência na área de herpetologia é um diferencial; Experiência com montagem de \ngenomas \nnucleares \ne \norganelares; \ntrabalhar \ncom \ndados \nde \nPacBio/Illumina/Nanopore. \nAtividades e responsabilidades \nMineração de dados biológicos. Desenvolvimento de pipelines em snakemake, \nsingularity e dockerhub. Montagem, anotação e curadoria de genomas nucleares \nutilizando dados Illumina, HiFi, HiC e Nanopore. Montagem, anotação e curadoria de \ngenomas organelares. Análises e interpretação de dados de DNA metabarcoding.\n\n[Página 8]\nProdução científica (artigos e relatórios técnicos). Realização de capacitação em \nbioinformática. \nBOLSA 3 \nModalidade: Treinamento Técnico V (TT-V) \nValor: R$ 9.320,00 \nDuração: 12 meses \nRegime: Presencial \nVagas: 01 \nSupervisor: Gisele Nunes \nRequisitos Obrigatórios \nMestrado ou doutorado em Ciências Biológicas ou áreas afins, com qualificação \ncomprovada de pelo menos cinco anos com biologia molecular; Experiência em \nbancada com as plataformas de sequenciamento PacBio, Illumina e Nanopore; \nExperiência com geração e análise de dados de DNA metabarcoding, genomas \nnucleares e organelares. \nRequisitos Desejáveis \nExperiência na área de herpetologia é um diferencial; Artigos científicos publicados \nem revistas indexadas; Experiência com análise de dados genômicos. \nAtividades e responsabilidades \nPreparo de amostras, extração de DNA, preparo de bibliotecas e sequenciamento \nNGS (Illumina, NanoPore, Pacbio). Análise de dados de DNA metabarcoding e \ngenomas organelares. \nBOLSA 4 \nModalidade: Treinamento Técnico IV A (TT-IV-A) \nValor: R$ 7.080,00 \nDuração: 12 meses \nRegime: Presencial \nVagas: 01 \nSupervisor: Gisele Nunes \nRequisitos Obrigatórios \nMestrado ou Doutorado em Ciências Biológicas ou áreas afins. Experiência em \nHerpetologia e Biologia Molecular; Experiência com análise de dados de DNA \nmetabarcoding e genomas organelares. \nRequisitos Desejáveis \nExperiência na área de herpetologia é um diferencial. \nAtividades e responsabilidades \nAnálise de genomas organelares, filogenômica, e delimitação de espécies etc.; \nAnálise de DNA metabarcoding; Produção científica (artigos e relatórios técnicos); \n \nOnde se lê: \n \nProjeto: Pesquisas moleculares como ferramenta na conservação da \nbiodiversidade \nBOLSA 12 \nModalidade: Treinamento Técnico V (TT-V) \nValor: R$ 9.320,00 \nDuração: 12 meses\n\n[Página 9]\nRegime: Remoto \nVagas: 01 \nSupervisor: Gisele Nunes \nRequisitos Obrigatórios \nQuatro anos de experiência ou mais após a graduação ou título de \nmestrado/doutorado em Ciência da Computação ou áreas afins; Desenvolvedor web \ncom conhecimento em Python, Django, Dash, Django REST Framework, Linux, \nDocker, Git, Banco de dados, API REST, MongoDB. \nRequisitos Desejáveis \nExperiência em nuvem (Azure, AWS e GCP). \nAtividades e responsabilidades \nConstrução de sistemas baseado em framework de desenvolvimento web Django, \nDash. Desenvolvimento de códigos, scripts em python e APIs. Criar e gerenciar \nbancos de dados (MongoDB etc.). Trabalhar com ambientes de computação em \nnuvem (Azure). \nBOLSA 13 \nModalidade: Treinamento Técnico V (TT-V) \nValor: R$ 9.320,00 \nDuração: 12 meses \nRegime: Híbrido \nVagas: 02 \nSupervisor: Renato R. M. Oliveira \nRequisitos Obrigatórios \nMestrado/doutorado em ciência da computação, biologia ou áreas afins, com \nqualificação na área de bioinformática, com pelo menos quatro anos de experiência \ncomprovada após a obtenção do diploma de graduação; Experiência com o trabalho \nem um ambiente Linux/Unix, com bancos de dados, noções de aprendizado de \nmáquinas e estatística. Fluência nas linguagens de programação R, Python ou Perl e \nno uso de repositórios github, dockerhub. \nRequisitos Desejáveis \nExperiência com montagem de genomas nucleares e organelares; Experiência com \nmetabarcoding; Experiência com orquestradores de pipelines: Snakemake, \nNextFlow ou WDL, etc; Experiência com processamento em nuvem: Azure, AWS, \nGCP ou IBM, etc; Experiência com Análises funcionais / Filogenômica / Genômica \ncomparativa \n/ \nBiologia \nde \nsistemas; \nTrabalhar \ncom \ndados \nde \nPacBio/Illumina/Nanopore/Hi-C. \nAtividades e responsabilidades \nMineração de dados biológicos; Desenvolvimento de pipelines em snakemake, \nsingularity e dockerhub; Montagem, anotação e curadoria de genomas nucleares e \norganelares utilizando dados Illumina, HiFi, Hi-C e Nanopore; Análises e \ninterpretação de DNA metabarcoding; Produção científica (artigos e ralatórios \ntécnicos); Realização de capacitação em bioinformática. \nBOLSA 15 \nModalidade: Treinamento Técnico V (TT-V) \nValor: R$ 9.320,00 \nDuração: 12 meses \nRegime: Remoto\n\n[Página 10]\nVagas: 01 \nSupervisor: Sibelle Vilaça \nRequisitos Obrigatórios \nGraduação/Mestrado em Ciências Biológicas, Ciências da Computação, ou áreas \nafins, com experiência na área de Bioinformática por pelo menos quatro anos após \nobtenção do diploma de graduação; Familiaridade com análise de dados genômicos; \nExperiência com montagem de genomas a nível cromossômico; Experiência em \nambientes GNU/Linux e uso de servidores HPC; Fluência em linguagens de \nprogramação (R, Python, etc); Capacidade de trabalhar em um ambiente \ninterdisciplinar e colaborativo, bem como a capacidade de discutir questões e \nfornecer soluções para cientistas com diferentes formações; Excelente habilidade de \ncomunicação verbal e escrita científica em português e inglês. \nRequisitos Desejáveis \nExperiência com dados genômicos long-reads (PacBio e Nanopore) e short reads \n(Illumina); Experiência com montagem e curadoria de genomas de vertebrados com \ndados Illumina, Hi-C, PacBio e Nanopore; Experiência na construção e/ou \nmanutenção de workflows de análises bioinformáticas. \nAtividades e responsabilidades \nMontagem de genomas a nível cromossômico. Escrever relatórios e artigos \ncientíficos referentes às análises realizadas. Trabalhar em conjunto com \npesquisadores do ITV e parceiros externos, contribuindo para um ambiente \ncolaborativo e produtivo, e participando ativamente de reuniões de discussões de \nequipe. \nBOLSA 17 \nModalidade: Treinamento Técnico V (TT-V) \nValor: R$ 9.320,00 \nDuração: 12 meses \nRegime: Híbrido \nVagas: 01 \nSupervisor: Giselle Nunes \nRequisitos Obrigatórios \nMestrado ou doutorado em Ciência da Computação, Ciências Biológicas ou áreas \nafins, com experiência comprovada de pelo menos quatro anos nas áreas de \ngenômica ou bioinformática após a obtenção do diploma de graduação; Fluência \ncom as linguagens de programação R, Python e no uso de repositórios github, \nsnakemake e dockerhub; Familiaridade com ferramentas bioinformáticas de código \naberto e bancos de dados biológicos; Experiência com montagem de genomas \nnucleares e organelares e análises de DNA metabarcoding. \nRequisitos Desejáveis \nExperiência com análise de dados de PacBio, Nanopore e Illumina; Desenvolvimento \nde pipelines. \nAtividades e responsabilidades \nMontagem, anotação e curadoria de genomas nucleares utilizando dados Illumina, \nHiFi, HiC e NanoPore. Montagem, anotação e curadoria de genomas organelares. \nProdução científica (artigos e relatórios técnicos). Análise e interpretação de dados \nde metabarcoding. Análises funcionais, filogenômica e genômica comparativa.\n\n[Página 11]\nLeia-se: \n \nProjeto: Pesquisas moleculares como ferramenta na conservação da \nbiodiversidade \nBOLSA 12 \nModalidade: Treinamento Técnico V (TT-V) \nValor: R$ 9.320,00 \nDuração: 12 meses \nRegime: Remoto \nVagas: 01 \nSupervisor: Gisele Nunes \nRequisitos Obrigatórios \nCinco anos de experiência ou mais após a graduação ou título de doutorado em \nCiência da Computação ou áreas afins; Desenvolvedor web com conhecimento em \nPython, Django, Dash, Django REST Framework, Linux, Docker, Git, Banco de dados, \nAPI REST, MongoDB. \nRequisitos Desejáveis \nExperiência em nuvem (Azure, AWS e GCP). \nAtividades e responsabilidades \nConstrução de sistemas baseado em framework de desenvolvimento web Django, \nDash. Desenvolvimento de códigos, scripts em python e APIs. Criar e gerenciar \nbancos de dados (MongoDB etc.). Trabalhar com ambientes de computação em \nnuvem (Azure). \nBOLSA 13 \nModalidade: Treinamento Técnico V (TT-V) \nValor: R$ 9.320,00 \nDuração: 12 meses \nRegime: Híbrido \nVagas: 02 \nSupervisor: Renato R. M. Oliveira \nRequisitos Obrigatórios \nDoutorado em ciência da computação, biologia ou áreas afins, com qualificação na \nárea de bioinformática, com pelo menos quatro anos de experiência comprovada na \nárea após a obtenção do diploma de graduação; Experiência com o trabalho em um \nambiente Linux/Unix, com bancos de dados, noções de aprendizado de máquinas e \nestatística. Fluência nas linguagens de programação R, Python ou Perl e no uso de \nrepositórios github, dockerhub. \nRequisitos Desejáveis \nExperiência com montagem de genomas nucleares e organelares; Experiência com \nmetabarcoding; Experiência com orquestradores de pipelines: Snakemake, \nNextFlow ou WDL, etc; Experiência com processamento em nuvem: Azure, AWS, \nGCP ou IBM, etc; Experiência com Análises funcionais / Filogenômica / Genômica \ncomparativa \n/ \nBiologia \nde \nsistemas. \nTrabalhar \ncom \ndados \nde \nPacBio/Illumina/Nanopore/Hi-C. \nAtividades e responsabilidades \nMineração de dados biológicos; Desenvolvimento de pipelines em snakemake, \nsingularity e dockerhub. Montagem, anotação e curadoria de genomas nucleares e\n\n[Página 12]\norganelares utilizando dados Illumina, HiFi, Hi-C e Nanopore; Análises e \ninterpretação de DNA metabarcoding; Produção científica (artigos e ralatórios \ntécnicos); Realização de capacitação em bioinformática. \nBOLSA 15 \nModalidade: Treinamento Técnico V (TT-V) \nValor: R$ 9.320,00 \nDuração: 12 meses \nRegime: Remoto \nVagas: 01 \nSupervisor: Sibelle Vilaça \nRequisitos Obrigatórios \nGraduação/Mestrado ou doutorado em Ciências Biológicas, Ciências da \nComputação, ou áreas afins, com experiência na área de Bioinformática por pelo \nmenos cinco anos após obtenção do diploma de graduação; Familiaridade com \nanálise de dados genômicos; Experiência com montagem de genomas a nível \ncromossômico; Experiência em ambientes GNU/Linux e uso de servidores HPC; \nFluência em linguagens de programação (R, Python, etc); Capacidade de trabalhar \nem um ambiente interdisciplinar e colaborativo, bem como a capacidade de discutir \nquestões e fornecer soluções para cientistas com diferentes formações; Excelente \nhabilidade de comunicação verbal e escrita científica em português e inglês. \nRequisitos Desejáveis \nExperiência com dados genômicos long-reads (PacBio e Nanopore) e short reads \n(Illumina); Experiência com montagem e curadoria de genomas de vertebrados com \ndados Illumina, Hi-C, PacBio e Nanopore; Experiência na construção e/ou \nmanutenção de workflows de análises bioinformática. \nAtividades e responsabilidades \nMontagem de genomas a nível cromossômico. Escrever relatórios e artigos \ncientíficos referentes às análises realizadas. Trabalhar em conjunto com \npesquisadores do ITV e parceiros externos, contribuindo para um ambiente \ncolaborativo e produtivo, e participando ativamente de reuniões de discussões de \nequipe. \nBOLSA 17 \nModalidade: Treinamento Técnico V (TT-V) \nValor: R$ 9.320,00 \nDuração: 12 meses \nRegime: Híbrido \nVagas: 01 \nSupervisor: Gisele Nunes \nRequisitos Obrigatórios \nMestrado ou doutorado em Ciência da Computação, Ciências Biológicas ou áreas \nafins, com experiência comprovada de pelo menos cinco anos nas áreas de genômica \ne bioinformática após a obtenção do diploma de graduação; Fluência com as \nlinguagens de programação R, Python e no uso de repositórios github, snakemake e \ndockerhub; Familiaridade com ferramentas bioinformáticas de código aberto e \nbancos de dados biológicos; Experiência com montagem de genomas nucleares e \norganelares e análises de DNA metabarcoding. \nRequisitos Desejáveis\n\n[Página 13]\nExperiência com análise de dados de PacBio, Nanopore e Illumina; Desenvolvimento \nde pipelines. \nAtividades e responsabilidades \nMontagem, anotação e curadoria de genomas nucleares utilizando dados Illumina, \nHiFi, HiC e NanoPore. Montagem, anotação e curadoria de genomas organelares. \nProdução científica (artigos e relatórios técnicos). Análise e interpretação de dados \nde metabarcoding. Análises funcionais, filogenômica e genômica comparativa. \n \nOnde se lê: \n \nProjeto: Tecnologias para Simulação de Propagação de Incêndios Florestais \nBOLSA 1 \nModalidade: Treinamento Técnico IV-A (TT-IV-A) \nValor: R$ 7.080,00 \nDuração: 12 meses \nRegime: Híbrido \nVagas: 01 \nSupervisor: Sergio Viademonte \nRequisitos Obrigatórios \nGraduação na área de computação (Ciência da Computação, Sistemas de Informação, \nEngenharia da Computação ou correlatos). 3 anos de experiência ou mestrado na área. \nProgramação em Python e experiência com bibliotecas de tratamento de dados e \nprocessamento geográfico (como pandas, numpy e geopandas). Conhecimento na \nárea de aprendizado de máquinas. Experiência na confecção de artigos científicos, \nproficiência intermediária em inglês. \nRequisitos Desejáveis \nMestrado completo, na área de computação (Ciência da Computação, Sistemas de \nInformação, Engenharia da Computação ou correlatos). Experiência e conhecimento \nem análise de dados, análise de séries temporais. Experiência de trabalho em ambiente \nCI/CD (Git Hub, Docker). Experiência com ambiente Azure. Programação em \nJavaScript, experiência com motores de mapas (como OpenLayers). Exposição com \nsistemas GIS (QGIS ou ArcGIS). Interesse ou exposição em GeoAI (Geographic Artificial \nIntelligence). Proficiência em língua inglesa e publicações científicas. \nAtividades e responsabilidades \nElaboração de relatórios, documentação de software, textos técnicos e artigos \ncientíficos. Análise, processamento de dados relacionados ao projeto específico de \nsimulação de propagação de incêndios florestais nas áreas definidas no projeto,\ndefinição e desenvolvimento de algoritmos para o projeto simulação de propagação de \nincêndios florestais, desenvolvimento e aprimoramento de capacitações ao protótipo \ncomputacional. Implementação e disponibilização de dados do projeto, e \nfuncionalidades, no ambiente de cloud da MS Azure.\n\n[Página 14]\nLeia-se: \n \nProjeto: Tecnologias para Simulação de Propagação de Incêndios Florestais \nBOLSA 1 \nModalidade: Treinamento Técnico IV-A (TT-IV-A) \nValor: R$ 7.080,00 \nDuração: 12 meses \nRegime: Híbrido \nVagas: 01 \nSupervisor: Sérgio Viademonte \nRequisitos Obrigatórios \nGraduação na área de computação (Ciência da Computação, Sistemas de Informação, \nEngenharia da Computação ou correlatos). 4 anos de experiência ou mestrado na área. \nProgramação em Python e experiência com bibliotecas de tratamento de dados e \nprocessamento geográfico (como pandas, numpy e geopandas). Conhecimento na \nárea de aprendizado de máquinas. Experiência na confecção de artigos científicos, \nproficiência intermediária em inglês. \nRequisitos Desejáveis \nMestrado completo, na área de computação (Ciência da Computação, Sistemas de \nInformação, Engenharia da Computação ou correlatos). Experiência e conhecimento \nem análise de dados, análise de séries temporais. Experiência de trabalho em ambiente \nCI/CD (Git Hub, Docker). Experiência com ambiente Azure. Programação em \nJavaScript, experiência com motores de mapas (como OpenLayers). Exposição com \nsistemas GIS (QGIS ou ArcGIS). Interesse ou exposição em GeoAI (Geographic Artificial \nIntelligence). Proficiência em língua inglesa e publicações científicas. \nAtividades e responsabilidades \nElaboração de relatórios, documentação de software, textos técnicos e artigos \ncientíficos. Análise, processamento de dados relacionados ao projeto específico de \nsimulação de propagação de incêndios florestais nas áreas definidas no projeto,\ndefinição e desenvolvimento de algoritmos para o projeto simulação de propagação de \nincêndios florestais, desenvolvimento e aprimoramento de capacitações ao protótipo \ncomputacional. Implementação e disponibilização de dados do projeto, e \nfuncionalidades, no ambiente de cloud da MS Azure. \n \nOnde se lê: \n \nProjeto: Castanheira-do-brasil e outras espécies ameaçadas: ecologia, \npropagação e monitoramento \nBOLSA 2 \nModalidade: Mestrado \nValor: R$ 3.300,00 \nDuração: 12 meses \nRegime: Presencial \nVagas: 01 \nSupervisor: Silvio Ramos \nRequisitos Obrigatórios\n\n[Página 15]\nGraduação em ciências biológicas ou áreas afins. \nRequisitos Desejáveis \nExperiência em genética de populações vegetais, dados genômicos e modelagem de \nnichos ecológicos. \nAtividades e responsabilidades \nExtração e processamento de DNA das matrizes de castanheira; preparação de \nbibliotecas genômicas para sequenciamento em plataforma; Processados dos dados; \nredação \nde \nrelatório(s)/manual(is) \nrelacionado(s) \naos \ndados \ngenômicos \ngerados/analisados. \n \nLeia-se: \n \nProjeto: Castanheira-do-brasil e outras espécies ameaçadas: ecologia, \npropagação e monitoramento \nBOLSA 2 \nModalidade: Treinamento Técnico IV (TT-IV) \nValor: R$ 4.320,00 \nDuração: 12 meses \nRegime: Presencial \nVagas: 01 \nSupervisor: Silvio Ramos \nRequisitos Obrigatórios \nGraduação em ciências biológicas ou áreas afins. \nRequisitos Desejáveis \nExperiência em genética de populações vegetais e dados genômicos. \nAtividades e responsabilidades \nExtração e processamento de DNA das matrizes de castanheira; preparação de \nbibliotecas genômicas para sequenciamento em plataforma; Processados dos dados; \nredação \nde \nrelatório(s)/manual(is) \nrelacionado(s) \naos \ndados \ngenômicos \ngerados/analisados. \n \nOnde se lê \n \nProjeto: Biodiversidade 4.0 \nBOLSA 2 \nModalidade: Pós-doutorado (PD-BR) \nValor: R$ 9.320,00 \nDuração: 12 meses \nRegime: Híbrido \nVagas: 02 \nSupervisor: Valéria Tavares \nRequisitos Obrigatórios \nDoutorado completo em biologia, ecologia ou áreas correlatas, com tese sobre \nbiologia ou ecologia de morcegos; experiência em coleta e análise de dados de \nmorcegos em campo; disponibilidade para viajar para áreas remotas na Amazônia.\n\n[Página 16]\nRequisitos Desejáveis \nExperiência em coleta e análise de dados acústicos; experiência em fotografia de \nmorcegos; experiência com redação em português e inglês e preparação de figuras \npara relatórios e artigos científicos. \nAtividades e responsabilidades \nColetas de dados e espécimes de morcegos no módulo RAPELD da Serra do Tarzan e \nnas cavidades da FLONA de Carajás; colaboração em análises ecológicas baseadas \nem dados de ocorrência de espécies e dados acústicos; colaboração em relatórios \ntécnicos, artigos científicos e outros produtos de divulgação científica, \nprincipalmente provenientes da Serra do Tarzan e das cavidades da FLONA de \nCarajás; eventuais participações em expedições de coleta de dados de outros grupos \nde organismos, como outros mamíferos. \n \nLeia-se: \n \nProjeto: Biodiversidade 4.0 \nBOLSA 2 \nModalidade: Pós-doutorado (PD-BR) \nValor: R$ 9.320,00 \nDuração: 12 meses \nRegime: Híbrido \nVagas: 01 \nSupervisor: Valéria Tavares \nRequisitos Obrigatórios \nD\n...[truncado para limite de contexto JSON]"
+}

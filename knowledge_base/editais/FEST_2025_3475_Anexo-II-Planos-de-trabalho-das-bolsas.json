@@ -1,0 +1,340 @@
+{
+  "id": 3475,
+  "entity": "FEST",
+  "year": "2025",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PF_BOLSA_DTI",
+  "status_window": "HISTORICO_2025",
+  "score": 86.0,
+  "title": "Anexo-II-Planos-de-trabalho-das-bolsas.pdf",
+  "filename": "Anexo-II-Planos-de-trabalho-das-bolsas.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FEST/2025/Anexo-II-Planos-de-trabalho-das-bolsas.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:14",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "2025",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "1. OBJETIVO \nApoiar a gestão e organização de informações a respeito das interfaces e sobreposições \nterritoriais com povos e comunidades tradicionais (PCT) nas unidades de conservação (UC) de \nproteção integral federais através da análise e sistematização de dados provenientes de \nacompanhamento e monitoramento de Termos de Compromisso (TC) e da implementação de \nplanos de gestão socioambiental de sobreposições territoriais.",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "NÍVEL BOLSA: Apoio Científico B (SET-D)",
+          "ID DA VAGA: Apoio Científico B (Coordenação de Gestão e Compatibilização de Direitos em Territórios Tradicionais - COGCOT)",
+          "VALOR MENSAL DA BOLSA: 5.200,00",
+          "VALOR TOTAL DA BOLSA: 62.400,00",
+          "PRAZO DA BOLSA: 12 meses"
+        ],
+        [
+          "PROJETO DE PESQUISA ASSOCIADO: Gestão do conhecimento para aprimoramento da gestão socioambiental nas Unidades de Conservação Federais do ICMBio. SUBPROJETO 3 - Fortalecimento da g",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1. OBJETIVO",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Apoiar a gestão e organização de informações a respeito das interfaces e sobreposições territoriais com povos e comunidades tradicionais (PCT) nas unidades de conservação (UC) de p",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2. JUSTIFICATIVA",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "O Termo de Compromisso é o principal instrumento de gestão socioambiental utilizado para compatibilizar direitos em situações em que se constata a existência de sobreposições terri",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "construção deverá envolver a realização de reuniões e oficinas temáticas, inclusive para coleta de dados em campo, bem como buscar a integração com outras iniciativas do ICMBio, es"
+        ],
+        [
+          "3. ATIVIDADES"
+        ],
+        [
+          "1) Análise dos métodos atualmente utilizados para coleta e tratamento de dados e informações sobre as interfaces e sobreposições territoriais; 2) Elaboração de propostas de melhori"
+        ],
+        [
+          "4. PRODUTOS"
+        ],
+        [
+          "1) Relatório contendo sugestões e orientações para o aperfeiçoamento da coleta e tratamento de dados e informações de TC e dos planos de gestão socioambiental; 2) Relatório contend"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "5. QUALIFICAÇÃO REQUERIDA"
+        ],
+        [
+          "Para realização das atividades é necessário que os (as) candidatos (as) tenham nível superior completo em curso das ciências humanas (Ciências Sociais, Geografia, Ciência Política,"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "NÍVEL BOLSA: Apoio Científico B (SET-D)",
+          "ID DA VAGA: Apoio Científico B (Coordenação de Promoção da Participação Social - COPAR)",
+          "VALOR MENSAL DA BOLSA: 5.200,00",
+          "VALOR TOTAL DA BOLSA: 62.400,00",
+          "PRAZO DA BOLSA: 12 meses"
+        ],
+        [
+          "PROJETO DE PESQUISA ASSOCIADO: Gestão do conhecimento para aprimoramento da gestão socioambiental nas Unidades de Conservação Federais do ICMBio. SUBPROJETO 3 - Fortalecimento da g",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1. OBJETIVO",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Apoiar a gestão de dados e informações a respeito dos Conselhos Gestores de Unidades de Conservação (UC) federais e auxiliar na aplicação dos protocolos de monitoramento e avaliaçã",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2. JUSTIFICATIVA",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Considerando os Conselhos Gestores como a principal instância de participação social na gestão das Unidades de Conservação, a qual está garantida na lei do SNUC e detalhada em seu ",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3. ATIVIDADES",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1) Análise dos métodos atualmente utilizados para coleta e tratamento de dados e informações sobre Conselhos Gestores pelo ICMBio; 2) Elaboração de propostas de melhorias para a co",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "4) Apoio na aplicação dos protocolos de monitoramento e avaliação da efetividade dos Conselhos Gestores; 5) Apoio na articulação com as equipes técnicas locais e regionais do ICMBi"
+        ],
+        [
+          "4. PRODUTOS"
+        ],
+        [
+          "1) Relatório contendo sugestões e orientações para o aperfeiçoamento da coleta e tratamento de dados e informações sobre Conselhos Gestores de UCs federais realizada pelo ICMBio; 2"
+        ],
+        [
+          "5. QUALIFICAÇÃO REQUERIDA"
+        ],
+        [
+          "Para realização das atividades é necessário que o (a) candidato (a) tenha nível superior completo em curso das ciências humanas (Ciências Sociais, Ciência Política, Sociologia, etc"
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "rows": [
+        [
+          "NÍVEL BOLSA: Apoio científico A",
+          "ID VAGA: Apoio científico A (Coordenação- Geral de Gestão Socioambiental - CGSAM)",
+          "VALOR MENSAL DA BOLSA: 7.800,00",
+          "VALOR TOTAL DA BOLSA: 93.600,00",
+          "PRAZO DA BOLSA: 12 meses"
+        ],
+        [
+          "PROJETO DE PESQUISA ASSOCIADO: Gestão do conhecimento para aprimoramento da gestão socioambiental nas Unidades de Conservação Federais do ICMBio. SUBPROJETO 3 - Fortalecimento da g",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1. OBJETIVO",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Integrar os dados e informações a respeito dos Conselhos Gestores de Unidades de Conservação (UC) federais, do Programa de Voluntariado do ICMBio, das interfaces e sobreposições te",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2. JUSTIFICATIVA",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Considerando a Gestão Participativa como um dos pilares da democracia, e a necessidade das informações e processos dentro da Coordenação Geral estarem integrados e coordenados para",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "rows": [
+        [
+          "buscando a construção participativa de indicadores que procurem contemplar uma variedade ampla de aspectos; o acompanhamento e o monitoramento participativo dos TC e dos planos de "
+        ],
+        [
+          "3. ATIVIDADES"
+        ],
+        [
+          "1) Análise e integração das informações levantadas sobre Conselhos Gestores, a Gestão do Programa de Voluntariado do ICMBio; os Acordos de Compatibilização de Direitos em territóri"
+        ],
+        [
+          "4. PRODUTOS"
+        ],
+        [
+          "1) Relatório com o estado da arte da Coordenação Geral de Gestão Socioambiental; 2) Relatório com a análise e integração das informações levantadas sobre Conselhos Gestores, a Gest"
+        ]
+      ]
+    },
+    {
+      "page": 8,
+      "rows": [
+        [
+          "5) Relatório de síntese da aplicação dos protocolos de monitoramento e avaliação das áreas temáticas da CGSAM; 6) Relatório descritivo acerca da integração dos dados dos diferentes"
+        ],
+        [
+          "5. QUALIFICAÇÃO REQUERIDA"
+        ],
+        [
+          "Para realização das atividades é necessário que o (a) candidato (a) tenha nível superior completo e doutorado em qualquer área. É desejável que tenha: 1) Experiência em trabalhos r"
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "rows": [
+        [
+          "NÍVEL BOLSA: Apoio científico B",
+          "ID DAVAGA: Apoio científico B (Divisão de Voluntariado - DIVOL)",
+          "VALOR MENSAL DA BOLSA: 5.200,00",
+          "VALOR TOTAL DA BOLSA: 62.400,00",
+          "PRAZO DA BOLSA: 12 meses"
+        ],
+        [
+          "PROJETO DE PESQUISA ASSOCIADO: Gestão do conhecimento para aprimoramento da gestão socioambiental nas Unidades de Conservação Federais do ICMBio. SUBPROJETO 3 - Fortalecimento da g",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1. OBJETIVO",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Promover a gestão de dados e informações relacionados ao Programa de Voluntariado do ICMBio, que se configura como importante estratégia de participação social na gestão das UCs fe",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2. JUSTIFICATIVA",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Considerando o voluntariado como uma ferramenta de gestão participativa, promoção da participação social e desenvolvimento da cidadania junto às UCs federais, a contratação de bols",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 10,
+      "rows": [
+        [
+          "3. ATIVIDADES"
+        ],
+        [
+          "1) Análise das informações disponíveis no banco de dados do Sistema de Gestão do Programa de Voluntariado do ICMBio; 2) Análise das demandas institucionais para efetiva implementaç"
+        ],
+        [
+          "4. PRODUTOS"
+        ],
+        [
+          "1) Relatório com o estado da arte do Programa de Voluntariado do ICMBio 2) Relatório com propostas de melhorias a serem implementadas no âmbito do Programa de Voluntariado 3) Relat"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \nPLANO DE TRABALHO – BOLSISTA \n \nNÍVEL BOLSA: \nApoio Científico \nB (SET-D) \nID DA VAGA: \nApoio Científico B \n(Coordenação de \nGestão e \nCompatibilização \nde Direitos em \nTerritórios \nTradicionais - \nCOGCOT) \nVALOR MENSAL \nDA BOLSA: \n5.200,00 \nVALOR TOTAL DA \nBOLSA: \n62.400,00 \nPRAZO DA BOLSA: \n12 meses \nPROJETO DE PESQUISA ASSOCIADO: Gestão do conhecimento para aprimoramento da gestão \nsocioambiental nas Unidades de Conservação Federais do ICMBio. SUBPROJETO 3 - \nFortalecimento da gestão participativa e de territórios sobrepostos (CGSAM) \n1. OBJETIVO \nApoiar a gestão e organização de informações a respeito das interfaces e sobreposições \nterritoriais com povos e comunidades tradicionais (PCT) nas unidades de conservação (UC) de \nproteção integral federais através da análise e sistematização de dados provenientes de \nacompanhamento e monitoramento de Termos de Compromisso (TC) e da implementação de \nplanos de gestão socioambiental de sobreposições territoriais. \n2. JUSTIFICATIVA \nO Termo de Compromisso é o principal instrumento de gestão socioambiental utilizado para \ncompatibilizar direitos em situações em que se constata a existência de sobreposições \nterritoriais entre UC de proteção integral e territórios de PCT. \nA fim de promover a gestão do conhecimento associado ao fortalecimento da gestão de \nterritórios sobrepostos, é importante buscar a construção participativa de indicadores que \nprocurem contemplar uma variedade ampla de aspectos, incluindo elementos biológicos e do \nestado de conservação dos recursos naturais, além de aspectos socioeconômicos, culturais, \nda organização social, da governança e bem-estar dos entes envolvidos, entre outros. \nA construção participativa de instrumentos para o acompanhamento e o monitoramento \nparticipativo dos TC e dos planos de gestão socioambiental de sobreposições territoriais deve \nser entendida como um elemento que contribui para o aprimoramento da gestão da UC. Tal\n\n[Página 2]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \nconstrução deverá envolver a realização de reuniões e oficinas temáticas, inclusive para coleta \nde dados em campo, bem como buscar a integração com outras iniciativas do ICMBio, \nespecialmente o Programa Monitora, além do desenvolvimento de soluções tecnológicas \norientadas a gestão e análise dos dados. \n3. ATIVIDADES \n1) Análise dos métodos atualmente utilizados para coleta e tratamento de dados e \ninformações sobre as interfaces e sobreposições territoriais; \n2) Elaboração de propostas de melhorias para a coleta e tratamento desses dados; \n3) Apoio na construção participativa de indicadores para promover o fortalecimento da \ngestão de territórios sobrepostos; \n4) Apoio na articulação com as equipes técnicas locais e regionais do ICMBio; \n5) Apoio na aplicação dos protocolos de acompanhamento e monitoramento de TC e dos \nplanos de gestão socioambiental; \n6) Apoio na aplicação dos protocolos de caracterização de Povos e Comunidades em \nUnidades de Conservação; \n7) Identificar instituições potencialmente parceiras para o monitoramento de TC e para a \ncaracterização de Povos e Comunidades em Unidades de Conservação, bem como apoiar \na articulação com essas instituições; \n8) Organização e alimentação de um banco de dados para inserção das informações geradas \nnas atividades de elaboração, acompanhamento e monitoramento dos TC e de construção \ndos planos de gestão socioambiental; \n9) Manutenção de base de dados sobre a aplicação destes protocolos, atualizada; \n10) Elaboração de planilhas dinâmicas (Power BI) com a aplicação de filtros e questões \napontadas pela equipe orientadora; \n11) Sistematização e análise das informações produzidas nos processos de elaboração dos \nplanos específicos e de acompanhamento e monitoramento dos TC. \n4. PRODUTOS \n1) Relatório contendo sugestões e orientações para o aperfeiçoamento da coleta e \ntratamento de dados e informações de TC e dos planos de gestão socioambiental; \n2) Relatório contendo definições sobre a utilização de indicadores para o acompanhamento \ne monitoramento dos TC e dos planos de gestão socioambiental; \n3) Desenvolvimento de painéis dinâmicos (plataforma Power BI ou congêneres) contendo os \ndados e informações disponíveis sobre TC e dos planos de gestão socioambiental; \n4) Relatório de síntese da aplicação dos protocolos de acompanhamento e monitoramento \nde TC e dos planos de gestão socioambiental. \n5) Relatório de síntese da aplicação dos protocolos de caracterização de Povos e Comunidades \nem Unidades de Conservação\n\n[Página 3]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \n5. QUALIFICAÇÃO REQUERIDA \nPara realização das atividades é necessário que os (as) candidatos (as) tenham nível superior \ncompleto em curso das ciências humanas (Ciências Sociais, Geografia, Ciência Política, \nSociologia, Antropologia, etc.), ou ambientais (Ciências Biológicas, Agronômicas ou Florestal) \nou ainda em Tecnologia da Informação e mestrado stricto senso. É necessário que tenha: \n \n1) Mestrado em áreas correlatas ao objetivo da bolsa; \n2) Experiência com processos de participação social na gestão pública; \n3) Experiência com protocolos de acompanhamento e monitoramento de instrumentos de \ngestão territorial; \n4) Experiência em trabalhos relacionados a banco de dados e sistemas de gestão de \ninformação; \n5) Experiência com a elaboração de Planilhas Dinâmicas (Power BI); e \n6) Iniciativa, organização, capacidade de inovação e facilidade de trabalho em equipe. \n \nSerá avaliada a experiência profissional como um todo e, em especial, os trabalhos \ndesenvolvidos aderentes ao objeto da contratação. \n \n \n \nBrasília, 15 de abril de 2025.\n\n[Página 4]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \nPLANO DE TRABALHO – BOLSISTA \n \nNÍVEL BOLSA: \nApoio Científico \nB (SET-D) \nID DA VAGA: \nApoio Científico B \n(Coordenação de \nPromoção da \nParticipação \nSocial - COPAR) \nVALOR MENSAL \nDA BOLSA: \n5.200,00 \nVALOR TOTAL DA \nBOLSA: \n62.400,00 \nPRAZO DA BOLSA: \n12 meses \nPROJETO DE PESQUISA ASSOCIADO: Gestão do conhecimento para aprimoramento da gestão \nsocioambiental nas Unidades de Conservação Federais do ICMBio. SUBPROJETO 3 - \nFortalecimento da gestão participativa e de territórios sobrepostos (CGSAM) \n1. OBJETIVO \nApoiar a gestão de dados e informações a respeito dos Conselhos Gestores de Unidades de \nConservação (UC) federais e auxiliar na aplicação dos protocolos de monitoramento e \navaliação da efetividade destas instâncias de participação social na gestão das UC. \n2. JUSTIFICATIVA \nConsiderando os Conselhos Gestores como a principal instância de participação social na \ngestão das Unidades de Conservação, a qual está garantida na lei do SNUC e detalhada em seu \nDecreto regulamentador, a contratação de bolsista para apoiar a gestão de dados e \ninformações a respeito dos Conselhos, bem como na aplicação dos protocolos de \nmonitoramento e avaliação da efetividade destas instâncias, contribuirá com o processo de \naprimoramento da participação social na gestão ambiental pública como um todo, na melhoria \nda qualidade dos dados disponíveis e na transparência das informações. \n3. ATIVIDADES \n1) Análise dos métodos atualmente utilizados para coleta e tratamento de dados e \ninformações sobre Conselhos Gestores pelo ICMBio; \n2) Elaboração de propostas de melhorias para a coleta e tratamento desses dados; \n3) Elaboração de planilhas dinâmicas (Power BI) com a aplicação de filtros e questões \napontadas pela equipe orientadora;\n\n[Página 5]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \n4) Apoio na aplicação dos protocolos de monitoramento e avaliação da efetividade dos \nConselhos Gestores; \n5) Apoio na articulação com as equipes técnicas locais e regionais do ICMBio; \n6) Atualização e manutenção de base de dados sobre a aplicação destes protocolos, \natualizada. \n4. PRODUTOS \n \n1) Relatório contendo sugestões e orientações para o aperfeiçoamento da coleta e \ntratamento de dados e informações sobre Conselhos Gestores de UCs federais realizada \npelo ICMBio; \n2) Desenvolvimento de painéis dinâmicos (plataforma Power BI ou congêneres) contendo os \ndados e informações disponíveis sobre os Conselhos Gestores de UCs federais com a \naplicação de filtros e questões apontadas pela equipe orientadora; \n3) Relatório de síntese da aplicação dos protocolos de monitoramento e avaliação da \nefetividade dos Conselhos Gestores. \n \n5. QUALIFICAÇÃO REQUERIDA \nPara realização das atividades é necessário que o (a) candidato (a) tenha nível superior \ncompleto em curso das ciências humanas (Ciências Sociais, Ciência Política, Sociologia, etc.) \nou de Tecnologia da Informação. É necessário que tenha: \n \n1) Mestrado em áreas correlatas ao objetivo da bolsa; \n2) Experiência com processos de participação social na gestão pública; \n3) Experiência em trabalhos relacionados a banco de dados e sistemas de gestão de \ninformação; \n4) Experiência com a elaboração de Planilhas Dinâmicas (Power BI); \n5) Iniciativa, organização, capacidade de inovação e facilidade de trabalho em equipe. \n \nSerá avaliada a experiência profissional como um todo e, em especial, os trabalhos \ndesenvolvidos aderentes ao objeto da contratação. \n \n \n \nBrasília, 15 de abril de 2025.\n\n[Página 6]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \n \nPLANO DE TRABALHO – BOLSISTA \n \nNÍVEL BOLSA: \nApoio científico \nA \n \nID VAGA: \nApoio científico \nA \n(Coordenação-\nGeral de \nGestão \nSocioambiental \n- CGSAM) \nVALOR MENSAL DA \nBOLSA: \n7.800,00 \nVALOR TOTAL DA \nBOLSA: \n93.600,00 \nPRAZO DA BOLSA: \n \n12 meses \nPROJETO DE PESQUISA ASSOCIADO: Gestão do conhecimento para aprimoramento da gestão \nsocioambiental nas Unidades de Conservação Federais do ICMBio. SUBPROJETO 3 - Fortalecimento da \ngestão participativa e de territórios sobrepostos (CGSAM) \n1. OBJETIVO \nIntegrar os dados e informações a respeito dos Conselhos Gestores de Unidades de Conservação (UC) \nfederais, do Programa de Voluntariado do ICMBio, das interfaces e sobreposições territoriais com \npovos e comunidades tradicionais (PCT) nas unidades de conservação (UC) de proteção integral \nfederais e da caracterização dos povos e comunidades nas unidades de conservação, e fazer uma \nanálise comparativa e propositiva para as ações da CGSAM. \nAuxiliar na aplicação dos protocolos de monitoramento e avaliação da efetividade das instâncias de \nparticipação social, incluindo os conselhos gestores e o voluntariado, bem como no monitoramento e \nacompanhamento dos acordos de compatibilização de direitos e na implementação de planos de \ngestão socioambiental de sobreposições territoriais na gestão das UC. \n2. JUSTIFICATIVA \nConsiderando a Gestão Participativa como um dos pilares da democracia, e a necessidade das \ninformações e processos dentro da Coordenação Geral estarem integrados e coordenados para \ncomporem um só corpo harmonioso, a contratação de bolsista para analisar e integrar as informações \nprovindas dos outros setores da CGSAM é essencial. \nEntre os temas a serem considerados estão os Conselhos Gestores, como a principal instância de \nparticipação social na gestão das Unidades de Conservação; o voluntariado como uma ferramenta de \ngestão participativa e promoção da participação social e desenvolvimento da cidadania junto às UCs \nfederais; a gestão do conhecimento associado ao fortalecimento da gestão de territórios sobrepostos,\n\n[Página 7]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \nbuscando a construção participativa de indicadores que procurem contemplar uma variedade ampla \nde aspectos; o acompanhamento e o monitoramento participativo dos TC e dos planos de gestão \nsocioambiental de sobreposições territoriais; além da caracterização de povos e comunidades \nmoradoras ou usuárias das Unidades de Conservação. \nEm suma, o bolsista contribuirá com o processo de aprimoramento da gestão participativa ambiental \ncomo um todo, no aprimoramento e integração dos dados disponíveis e na coesão das informações. \n3. ATIVIDADES \n1) Análise e integração das informações levantadas sobre Conselhos Gestores, a Gestão do Programa \nde Voluntariado do ICMBio; os Acordos de Compatibilização de Direitos em territórios sobrepostos \ne a caracterização de Povos e Comunidades em Unidades de Conservação, bem como de outros \ntemas concernente à CGSAM; \n2) Análise e integração das propostas de melhorias para a coleta e tratamento dos dados e \ninformações dos temas referentes à CGSAM; \n3) Análise e integração das planilhas dinâmicas (Power BI) propostas para as áreas temáticas da \nCGSAM; \n4) Apoio na aplicação dos protocolos de monitoramento e avaliação, bem como construção \nparticipativa de indicadores, das áreas temáticas da CGSAM; \n5) Apoio na integração dos dados dos diferentes eixos temáticos do Projeto; \n6) Levantamento de possíveis alternativas e parceiros para a captação de recursos voltados às ações \nda CGSAM; \n4. PRODUTOS \n1) Relatório com o estado da arte da Coordenação Geral de Gestão Socioambiental; \n2) Relatório com a análise e integração das informações levantadas sobre Conselhos Gestores, a \nGestão do Programa de Voluntariado do ICMBio; os Acordos de Compatibilização de Direitos em \nterritórios sobrepostos e a caracterização de Povos e Comunidades em Unidades de Conservação, \nbem como de outros temas concernente à CGSAM; \n3) Relatório com a análise e contendo sugestões, orientações e propostas integradas de melhorias \npara a coleta e tratamento dos dados e informações dos temas referentes à CGSAM; \n4) Desenvolvimento de painéis dinâmicos (plataforma Power BI ou congêneres) contendo os dados e \ninformações integradas sobre as áreas temáticas da CGSAM com a aplicação de filtros e questões \napontadas pela equipe orientadora;\n\n[Página 8]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \n5) Relatório de síntese da aplicação dos protocolos de monitoramento e avaliação das áreas \ntemáticas da CGSAM; \n6) Relatório descritivo acerca da integração dos dados dos diferentes eixos temáticos do Projeto; \n7) Relatório com as propostas de captação de recursos voltados às ações da CGSAM, com a \nelaboração de projeto integrado para apresentar aos possíveis financiadores; \n5. QUALIFICAÇÃO REQUERIDA \nPara realização das atividades é necessário que o (a) candidato (a) tenha nível superior completo e \ndoutorado em qualquer área. É desejável que tenha: \n1) Experiência em trabalhos relacionados à análise e gestão de informação; \n2) Experiência em trabalhos relacionado à gestão de Unidades de Conservação e/ou conservação da \nbiodiversidade; \n3) Experiência com a elaboração de Planilhas Dinâmicas (Power BI); \n4) Experiência com processos de participação social na gestão pública; \n5) Experiência com protocolos de acompanhamento e monitoramento de instrumentos de gestão \nterritorial; e \n6) Iniciativa, boa comunicação, capacidade de síntese, organização, capacidade de inovação e \nhabilidade para trabalhos em equipe. \nSerá avaliada a experiência profissional como um todo e as habilidades para o desenvolvimento das \natividades previstas, incluindo experiência em gestão de informação e captação de recursos. \n \n \nBrasília, 15 de abril de 2025.\n\n[Página 9]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \nPLANO DE TRABALHO – BOLSISTA \n \nNÍVEL BOLSA: \nApoio científico \nB \n \nID DAVAGA: \nApoio científico B \n(Divisão de \nVoluntariado - \nDIVOL) \nVALOR MENSAL \nDA BOLSA: \n5.200,00 \nVALOR TOTAL DA \nBOLSA: \n62.400,00 \nPRAZO DA BOLSA: \n12 meses \nPROJETO DE PESQUISA ASSOCIADO: Gestão do conhecimento para aprimoramento da gestão \nsocioambiental nas Unidades de Conservação Federais do ICMBio. SUBPROJETO 3 - \nFortalecimento da gestão participativa e de territórios sobrepostos (CGSAM) \n1. OBJETIVO \nPromover a gestão de dados e informações relacionados ao Programa de Voluntariado do \nICMBio, que se configura como importante estratégia de participação social na gestão das UCs \nfederais, e gerando subsídios e propostas para aprimoramento do Programa. \n2. JUSTIFICATIVA \nConsiderando o voluntariado como uma ferramenta de gestão participativa, promoção da \nparticipação social e desenvolvimento da cidadania junto às UCs federais, a contratação de \nbolsista para análise dos dados de voluntariado contribuirá com o processo de aprimoramento \ndo Sistema de Voluntariado, melhoria da qualidade dos dados, transparência das informações, \nimplementação de inovações na política pública e fortalecimento do Programa. \nO Sistema de Gestão do Programa de Voluntariado, como ferramenta tecnológica que permite \na gestão local do Programa deve estar em contante melhoria para atender as demandas dos \ngestores e voluntários que o utilizam. Hoje o Sistema conta com cerca de 67 mil usuários \ncadastrados na plataforma, participam do Programa mais de 300 unidades organizacionais do \nICMBio, que oferecem cerca de 5.000 vagas de serviço voluntário por ano em 15 área \ntemáticas. O banco de dados do sistema dispõe ainda de informações sobre o perfil do \nvoluntário e avaliação de sua experiência no Programa, o que possibilita diversas análises com \npotencial de subsidiar o aprimoramento do voluntariado no âmbito do ICMBio.\n\n[Página 10]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \n3. ATIVIDADES \n1) Análise das informações disponíveis no banco de dados do Sistema de Gestão do Programa \nde Voluntariado do ICMBio; \n \n2) Análise das demandas institucionais para efetiva implementação do Programa de \nvoluntariado nas unidades; \n \n3) Apoio às reuniões para implementação dos objetivos estratégicos do voluntariado \npriorizados para 2025; \n \n4) Levantamento dos recursos necessários e definição de mecanismos para viabilizar a \ncaptação de recursos para implementação do Programa de Voluntariado; \n \n5) Atividades relacionadas ao aprimoramento dos dados e informações disponibilizadas à \nsociedade sobre o Programa de Voluntariado; \n \n6) Elaboração de propostas de melhorias a serem implementadas no âmbito do Programa de \nVoluntariado; \n \n4. PRODUTOS \n \n1) Relatório com o estado da arte do Programa de Voluntariado do ICMBio \n \n2) Relatório com propostas de melhorias a serem implementadas no âmbito do Programa de \nVoluntariado \n \n3) Relatório com as propostas de atividades a serem implementadas pela DIVOL \n \n4) Relatório com as propostas de captação para implementação do programa com a \nelaboração de projeto para apresentar aos possíveis financiadores.\n\n[Página 11]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \n5. QUALIFICAÇÃO REQUERIDA \nPara realização das atividades é necessário que o (a) candidato (a) tenha nível superior \ncompleto e mestrado em qualquer área, desde que tenha: \n \n1) Experiência em trabalhos relacionados à análise e gestão de informação; \n2) Experiência em trabalhos relacionado à gestão de Unidades de Conservação e/ou \nconservação da biodiversidade; e \n3) Iniciativa, boa comunicação, capacidade de síntese, organização, capacidade de inovação \ne habilidade para trabalhos em equipe. \n \nSerá avaliada a experiência profissional como um todo e as habilidades para o \ndesenvolvimento das atividades previstas, incluindo experiência em gestão de informação e \ncaptação de recursos. \n \n \n \nBrasília, 15 de abril de 2025. \n \nAssinado digitalmente por ARMANDO \nBIONDO FILHO:37671740730\nND: C=BR, O=ICP-Brasil, OU=Secretaria \nda Receita Federal do Brasil - RFB, OU=\nRFB e-CPF A3, OU=AC SERASA RFB, \nOU=08598360000149, OU=\nPRESENCIAL, CN=ARMANDO BIONDO \nFILHO:37671740730\nRazão: Eu sou o autor deste documento\nLocalização: \nData: 2025.04.22 17:47:49-03'00'\nFoxit PDF Reader Versão: 2024.2.0\nARMANDO \nBIONDO \nFILHO:37671\n740730"
+}

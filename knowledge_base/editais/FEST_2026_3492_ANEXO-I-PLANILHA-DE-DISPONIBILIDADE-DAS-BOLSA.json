@@ -1,0 +1,288 @@
+{
+  "id": 3492,
+  "entity": "FEST",
+  "year": "2026",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "INDEFINIDO",
+  "status_window": "RECENTE_2026",
+  "score": 54.0,
+  "title": "ANEXO-I-PLANILHA-DE-DISPONIBILIDADE-DAS-BOLSAS-1.pdf",
+  "filename": "ANEXO-I-PLANILHA-DE-DISPONIBILIDADE-DAS-BOLSAS-1.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FEST/2026/ANEXO-I-PLANILHA-DE-DISPONIBILIDADE-DAS-BOLSAS-1.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:04",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 7800.0,
+    "max_value_formatted": "R$ 7.800,00",
+    "all_values_mentioned": [
+      "R$ 7.800,00",
+      "R$ 5.200,00",
+      "R$ 3.900,00",
+      "R$ 3.250,00",
+      "R$ 2.000,00",
+      "R$ 1.950,00"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "2026",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "[Página 1]\nANEXO I \nPLANILHA DE DISPONIBILIDADE DAS BOLSAS \n \nVAGA \nQUANT. \nVIGÊNCIA \nESTIMADA \nLOCAL DE \nATUAÇÃO \nCARGA \nHORÁRIA* \nREQUISITO E ATIVIDADES PREVISTAS \nBolsa – Apoio Cienơﬁco – A – Valor R$ 7.800,00 \n2701 – A – DIBIO \n(CGPEQ) \n01 \n12 meses \nSede do ICMBio \nBrasília/DF \n40h \nObjeƟvo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do \nICMBio: \nEstratégia: \n10 - Fortalecimento da parƟcipação no monitoramento e na gestão. \n \nProjeto de Pesquisa: Programa Nacional de Monitoramento da Biodiversidade –PROGRAMA \nMONITORA: Subprograma Marinho e Costeiro – Componente Manguezal. \n \nRequisitos da Vaga: Para a realização das aƟvidades previstas é necessário que o(a) \ncandidato(a) possua ơtulo de doutorado na área socioambiental (Ecologia, Ciências \nBiológicas, Oceanograﬁa, Ciências Ambientais ou áreas aﬁns) com tema relacionado ao \nambiente marinho e costeiro. \nÉ desejável: \n1. Experiência prévia com o Subprograma Marinho e Costeiro do Programa Monitora; \n2. Experiência comprovada em análise e tratamento de dados uƟlizando a linguagem R e/ou \noutros soŌwares estaơsƟcos e de ciência de dados, incluindo organização de bases de dados, \nanálises exploratórias e i",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "VAGA",
+          "QUANT.",
+          "",
+          "VIGÊNCIA",
+          "",
+          "",
+          "LOCAL DE",
+          "",
+          "",
+          "CARGA"
+        ],
+        [
+          "",
+          "",
+          "",
+          "ESTIMADA",
+          "",
+          "",
+          "ATUAÇÃO",
+          "",
+          "",
+          "HORÁRIA*"
+        ],
+        [
+          "Bolsa – Apoio Cien(cid:417)fico – A – Valor R$ 7.800,00",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2701 – A – DIBIO (CGPEQ)",
+          "01",
+          "12 meses",
+          "",
+          "",
+          "Sede do ICMBio Brasília/DF",
+          "",
+          "",
+          "40h",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "1. Analisar dados e elaborar produtos analí(cid:415)cos do componente Manguezal; 2. Analisar dados e elaborar produtos analí(cid:415)cos do alvo Pesca e Biodiversidade Associada; 3"
+        ],
+        [
+          "Bolsa – Apoio Cien(cid:417)fico – B – Valor R$ 5.200,00",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Obje(cid:415)vo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: Estratégia: 10 - Fortalecimento da par(cid:415)cipação no monitoramento e na gestão"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "2702 – B – DIBIO (CGPEQ)",
+          "01",
+          "12 meses",
+          "Tamandaré/PE",
+          "40h",
+          "Requisitos da Vaga: Mestrado e Graduação em engenharia de pesca, oceanografia, biologia ou áreas afins. É indispensável que o(a) candidato(a) esteja atualizado(a) com a literatura "
+        ],
+        [
+          "2703 – B – DIBIO (CGPEQ)",
+          "01",
+          "12 meses",
+          "Belém/PA",
+          "40h",
+          "Obje(cid:415)vo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: Estratégia: 10 - Fortalecimento da par(cid:415)cipação no monitoramento e na gestão"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "3. ter experiência no uso de programas para edição de textos, planilhas e/ou banco de dados, análise de dados no ambiente “R”, apresentações, bem como capacidade para realizar anál"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Obje(cid:415)vo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: Estratégias: 2 - Atuação junto ao MMA e a outros setores para promover a compa(cid:"
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "5. Apoio a iden(cid:415)ficação de habitats crí(cid:415)cos, em especial associados à Unidades de Conservação para planejamento territorial; 6. Elaboração de relatórios periódicos "
+        ],
+        [
+          "Bolsa – Apoio Cien(cid:417)fico – C – Valor R$ 3.900,00",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2705 – C – REVIS Ilha dos Lobos",
+          "01",
+          "12 meses",
+          "Torres/RS",
+          "40h",
+          "Obje(cid:415)vo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: Estratégia: Projeto de Pesquisa: Estratégias para a Gestão de Unidades de Conservaç"
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Metodológico para Manejo de Impactos da Visitação (ICMBio, 2011) e a IN nº 05/2018; 5. Apoiar no monitoramento das a(cid:415)vidades de uso público; 6. Elaborar relatórios periódic"
+        ],
+        [
+          "2706 – C – REVIS Ilha dos Lobos",
+          "01",
+          "12 meses",
+          "Torres/RS",
+          "40h",
+          "Obje(cid:415)vo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: Estratégia: Projeto de Pesquisa: Estratégias para Gestão de Unidades de Conservação"
+        ]
+      ]
+    },
+    {
+      "page": 8,
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "5. Divulgação cien(cid:417)fica: auxiliar na elaboração de materiais para divulgação (relatórios, releases, informa(cid:415)vos, infográficos, vídeos) da importância do REVIS Ilha "
+        ],
+        [
+          "Bolsa – Apoio Cien(cid:417)fico – D – Valor R$ 3.250,00",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2707 – D – APA Costa dos Corais",
+          "01",
+          "18 meses",
+          "Tamandaré/PE ou Barra de Santo Antônio/AL",
+          "40h",
+          "Obje(cid:415)vo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: Estratégia: 7 - Fortalecimento da gestão pesqueira e das cadeias produ(cid:415)vas "
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "2. Validação dos dados coletados em planilhas específicas; 3. Análises esta(cid:417)s(cid:415)cas dos dados coletados; 4. Elaboração de relatórios técnicos e trabalhos acadêmicos/c"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Obje(cid:415)vo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: Estratégia: 7 - Fortalecimento da gestão pesqueira e das cadeias produ(cid:415)vas "
+        ]
+      ]
+    },
+    {
+      "page": 10,
+      "rows": [
+        [
+          "2708 – D – RESEX Corumbau",
+          "01",
+          "23 meses",
+          "Prado/BA",
+          "40h",
+          "para execução do trabalho no local de atuação, realização de viagens a trabalho e para par(cid:415)cipar de reuniões virtuais e/ou presenciais, quando necessário. É desejável: 1. q"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Obje(cid:415)vo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: Estratégia: 7 - Fortalecimento da gestão pesqueira e das cadeias produ(cid:415)vas "
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nANEXO I \nPLANILHA DE DISPONIBILIDADE DAS BOLSAS \n \nVAGA \nQUANT. \nVIGÊNCIA \nESTIMADA \nLOCAL DE \nATUAÇÃO \nCARGA \nHORÁRIA* \nREQUISITO E ATIVIDADES PREVISTAS \nBolsa – Apoio Cienơﬁco – A – Valor R$ 7.800,00 \n2701 – A – DIBIO \n(CGPEQ) \n01 \n12 meses \nSede do ICMBio \nBrasília/DF \n40h \nObjeƟvo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do \nICMBio: \nEstratégia: \n10 - Fortalecimento da parƟcipação no monitoramento e na gestão. \n \nProjeto de Pesquisa: Programa Nacional de Monitoramento da Biodiversidade –PROGRAMA \nMONITORA: Subprograma Marinho e Costeiro – Componente Manguezal. \n \nRequisitos da Vaga: Para a realização das aƟvidades previstas é necessário que o(a) \ncandidato(a) possua ơtulo de doutorado na área socioambiental (Ecologia, Ciências \nBiológicas, Oceanograﬁa, Ciências Ambientais ou áreas aﬁns) com tema relacionado ao \nambiente marinho e costeiro. \nÉ desejável: \n1. Experiência prévia com o Subprograma Marinho e Costeiro do Programa Monitora; \n2. Experiência comprovada em análise e tratamento de dados uƟlizando a linguagem R e/ou \noutros soŌwares estaơsƟcos e de ciência de dados, incluindo organização de bases de dados, \nanálises exploratórias e inferenciais, elaboração de scripts reproduơveis e desenvolvimento \nde produtos analíƟcos, como relatórios técnicos e painéis de visualização; \n3. ProaƟvidade, organização, capacidade de inovação e habilidade para trabalho colaboraƟvo \nem equipes interdisciplinares; \n4. Será considerada, na avaliação, a experiência proﬁssional do(a) candidato(a) de forma \nintegrada, com ênfase em trabalhos que envolvam análise de dados, sistemaƟzação de \ninformações e elaboração de produtos analíƟcos, especialmente aplicados ao contexto \nmarinho e costeiro. \n \nAƟvidades Previstas:\n\n[Página 2]\n1. Analisar dados e elaborar produtos analíƟcos do componente Manguezal;\n2. Analisar dados e elaborar produtos analíƟcos do alvo Pesca e Biodiversidade Associada; \n3. Elaborar e revisar manifestações técnicas e revisar Projetos de amostragem de UCs \nmarinhas; \n4. Orientar tecnicamente as UCs para a aplicação dos protocolos em campo; \n5. Apoiar a estruturação de componentes do subprograma Marinho e Costeiro por meio da \nelaboração e revisão de documentos, materiais e registros; e da arƟculação, condução e \nparƟcipação em reuniões e oﬁcinas; \n6. Apoiar a revisão e o lançamento dos cursos EAD do Subprograma Marinho e Costeiro do \nPrograma Monitora na plataforma AVA do ICMBio; \n7. Apoiar a organização e realização de cursos presenciais ou à distância, do Subprograma \nMarinho e Costeiro; \n8. Apoiar na gestão de dados e auxiliar o aprimoramento do Sistema de Gestão de Dados do \nPrograma Monitora – SISMonitora; \n9. ParƟcipar do planejamento e da realização de oﬁcinas/seminários/cursos para avaliar e \naprimorar a aplicação dos protocolos existentes de monitoramento da biodiversidade \nmarinha e costeira ou para a estruturação de novos protocolos; \n10. ParƟcipar de reuniões, eventos e aƟvidades externas relacionados ao tema da bolsa de \npesquisa; \n11. Apoiar com conteúdo técnico-cienơﬁco, e em diálogo com especialistas, a elaboração de \nmateriais de apoio e capacitação ao uso do SISMonitora e protocolos do subprograma \nMarinho e Costeiro; \n12. \nElaborar \nmaterial \nde \ndivulgação \ndo \nsubprograma \nMarinho \ne \nCosteiro;\n13. Elaboração de Relatório Semestral sobre as aƟvidades desenvolvidas. \nBolsa – Apoio Cienơﬁco – B – Valor R$ 5.200,00 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nObjeƟvo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do \nICMBio: \nEstratégia: \n10 \n- \nFortalecimento \nda \nparƟcipação \nno \nmonitoramento \ne \nna \ngestão. \n \n \n \nProjeto de Pesquisa: Programa Nacional de Monitoramento da Biodiversidade – PROGRAMA \nMONITORA – Pesca e Biodiversidade Marinha Associada.\n\n[Página 3]\n2702 – B – DIBIO \n(CGPEQ) \n \n \n \n01 \n \n \n \n12 meses \n \n \n \n \nTamandaré/PE \n \n \n \n40h \nRequisitos da Vaga: Mestrado e Graduação em engenharia de pesca, oceanograﬁa, biologia \nou áreas aﬁns. É indispensável que o(a) candidato(a) esteja atualizado(a) com a literatura na \nárea de atuação, tenha habilidade para redigir documentos técnicos e trabalhos cienơﬁcos a \nserem publicados com os resultados das análises. E é necessário que o(a) candidato(a) tenha \ndisponibilidade para viagens, e disponibilidade para trabalho presencial. \nÉ desejável: \n1. Experiência na implementação do Programa MONITORA; \n2. Cursos realizados nas metodologias dos protocolos do Programa MONITORA. \n3. Experiência em trabalhos de monitoramento com comunidades tradicionais. \n \nAƟvidades Previstas: \n1. Validação dos dados para o SISMONITORA; \n2. Acompanhar e apoiar os cursos de capacitação; \n3. Apoiar as Unidades de Conservação nos projetos de amostragens; \n4. Elaboração de relatórios técnicos e trabalhos acadêmicos/cienơﬁcos; \n5. Acompanhamento in loco das aƟvidades de manguezal e pesca; \n6. Acompanhar a realização dos Encontros dos Saberes. \n2703 – B – DIBIO \n(CGPEQ) \n01 \n12 meses \nBelém/PA \n40h \nObjeƟvo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do \nICMBio: \nEstratégia: \n10 - Fortalecimento da parƟcipação no monitoramento e na gestão. \n \nProjeto de Pesquisa: Programa Nacional de Monitoramento da Biodiversidade – PROGRAMA \nMONITORA – Pesca e Biodiversidade Marinha Associada. \n \nRequisitos da Vaga: Mestrado e Graduação em Ciências Biológicas, Ecologia, Biodiversidade \nou áreas aﬁns, preferencialmente com experiência em pesquisa, computação ou áreas aﬁns. \nÉ desejável: \n1. ter experiência em pesquisa e aƟvidades de monitoramento da biodiversidade, \nespecialmente no ambiente marinho, ou ainda relacionadas a aƟvidades pesqueiras; \n2. ter experiência na implementação do Programa MONITORA e Cursos realizados nas \nmetodologias dos protocolos do Programa MONITORA;\n\n[Página 4]\n3. ter experiência no uso de programas para edição de textos, planilhas e/ou banco de dados, \nanálise de dados no ambiente “R”, apresentações, bem como capacidade para realizar \nanálises preliminares dos dados supervisionada; \n4. ter experiência com geoprocessamento e disponibilidade para viagens, para trabalho \npresencial, conhecimento de língua inglesa e capacidade de redação clara e concisa em \nportuguês. \n \nAƟvidades Previstas: \n1. Realizar ou parƟcipar dos cursos de capacitação dos protocolos do componente manguezal \ne pesca/biodiversidade associada; \n2. ParƟcipação e atuação no curso de pesca; \n3. Elaborar e revisar materiais de apoio para cursos de capacitação; \n4. Contribuir na elaboração e revisar materiais de apoio para implementação do \nmonitoramento; \n5. ParƟcipar de reuniões e oﬁcinas com a comunidade, parceiros locais e especialistas; \n6. Elaborar, facilitar e revisar materiais de divulgação dos resultados do monitoramento, \npodendo ser relatórios, documentos técnicos, arƟgos cienơﬁcos, materiais pedagógicos e \naudiovisuais; \n7. ParƟcipar de expedições para coleta de dados de alvos do Programa Monitora Componente \nManguezal e Pesca sob a responsabilidade do CEPNROR; \n8. Realizar visitas técnicas as UCs para subida de dados ao ambiente do SisMonitora; \n9. Acompanhar a realização dos Encontros dos Saberes; \n10. Tabular e analisar dados e informações coletadas para subsidiar processos de gestão e \nordenamento pesqueiro em UCs; \n11. SistemaƟzar, validar e analisar dados do Programa Monitora que estejam sob \nresponsabilidade do CEPNOR. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nObjeƟvo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do \nICMBio: \nEstratégias: \n2 - Atuação junto ao MMA e a outros setores para promover a compaƟbilização dos diferentes \ninteresses nacionais no mesmo planejamento. \n7 - Fortalecimento da gestão pesqueira e das cadeias produƟvas em UC’s de uso sustentável. \n10 - Fortalecimento da parƟcipação no monitoramento e na gestão.\n\n[Página 5]\n2704 – B – DIBIO \n(CGPEQ) \n \n \n \n \n \n \n \n \n \n \n \n \n01 \n \n \n \n \n \n \n \n \n \n \n \n \n12 meses \n \n \n \n \n \n \n \n \n \n \n \n \n \nItajaí/SC \n \n \n \n \n \n \n \n \n \n \n \n \n40h \n14 - Promoção da melhoria do estado de conservação das espécies ameaçadas. \n \n \nProjeto de Pesquisa: Programa Nacional de Monitoramento da Biodiversidade – PROGRAMA \nMONITORA – Pesca e Biodiversidade Marinha Associada. \n \nRequisitos da Vaga: Mestrado e Graduação e em Ciências Biológicas, Ecologia, Engenharia de \nPesca, Engenharia Ambiental, Oceanograﬁa ou áreas aﬁns. Experiência proﬁssional \ncomprovada de no mínimo 2 anos no desenvolvimento de aƟvidades técnico-cienơﬁcas, com \ndisponibilidade para viagens. Necessária experiência em uso de programas para edição de \ntexto, planilhas eletrônicas, programas de apresentação e banco de dados. \nÉ desejável: \n1. Experiência básica de geoprocessamento (análise de dados e confecção de mapas \ntemáƟcos). \n2. Experiência em monitoramento da pesca marinha e biodiversidade associada. \n3. Experiência em monitoramento parƟcipaƟvo em Unidades de Conservação \n4. Conhecimento de língua inglesa (leitura) e capacidade de redação clara e concisa em \nportuguês. \n5. Indispensável que o(a) candidato(a) tenha iniciaƟva, moƟvação, capacidade de inovação e \nfacilidade para trabalhar em equipe. \n \n AƟvidades Previstas: \n1. Coleta e análise de dados de espécies e operações de pesca periodicamente, incluindo \nentrevistas, para execução do monitoramento e desenvolvimento de pesquisa, \nacompanhando, de acordo com a dinâmica das frotas, as pescarias que atuem sobre os \nterritórios das Unidades de Conservação Federais da região em colaboração com a gestão \ndestas unidades, com especial referência ao Programa Monitora; \n2. Auxílio na organização e parƟcipação no desenho amostral, expedições de coleta e \nreuniões; \n3. Aprimoramento, sistemaƟzação e organização de dados em banco de dados especíﬁco, \nincluindo análises espaciais, com especial referência ao SisMonitora – ICMBio; \n4. Divulgação de resultados para diferentes públicos (congressos, reuniões, oﬁcinas, \nencontros etc.), com possibilidade de eventos de capacitação, quando perƟnentes, incluindo \no apoio no desenvolvimento de documentos técnicos;\n\n[Página 6]\n5. Apoio a idenƟﬁcação de habitats críƟcos, em especial associados à Unidades de \nConservação para planejamento territorial; \n6. Elaboração de relatórios periódicos e ﬁnal consolidados das aƟvidades. \nBolsa – Apoio Cienơﬁco – C – Valor R$ 3.900,00 \n2705 – C – REVIS \nIlha dos Lobos \n01 \n12 meses \nTorres/RS \n40h \nObjeƟvo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do \nICMBio: \nEstratégia: \n \nProjeto de Pesquisa: Estratégias para a Gestão de Unidades de Conservação Marinhas e \nCosteiras no Brasil: Estruturação do Uso Público no REVIS Ilha dos Lobos \n \nRequisitos da Vaga: Para realização das aƟvidades é necessário que o(a) candidato(a) tenha \ngraduação em Turismo ou ciências naturais (tais como Biologia, Ecologia, Oceanograﬁa, \nEngenharia ambiental ou áreas aﬁns) e especialização (lato sensu) em áreas correlatas. É \nimprescindível que comprove experiência na área ambiental e turismo. Deve ter domínio de \nprocessadores de texto, ferramentas da internet, levantamento, organização e sistemaƟzação \nde dados, bem como capacidade de redação clara e concisa em português. O (a) candidato \n(a) deverá ter iniciaƟva, capacidade de inovação, facilidade de trabalho em equipe e \ndisponibilidade para viagens. Será também avaliada a experiência proﬁssional e os trabalhos \ndesenvolvidos no ambiente marinho costeiro e em unidades de conservação, bem como \neventuais cursos e capacitações nestas áreas. \n \n AƟvidades Previstas: \n1. Elaboração de materiais para divulgação das aƟvidades previstas no PUP (relatórios, \nreleases, informaƟvos, infográﬁcos, vídeos), bem colaborar com a comunicação periódica \npelas redes sociais e meios de comunicação local as informações relacionadas ao Uso Público; \n2. Promover reuniões, auxiliar na elaboração de materiais de divulgação (redes sociais, \njornais, rádio) direcionada aos diferentes públicos previstos no PUP para orientar \ncorretamente como as aƟvidades irão ocorrer na UC; \n3. Mapear possíveis novas demandas de uso público no REVIS Ilha dos Lobos e formas de \nestruturá-las; \n4. Apoiar a ﬁnalização do programa de monitoramento de visitação conforme o Roteiro\n\n[Página 7]\nMetodológico para Manejo de Impactos da Visitação (ICMBio, 2011) e a IN nº 05/2018; \n5. Apoiar no monitoramento das aƟvidades de uso público; \n6. Elaborar relatórios periódicos do número de visitantes no REVIS Ilha dos Lobos; \n7. Acompanhar os projetos de pesquisas relacionadas ao turismo que estejam sendo \ndesenvolvidos na UC; \n8. Capacitar o trade turísƟco e parceiros com informações sobre o REVIS Ilha dos Lobos como \nsubsídio para interpretação ambiental do público. \n2706 – C – REVIS \nIlha dos Lobos \n01 \n12 meses \nTorres/RS \n40h \nObjeƟvo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do \nICMBio: \nEstratégia: \n \n \nProjeto de Pesquisa: Estratégias para Gestão de Unidades de Conservação Marinhas e \nCosteiras no Brasil: Estruturação do Uso Público no REVIS Ilha dos Lobos. \n \nRequisitos da Vaga: Para realização das aƟvidades é necessário que o (a) candidato (a) tenha \ngraduação em ciências naturais e/ou humanas (tais como Ciências Sociais, Comunicação \nSocial, Geograﬁa, Jornalismo, Publicidade, Ciências Ambientais, Ciências Naturais, Biologia, \nOceanograﬁa, Ecologia, Engenharia Ambiental) e especialização (lato sensu) na área \nambiental ou correlatas. Deve ter domínio de processadores de texto, ferramentas da \ninternet, levantamento, organização e sistemaƟzação de dados, bem como capacidade de \nredação clara e concisa em português. O (a) candidato (a) deverá ter iniciaƟva, capacidade de \ninovação e comunicação, facilidade de trabalho em equipe e disponibilidade para viagens. \nSerá também avaliada a experiência proﬁssional em unidades de conservação, comunicação \ne educação ambiental; em aƟvidades, projetos, levantamentos ou diagnósƟcos ligados a \nconservação da biodiversidade; experiência na área geográﬁca do REVIS Ilha dos Lobos com \nconhecimento das condições locais. \n \nAƟvidades Previstas: \n1. Auxiliar na publicização do Plano de Manejo e Plano de uso Público com o público em geral; \n2. Auxiliar a elaboração da proposta de zona de amortecimento do REVIS Ilha dos Lobos; \n3. Auxiliar no monitoramento das aƟvidades do Plano de Manejo e Plano de Uso Público da \nUC; \n4. Manter atualizado o banco de publicações cienơﬁcas relacionados aos REVIS Ilha dos Lobos;\n\n[Página 8]\n5. Divulgação cienơﬁca: auxiliar na elaboração de materiais para divulgação (relatórios, \nreleases, informaƟvos, infográﬁcos, vídeos) da importância do REVIS Ilha dos Lobos para \nconservação com linguagem apropriada aos diferentes públicos; \n6. Subsidiar a UC com informações para elaboração de materiais e conteúdo para \ncomunicação/ educação ambiental; \n7. Auxiliar na execução de aƟvidades de educação ambiental relacionadas aos programas de \nEducação Ambiental da UC; \n8. Executar e atualizar o Plano de Comunicação do REVIS Ilha dos Lobos; \n9. Elaborar BoleƟns InformaƟvos semestrais das aƟvidades da UC; \n10. Auxiliar no monitoramento dos indicadores de desempenho das redes sociais. \nBolsa – Apoio Cienơﬁco – D – Valor R$ 3.250,00 \n2707 – D – APA \nCosta dos Corais \n01 \n18 meses \nTamandaré/PE ou \nBarra de Santo \nAntônio/AL \n40h \nObjeƟvo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do \nICMBio: \nEstratégia: \n7 - Fortalecimento da gestão pesqueira e das cadeias produƟvas em UC’s de uso sustentável. \n \nProjeto de Pesquisa: Programa Nacional de Monitoramento da Biodiversidade – PROGRAMA \nMONITORA – Pesca e Biodiversidade Marinha Associada. \n \nRequisitos da Vaga: Graduação em Ciências biológicas, Oceanograﬁa, Engenharia de Pesca, \nEcologia, Geograﬁa, Ciências Ambientais ou áreas aﬁns; Mínimo de dois anos de experiência \nem desenvolvimento de pesquisas cienơﬁcas e projetos de gestão de recursos pesqueiros, \nmonitoramento pesqueiro e gestão de unidades de conservação, incluindo coordenação de \nprojetos; Disponibilidade para viagens, em especial entre Tamandaré/PE e Barra de Santo \nAntônio/AL, mas também para fora do território (intercâmbios) Conhecimentos em \ninformáƟca (Word e planilhas Excel); \nConhecimento em língua inglesa (Leitura e escrita) e capacidade de redação clara e concisa \nem português; É indispensável que o(a) candidato(a) tenha iniciaƟva, moƟvação, capacidade \nde inovação e facilidade para trabalhar em equipe. \n \nAƟvidades Previstas: \n1. Acompanhamento da coleta de dados (aplicação de entrevistas e ﬁchas de campo) bióƟcos \ne abióƟcos e entrevistas acerca da pesca;\n\n[Página 9]\n2. Validação dos dados coletados em planilhas especíﬁcas;\n3. Análises estaơsƟcas dos dados coletados; \n4. Elaboração de relatórios técnicos e trabalhos acadêmicos/cienơﬁcos; \n5. Eventualmente embarque para acompanhamento in loco das aƟvidades de pesca; \n6. Acompanhamento da execução do monitoramento junto aos bolsistas Iniciação Cienơﬁca \n– IC e demais coletores de dados (auto registro); \n7. Planejamento, coleta, sistemaƟzação e análise de informações/subsídios para elaboração \ndo PLANO DA PESCA APACC (plano especíﬁco ANEXO ao Plano de Manejo da UC – \nmetodologia atual ICMBio) que estabelecerá regras para uma pesca sustentável (Plano da \npesca); \n8. Planejamento, coleta, sistemaƟzação e análise de informações/subsídios referente à \ncaracterização e valorização da cadeia produƟva da pesca local, sobretudo na diversiﬁcação \nde mercados, agregação de valor aos produtos e maior apoio à base da cadeia local; \n9. Planejamento, coleta, sistemaƟzação e análise de informações/subsídios referente ao \ncadastro de pescadores e embarcações como instrumento de controle da gestão e social do \nuso dos recursos pesqueiros; \n10. Planejamento, e elaboração de conteúdo para aƟvidades de mobilização, sensibilização \ncomunitária \ne \nreuniões \nexternas \n(devoluƟvas \ndo \nmonitoramento \npesqueiro); \n11. ParƟcipação em reuniões internas de equipe da unidade e da temáƟca pesca; e \n12. ParƟcipação e apoio da coleta de dados do Monitora Mangue. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nObjeƟvo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do \nICMBio: \nEstratégia: \n7 - Fortalecimento da gestão pesqueira e das cadeias produƟvas em UC’s de uso sustentável. \n \nProjeto de Pesquisa: Programa Nacional de Monitoramento da Biodiversidade – PROGRAMA \nMONITORA – Pesca e Biodiversidade Marinha Associada. \n \nRequisitos da Vaga: Graduação em engenharia de pesca, biologia, oceanograﬁa, ecologia e \náreas aﬁns. Preferencialmente com experiência em organização e análises de dados de \nprogramas de pesquisa, conservação e monitoramento de biodiversidade. O(a) candidato(a) \ndeverá ter iniciaƟva, boa comunicação, facilidade de trabalho em equipe e disponibilidade\n\n[Página 10]\n2708 – D – RESEX \nCorumbau \n \n \n \n \n \n \n01 \n \n \n \n \n \n \n23 meses \n \n \n \n \n \n \n \nPrado/BA \n \n \n \n \n \n \n40h \npara execução do trabalho no local de atuação, realização de viagens a trabalho e para \nparƟcipar de reuniões virtuais e/ou presenciais, quando necessário. \nÉ desejável: \n1. que o(a) candidato(a) possua conhecimento avançado para uso do pacote Oﬃce; \n2. tenha vivência/experiência junto da comunidade pesqueira da RESEX Corumbau; \n3. tenha experiência na área de pesca artesanal e monitoramento da biodiversidade; \n4. tenha experiência e conhecimento na área geográﬁca de atuação. \n \nAƟvidades Previstas: \n1. Recepcionar, sistemaƟzar e analisar os dados brutos coletados em campo acerca do \nmonitoramento pesqueiro na RESEX Corumbau e da biodiversidade associada; \n2. Recepcionar, sistemaƟzar e analisar os dados brutos coletados pelos bolsistas de campo \nacerca dos cadastros de pescadores, embarcações e beneﬁciários; \n3. Caracterizar o esforço de pesca, captura por unidade de esforço e avaliação de estoques \npesqueiros; \n4. Auxiliar a equipe do monitoramento pesqueiro nas aƟvidades referentes à gestão pesqueira \nda UC; \n5. Avaliar os aspectos socioeconômicos da pesca artesanal na RESEX Corumbau; \n6. Realizar encontros nas comunidades para repasse e socialização de dados sistemaƟzados \ndo monitoramento pesqueiro; \n7. Apoiar a realização das aƟvidades de monitoramento recifal; \n8. Apoiar a implementação, manutenção e avaliação do Plano de Gestão Local (PGL) dos \nbudiões; \n9. Elaborar relatórios técnicos anuais, auxiliar na produção de materiais de divulgação \n(relatórios, releases, apresentações), arƟgos cienơﬁcos e outros documentos vinculados ao \nmonitoramento pesqueiro e da biodiversidade associada, sempre atentando para a linguagem \napropriada aos diferentes públicos. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nObjeƟvo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do \nICMBio: \nEstratégia: \n7 - Fortalecimento da gestão pesqueira e das cadeias produƟvas em UC’s de uso sustentável.\n\n[Página 11]\n2709 – D – RESEX \nMarinha da Lagoa \ndo Jequiá \n \n \n \n \n \n \n \n \n01 \n \n \n \n \n \n \n \n \n12 meses \n \n \n \n \n \n \n \n \n \nJequiá da Praia/AL \n \n \n \n \n \n \n \n \n40h \nProjeto de Pesquisa: Programa Nacional de Monitoramento da Biodiversidade – PROGRAMA \nMONITORA – Pesca e Biodiversidade Marinha Associada. \n \nRequisitos da Vaga: Graduação em Ciências biológicas, Engenharia de Pesca, Ecologia, \nGeograﬁa, Ciências Ambientais, Gestão Ambiental ou áreas aﬁns, com experiência proﬁssional \nou acadêmica em desenvolvimento de pesquisas cienơﬁcas e projetos de gestão de recursos \npesqueiros e monitoramento pesqueiro em unidades de conservação, com disponibilidade \npara viagens, conhecimentos em informáƟca (Word, Excel e aplicaƟvos de internet), \nconhecimento da legislação ambiental perƟnente e capacidade de redação clara e concisa em \nportuguês. É indispensável que o(a) candidato(a) tenha iniciaƟva, moƟvação, capacidade de \ninovação, facilidade para trabalhar em equipe, e disponibilidade para residir no município de \nJequiá da Praia/AL. \n \nAƟvidades Previstas: \n1. Coleta de dados bióƟcos e abióƟcos; \n2. Elaboração de relatórios técnicos e trabalhos acadêmicos/cienơﬁcos; \n3. Eventualmente embarques e mergulhos cienơﬁcos; \n4. ParƟcipação em aƟvidades de capacitação; \n5. Acompanhamento da execução do monitoramento junto aos bolsistas iniciação cienơﬁca – \nIC; \n6. ParƟcipação das aƟvidades de monitoramento do ecossistema Manguezal; \n7. ParƟcipação das aƟvidades de monitoramento de praias e megafauna marinha; \n8. ParƟcipação das aƟvidades de monitoramento dos recifes de coral. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nObjeƟvo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do \nICMBio: \nEstratégias: \n7 - Fortalecimento da gestão pesqueira e das cadeias produƟvas em UC’s de uso sustentável. \n10 - Fortalecimento da parƟcipação no monitoramento e na gestão. \n \nProjeto de Pesquisa: Programa Nacional de Monitoramento da Biodiversidade – PROGRAMA \nMONITORA – Pesca e Biodiversidade Marinha Associada.\n\n[Página 12]\n2710 – D – APA \nCananéia Iguape \nPeruíbe \n \n \n \n \n \n \n \n \n \n01 \n \n \n \n \n \n \n \n \n \n12 meses \n \n \n \n \n \n \n \n \n \n \nIguape/SP; \nCananéia/SP \n \n \n \n \n \n \n \n \n \n40h \nRequisitos da Vaga: Graduação em área relacionada à comunicação (Jornalismo, Publicidade \ne Propaganda, MarkeƟng, entre outras); ou graduação em ciências naturais ou humanas \n(como Turismo, Ciências Sociais, Comunicação Social, história, Pedagogia, Biologia, \nOceanograﬁa, Ecologia) com experiência mínima de um ano de atuação nas áreas de \ncomunicação, comunicação ambiental ou educação ambiental; \nÉ desejável: \n1. ter experiência proﬁssional em áreas temáƟcas correlatas a unidades de conservação, \ndesenvolvimento sustentável, comunidades tradicionais ou pesca artesanal; \n2. ter experiência em produção e edição de conteúdos escritos e audiovisuais (fotos e vídeos) \ne áudio (podcasts) para os suportes impresso e digital; \n3. possuir facilidade de comunicação e expressão oral; \n4. ter conhecimentos de informáƟca (soŌwares e publicadores), como pacote Oﬃce, \nInDesign, Photoshop, Adobe Première, Illustrator, AŌerEﬀects, Canva, entre outros; \n5. ter experiência na publicação de conteúdos em canais digitais (sites e redes sociais); \n6. ter disponibilidade para viagens, inclusive de campo nos municípios de Cananéia/SP, \nIguape/SP, Peruíbe/SP, Ilha Comprida/SP; \n7. possuir habilidade em comunicação, relacionamento interpessoal e sensibilidade cultural \npara atuar em ambientes diversos, considerando aspectos relacionados à regionalidade, \netnia, idade e gênero. \n \nAƟvidades Previstas: \n1. Planejar estratégias de comunicação com ações de divulgação e de engajamento focadas \nno monitoramento parƟcipaƟvo da pesca nas unidades de conservação do NGI Iguape e \ncentradas nos públicos prioritários; \n2. ParƟcipar e apoiar o planejamento e organização de reuniões, oﬁcinas, conferências, \nworkshops e capacitações relacionados ao Programa Monitora nas UCs do NGI Iguape, com \nfoco nas ações de divulgação e elaboração de relatórios; \n3. ParƟcipar de reuniões periódicas junto à equipe do NGI ICMBio Iguape e organizações \nparceiras para alinhamento de estratégias de comunicação e acompanhamento das \naƟvidades no âmbito do monitoramento pesqueiro;\n\n[Página 13]\n4. Acompanhar a equipe do NGI ICMBio Iguape em saídas de campo para registro de imagens \ndas ações relacionadas ao monitoramento parƟcipaƟvo e outras aƟvidades visando \nelaboração de conteúdo; \n5. Acompanhar as reuniões periódicas do conselho gestor das UCS do NGI Iguape, suas \ncâmaras temáƟcas e reuniões com as comunidades para registro de imagens visando \nprodução de conteúdo; \n6. Fazer a interface com outras áreas da insƟtuição, unidades de conservação do território, \nrepresentações da pesca artesanal e comunidades tradicionais para criação de conteúdo, e \ndistribuição de informação; \n7. Levantar informações, redigir, editar, produzir e disparar conteúdo relacionados ao \nmonitoramento parƟcipaƟvo da pesca e outras ações do NGI Iguape para canais insƟtucionais \ninternos e externos, como apresentações, publicações, fotos, ﬁlmes e textos; \n8. Elaboração de peças gráﬁcas, como folders, panﬂetos, cartazes, banners, dentre outras \npeças que veiculem informações sobre as unidades de conservação do NGI Iguape e o \nmonitoramento parƟcipaƟvo da pesca; \n9. Auxiliar na elaboração de publicações para redes sociais do NGI Iguape; \n10. Apoio na revisão de textos, material gráﬁco e documentos elaborados no âmbito do \nmonitoramento parƟcipaƟvo da pesca nas unidades do NGI Iguape; \n11. Organizar e manter atualizadas banco de dados e listas de mailing internos e externos, de \nparceiros, conselheiros, lideranças e público envolvido no monitoramento parƟcipaƟvo da \npesca no NGI ICMBio Iguape; \n12. Elaborar relatórios semestrais consolidados das aƟvidades e documentos técnicos. \n2711 – D – APA \nCananéia Iguape \nPeruíbe \n01 \n12 meses \nIguape/SP; \nCananéia/SP \n40h \nObjeƟvo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do \nICMBio: \nEstratégias: \n7 - Fortalecimento da gestão pesqueira e das cadeias produƟvas em UC’s de uso sustentável. \n10 - Fortalecimento da parƟcipação no monitoramento e na gestão. \n \nProjeto de Pesquisa: Programa Nacional de Monitoramento da Biodiversidade – PROGRAMA \nMONITORA – Pesca e Biodiversidade Marinha Associada. \n \nRequisitos da Vaga: 1. Graduação em Ciências Biológicas, Geograﬁa, Ciências Sociais, \nEcologia, Oceanograﬁa, Engenharia de pesca, Turismo, Serviço Social ou áreas aﬁns; 2.\n\n[Página 14]\nExperiências de aƟvidades ou trabalho envolvendo contato direto com público, \npreferencialmente de comunidades tradicionais ou de pequena escala; 3. Habilidade e \nexperiência na redação de relatórios, memórias e documentos técnicos; 4. Disponibilidade \npara exercer as aƟvidades presencialmente nos municípios de Iguape e Cananéia, SP. \n \nAƟvidades Previstas: \n1. ArƟcular, juntamente com os bolsistas de Iniciação Cienơﬁca, o ﬂuxo de informações do \nmonitoramento parƟcipaƟvo da pesca artesanal entre as comunidades de pescadores e o \nICMBio, incluindo devoluƟvas para as comunidades; \n2. ParƟcipar de saídas de campo na APACIP, para coleta de dados ambientais, \nsocioeconômicos e/ou biológicos, de acordo com planejamentos prévios com as UCs \nenvolvidas, \nconsiderando \na \ninserção \ndo \nconhecimento \necológico \nlocal \n(CEL); \n3. Organizar, mobilizar, apoiar e relatar reuniões, oﬁcinas e capacitações ligadas ao \nmonitoramento parƟcipaƟvo; \n4. Criar ambientes de interação e diálogo sobre os aspectos culturais, turísƟcos e educaƟvos \ndas pescarias sendo monitoradas envolvendo pescadores e parceiros. \nBolsa – Apoio Técnico Cienơﬁco I – Valor R$ R$ 2.000,00\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nObjeƟvo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do \nICMBio: \nEstratégias: \n3 - ParƟcipação do ICMBio nos diferentes níveis de ordenamento territorial. \n10 - Fortalecimento da parƟcipação no monitoramento e na gestão. \n \nProjeto de Pesquisa: Estratégias para a Gestão de Unidades de conservação Marinhas e \ncosteiras no Brasil \n \nRequisitos da Vaga: graduação em andamento na área de Comunicação Social, ciências \nbiológicas, turismo, ecologia, geograﬁa, oceanograﬁa, ciências ambientais, ciências sociais e \náreas aﬁns, com experiência de, no mínimo, um (1) ano em projetos socioambientais e/ou \nordenamento da visitação em unidades de conservação; ter conhecimentos em informáƟca: \neditores de texto, imagens, slides, planilhas, programas e aplicaƟvos básicos de webdesign; \nredigir de forma clara e concisa em português; ter facilidade de trabalhar em equipe com\n\n[Página 15]\n2712 – I – APA \nCosta dos Corais \n \n \n \n01 \n \n \n \n18 meses \n \n \n \n \nTamandaré/PE ou \nBarra de Santo \nAntônio/AL \n \n \n \n40h \nmoƟvação, inovação, criaƟvidade; e disponibilidade para viagens, em especial entre \nTamandaré/PE e Barra de Santo Antônio/AL. \n \nAƟvidades Previstas: \n1. Apoiar a elaboração e revisão de textos/conteúdo técnico para apoiar iniciaƟvas da UC na \ntemáƟca de comunicação nos projetos de gestão socioambiental, em especial relacionado ao \nConselho Gestor da UC, assim como auxiliar em campanhas especíﬁcas sobre conservação da \nbiodiversidade e ordenamento do uso público, entre outros; \n2. Auxiliar na produção e estratégias de divulgação de materiais de comunicação referentes \nàs mais diversas temáƟcas da gestão APACC, com viés educacional e de engajamento da \nsociedade junto à conservação da UC; \n3. ParƟcipar da elaboração, aplicação e análise de pesquisas de percepção ambiental e \nturísƟca com os usuários/visitantes da APACC, especialmente através das redes de \ncomunicação virtual. \n4. Apoio à aplicação dos protocolos de monitoramentos da experiência do visitante na APA \nCosta dos Corais; \n5. SistemaƟzação e análise dos dados referentes ao número de visitantes da UC, considerando \nﬂuxo ao longo do tempo (picos diários e temporadas de baixa e alta visitação) e os diferentes \natraƟvos da UC; \n6. Aplicação dos protocolos de monitoramento da experiência do visitante na UC \nconsiderando as diferentes aƟvidades, atraƟvos e setores envolvidos; \n7. SistemaƟzação dos dados coletados em planilhas especíﬁcas; \n8. Apoio na Elaboração de relatórios técnicos e trabalhos acadêmicos/cienơﬁcos; ParƟcipação \ne apoio em aƟvidades de capacitação/treinamento para prestadores de serviço de visitação e \nde trabalho voluntário voltado à visitação (aplicação de quesƟonários); \n9. ParƟcipação em reuniões internas de equipe da unidade e das temáƟcas de uso público e \ngestão socioambiental. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nObjeƟvo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do \nICMBio: \nEstratégias: \n1 - Valorização da sociobiodiversidade, dos serviços ecossistêmicos e do patrimônio \nespeleológico; \n4 - Aprimoramento do planejamento e implementação de unidades de conservação;\n\n[Página 16]\n2713 – I – RESEX \nMarinha Baía do \nIguape \n \n \n \n \n \n \n \n \n \n \n \n \n \n01 \n \n \n \n \n \n \n \n \n \n \n \n \n \n27 meses \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nMaragogipe/BA; \nSão Félix/BA; \nCachoeira/BA; \n \n \n \n \n \n \n \n \n \n \n \n \n \n32h \n9 - Fortalecimento da gestão de produtos da sociobiodiversidade extraídos ou com potencial \nde exploração em UC; \n10 - Fortalecimento da parƟcipação no monitoramento e na gestão. \n \nProjeto de Pesquisa: DiagnósƟco, desenvolvimento e avaliação de estratégias \ncomunicacionais para a Resex Marinha Baía do Iguape e seus povos e comunidades \ntradicionais beneﬁciários. \n \nRequisitos da Vaga: Vaga desƟnada a estudante de graduação em andamento (a parƟr da \nmetade do curso) ou graduado(a) nas áreas de Comunicação Social, Jornalismo, Publicidade \ne Propaganda, Relações Públicas, Produção Cultural, Ciências Sociais, Gestão Cultural ou áreas \naﬁns aos objeƟvos do Projeto. \nÉ desejável: \n1. possuir conhecimentos em comunicação digital, produção de conteúdo textual e \nfotográﬁco, comunicação insƟtucional e uso básico de ferramentas de design e edição de \nimagem; \n2. ter habilidade para realização de entrevistas, rodas de conversa e diálogo com diferentes \npúblicos. \n3. possuir experiência em temas relacionados a políƟcas socioambientais, povos e \ncomunidades tradicionais, comunicação comunitária ou atuação em territórios tradicionais, \nespecialmente no contexto de unidades de conservação. \n4. possuir experiências anteriores junto a movimentos sociais, projetos comunitários ou \niniciaƟvas socioambientais. \n \nAƟvidades Previstas: \n1ª etapa: integração do(a) bolsista; levantamento documental; entrevistas e escutas; \nmapeamento de públicos e canais; diagnósƟco da comunicação interna e externa; análise do \nacervo de imagens; elaboração de relatório diagnósƟco; \n2ª etapa: construção do plano de comunicação; deﬁnição de estratégias e idenƟdade \ncomunicacional; auxílio para elaboração de publicações em redes sociais; início da produção \nde conteúdos; organização inicial do banco de imagens; \n3ª etapa: apoio no desenvolvimento de materiais insƟtucionais; ajustes nas estratégias e \nmonitoramento de indicadores da comunicação da UC;\n\n[Página 17]\n4ª etapa: avaliação dos resultados; ajustes ﬁnais; consolidação do banco de imagens; \nsistemaƟzação de metodologias e boas práƟcas; produção de relatórios com aƟvidades \ndesenvolvidas. \nBolsa – Apoio Técnico Cienơﬁco II – Valor R$ 1.950,00 \n2714 – II – DIBIO \n(CGPEQ) \n01 \n20 meses \nPrado/BA \n40h \nObjeƟvo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do \nICMBio: \nEstratégias: \n7 - Fortalecimento da gestão pesqueira e das cadeias produƟvas em UC’s de uso sustentável. \n10 - Fortalecimento da parƟcipação no monitoramento e na gestão. \n \nProjeto de Pesquisa: Programa Nacional de Monitoramento da Biodiversidade – PROGRAMA \nMONITORA – Pesca e Biodiversidade Marinha Associada. \n \nRequisitos da Vaga: É necessário que o(a) bolsista possua o ensino médio c\n...[truncado para limite de contexto JSON]"
+}

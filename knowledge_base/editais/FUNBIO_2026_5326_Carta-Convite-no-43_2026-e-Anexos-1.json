@@ -1,0 +1,521 @@
+{
+  "id": 5326,
+  "entity": "FUNBIO",
+  "year": "2026",
+  "axis": "AMBIENTAL_CAATINGA",
+  "modality": "PJ",
+  "status_window": "RECENTE_2026",
+  "score": 54.9,
+  "title": "Carta-Convite-no-43_2026-e-Anexos-1.zip",
+  "filename": "Carta-Convite-no-43_2026-e-Anexos-1.zip",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNBIO/2026/Carta-Convite-no-43_2026-e-Anexos-1.zip",
+  "source_url": "",
+  "parser_engine": "zip+pymupdf+docx+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:54",
+  "contained_files": [
+    "Carta Convite nº 43_2026.pdf",
+    "Anexo I - TdR nº 2025.0723.00009-1.pdf",
+    "Anexo II - Critérios de Avaliação.pdf",
+    "Anexo III - Modelo Experiência da Proponente.docx",
+    "Anexo IV - Modelo Proposição Técnica.docx",
+    "Anexo IX - Ficha de Cadastro.doc",
+    "Anexo V - Modelo qualificação equipe.docx",
+    "Anexo VI - Modelo para detalhamento da quantidade de horas mês.docx",
+    "Anexo VII - Modelo para composição de preços.docx",
+    "Anexo VIII - Preço por produto.docx",
+    "Anexo X - Termo de compromisso quanto à subcontratação.docx"
+  ],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "30/03/2026",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "1. OBJETIVO \nContratação de serviços de consultoria Pessoa Jurídica, para a elaboração do Plano de Manejo do Parque \nEstadual do Guirá, localizado no município de Cáceres, no estado de Mato Grosso, executado no âmbito \ndo Projeto Estratégias de Conservação, Restauração e Manejo para a Biodiversidade da Caatinga, Pampa \ne Pantanal - GEF Terrestre.",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "inner_file": "Anexo X - Termo de compromisso quanto à subcontratação.docx",
+      "rows": [
+        [
+          "#",
+          "Empresa a ser subcontratada",
+          "CNPJ/ CPF",
+          "Atividade a ser subcontratada",
+          "% do valor da proposta a ser subcontratado",
+          "Item ou produto relacionado"
+        ],
+        [
+          "1",
+          "XXX",
+          "XX",
+          "XXX",
+          "X%",
+          "XXX"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "OBS. O cadastro deverá ser efetuado com antecedência mínima de um dia útil em relação ao prazo"
+        ],
+        [
+          "final para apresentação da proposta, a fim de viabilizar sua homologação e inclusão no processo."
+        ]
+      ],
+      "inner_file": "Carta Convite nº 43_2026.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Descrição",
+          "Anexo"
+        ],
+        [
+          "Termo de Referência (TdR) n° 2025.0723.00009-1",
+          "Anexo I"
+        ],
+        [
+          "Critérios de Avaliação das Propostas",
+          "Anexo II"
+        ],
+        [
+          "Modelo para Experiência Específica da Consultora",
+          "Anexo III"
+        ],
+        [
+          "Modelo para “Proposição Técnica” (apresentação da abordagem técnica e metodológica e Plano de Trabalho detalhado)",
+          "Anexo IV"
+        ],
+        [
+          "Modelo para detalhamento da qualificação e experiência da equipe chave",
+          "Anexo V"
+        ],
+        [
+          "Modelo para detalhamento da quantidade de horas mês",
+          "Anexo VI"
+        ],
+        [
+          "Modelo para composição dos preços",
+          "Anexo VII"
+        ],
+        [
+          "Planilha de preço por produto",
+          "Anexo VIII"
+        ],
+        [
+          "Ficha de cadastro",
+          "Anexo IX"
+        ],
+        [
+          "Termo de Compromisso quanto à Subcontratação (se aplicável)",
+          "Anexo X"
+        ]
+      ],
+      "inner_file": "Carta Convite nº 43_2026.pdf"
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Qualidade da proposta técnica --- peso = 70% (setenta por cento)"
+        ],
+        [
+          "Valor financeiro da proposta --- peso = 30% (trinta por cento)"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação.pdf"
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "ITEM",
+          "",
+          "CRITÉRIOS DE AVALIAÇÃO DA QUALIDADE",
+          "",
+          "",
+          "PONTUAÇÃO MÁXIMA"
+        ],
+        [
+          "A",
+          "Qualificação e experiência da Proponente",
+          "",
+          "",
+          "15",
+          ""
+        ],
+        [
+          "B",
+          "Adequação da Proposta Técnica aos objetivos fixados no Termo de Referência",
+          "",
+          "",
+          "15",
+          ""
+        ],
+        [
+          "C",
+          "Qualificação e experiência da “Equipe principal”",
+          "",
+          "",
+          "70",
+          ""
+        ],
+        [
+          "PONTUAÇÃO FINAL MÁXIMA",
+          "",
+          "",
+          "",
+          "100",
+          ""
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação.pdf"
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "Pontuação Máxima"
+        ],
+        [
+          "",
+          "Qualificações da proponente",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação.pdf"
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Experiências em elaboração de PM – 1 ponto por plano de manejo de unidade de conservação de proteção integral ou de uso sustentável concluídos. Caso o PM tenha sido feito utilizand",
+          "7 pontos"
+        ],
+        [
+          "Experiência em Projetos e/ou trabalhos técnicos executados e concluídos de elaboração de zoneamento ambiental e/ou ecológico econômico - 1 ponto por zoneamento.",
+          "4 pontos"
+        ],
+        [
+          "Experiência em estudos ambientais e/ou socioeconômicos realizados e concluídos relacionados ao conteúdo do termo de referência – 1 ponto por experiência.",
+          "4 pontos"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação.pdf"
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "Pontuação Máxima"
+        ],
+        [
+          "",
+          "Adequação da Proposta Técnica aos objetivos fixados no Termo de",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Referência",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Proposta de Plano de Ação apresentado com descrição das atividades a serem",
+          "",
+          "8 pontos"
+        ],
+        [
+          "",
+          "desenvolvidas pela proponente, com nível de detalhamento e indicadores",
+          "",
+          ""
+        ],
+        [
+          "",
+          "coerência com os resultados pretendidos.",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Metodologia de trabalho (descrição clara da divisão e dedicação da equipe",
+          "",
+          "7 pontos"
+        ],
+        [
+          "",
+          "técnica empenhadas por etapa de elaboração do PM e detalhamento das",
+          "",
+          ""
+        ],
+        [
+          "",
+          "ferramentas, tecnologias e programas, que serão utilizados para realizar as",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Etapas, Planos e proposta de Monitoramento do Roteiro Metodológico para",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Elaboração e Revisão de Planos de Manejo das Unidades de Conservação",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Federais, publicado no ano de 2018 pelo Instituto Chico Mendes de",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Conservação da Biodiversidade – ICMBio (",
+          "",
+          ""
+        ],
+        [
+          "",
+          "roteiro_metodologico_elaboracao_revisao_plano_manejo_ucs.pdf )",
+          "",
+          ""
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação.pdf"
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Pontuação"
+        ],
+        [
+          "Máxima"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação.pdf"
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Perfil I. Coordenador do Trabalho",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Qualificações e competências",
+          "",
+          "",
+          "Pontuação Máxima",
+          "",
+          ""
+        ],
+        [
+          "Formação acadêmica e especialização",
+          "",
+          "",
+          "Máximo 6 pontos",
+          "",
+          ""
+        ],
+        [
+          "a) Pós-graduação, Especialização ou Mestrado na área ambiental, social ou de Planejamento.",
+          "",
+          "",
+          "",
+          "1 Ponto para pós-graduação ou",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "especialização; 02 pontos para",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "mestrado. (Máximo de 4 pontos)",
+          ""
+        ],
+        [
+          "",
+          "b) Capacitação/Formação relacionada ao Roteiro",
+          "",
+          "2 pontos",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Metodológico do ICMBio (2018) ou à Foundation.",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Experiência profissional",
+          "",
+          "",
+          "Máximo 13 pontos",
+          ""
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação.pdf"
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "a) Pós-graduação, Especialização ou Mestrado na área"
+        ],
+        [
+          "ambiental, social ou de Planejamento."
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "c) Coordenação de elaboração ou revisão ou implantação de Planos de Manejo em Unidades de Conservação.",
+          "",
+          "1 pontos por experiência em",
+          ""
+        ],
+        [
+          "",
+          "",
+          "coordenação; 02 pontos se a",
+          ""
+        ],
+        [
+          "",
+          "",
+          "experiência for com o Roteiro",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Metodológico do ICMBio (2018).",
+          ""
+        ],
+        [
+          "d) Experiência em elaboração ou revisão ou implantação de Planos de Manejo em Unidades de Conservação em um cargo diferente de coordenação.",
+          "",
+          "1 ponto por experiência, 2 pontos",
+          ""
+        ],
+        [
+          "",
+          "",
+          "se a experiência for com o",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Roteiro Metodológico do ICMBio",
+          ""
+        ],
+        [
+          "",
+          "",
+          "(2018).",
+          ""
+        ],
+        [
+          "e) Coordenação de equipe técnica em projetos (exceto planos de manejo).",
+          "1 ponto por experiência. (Máximo 5 pontos)",
+          "",
+          ""
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "c) Coordenação de elaboração ou revisão ou"
+        ],
+        [
+          "implantação de Planos de Manejo em Unidades de"
+        ],
+        [
+          "Conservação."
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "d) Experiência em elaboração ou revisão ou"
+        ],
+        [
+          "implantação de Planos de Manejo em Unidades de"
+        ],
+        [
+          "Conservação em um cargo diferente de coordenação."
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "e) Coordenação de equipe técnica em projetos (exceto"
+        ],
+        [
+          "planos de manejo)."
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios de Avaliação.pdf"
+    }
+  ],
+  "full_text": "=== ARQUIVO INTERNO: Anexo I - TdR nº 2025.0723.00009-1.pdf ===\n[Página 1]\nTERMO DE REFERÊNCIA PARA CONTRATAÇÃO DE CONSULTORIA PESSOA JURÍDICA \nESPECIALIZADA PARA ELABORAÇÃO DO PLANO DE MANEJO DO PARQUE ESTADUAL DO GUIRÁ, \nLOCALIZADO NO ESTADO DE MATO GROSSO. \n \n1. OBJETIVO \nContratação de serviços de consultoria Pessoa Jurídica, para a elaboração do Plano de Manejo do Parque \nEstadual do Guirá, localizado no município de Cáceres, no estado de Mato Grosso, executado no âmbito \ndo Projeto Estratégias de Conservação, Restauração e Manejo para a Biodiversidade da Caatinga, Pampa \ne Pantanal - GEF Terrestre. \n \n2. ANTECEDENTES E CONTEXTO \nO Projeto Estratégias de Conservação, Restauração e Manejo para a Biodiversidade da Caatinga, Pampa e \nPantanal - GEF Terrestre, coordenado pelo Departamento de Áreas Protegidas da Secretaria de \nBiodiversidade (DAP/SBio) do Ministério do Meio Ambiente (MMA) é financiado com recursos do Fundo \nGlobal para o Meio Ambiente (GEF) e tem o Banco Interamericano de Desenvolvimento (BID) como \nagência implementadora e o Fundo Brasileiro para a Biodiversidade (FUNBIO) como agência executora. \nO GEF Terrestre tem por objetivo promover a conservação efetiva da biodiversidade em ecossistemas \nterrestres, com foco nos biomas Caatinga, Pampa e Pantanal por meio do fortalecimento da gestão de \nUnidades de Conservação (UCs), da recuperação de áreas degradadas e da conservação de espécies \nameaçadas. \nPara o pleno alcance deste objetivo, o projeto será desenvolvido e implementado através de cinco \ncomponentes: (1) Criação de Unidades de Conservação; (2) Fortalecimento da gestão de Unidades de \nConservação e manejo do fogo; (3) Recuperação de áreas degradadas; (4) Avaliação do risco de extinção \nda fauna e da flora; e (5) Comunicação e Integração com comunidades locais. \nO FUNBIO atua desde 1995 em todo o território nacional, sendo a instituição responsável pela gestão dos \nrecursos financeiros do Projeto, adquirindo bens e contratando serviços. Em 2021, assinou o Acordo de \nCooperação Técnica nº 23/2023-MMA com o Estado de Mato Grosso, por intermédio do Secretaria de \nMeio Ambiente – SEMA, visando explicitar as atribuições e responsabilidades das partes para a \nimplementação do projeto “Estratégias de Conservação, Restauração e Manejo para a Biodiversidade da \nCaatinga, Pampa e Pantanal (GEF-Terrestre)”, com a interveniência da União, por intermédio do \nMinistério do Meio Ambiente e Mudança do Clima. \nA Lei nº 9.985 de 18 de julho de 2000 estabeleceu o Sistema Nacional de Unidades de Conservação da \nNatureza (SNUC), que possibilitou o ordenamento das inúmeras leis dispostas sobre as diversas categorias \nde manejo, como também vem a definir critérios e normas para o estabelecimento e gestão das áreas \nprotegidas, sejam estas federais, estaduais ou municipais em todo o território nacional. \nO SNUC caracteriza unidades de conservação como um espaço territorial e seus recursos ambientais, \nincluindo as águas jurisdicionais, com características naturais relevantes, legalmente instituído pelo Poder \nPúblico, com objetivos de conservação e limites definidos, sob regime especial de administração, aos \nquais se aplicam garantias adequadas de proteção.\n\n[Página 2]\nA Lei do SNUC determina que todas as unidades de conservação devem dispor de um Plano de Manejo e \no define como “documento técnico mediante o qual, com fundamento nos objetivos gerais de uma \nunidade de conservação, se estabelece o seu zoneamento e as normas que devem presidir o uso da área \ne o manejo dos recursos naturais, inclusive a implantação das estruturas físicas necessárias à gestão da \nunidade” (art. 2º, inciso XVII). \nTrata-se de um documento técnico que busca integrar dados dos meios físico, biótico e socioeconômico \nreferentes à UC, consolidados em um diagnóstico que irá subsidiar o planejamento da gestão da UC, a \npartir de uma visão realista, estratégica e operacional, visando atingir objetivos bem definidos, a partir de \nmetas claras. Também define o ordenamento do uso do território, por meio do seu zoneamento, \nnormatização e regulamentação específicas. O processo de elaboração e revisão de planos de manejo é \num ciclo contínuo de consulta e tomada de decisão com base no entendimento das questões ambientais, \nsocioeconômicas, históricas e culturais que caracterizam uma Unidade de Conservação e a região onde \nela está inserida. \nAtualmente no território mato-grossense existem 48 unidades de conservação estaduais. Dessas,12 são \nunidades de conservação de Uso Sustentável (US), sendo 01 Reserva Extrativista (RESEX), 05 Estradas \nParques (EP) e 07 Áreas de Proteção Ambiental (APA). E 34 são unidades de conservação de Proteção \nIntegral (PI), sendo 05 Estações Ecológicas (ESEC), 02 Monumentos Naturais (MoNa), 18 Parques Estaduais \n(PE), 02 Refúgios de Vida Silvestre (RVS) 1 Reserva Biológica (REBio). \nNo contexto das unidades de conservação do estado do Mato Grosso, o Parque Estadual Guirá foi criado \npela Lei Nº 7.625, de 15 de janeiro de 2002, com área de aproximadamente 100.000 ha (cem mil hectares), \nconsideradas indispensáveis à preservação ambiental, abrangendo as terras do município de Cáceres/MT, \nna região extremo sul do Estado de Mato Grosso, divisando com a Bolívia. \nSituado na maior planície alagável contínua do mundo, na Bacia Hidrográfica Paraguai Médio, tendo como \nponto inicial a confluência do Corixo Pato Branco, na baía Amadeu, contornando a oeste da Fazenda \nAguacerito, até o ponto de coordenada geográfica de 17°00´S. Rumando por essa coordenada ou \nhorizontal em linha seca até a longitude 57°54’W. Desse ponto, descendo em linha seca em direção N/S \naté a nascente do Corixo Guirá. Daí em diante, o limite do Parque é o próprio Corixo Guirá, contornando \na área de inundação da Lagoa Uberaba e Invernada do Caradazinho até o Morro do Pintado. Desse ponto, \no limite do Parque é o próprio limite internacional Brasil/Bolívia, em direção noroeste até a confluência \ndo Corixo Pato Branco, fechando a área Parque Estadual Guirá, no município de Cáceres (MT), o Parque \ngarante a proteção de animais e de plantas nativas, além de amostras significativas dos ecossistemas da \nregião. \nFormado pela Bacia Hidrográfica Paraguai Médio e pelo regime cíclico das águas, a área do Parque \nEstadual Guirá (Imagem 1 MAPA) é drenada por vários afluentes importantes como os rios Corixo do \nGuirá, Corixo Pato Branco e Riozinho do Canzi. As artérias dos rios e corixos contribuem para o alagamento \ndo Pantanal formando no Parque um rico complexo biológico e ecológico, num dos mais belos biomas do \nplaneta.\n\n[Página 3]\nImagem 1. Mapa de localização do Parque Estadual Guirá - MT. Fonte: SEMA-MT, 2024. \nO Plano de Manejo desta unidade de conservação orientará a sua gestão através de um novo cenário de \nordenamento de uso e ocupação das terras e de utilização dos recursos naturais, definindo, assim, \ndiretrizes e normas voltada a conservação dos ambientes e ao uso sustentável do seu território e do seu \nentorno.\n\n[Página 4]\nCom base nesse contexto, e considerando a importância, os recursos e valores da UC, o Plano de Manejo \ndeverá ser elaborado visando fornecer subsídios essenciais para a gestão ambiental da área, definindo \nalvos da conservação e ameaças, o estabelecimento de zonas específicas de manejo e suas respectivas \nnormas, a definição e priorização de planos temáticos e medidas de gestão necessárias, assim como a \nidentificação dos atores que interagem com a unidade, no sentido de buscar o alcance dos objetivos que \njustificaram a sua criação. O Plano de Manejo deste PE orientará a sua gestão através de um novo cenário \nde ordenamento de uso e ocupação das terras e de utilização dos recursos naturais, definindo, assim, \ndiretrizes e normas voltadas à conservação dos ambientes e ao uso sustentável das terras. \n \n3. ESCOPO DA CONTRATAÇÃO \nVisando um processo mais objetivo e estratégico, com menos custos e maior celeridade e com \nenvolvimento de diversas áreas, os procedimentos de elaboração do Plano de Manejo do Parque Estadual \nGuirá deverão obrigatoriamente se basear no Roteiro Metodológico para Elaboração e Revisão de Planos \nde Manejo das Unidades de Conservação Federais, publicado no ano de 2018 pelo Instituto Chico Mendes \nde Conservação da Biodiversidade - ICMBio, o qual foi inspirado no Foundation Document do Serviço de \nParques Nacionais Norte Americano. \nAssim, o detalhamento das ações que deverão ser realizadas nesta contratação encontra-se no referido \nmanual, que pode ser obtido no seguinte endereço eletrônico: \nhttps://www.gov.br/icmbio/pt-br/centrais-de-\nconteudo/publicacoes/roteiros/roteiro_metodologico_elaboracao_revisao_plano_manejo_ucs.pdf \n4. PRODUTOS E ATIVIDADES \nEncontram-se a seguir os produtos e as atividades necessárias para o desenvolvimento de cada uma das \nentregas desta contratação. Os detalhes sobre cada etapa de construção dos Planos de Manejo podem \nser consultados no Roteiro Metodológico disponibilizado acima. \nAs atividades serão acompanhadas pela Equipe de Planejamento/SEMA-MT (EP), designada pela \nCoordenadoria de Unidades de Conservação/SEMA-MT, após a assinatura do contrato, devendo ser \ncomposta por no mínimo 03 (três) servidores. \nA fim de contemplar as partes do Plano de Manejo citadas na seção anterior (item 3), a consultoria deverá \nser desenvolvida de acordo com as seguintes atividades, agrupadas em produtos: \nProduto 1 – Reunião de Planejamento e Plano de Trabalho \nEm uma primeira reunião, a contratada deve apresentar e discutir a metodologia, técnicas e métodos de \ntodas as etapas e fases do trabalho. O Plano de Trabalho deverá conter de forma detalhada a estratégia \nde execução dos trabalhos espelhando a forma de trabalhar da Contratada, incluindo um cronograma de \nexecução que deve conter todas as atividades a serem realizadas, inclusive aquelas que serão \ndesenvolvidas em conjunto com a SEMA/MT, indicando responsáveis, datas, meios, envolvidos e \nprovidências necessárias, não se restringindo às etapas indicadas no presente projeto básico. Importante \napresentação de indicadores de qualidade e quantitativos, tais como mínimo de 12 pessoas ligadas as \ncomunidades no entorno da UC, além dos participantes vinculados ao órgão ambiental, bem como \nplanejamento de reunião de ambientação com representantes das comunidades na qual poderá ser \ndiscutido o que eles entendem por Plano de Manejo antes da oficina, e novamente após a oficina, para \nmensurar a qualidade do que os sujeitos entendem por “Plano de Manejo”.\n\n[Página 5]\nProduto 2 – Caracterização da Unidade de Conservação \nA primeira atividade deste produto consiste na realização de uma visita técnica com o objetivo de fazer o \nreconhecimento da área, à luz dos dados levantados no documento anterior. A atividade terá duração de \nno mínimo 8 (oito) dias. Deverão participar desta visita o coordenador, 02 especialistas em meio \nambiente, o profissional de SIG, um dos moderadores, bem como acompanhado por equipe da SEMA/MT. \nSerá necessário que a visita de campo envolva conversas e/ou reuniões para identificação de \npessoas/instituições/organizações/órgãos públicos que participarão da Oficina de Plano de Manejo \n(Produto 4). Estes diálogos deverão atender a dois objetivos: 1) Assegurar que a Contratada conheça \nminimamente a realidade local e os anseios dos participantes quanto à Oficina; 2) Assegurar que estes \nparticipantes tenham participação ativa e informada na Oficina. A Contratada deverá propor atividades \nque atendam a estes dois objetivos, que serão discutidas e apoiadas pela Equipe de Planejamento. \nConsiderando que o Parque Estadual Guirá possuí uma área aproximada de 100.000,00 ha e abrange \nparcelas territoriais de 01 (um) município (Cáceres). Devem ser realizadas visitas no município para \nidentificação de pessoas/instituições/organizações/órgãos públicos que participarão da Oficina de Plano \nde Manejo (Produto 4). \nNesta atividade, a Contratada realizará a coleta, análise e sistematização das informações e dados \nsecundários que possibilitem a caracterização da Unidade de Conservação e sua zona de amortecimento, \nvisando a elaboração da cartilha de apresentação da UC e a disposição de conteúdo consultivo para \nutilização nas etapas posteriores de elaboração do Plano de Manejo. Em suma, o referido produto inclui \no Relatório de Caracterização da UC, base de dados de referências bibliográficas, banco de dados \ngeográficos da UC e mapas temáticos. \nA caracterização considerará os aspectos administrativos (gastos / custos administrativos e estruturais e \nfonte pagadora da energia elétrica, água, material de limpeza, funcionários terceirizados e servidores, \ncusto de manutenção, material de escritório, custos equipamentos, entre outros existentes na \nmanutenção predial), bióticos (fauna e flora, incluindo listas de espécies), físicos (geologia, geomorfologia, \npedologia, clima e hidrografia), socioeconômicos e históricoculturais (população, uso e ocupação da terra, \natividades desenvolvidas na região que podem ter impactos sobre a UC, grupos de interesse que possuem \nou poderão ter relação com a área, tais como prestadores de serviços ligados ao turismo, órgãos \ngovernamentais, ONGs, dentre outros) da Unidade de Conservação; estes dados deverão ser organizados \npor eixos temáticos em uma base de dados contendo as referências bibliográficas. \nTambém são relevantes os dados de gestão da UC e do seu entorno, como situação fundiária, \nzoneamentos existentes, histórico de planejamento, atrativos turísticos, infraestrutura etc. Além disso, \ntambém deverão ser identificados todos os atos normativos e legais referentes às UC. \nA Equipe de Planejamento SEMA/MT disponibilizará materiais sobre a UC que entenda como necessários \npara a elaboração da caracterização. No entanto, a Contratada não deverá se limitar a esta fonte de dados. \nApós a conclusão desse levantamento, deverá ser entregue a Equipe de Planejamento o Relatório de \nCaracterização da UC com todos os dados citados acima. Além disso, estes dados deverão ser organizados \npor eixos temáticos em uma base de dados contendo as referências bibliográficas.\n\n[Página 6]\nOs arquivos digitais com a representação dos objetos deverão ser entregues exclusivamente nos formatos \nShapefile (contendo as extensões: .shp, .dbf, .shx e .prj) e os arquivos Google Earth (.kml e .kmz), \ncompatíveis com a base de dados da SEMA. Não serão aceitos arquivos georreferenciados em formatos \ndistintos dos acima explicitados, como por exemplo, os nativos do ambiente CAD (.dwg e .dxf). \nOs arquivos deverão ser elaborados em coordenadas geográficas e referenciadas ao Datum SIRGAS 2000 \n(código EPSG: 4674), que é o oficial do Sistema Geodésico Brasileiro. A escala de trabalho desejada é de \n1:10.000, contudo, de acordo com a área da UC, é aceitável escalas de até 1:25.000, ajustada para que a \nárea de estudo tenha formato de saída de impressão A2, e A3 no caso do encarte do Atlas, conforme \nprevisto no Roteiro Metodológico do ICMBio (2018). \nO material cartográfico deverá ser entregue em 2 (duas) vias impressas, nos formatos da ABNT mais \napropriados para apresentar as informações, conforme discussão e aprovação junto à Equipe de \nPlanejamento SEMA/MT. Os arquivos de impressão também devem ser entregues no formato PDF, em \ntamanho A2, e um encarte com o Atlas da UC tamanho A3. Os arquivos disponibilizados em meio digital \ndeverão vir organizados em compatibilidade com a base de dados da SEMA. O limite oficial da Unidade \nde Conservação a ser utilizado para o mapeamento deverá ser o fornecido pela Equipe de Planejamento \nSEMA/MT. \nAbaixo são listados alguns dos fatores ambientais indicados para a caracterização da UC e seu entorno, \ncom uma lista do conteúdo sugerido de cada tema. Trata-se de uma proposta, não sendo obrigatória a \nelaboração de mapas sobre todos os assuntos listados. Caberá a discussão dos mapas que serão \navaliados junto à UC durante a elaboração do Plano de Trabalho, tendo em vista a pertinência de cada \ntema para a realidade de cada UC. É recomendado o uso de imagens de satélite ou fotografias aéreas em \nalguns temas, como por exemplo uso e cobertura do solo. \n1. Geologia: litologia, recursos minerais e direitos minerários, hidrogeologia, risco geológico, \ngeodiversidade; \n2. Geomorfologia: unidades de relevo, hipsometria, declividade; \n3. Topografia: curvas de nível, pontos cotados, Modelo Digital do Terreno (MDT); \n4. Pedologia: tipos de solos, suscetibilidade a erosão; \n5. Clima: classificações climáticas, climograma (regime de pluviométrico e temperaturas), déficit \nhídrico; \n6. Recursos hídricos: nascentes, sub bacias, qualidade da água; usos e outorgas; \n7. Vegetação: biomas, fitofisionomias, estágios de sucessão florestal, etc.; \n8. Fauna: ocorrência e espécies endêmicas, ameaçadas, exóticas, etc. de todos os grupos; \n9. Usos e cobertura da terra: cultivos, silvicultura, pastagens, mineração, urbano, etc; \n10. Focos de calor e incêndios florestais; \n11. Impactos ambientais: áreas degradadas, feições erosivas, áreas contaminadas, etc.; \n12. Patrimônio cultural, histórico e arqueológico; \n13. Edificações e infraestrutura: estradas, acessos, ferrovias, adutoras, linhas transmissão, etc.;\n\n[Página 7]\n14. Trilhas de visitação e atrativos turísticos potenciais: cachoeiras, cavernas, picos, mirantes, \npatrimônio, etc.; \n15. Situação fundiária, propriedades e CAR; \n16. Limites políticos: municípios, distritos, povoados, vilas, comunidades, etc.; \n17. Outras áreas protegidas: corredores ecológicos, áreas prioritárias para conservação, outras \nUCs, mosaicos, reservas da biosfera, sítios Ramsar, etc.; \n18. Planejamentos: zoneamentos, avaliação ambiental, planos diretores, etc.; \n19. Proposta de Zoneamento da UC: interno e zona de amortecimento (ZA); \n20. Situação fundiária da UC e de sua Zona de Amortecimento. \nOs mapas serão utilizados nas Oficinas de diagnóstico participativo, assim como na Oficina de Plano de \nManejo, auxiliando no planejamento do território da UC. Justifica-se assim, a necessidade de impressão \ndeste material. \nA sistematização das informações e dos dados secundários deverá compor uma cartilha de apresentação \nda UC a ser entregue pela Contratada, que conterá a ficha técnica da UC, a contextualização do processo \nde elaboração do Plano de Manejo, assim como, de maneira resumida e didática, a caracterização da área \nprotegida, apoiada por mapas temáticos entre outros como mapas com pontos de referências e lugares \nindicados com nomes popularmente chamados pela população local, sendo este o material de apoio a ser \nutilizado nas Oficinas prévias do Plano de Manejo. Solicita-se a construção de um mapa falado durante a \noficina, com painel interativo para melhor entendimento da população local. \nTerminada esta etapa, será elaborado o Guia do Participante. Trata-se do material que subsidiará as \ndiscussões que ocorrerão na Oficina de Plano de Manejo. Portanto, trata-se de uma das principais \nentregas da consultoria. \nApós a visita de reconhecimento deverá ser realizada uma reunião em que Equipe de Planejamento e \nContratada concluirão o processo de averiguação dos dados. Terminada esta etapa, será elaborado o Guia \ndo Participante. Trata-se do material que subsidiará as discussões que ocorrerão na Oficina de Plano de \nManejo. \nProduto 3 – Guia do Participante \nÉ muito importante que o Guia do Participante seja redigido em linguagem acessível. A partir da \naprovação da versão preliminar do guia do participante, a contratada deverá então finalizar sua \nelaboração contendo fotos, figuras, tabelas, gráficos e mapas realizando o layout e a diagramação. É \nfundamental que sejam desenvolvidos esquemas e ilustrações que facilitem a compreensão de todos os \nenvolvidos. \nO Guia deverá conter minimamente os seguintes itens: \n• \nAgenda da Oficina: descrição da programação da Oficina, por dia de atividade; \n• \nFicha Técnica da UC: quadro resumo com o perfil da UC, incluindo nome, endereço e outros dados \nde contato (e-mail, site etc.), área e perímetro, municípios abrangidos e respectivas áreas dentro \ndos limites da UC, unidade federativa onde se encontra, coordenadas geográficas de localização, \nbem como ato de criação e de alteração de limites, bioma, ato de criação do Conselho Consultivo \ne atividades desenvolvidas na UC pelo Órgão Gestor;\n\n[Página 8]\n• \nMapa de Localização da UC: identificação dos limites e territórios abrangidos; \n• \nCaracterização da UC: caracterização breve e objetiva dos aspectos ambientais, socioeconômicos \ne histórico-culturais da UC e seu entorno, importantes para subsidiar as discussões na Oficina. \nDevem ser destacadas as espécies ameaçadas, raras, endêmicas ou consideradas especiais pela \nUC por algum outro motivo (pressão de caça, por exemplo). Deve-se incluir, ainda, processos \ngeológicos ou paisagísticos importantes, serviços ambientais já identificados para a UC e as \nameaças existentes sobre a área. \n• \nDescrição sobre Plano de Manejo: descrição do objetivo da Oficina e contexto do processo de \nelaboração do Plano de Manejo na gestão da UC; \n• \nElementos do Plano de Manejo: relação dos elementos estratégicos do Plano de Manejo e etapas \nde elaboração do documento; \n• \nComponentes Fundamentais: \nI) Propósito da Unidade de Conservação: incluindo conceitos, subsídios e orientações para \na elaboração do propósito, elemento que define os motivos de criação da UC. \nII) Significância da Unidade de Conservação: incluindo conceitos, subsídios e orientações \npara a elaboração da significância, elemento que aborda a importância específica da UC \nno contexto global, nacional, regional e sistêmico. \nIII) Recursos e Valores Fundamentais: incluindo conceitos, subsídios e orientações para a \nelaboração dos recursos e valores fundamentais, elemento que apresenta os aspectos \n(ambiental, social, cultural, paisagístico etc.) mais importantes para a conservação e \nmanejo da UC. \n• \nComponentes Dinâmicos: \nI) Avaliação de Necessidades de Dados e Planejamento: incluindo conceitos, subsídios e \norientações para a avaliação de necessidade de dados e planejamento, elemento que \ncontempla a análise dos recursos e valores fundamentais (identificar condições, \ntendências e ameaças), a identificação de questões-chave (gargalos para a efetiva \nconsolidação da UC) e a proposição de necessidades prioritárias, baseada em critérios \ntécnicos. \nII) Subsídios para a Interpretação Ambiental: incluindo conceitos, subsídios e orientações \npara a elaboração dos subsídios para a interpretação ambiental, elemento que define os \ntemas interpretativos para o plano de interpretação, visando a sensibilização e a \naproximação com a sociedade. \n• \nComponentes Normativos: \nI) Atos Legais e Administrativos: incluindo conceitos, subsídios e orientações para a \nsistematização das normas legais vigentes para a UC, sejam de ordenamento jurídico, \nacordos formais, regramentos sobre usos e restrições da área e de seus recursos naturais \netc., além dos atos já identificados na etapa de diagnóstico. \nII) Zoneamento e Normas: incluindo proposições, conceitos, subsídios e orientações para \no estabelecimento das zonas que comporão a UC, a partir dos usos diferenciados e \nmanejo dos recursos naturais, com suas respectivas normas, considerando também a \ndefinição da zona de amortecimento e potenciais corredores ecológicos.\n\n[Página 9]\n• \nReferências; \n• \nApêndices (se necessário); \n• \nAnexos (se necessário). \n• \nAlém do conceito de cada elemento do Plano de Manejo, subsídios para a UC e orientações, o \ndocumento deverá trazer exemplos de outras UCs, a fim de facilitar a compreensão, além de \nexercícios a serem trabalhados pelos participantes da Oficina de Plano de Manejo. \nO item do Guia do Participante correspondente ao zoneamento não deverá conter o mapa de pré-\nzoneamento, mas sim a descrição das possíveis zonas para a UC, critérios de definição e a proposição de \nnormas para cada uma delas. \nAs páginas dos elementos textuais do Guia do Participante deverão dispor de espaços em branco para a \nrealização de anotações pelos participantes da Oficina de Plano de Manejo. \nDeverá apresentar o Guia participante de forma interativa, em formato de vídeo curto (no máximo 10 \nminutos) para melhor compreensão de todos os atores envolvidos na oficina. \nUma vez que o Guia esteja aprovado pelo Órgão Gestor, deverão ser impressos até 40 versões coloridas. \nA qualidade da impressão deverá ser suficiente para que mapas e demais itens gráficos sejam \nperfeitamente visíveis. E deverá ser disponibilizado também em formato digital, bem como o video \ninterativo. \nO material cartográfico também será entregue à equipe do Órgão Gestor para aprovação e \nposteriormente impresso em tamanho A2, sendo entregue ao menos 1 unidade de cada mapa \ndesenvolvido. Durante o Plano de Trabalho, poderão ser escolhidos os mapas que precisão ser impressos, \nreduzindo assim o desperdício de materiais e recursos. \nA aprovação final do produto será dada pela EP após o recebimento e verificação de conformidade dos \nmateriais impressos. \nProduto 4 – Oficina Participativa de Plano de Manejo \nA sistematização das informações que serão utilizadas no Plano de Manejo da UC deverá ocorrer nas \nOficinas de Plano de Manejo, momento em que serão construídos, de forma participativa, os \nComponentes Fundamentais, Dinâmicos e Normativos da área protegida, com base no conteúdo do Guia \ndo Participante e outros materiais disponibilizados durante a atividade. \nEsta Oficina tem como objetivo definir os elementos do Plano de Manejo: propósito, declarações de \nsignificância, recursos e valores fundamentais (RVF), questões-chave, avaliação dos RVF, definição e \npriorização das necessidades de dados e planejamento, zoneamento, atos legais e normas da Unidade de \nConservação. Recomenda-se a seguinte programação para as Oficinas: \nDia 1: \n• \nApresentação da caracterização da UC; \n• \nDiscutir e consolidar o propósito da Unidade, a partir dos resultados apresentados; \n• \nDiscutir e consolidar a significância da Unidade, a partir dos resultados apresentados; \n• \nDiscutir e consolidar os recursos e valores fundamentais da Unidade, a partir dos resultados \napresentados. \nDia 2: \n• \nDiscutir e consolidar os temas interpretativos da Unidade, a partir dos resultados apresentados;\n\n[Página 10]\n• \nDiscutir e consolidar o atlas da Unidade (entregue durante a caracterização), a partir das bases \ncartográficas e mapas temáticos; \n• \nDiscutir e analisar a necessidade de planejamento e dados sobre a Unidade, a partir dos resultados \napresentados. \nDia 3: \n• \nConsolidar a matriz de necessidade de planejamento e dados da Unidade de Conservação; \n• \nDiscutir sobre o zoneamento da Unidade, a partir da proposta preliminar apresentada, baseada \nna consolidação das análises das bases cartográficas; \n• \nConsolidar o zoneamento da Unidade de Conservação. \nDia 4: \n• \nDiscussão sobre as normas de cada zona definida; \n• \nConsolidação das normas de cada zona da Unidade de Conservação; \n• \nDiscussão sobre as normas gerais da Unidade de Conservação. \nDia 5: \n• \nConsolidação das normas gerais da Unidade de Conservação. \nAjustes na programação poderão surgir durante a discussão dos produtos anteriores, sobretudo durante \na elaboração do Plano de Trabalho. \nAs Oficinas serão moderadas pela Contratada, contando com ao menos 04 (quatro) profissionais com \nexperiência em moderação: O coordenador, 01 (Hum) facilitador gráfico, 01 (Hum) relator e 01 (hum) \nassessoria jurídica. Além disso, a Equipe de Planejamento indicará 03 (três) integrantes do Órgão Gestor \npara auxiliar a equipe da Contratada. \nA Contratada deverá disponibilizar os materiais de apoio porventura necessários para os trabalhos, tais \ncomo textos, figuras, mapas, notebooks, tarjetas, flip-charts, folhas, apontador laser, pincéis e cartolinas, \nalém das cópias impressas dos mapas temáticos elaborados na Etapa 2, sendo uma cópia de cada mapa, \nos quais deverão ser impressos coloridos, em papel sulfite, tamanho A1. \nDeverá a Contratada, ainda, disponibilizar a cada participante uma cópia colorida do pré-zoneamento \nelaborado, impresso em papel sulfite, tamanho A4, para apoiar as discussões referentes ao zoneamento \nda UC. A Contratada, através de 01 profissional contratado, realizará a relatoria e os registros em imagens \n(fotos e vídeos) da Oficina, visando o aproveitamento do material para a elaboração da versão preliminar \ndo Plano de Manejo. \nO profissional com experiência em facilitação gráfica fará o acompanhamento e registro dos trabalhos em \ndesenvolvimento. Suas tarefas incluem a elaboração de painéis ilustrativos, sistematização visual em \ntempo real, com registro das ideias, acontecimentos, falas e decisões mais significativos/representativos \nda Oficina. \nA Oficina de Plano de Manejo será realizada no município que integra a área do PE a ser definido pela \ncontratada e a Equipe de Planejamento SEMA/MT, devendo ocorrer em um período de até 05 (cinco) dias, \ncom carga horária máxima de 06 (seis) horas por dia, com a previsão de até 40 (quarenta) participantes, \nincluindo os profissionais da Contratada, a Equipe de Planejamento, o Grupo de Trabalho do Conselho, \npodendo chegar a 7 (sete) dias, caso necessário.\n\n[Página 11]\nA lista dos participantes que representarão os diferentes atores presentes na Unidade de Conservação \nserá definida pela contratada em conjunto com a Equipe de Planejamento/SEMA, cabendo a contratada \nelaborar e distribuir os convites. \nA Oficina deverá contar com a participação de toda a equipe-chave da Contratada, que deverá custear as \ndespesas operacionais de seus profissionais contratados e equipe de planejamento do órgão gestor, \nincluindo deslocamento, hospedagem e alimentação. \nSerão de responsabilidade da contratada, a mobilização e o fornecimento de transporte, hospedagem e \nalimentação (lanches e refeições) aos participantes definidos nas Oficinas prévias e outros convidados, ao \nConselho Gestor, assim como à Equipe de Planejamento/SEMA; o credenciamento e controle de \nfrequência dos participantes; montagem e entrega de kit da Oficina, contendo o Guia do Participante, \ncrachá e caneta esferográfica; a definição do local, dias e horários da Oficina. Além disso, a organização \nda infraestrutura e recursos/materiais necessários, tais como salas e equipamentos de projeção. \nA Equipe de Planejamento/SEMA poderá auxiliar na execução das atividades da Oficina, conforme acordo \nprévio com a Contratada. \nO produto que encerra esta etapa do Plano de Manejo será o relatório da Oficina, incluindo a descrição \ndas atividades ocorridas, os registros fotográficos e de presença, os pontos de discussão que precisarão \nser detalhados posteriormente e os encaminhamentos. Além disso, deverá ser anexado neste produto os \nmateriais desenvolvidos pela facilitação gráfica. \nProduto 5 – Versão Preliminar do Plano de Manejo \nDeverá ser realizada uma reunião entre a Equipe de Planejamento/SEMA e a Contratada para definir o \nconteúdo do plano de manejo a partir dos registros realizados na Oficina. \nDe modo provisório, pode-se assumir que a versão preliminar do Plano de Manejo conterá \naproximadamente os seguintes conteúdo: \n• \nResumo sobre a SEMA/MT (criação, finalidade e papel em relação às UCs estaduais); \n• \nIntrodução; \n• \nHistórico do Plano de Manejo; \n• \nFicha Técnica da UC; \n• \nMapa de Localização da UC; \n• \nCaracterização da UC (de forma resumida); \n• \nParte 1 - Componentes Fundamentais: \nI) Propósito da Unidade de Conservação; \nII) Declarações de Significância; \nIII) Recursos e Valores Fundamentais (RVF). \n• \nParte 2 - Componentes Dinâmicos: \nI) Avaliação de Necessidades de Dados e Planejamento: \na) Análise dos recursos e valores fundamentais; \nb) Identificação de questões-chave; e \nc) Priorização das necessidades de dados e de planejamento.\n\n[Página 12]\nII) Subsídios para a Interpretação Ambiental. \n• \nParte 3 - Componentes Normativos: \nI) Atos Legais e Administrativos; \nII) Zoneamento e Normas; \nIII) Normas Gerais. \n• \nReferências; \n• \nGlossário; \n• \nApêndices; \n• \nAnexos. \nReferências bibliográficas: deverão ser apresentadas todas as referências bibliográficas citadas ao longo \ndo estudo ambiental segundo normatização específica. \nNo glossário deverão ser inseridas todas as palavras consideradas desconhecidas e/ou estrangeiras \ncitadas no documento, acompanhadas de seus respectivos significados, de modo a facilitar o \nentendimento dos leitores finais. \nConforme as informações adquiridas durante o processo de elaboração do Plano de Manejo, a Contratada \ndeverá incluir como apêndices do documento, por exemplo, listas consolidadas de fauna e flora \nidentificadas na UC, contendo os nomes científicos e comuns das espécies, a identificação daquelas \nespecialmente protegidas ou sob algum grau de ameaça, assim como a descrição das fontes utilizadas. \nEste produto conterá ainda todos os mapas e outras ilustrações necessárias ao seu entendimento, como \nmapa da UC e municípios de inserção, do zoneamento, bem como quadros, gráficos, fotografias e outras \nilustrações pertinentes. O relatório terá que estar revisado quanto ao português e à gramática vigente \n(incluindo o novo acordo ortográfico), antes da emissão e da sua entrega ao Órgão Gestor, sem \npendências. Embora seja uma versão preliminar, o produto deverá ser entregue com revisão ortográfica, \nformatação, etc. \nApós a aprovação do Órgão Gestor, a versão preliminar do Plano de Manejo será encaminhada para todos \nos participantes da Oficina de Plano de Manejo para a procuradoria da SEMA para análise e contribuições. \nA contratada cuidará desta etapa de distribuição do documento e coleta de manifestações das partes \nenvolvidas na Oficina de Plano de Manejo. \nPara a versão preliminar deverão ser cumpridas as seguintes etapas e produtos em relação ao apoio \njurídico, com a presença de uma assessoria Jurídica (tanto para Oficina quanto para versões do Plano de \nManejo): \nMinuta Final do Plano de Manejo completo com anexos e Resumo Executivo para encaminhamento à \nProcuradoria do órgão ambiental: 1 ) minuta final do plano de manejo para encaminhamento à \nProcuradoria e outros setores e órgãos competentes, incluindo anexos jurídicos pertinentes, tais como \nFeedback da Procuradoria sobre a Minuta Preliminar do Plano de Manejo; 2) Consulta ao Conselho da UC; \n3) Relatório e endereçamento dos questionamentos vindos da Consulta ao Conselho da UC; Revisão da \nminuta do Plano de Manejo para incorporar questionamentos da Consulta ao Conselho da UC quando \nnecessário e Reenvio para Procuradoria; 4) Reunião de Aprovação; 5) Minuta para Publicação do Plano de \nManejo.\n\n[Página 13]\nProduto 6 – Versão final do Plano de Manejo \nA Contratada deverá incorporar sugestões e comentários feitos pelas partes envolvidas na análise da \nversão preliminar do Plano de Manejo (produto 5), o que levará à análise e aprovação técnica e jurídica \ndo Plano. \nO Órgão Gestor receberá as contribuições, avaliará a pertinência e repassará os ajustes à Contra\n...[truncado para limite de contexto JSON]"
+}

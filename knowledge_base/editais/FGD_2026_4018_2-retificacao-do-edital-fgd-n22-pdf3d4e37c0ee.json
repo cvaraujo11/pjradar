@@ -1,0 +1,226 @@
+{
+  "id": 4018,
+  "entity": "FGD",
+  "year": "2026",
+  "axis": "AMBIENTAL_CAATINGA",
+  "modality": "PJ",
+  "status_window": "ABERTO_OU_PRAZO_NOV_DEZ_2026",
+  "score": 5.7,
+  "title": "ACESSAR - 📃 Clique aqui",
+  "filename": "2-retificacao-do-edital-fgd-n22-pdf3d4e37c0ee256e474b65a8bc2695a214c70f47388346416737f11db6673e5308fe1f74b9575d03487f44fad55a26bf027c8416650.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FGD/2026/2-retificacao-do-edital-fgd-n22-pdf3d4e37c0ee256e474b65a8bc2695a214c70f47388346416737f11db6673e5308fe1f74b9575d03487f44fad55a26bf027c8416650.pdf",
+  "source_url": "https://fgduque.org.br/komunixmnt/editais/2-retificacao-do-edital-fgd-n22-pdf3d4e37c0ee256e474b65a8bc2695a214c70f47388346416737f11db6673e5308fe1f74b9575d03487f44fad55a26bf027c8416650c86c4f62695587875cdc3af.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:46:41",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "18/12/2026",
+    "all_dates_mentioned": [
+      "08/09/2026",
+      "10/08/2026",
+      "11/09/2026",
+      "12/08/2026",
+      "14/09/2026",
+      "15/09/2026",
+      "16/09/2026",
+      "17/09/2026",
+      "18/09/2026",
+      "18/12/2026",
+      "19/08/2026",
+      "21/09/2026",
+      "22/09/2026",
+      "24/08/2026",
+      "24/09/2026",
+      "25/09/2026",
+      "26/08/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "[Página 1]\n2ª RETIFICAÇÃO DO EDITAL FGD Nº 022/2026\nPROCESSO SELETIVO PARA O PROJETO: SELO AZUL AMBIENTAL\nSELEÇÃO DE EMPRESAS JUNIORES DA UFERSA\nO Projeto Selo Azul Ambiental, por meio da Fundação Guimarães \nDuque – FGD, torna pública a presente 2ª RETIFICAÇÃO DO EDITAL \nFGD Nº 022/2026, referente ao Processo Seletivo para Seleção de \nEmpresas Juniores da Universidade Federal Rural do Semi-Árido – \nUFERSA, para prestação de serviços técnicos de apoio à execução do \nProjeto Selo Azul Ambiental.\nConsiderando a necessidade de readequação do cronograma do \nprocesso seletivo, compatibilização das agendas institucionais \ndos membros envolvidos nas etapas de avaliação e \norganização das atividades subsequentes, fica alterado o item \n10 – DO CRONOGRAMA, nos termos desta Retificação.\nA alteração objetiva assegurar tempo adequado para a conclusão das \netapas de análise e avaliação, preservando a regularidade, a \ntransparência e a adequada condução do processo seletivo.\nPermanecem válidas e inalteradas todas as etapas já concluídas, \ninclusive a publicação do Edital, o período de inscrições e o prazo \nexcepcional para complementação e/ou regularização documental \nestabelecido na 1ª Retificaçã",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Etapa",
+          "Responsável",
+          "Data/Período"
+        ],
+        [
+          "Publicação do Edital",
+          "FGD / Coordenação do Projeto",
+          "10/08/2026"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Av. Francisco Mota, 572, Campus UFERSA, Bairro: Presidente Costa e Silva, Mossoró/RN - CEP: 59.625-900"
+        ],
+        [
+          "Fone/Fax (84) 3312-0503 – E-mail: fgd@fgduque.org.br"
+        ],
+        [
+          "CNPJ: 08.350.241/0001-72 – Insc. Municipal: 006.299-5 – Insc. Estadual: Isenta"
+        ],
+        [
+          "Utilidade Pública: Lei Municipal no 1.538/01 e Lei Estadual no 7.982/01"
+        ],
+        [
+          "Fundação de Apoio à Universidade Federal Rural do Semi-Árido – UFERSA"
+        ],
+        [
+          "Registro de Credenciamento MEC/MCT no 091/2023, em 04/07/2023."
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Período de inscrição via formulário do Anexo VIII",
+          "Empresas Juniores interessadas",
+          "12/08/2026 a 19/08/2026"
+        ],
+        [
+          "Prazo excepcional para complementação e/ou regularização de documentos e certidões",
+          "Empresas Juniores inscritas",
+          "24/08/2026 a 26/08/2026"
+        ],
+        [
+          "Análise documental, análise de capacidade técnica e avaliação classificatória da Planilha Orçamentária",
+          "Banca avaliadora / FGD",
+          "08/09/2026 a 11/09/2026"
+        ],
+        [
+          "Entrevista técnica ou apresentação institucional obrigatória",
+          "Empresas Juniores homologadas / Banca avaliadora",
+          "14/09/2026 a 15/09/2026"
+        ],
+        [
+          "Publicação do resultado preliminar",
+          "FGD / Coordenação do Projeto",
+          "16/09/2026"
+        ],
+        [
+          "Interposição de recursos",
+          "Empresas Juniores participantes",
+          "17/09/2026"
+        ],
+        [
+          "Análise dos recursos",
+          "Banca avaliadora",
+          "18/09/2026"
+        ],
+        [
+          "Publicação do resultado final",
+          "FGD / Coordenação do Projeto",
+          "21/09/2026"
+        ],
+        [
+          "Assinatura do instrumento jurídico",
+          "FGD / Empresas selecionadas",
+          "22/09/2026 a 24/09/2026"
+        ],
+        [
+          "Início da execução das atividades",
+          "Empresas Juniores contratadas",
+          "A partir de 25/09/2026"
+        ],
+        [
+          "Entrega dos produtos finais",
+          "Empresas Juniores contratadas",
+          "18/12/2026"
+        ],
+        [
+          "Envio de relatório final e prestação de contas, quando aplicável",
+          "Empresas Juniores contratadas",
+          "Até 30 dias após o encerramento das atividades"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Av. Francisco Mota, 572, Campus UFERSA, Bairro: Presidente Costa e Silva, Mossoró/RN - CEP: 59.625-900"
+        ],
+        [
+          "Fone/Fax (84) 3312-0503 – E-mail: fgd@fgduque.org.br"
+        ],
+        [
+          "CNPJ: 08.350.241/0001-72 – Insc. Municipal: 006.299-5 – Insc. Estadual: Isenta"
+        ],
+        [
+          "Utilidade Pública: Lei Municipal no 1.538/01 e Lei Estadual no 7.982/01"
+        ],
+        [
+          "Fundação de Apoio à Universidade Federal Rural do Semi-Árido – UFERSA"
+        ],
+        [
+          "Registro de Credenciamento MEC/MCT no 091/2023, em 04/07/2023."
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Av. Francisco Mota, 572, Campus UFERSA, Bairro: Presidente Costa e Silva, Mossoró/RN - CEP: 59.625-900"
+        ],
+        [
+          "Fone/Fax (84) 3312-0503 – E-mail: fgd@fgduque.org.br"
+        ],
+        [
+          "CNPJ: 08.350.241/0001-72 – Insc. Municipal: 006.299-5 – Insc. Estadual: Isenta"
+        ],
+        [
+          "Utilidade Pública: Lei Municipal no 1.538/01 e Lei Estadual no 7.982/01"
+        ],
+        [
+          "Fundação de Apoio à Universidade Federal Rural do Semi-Árido – UFERSA"
+        ],
+        [
+          "Registro de Credenciamento MEC/MCT no 091/2023, em 04/07/2023."
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "Av. Francisco Mota, 572, Campus UFERSA, Bairro: Presidente Costa e Silva, Mossoró/RN - CEP: 59.625-900"
+        ],
+        [
+          "Fone/Fax (84) 3312-0503 – E-mail: fgd@fgduque.org.br"
+        ],
+        [
+          "CNPJ: 08.350.241/0001-72 – Insc. Municipal: 006.299-5 – Insc. Estadual: Isenta"
+        ],
+        [
+          "Utilidade Pública: Lei Municipal no 1.538/01 e Lei Estadual no 7.982/01"
+        ],
+        [
+          "Fundação de Apoio à Universidade Federal Rural do Semi-Árido – UFERSA"
+        ],
+        [
+          "Registro de Credenciamento MEC/MCT no 091/2023, em 04/07/2023."
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\n2ª RETIFICAÇÃO DO EDITAL FGD Nº 022/2026\nPROCESSO SELETIVO PARA O PROJETO: SELO AZUL AMBIENTAL\nSELEÇÃO DE EMPRESAS JUNIORES DA UFERSA\nO Projeto Selo Azul Ambiental, por meio da Fundação Guimarães \nDuque – FGD, torna pública a presente 2ª RETIFICAÇÃO DO EDITAL \nFGD Nº 022/2026, referente ao Processo Seletivo para Seleção de \nEmpresas Juniores da Universidade Federal Rural do Semi-Árido – \nUFERSA, para prestação de serviços técnicos de apoio à execução do \nProjeto Selo Azul Ambiental.\nConsiderando a necessidade de readequação do cronograma do \nprocesso seletivo, compatibilização das agendas institucionais \ndos membros envolvidos nas etapas de avaliação e \norganização das atividades subsequentes, fica alterado o item \n10 – DO CRONOGRAMA, nos termos desta Retificação.\nA alteração objetiva assegurar tempo adequado para a conclusão das \netapas de análise e avaliação, preservando a regularidade, a \ntransparência e a adequada condução do processo seletivo.\nPermanecem válidas e inalteradas todas as etapas já concluídas, \ninclusive a publicação do Edital, o período de inscrições e o prazo \nexcepcional para complementação e/ou regularização documental \nestabelecido na 1ª Retificação.\n1. ALTERAÇÃO DO ITEM 10 – DO CRONOGRAMA\nOnde se lê:\nO cronograma estabelecido no Quadro 1 da 1ª Retificação do Edital \nFGD nº 022/2026.\nLeia-se:\n10.1 O processo seletivo observará o cronograma atualizado constante \ndo Quadro 1 desta 2ª Retificação, permanecendo inalteradas as etapas \njá concluídas.\nQUADRO 1 – CRONOGRAMA ATUALIZADO\nEtapa\nResponsável\nData/Período\nPublicação do Edital\nFGD / \nCoordenação do \nProjeto\n10/08/2026\nAv. Francisco Mota, 572, Campus UFERSA, Bairro: Presidente Costa e Silva, Mossoró/RN - CEP: 59.625-900\nFone/Fax (84) 3312-0503 – E-mail: fgd@fgduque.org.br\nCNPJ: 08.350.241/0001-72 – Insc. Municipal: 006.299-5 – Insc. Estadual: Isenta\nUtilidade Pública: Lei Municipal no 1.538/01 e Lei Estadual no 7.982/01\nFundação de Apoio à Universidade Federal Rural do Semi-Árido – UFERSA\nRegistro de Credenciamento MEC/MCT no 091/2023, em 04/07/2023.\n\n[Página 2]\nPeríodo de inscrição via \nformulário do Anexo VIII\nEmpresas \nJuniores \ninteressadas\n12/08/2026 a \n19/08/2026\nPrazo excepcional para \ncomplementação e/ou \nregularização de documentos \ne certidões\nEmpresas \nJuniores inscritas\n24/08/2026 a \n26/08/2026\nAnálise documental, \nanálise de capacidade \ntécnica e avaliação \nclassificatória da Planilha \nOrçamentária\nBanca \navaliadora / FGD\n08/09/2026 a \n11/09/2026\nEntrevista técnica ou \napresentação \ninstitucional obrigatória\nEmpresas \nJuniores \nhomologadas / \nBanca avaliadora\n14/09/2026 a \n15/09/2026\nPublicação do resultado \npreliminar\nFGD / \nCoordenação do \nProjeto\n16/09/2026\nInterposição de recursos\nEmpresas \nJuniores \nparticipantes\n17/09/2026\nAnálise dos recursos\nBanca avaliadora\n18/09/2026\nPublicação do resultado \nfinal\nFGD / \nCoordenação do \nProjeto\n21/09/2026\nAssinatura do \ninstrumento jurídico\nFGD / Empresas \nselecionadas\n22/09/2026 a \n24/09/2026\nInício da execução das \natividades\nEmpresas \nJuniores \ncontratadas\nA partir de \n25/09/2026\nEntrega dos produtos \nfinais\nEmpresas \nJuniores \ncontratadas\n18/12/2026\nEnvio de relatório final e \nprestação de contas, quando \naplicável\nEmpresas \nJuniores \ncontratadas\nAté 30 dias após \no encerramento \ndas atividades\nAv. Francisco Mota, 572, Campus UFERSA, Bairro: Presidente Costa e Silva, Mossoró/RN - CEP: 59.625-900\nFone/Fax (84) 3312-0503 – E-mail: fgd@fgduque.org.br\nCNPJ: 08.350.241/0001-72 – Insc. Municipal: 006.299-5 – Insc. Estadual: Isenta\nUtilidade Pública: Lei Municipal no 1.538/01 e Lei Estadual no 7.982/01\nFundação de Apoio à Universidade Federal Rural do Semi-Árido – UFERSA\nRegistro de Credenciamento MEC/MCT no 091/2023, em 04/07/2023.\n\n[Página 3]\n2. DAS ETAPAS JÁ CONCLUÍDAS\n2.1 Permanecem válidas e integralmente preservadas as inscrições \nrealizadas no período originalmente estabelecido no Edital FGD nº \n022/2026.\n2.2 \nPermanecem igualmente válidos os documentos e \ncomplementações apresentados pelas Empresas Juniores durante o \nprazo estabelecido na 1ª Retificação.\n2.3 A presente Retificação não implica reabertura de inscrições, \napresentação de novas propostas ou ingresso de novas \nEmpresas Juniores no processo seletivo.\n2.4 Não será necessária a reapresentação de documentos já \nregularmente encaminhados, salvo eventual diligência específica da \nbanca avaliadora ou da Fundação Guimarães Duque – FGD, nos termos \ndo Edital.\n3. DA READEQUAÇÃO DO CRONOGRAMA\n3.1 A alteração das datas tem por finalidade compatibilizar as etapas \nde avaliação, entrevistas, apreciação de eventuais recursos e demais \nprocedimentos administrativos necessários à adequada conclusão do \nprocesso seletivo.\n3.2 As Empresas Juniores participantes deverão observar as novas \ndatas estabelecidas nesta Retificação, especialmente quanto à \nrealização da entrevista técnica ou apresentação institucional \nobrigatória e aos prazos para eventual interposição de recurso.\n3.3 Informações adicionais relativas aos horários das entrevistas serão \ncomunicadas diretamente às Empresas Juniores habilitadas por meio \ndos canais oficiais utilizados no processo seletivo.\n4. DAS DEMAIS DISPOSIÇÕES\nPermanecem inalteradas e em pleno vigor todas as demais \ndisposições, critérios, condições, exigências e anexos do Edital \nFGD nº 022/2026 e da 1ª Retificação que não tenham sido \nexpressamente modificados por esta 2ª Retificação.\nMossoró/RN, 31 de agosto, de 2026.\nAv. Francisco Mota, 572, Campus UFERSA, Bairro: Presidente Costa e Silva, Mossoró/RN - CEP: 59.625-900\nFone/Fax (84) 3312-0503 – E-mail: fgd@fgduque.org.br\nCNPJ: 08.350.241/0001-72 – Insc. Municipal: 006.299-5 – Insc. Estadual: Isenta\nUtilidade Pública: Lei Municipal no 1.538/01 e Lei Estadual no 7.982/01\nFundação de Apoio à Universidade Federal Rural do Semi-Árido – UFERSA\nRegistro de Credenciamento MEC/MCT no 091/2023, em 04/07/2023.\n\n[Página 4]\nBLAKE CHARLES DINIZ MARQUES\nCoordenação do Projeto Selo Azul Ambiental\nALINE LIDIANE BATISTA\nFundação Guimarães Duque – FGD\nAv. Francisco Mota, 572, Campus UFERSA, Bairro: Presidente Costa e Silva, Mossoró/RN - CEP: 59.625-900\nFone/Fax (84) 3312-0503 – E-mail: fgd@fgduque.org.br\nCNPJ: 08.350.241/0001-72 – Insc. Municipal: 006.299-5 – Insc. Estadual: Isenta\nUtilidade Pública: Lei Municipal no 1.538/01 e Lei Estadual no 7.982/01\nFundação de Apoio à Universidade Federal Rural do Semi-Árido – UFERSA\nRegistro de Credenciamento MEC/MCT no 091/2023, em 04/07/2023. \nALINE LIDIANE \nBATISTA:0565\n2424400\nAssinado de forma digital \npor ALINE LIDIANE \nBATISTA:05652424400 \nDados: 2026.08.31 \n11:47:31 -03'00'"
+}

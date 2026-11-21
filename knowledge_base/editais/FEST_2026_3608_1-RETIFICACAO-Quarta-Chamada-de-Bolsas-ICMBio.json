@@ -1,0 +1,89 @@
+{
+  "id": 3608,
+  "entity": "FEST",
+  "year": "2026",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "INDEFINIDO",
+  "status_window": "RECENTE_2026",
+  "score": 70.6,
+  "title": "1-RETIFICACAO-Quarta-Chamada-de-Bolsas-ICMBio-Edital-1.pdf",
+  "filename": "1-RETIFICACAO-Quarta-Chamada-de-Bolsas-ICMBio-Edital-1.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FEST/2026/1-RETIFICACAO-Quarta-Chamada-de-Bolsas-ICMBio-Edital-1.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:00",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "2026",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "[Página 1]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.gefterrestre@funbio.org.br \nEDITAL Nº 003/2026 FEST – “Projeto Estratégias de Conservação, Restauração e \nManejo para a Biodiversidade da Caatinga, Pampa e Pantanal” - GEF Terrestre \n \nQUARTA CHAMADA DE BOLSAS DE PESQUISA – ICMBIO \n \n1ª RETIFICAÇÃO \n \nA Fundação Espírito-Santense de Tecnologia (FEST), por meio de sua superintendência, torna pública a \npresente retificação à chamada para a concessão de bolsas de auxílio e fomento à pesquisa e \nao \ndesenvolvimento \ntecnológico \nno \nâmbito \ndo \nProjeto \nEstratégias \nde \nConservação, \nRestauração e Manejo para a Biodiversidade da Caatinga, Pampa e Pantanal - GEF Terrestre, \nvisando \nalterar \no \nconteúdo \nrelativo \nà \nvaga \n404-TICs-B \n-CGPEQ-COMOB, \nna \nseção \n\"Qualificação mínima exigida e requisitos da vaga\", nos anexos I e II da Chamada, nos \ntermos aqui estabelecidos. \n \n \nOnde se lê: “Qualificação mínima exigida e requisitos da vaga: \"Graduação em Geografia, \nEngenharia Cartográfica, Engenharia Ambiental, Agronomia, Gestão Ambiental e Análise e \nDesenvolvimento de Sistemas...\",” \n \n \nLeia-se: \n“\"Graduação \nem \nGeografia, \nEngenha",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "EDITAL Nº 003/2026 FEST – “Projeto Estratégias de Conservação, Restauração e"
+        ],
+        [
+          "Manejo para a Biodiversidade da Caatinga, Pampa e Pantanal” - GEF Terrestre"
+        ],
+        [
+          "QUARTA CHAMADA DE BOLSAS DE PESQUISA – ICMBIO"
+        ],
+        [
+          "1ª RETIFICAÇÃO"
+        ],
+        [
+          "A Fundação Espírito-Santense de Tecnologia (FEST), por meio de sua superintendência, torna pública a"
+        ],
+        [
+          "presente retificação à chamada para a concessão de bolsas de auxílio e fomento à pesquisa e"
+        ],
+        [
+          "ao desenvolvimento tecnológico no âmbito do Projeto Estratégias de Conservação,"
+        ],
+        [
+          "Restauração e Manejo para a Biodiversidade da Caatinga, Pampa e Pantanal - GEF Terrestre,"
+        ],
+        [
+          "visando alterar o conteúdo relativo à vaga 404-TICs-B -CGPEQ-COMOB, na seção"
+        ],
+        [
+          "\"Qualificação mínima exigida e requisitos da vaga\", nos anexos I e II da Chamada, nos"
+        ],
+        [
+          "termos aqui estabelecidos."
+        ],
+        [
+          "Onde se lê: “Qualificação mínima exigida e requisitos da vaga: \"Graduação em Geografia,"
+        ],
+        [
+          "Engenharia Cartográfica, Engenharia Ambiental, Agronomia, Gestão Ambiental e Análise e"
+        ],
+        [
+          "Desenvolvimento de Sistemas...\",”"
+        ],
+        [
+          "Leia-se: “\"Graduação em Geografia, Engenharia Cartográfica, Engenharia Ambiental,"
+        ],
+        [
+          "Agronomia, Gestão Ambiental ou Análise e Desenvolvimento de Sistemas... \".”."
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.gefterrestre@funbio.org.br \nEDITAL Nº 003/2026 FEST – “Projeto Estratégias de Conservação, Restauração e \nManejo para a Biodiversidade da Caatinga, Pampa e Pantanal” - GEF Terrestre \n \nQUARTA CHAMADA DE BOLSAS DE PESQUISA – ICMBIO \n \n1ª RETIFICAÇÃO \n \nA Fundação Espírito-Santense de Tecnologia (FEST), por meio de sua superintendência, torna pública a \npresente retificação à chamada para a concessão de bolsas de auxílio e fomento à pesquisa e \nao \ndesenvolvimento \ntecnológico \nno \nâmbito \ndo \nProjeto \nEstratégias \nde \nConservação, \nRestauração e Manejo para a Biodiversidade da Caatinga, Pampa e Pantanal - GEF Terrestre, \nvisando \nalterar \no \nconteúdo \nrelativo \nà \nvaga \n404-TICs-B \n-CGPEQ-COMOB, \nna \nseção \n\"Qualificação mínima exigida e requisitos da vaga\", nos anexos I e II da Chamada, nos \ntermos aqui estabelecidos. \n \n \nOnde se lê: “Qualificação mínima exigida e requisitos da vaga: \"Graduação em Geografia, \nEngenharia Cartográfica, Engenharia Ambiental, Agronomia, Gestão Ambiental e Análise e \nDesenvolvimento de Sistemas...\",” \n \n \nLeia-se: \n“\"Graduação \nem \nGeografia, \nEngenharia \nCartográfica, \nEngenharia \nAmbiental, \nAgronomia, Gestão Ambiental ou Análise e Desenvolvimento de Sistemas... \".”. \n \nVitória – ES, 22 de janeiro de 2026. \n \n \n \nARMANDO BIONDO FILHO \nSUPERINTENDENTE \n \nAssinado digitalmente por ARMANDO \nBIONDO FILHO:37671740730\nDN: C=BR, O=ICP-Brasil, \nOU=videoconferencia, \nOU=11717421000154, OU=Secretaria \nda Receita Federal do Brasil - RFB, \nOU=ARLIDERSIS, OU=RFB e-CPF A3, \nCN=ARMANDO BIONDO FILHO:\n37671740730\nRazão: Eu sou o autor deste documento\nLocalização: sua localização de \nassinatura aqui\nData: 2026-01-22 16:29:46\nFoxit PhantomPDF Versão: 9.7.1\nARMANDO \nBIONDO \nFILHO:\n3767174073\n0"
+}

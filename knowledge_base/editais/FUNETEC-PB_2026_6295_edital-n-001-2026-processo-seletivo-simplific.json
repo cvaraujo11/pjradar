@@ -1,0 +1,472 @@
+{
+  "id": 6295,
+  "entity": "FUNETEC-PB",
+  "year": "2026",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PF_BOLSA_DTI",
+  "status_window": "RECENTE_2026",
+  "score": 20.0,
+  "title": "14/08/2026 EDITAL Nº 001/2026 - PROCESSO SELETIVO SIMPLIFICADO PARA CADASTRO DE BOLSISTAS PARA ATUAÇÃO NO PROJETO SERTÃO",
+  "filename": "edital-n-001-2026-processo-seletivo-simplificado-para-cadastro-de-bolsistas-para-atua-o-no-projeto-sert-o-vivo-semeando-resili-ncia-clim-tic.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNETEC-PB/2026/edital-n-001-2026-processo-seletivo-simplificado-para-cadastro-de-bolsistas-para-atua-o-no-projeto-sert-o-vivo-semeando-resili-ncia-clim-tic.pdf",
+  "source_url": "https://www.funetec.org.br/editais/baixar/9f96241ea2dd18eb4152b563f86aae35_1261.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:07",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 6500.0,
+    "max_value_formatted": "R$ 6.500,00",
+    "all_values_mentioned": [
+      "R$ 6.500,00",
+      "R$ 4.000,00"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "14/09/2026",
+    "all_dates_mentioned": [
+      "01/09/2026",
+      "02/09/2026",
+      "04/09/2026",
+      "05/09/2026",
+      "08/09/2026",
+      "14/08/2026",
+      "14/09/2026",
+      "15/08/2026",
+      "16/08/2026",
+      "17/08/2026",
+      "18/08/2026",
+      "23/08/2026",
+      "24/08/2026",
+      "26/08/2026",
+      "27/08/2026",
+      "28/08/2026",
+      "31/08/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "[Página 1]\nEDITAL Nº 001/2026 – EDITAL SERTÃO VIVO – FUNETEC-PB \nPágina 1 de 20 \nFUNDAÇÃO DE EDUCAÇÃO TECNOLÓGICA E CULTURAL DA PARAÍBA – \nFUNETEC-PB \nSECRETARIA DE ESTADO DO MEIO AMBIENTE E SUSTENTABILIDADE – \nSEMAS/PB \nEDITAL Nº 001/2026 – EDITAL SERTÃO VIVO \n \nPROCESSO SELETIVO SIMPLIFICADO PARA CADASTRO DE BOLSISTAS PARA \nATUAÇÃO NO PROJETO SERTÃO VIVO – SEMEANDO RESILIÊNCIA CLIMÁTICA \nEM COMUNIDADES RURAIS DO NORDESTE (PSVPB) \nA Fundação de Educação Tecnológica e Cultural da Paraíba – FUNETEC-PB, fundação de direito \nprivado, sem fins lucrativos, torna pública a abertura de inscrições do presente Processo Seletivo \nSimplificado para cadastro de bolsistas destinados à execução de atividades técnicas especializadas \nno âmbito do Projeto Sertão Vivo – Semeando Resiliência Climática em Comunidades Rurais do \nNordeste (PSVPB), no âmbito da Unidade de Gestão do Projeto (UGP/SIU) da Secretaria de Estado \ndo Meio Ambiente e Sustentabilidade – SEMAS/PB, em conformidade com o Termo de Referência \n(Processo PBDOC nº SEM-PRC-2026/00237, Dispensa nº 022/2026) e com o disposto no art. 75, \ninciso XV, da Lei nº 14.133/2021. \n1. DAS DISPOSIÇÕES PRELIMINARES \n1.1. O presente Processo Seletivo",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 3,
+      "rows": [
+        [
+          "",
+          "Código",
+          "",
+          "",
+          "Perfil",
+          "",
+          "",
+          "Qtd.",
+          "",
+          ""
+        ],
+        [
+          "P01",
+          "",
+          "",
+          "Especialista em Aquisições",
+          "",
+          "",
+          "1",
+          "",
+          "",
+          "R$ 6.500,00"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "",
+          "Código",
+          "",
+          "",
+          "Perfil",
+          "",
+          "",
+          "Qtd.",
+          "",
+          ""
+        ],
+        [
+          "P02",
+          "",
+          "",
+          "Assistente de Aquisições",
+          "",
+          "",
+          "1",
+          "",
+          "",
+          "R$ 4.000,00"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "",
+          "Código",
+          "",
+          "",
+          "Perfil",
+          "",
+          "",
+          "Qtd.",
+          "",
+          ""
+        ],
+        [
+          "P03",
+          "",
+          "",
+          "Especialista em Gestão Financeira",
+          "",
+          "",
+          "1",
+          "",
+          "",
+          "R$ 6.500,00"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "",
+          "Código",
+          "",
+          "",
+          "Perfil",
+          "",
+          "",
+          "Qtd.",
+          "",
+          ""
+        ],
+        [
+          "P04",
+          "",
+          "",
+          "Especialista em Gestão do Conhecimento e Comunicação",
+          "",
+          "",
+          "1",
+          "",
+          "",
+          "R$ 6.500,00"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "",
+          "Código",
+          "",
+          "",
+          "Perfil",
+          "",
+          "",
+          "Qtd.",
+          "",
+          ""
+        ],
+        [
+          "P05",
+          "",
+          "",
+          "Assistente de Gestão do Conhecimento e Comunicação",
+          "",
+          "",
+          "1",
+          "",
+          "",
+          "R$ 4.000,00"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "",
+          "Código",
+          "",
+          "",
+          "Perfil",
+          "",
+          "",
+          "Qtd.",
+          "",
+          ""
+        ],
+        [
+          "P06",
+          "",
+          "",
+          "Especialista em Monitoramento e Avaliação",
+          "",
+          "",
+          "1",
+          "",
+          "",
+          "R$ 6.500,00"
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "rows": [
+        [
+          "",
+          "Código",
+          "",
+          "",
+          "Perfil",
+          "",
+          "",
+          "Qtd.",
+          "",
+          ""
+        ],
+        [
+          "P07",
+          "",
+          "",
+          "Assistente em Monitoramento e Avaliação",
+          "",
+          "",
+          "1",
+          "",
+          "",
+          "R$ 4.000,00"
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "rows": [
+        [
+          "",
+          "Código",
+          "",
+          "",
+          "Perfil",
+          "",
+          "",
+          "Qtd.",
+          "",
+          ""
+        ],
+        [
+          "P08",
+          "",
+          "",
+          "Especialista em Agrossilvicultura e Produção Resiliente",
+          "",
+          "",
+          "1",
+          "",
+          "",
+          "R$ 6.500,00"
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "rows": [
+        [
+          "",
+          "Código",
+          "",
+          "",
+          "Perfil",
+          "",
+          "",
+          "Qtd.",
+          "",
+          ""
+        ],
+        [
+          "P09",
+          "",
+          "",
+          "Assistente de Agrossilvicultura e Produção Resiliente",
+          "",
+          "",
+          "1",
+          "",
+          "",
+          "R$ 4.000,00"
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "rows": [
+        [
+          "",
+          "Código",
+          "",
+          "",
+          "Perfil",
+          "",
+          "",
+          "Qtd.",
+          "",
+          ""
+        ],
+        [
+          "P10",
+          "",
+          "",
+          "Especialista em Juventude, Gênero e Comunidades Tradicionais",
+          "",
+          "",
+          "1",
+          "",
+          "",
+          "R$ 6.500,00"
+        ]
+      ]
+    },
+    {
+      "page": 10,
+      "rows": [
+        [
+          "",
+          "Etapa I",
+          "",
+          "",
+          "Critério de avaliação",
+          "",
+          "",
+          "Pontuação",
+          "",
+          ""
+        ],
+        [
+          "I",
+          "",
+          "",
+          "Experiência profissional comprovada na área do perfil, além do tempo mínimo exigido no item 4 deste Edital",
+          "",
+          "",
+          "0,5 ponto por semestre completo comprovado",
+          "",
+          "",
+          "3,0"
+        ],
+        [
+          "I",
+          "",
+          "",
+          "Cursos de aperfeiçoamento, especialização, mestrado ou doutorado correlatos ao perfil",
+          "",
+          "",
+          "0,5 ponto por certificação apresentada",
+          "",
+          "",
+          "1,0"
+        ],
+        [
+          "I",
+          "",
+          "",
+          "Experiência em projetos financiados por organismos internacionais, políticas públicas de desenvolvimento rural, ambiental ou social",
+          "",
+          "",
+          "0,25 ponto por experiência comprovada",
+          "",
+          "",
+          "1,0"
+        ],
+        [
+          "TOTAL PARCIAL",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "5,0"
+        ],
+        [
+          "",
+          "Etapa II",
+          "",
+          "",
+          "Critério de avaliação",
+          "",
+          "",
+          "Pontuação",
+          "",
+          ""
+        ],
+        [
+          "II",
+          "",
+          "",
+          "Conhecimentos técnicos específicos do perfil pretendido",
+          "",
+          "",
+          "Avaliação da banca",
+          "",
+          "",
+          "2,0"
+        ],
+        [
+          "II",
+          "",
+          "",
+          "Comunicação, capacidade de articulação institucional e aderência ao perfil de atitudes e habilidades do bolsista descrito no Termo de Referência do projeto",
+          "",
+          "",
+          "Avaliação da banca",
+          "",
+          "",
+          "2,0"
+        ],
+        [
+          "II",
+          "",
+          "",
+          "Disponibilidade, motivação e alinhamento com os objetivos do Projeto Sertão Vivo",
+          "",
+          "",
+          "Avaliação da banca",
+          "",
+          "",
+          "1,0"
+        ],
+        [
+          "",
+          "TOTAL GERAL",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nEDITAL Nº 001/2026 – EDITAL SERTÃO VIVO – FUNETEC-PB \nPágina 1 de 20 \nFUNDAÇÃO DE EDUCAÇÃO TECNOLÓGICA E CULTURAL DA PARAÍBA – \nFUNETEC-PB \nSECRETARIA DE ESTADO DO MEIO AMBIENTE E SUSTENTABILIDADE – \nSEMAS/PB \nEDITAL Nº 001/2026 – EDITAL SERTÃO VIVO \n \nPROCESSO SELETIVO SIMPLIFICADO PARA CADASTRO DE BOLSISTAS PARA \nATUAÇÃO NO PROJETO SERTÃO VIVO – SEMEANDO RESILIÊNCIA CLIMÁTICA \nEM COMUNIDADES RURAIS DO NORDESTE (PSVPB) \nA Fundação de Educação Tecnológica e Cultural da Paraíba – FUNETEC-PB, fundação de direito \nprivado, sem fins lucrativos, torna pública a abertura de inscrições do presente Processo Seletivo \nSimplificado para cadastro de bolsistas destinados à execução de atividades técnicas especializadas \nno âmbito do Projeto Sertão Vivo – Semeando Resiliência Climática em Comunidades Rurais do \nNordeste (PSVPB), no âmbito da Unidade de Gestão do Projeto (UGP/SIU) da Secretaria de Estado \ndo Meio Ambiente e Sustentabilidade – SEMAS/PB, em conformidade com o Termo de Referência \n(Processo PBDOC nº SEM-PRC-2026/00237, Dispensa nº 022/2026) e com o disposto no art. 75, \ninciso XV, da Lei nº 14.133/2021. \n1. DAS DISPOSIÇÕES PRELIMINARES \n1.1. O presente Processo Seletivo Simplificado será regido por este Edital e executado pela \nFUNETEC-PB, sob a supervisão da Unidade de Gestão do Projeto Sertão Vivo (UGP/SIU) e da \nSecretaria de Estado do Meio Ambiente e Sustentabilidade (SEMAS/PB). \n1.2. O Projeto Sertão Vivo – PCRP é iniciativa estruturante voltada à adaptação às mudanças \nclimáticas, à promoção da resiliência socioambiental e ao fortalecimento da agricultura familiar \nno Semiárido paraibano, executado no âmbito de contrato firmado com o Banco Nacional de \nDesenvolvimento Econômico e Social (BNDES) e com recursos do Fundo Internacional de \nDesenvolvimento Agrícola (FIDA). \n1.3. O presente Edital destina-se ao cadastro e à seleção de bolsistas de nível superior para atuação \nem 10 (dez) perfis profissionais, distribuídos em 4 (quatro) áreas temáticas, conforme detalhado \nno item 3 deste Edital. \n1.4. O processo seletivo dar-se-á para o recrutamento imediato dos(as) bolsistas necessários(as) ao \ninício das atividades do Projeto e, simultaneamente, para a formação de cadastro de reserva por \nperfil, nos termos do item 10.3 deste Edital \n1.5. A bolsa concedida não gera, sob nenhuma hipótese, vínculo empregatício, estatutário ou de \nqualquer outra natureza entre o bolsista e a FUNETEC-PB, a SEMAS/PB, o Estado da Paraíba \nou quaisquer organismos financiadores do Projeto.\n\n[Página 2]\nEDITAL Nº 001/2026 – EDITAL SERTÃO VIVO – FUNETEC-PB \nPágina 2 de 20 \n1.6. O prazo de vigência da bolsa é de 12 (doze) meses, contados da assinatura do Termo de \nCompromisso, podendo ser prorrogado conforme a vigência e as necessidades do Projeto Sertão \nVivo, respeitado o limite legal aplicável. \n1.7. As atividades serão realizadas na sede administrativa da SEMAS/PB, situada na Av. Presidente \nEpitácio Pessoa, nº 4161, bairro Miramar, João Pessoa/PB, na nova sede que será indicada \ntambém no Município de João Pessoa, bem como nas localidades abrangidas pelo Projeto Sertão \nVivo, compreendendo 157 (cento e cinquenta e sete) municípios do Semiárido paraibano, \ndistribuídos em 14 (quatorze) dos 15 (quinze) territórios rurais do Estado, conforme a demanda \nde cada perfil. \n1.8. Ao efetuar sua inscrição, o(a) candidato(a) declara estar ciente do conteúdo deste Processo \nSeletivo Simplificado e acata, na íntegra, as suas disposições. \n1.9. Não será cobrada nenhuma taxa de inscrição neste processo seletivo, sendo, portanto, gratuito. \n1.10. Este processo seletivo não é concurso público, uma vez que é promovido por instituição de \ndireito privado, sem fins lucrativos. \n2. DA DIVULGAÇÃO \n2.1. O processo seletivo acontecerá exclusivamente de forma on-line, por meio do site \nhttps://funetec.org.br/, onde serão disponibilizadas todas as informações necessárias à realização \nda seleção, sendo de inteira responsabilidade do(a) candidato(a) o acompanhamento das \ndivulgações e publicações relativas a este processo. \n2.2. Ao participar desta seleção, o(a) candidato(a) torna-se ciente e concorda com a divulgação \npública de seu nome, classificação, pontuação e demais dados referentes ao processo seletivo, nos \ntermos da Lei nº 13.709/2018 (LGPD). \n2.3. Dúvidas e informações poderão ser encaminhadas exclusivamente para o e-mail: \nselecaosertaovivo@funetec.com \n3. DAS VAGAS, DOS PERFIS E DAS ATRIBUIÇÕES \n3.1. O presente Processo Seletivo Simplificado destina-se ao provimento de 10 (dez) vagas de \nbolsista, distribuídas em 10 (dez) perfis profissionais, organizados em 4 (quatro) áreas temáticas, \nconforme quadros a seguir. Cada perfil constitui lote autônomo de seleção, sendo o(a) candidato(a) \nlivre para se inscrever em até dois perfis, desde que atenda aos requisitos específicos de cada um. \n3.2. Requisitos comuns a todos os perfis: \n● Formação acadêmica: Graduação Superior Plena e/ou Superior Tecnológica, em Instituição de \nEnsino reconhecida pelo Ministério da Educação (MEC), na área de formação desejável indicada \nem cada Área temática; \n● Disponibilidade para participar de viagens e atividades de campo nos municípios abrangidos pelo \nProjeto, quando demandado;\n\n[Página 3]\nEDITAL Nº 001/2026 – EDITAL SERTÃO VIVO – FUNETEC-PB \nPágina 3 de 20 \n● Disponibilidade para participar de reuniões, capacitações, oficinas e atividades correlatas \npromovidas pela equipe do Projeto; \n● Não possuir vínculo de parentesco, cônjuge ou companheiro(a) com dirigente do contratante, do \nFiscal ou do Gestor do contrato, nos termos do art. 48, parágrafo único, da Lei nº 14.133/2021; \n● Não ter sido desligado(a) da FUNETEC-PB há menos de 6 (seis) meses. \n3.3. Atribuições gerais do(a) bolsista selecionado(a): \n● Executar o plano de trabalho definido para o perfil, sob a supervisão da Coordenação do Projeto \ne da UGP/SIU; \n● Efetuar a realização das atividades em perfeitas condições, no prazo e no local indicados pela \nAdministração; \n● Atender prontamente às exigências da Administração inerentes ao objeto deste Edital; \n● Comunicar à Coordenação do Projeto, no prazo máximo de 24 (vinte e quatro) horas que antecede \no prazo de entrega, os motivos que impossibilitem o cumprimento do prazo previsto, com a devida \ncomprovação; \n● Manter, durante toda a vigência da bolsa, as condições de habilitação e qualificação exigidas neste \nEdital; \n● Apresentar relatórios periódicos de atividades, conforme modelo constante do Anexo V; \n● Guardar sigilo sobre todas as informações obtidas em decorrência da execução das atividades; \n● Zelar pelo cumprimento das políticas de integridade, antifraude, anticorrupção e de combate ao \nassédio e à exploração e abuso sexual do FIDA, descritas no item 9 deste Edital. \nÁREA 01 – GESTÃO ADMINISTRATIVA E FINANCEIRA \nDesenvolvimento de estudos, pesquisas aplicadas, monitoramento, sistematização de informações e \napoio técnico especializado relacionados à gestão administrativa, orçamentária e financeira do Projeto \nSertão Vivo, visando ao aperfeiçoamento dos processos de gestão e à produção de conhecimento \ntécnico. Formação desejável em Administração, Ciências Contábeis, Economia, Direito, Gestão \nPública, Engenharia e áreas afins. \nPERFIL P01 – ESPECIALISTA EM AQUISIÇÕES \nCódigo \nPerfil \nQtd. \nValor mensal \n(bolsa) \nP01 \nEspecialista em Aquisições \n1 \nR$ 6.500,00 \nExperiência anterior exigida: 05 (cinco) anos de experiência em atividades relacionadas a \ncompras públicas. \nConhecimentos específicos: Desenvolvimento de atividades voltadas a pesquisa aplicada e análise \ntécnica de processos de gestão administrativa, orçamentária e financeira no setor público; legislação \naplicável às aquisições públicas; planejamento estratégico; gestão de projetos; estudos sobre compras\n\n[Página 4]\nEDITAL Nº 001/2026 – EDITAL SERTÃO VIVO – FUNETEC-PB \nPágina 4 de 20 \ne contratos públicos; sistematização documental; comunicação institucional; logística; produção de \nrelatórios técnicos; monitoramento de procedimentos administrativos; e áreas afins. \nPERFIL P02 – ASSISTENTE DE AQUISIÇÕES \nCódigo \nPerfil \nQtd. \nValor mensal \n(bolsa) \nP02 \nAssistente de Aquisições \n1 \nR$ 4.000,00 \nExperiência anterior exigida: 02 (dois) anos de experiência em atividades relacionadas a compras \npúblicas. \nConhecimentos específicos: Desenvolvimento de atividades em apoio técnico, pesquisa aplicada, \nlevantamento e sistematização de informações relacionadas aos processos administrativos, \norçamentários e de aquisições públicas nas áreas da gestão administrativa, orçamentária e financeira \nno setor público; conhecimento da legislação pública para aquisição de bens e serviços; planejamento \nestratégico e elaboração de metas institucionais; gestão de projetos; legislações aplicadas à \nadministração pública; processos de compras e contratos públicos; gestão de pessoas; gestão \ndocumental; comunicação institucional; logística; e áreas afins. \nPERFIL P03 – ESPECIALISTA EM GESTÃO FINANCEIRA \nCódigo \nPerfil \nQtd. \nValor mensal \n(bolsa) \nP03 \nEspecialista em Gestão Financeira \n1 \nR$ 6.500,00 \nExperiência anterior exigida: 05 (cinco) anos de experiência em atividades relacionadas a \noperações financeiras e contábeis públicas. \nConhecimentos específicos: Desenvolvimento de atividades como pesquisa aplicada e análise \ntécnica de procedimentos de gestão orçamentária e financeira no setor público; legislação financeira \ne orçamentária; contabilidade aplicada ao setor público; planejamento financeiro; gestão de projetos; \nacompanhamento técnico de processos de pagamento e contratos; sistematização documental; \nelaboração de relatórios técnicos e indicadores; e áreas afins. \nÁREA 02 – GESTÃO DO CONHECIMENTO, MONITORAMENTO E AVALIAÇÃO \nDesenvolvimento de atividades de estudos, pesquisas aplicadas, monitoramento, avaliação e \nsistematização de informações relacionadas às ações de comunicação, gestão do conhecimento (GC), \nmonitoramento e avaliação do Projeto Sertão Vivo, incluindo o apoio técnico à elaboração e \nimplementação das estratégias de gestão do conhecimento dos subprojetos e dos planos de \ncomunicação. Formação desejável em Administração, Economia, Gestão Pública, Comunicação \nSocial, Jornalismo, Psicologia, Ciências Sociais, Design, Marketing, Relações Públicas, Arquitetura, \nEngenharia, Engenharia Ambiental, Biologia, Geografia, Engenharia Florestal, Gestão Ambiental e \náreas afins.\n\n[Página 5]\nEDITAL Nº 001/2026 – EDITAL SERTÃO VIVO – FUNETEC-PB \nPágina 5 de 20 \nPERFIL P04 – ESPECIALISTA EM GESTÃO DO CONHECIMENTO E COMUNICAÇÃO \nCódigo \nPerfil \nQtd. \nValor mensal \n(bolsa) \nP04 \nEspecialista em Gestão do Conhecimento e \nComunicação \n1 \nR$ 6.500,00 \nExperiência anterior exigida: 05 (cinco) anos de experiência em atividades relacionadas a gestão \nde projetos e gestão do conhecimento e comunicação. \nConhecimentos específicos: Desenvolvimento de pesquisa aplicada atividades de comunicação, \ninstrumentos e políticas públicas ambientais; educação ambiental e mobilização social; \ngeotecnologias; planejamento e execução de projetos e programas; gestão participativa e governança \nterritorial; sustentabilidade; capacidade de comunicação e articulação com equipes, agricultores \nfamiliares e organizações; conhecimento sobre políticas públicas de desenvolvimento rural e social; \nconhecimento da formulação e execução de planos de comunicação e gestão do conhecimento; \nmanejo de áreas degradadas, reflorestamento e práticas de convivência com o semiárido; \nagroecologia, comunicação institucional, relacionamento interinstitucional; e áreas afins. \nPERFIL P05 – ASSISTENTE DE GESTÃO DO CONHECIMENTO E COMUNICAÇÃO \nCódigo \nPerfil \nQtd. \nValor mensal \n(bolsa) \nP05 \nAssistente de Gestão do Conhecimento e \nComunicação \n1 \nR$ 4.000,00 \nExperiência anterior exigida: 02 (dois) anos de experiência em atividades relacionadas a gestão \nde projetos e gestão do conhecimento e comunicação. \nConhecimentos específicos: Desenvolvimento de pesquisa aplicada atividades de avaliação e \nmonitoramento de projetos, instrumentos e políticas públicas de desenvolvimento rural e social; \ndomínio na utilização de tecnologia de sistemas de informação gerencial; educação ambiental e \nmobilização social; geotecnologias; planejamento e execução de projetos e programas; gestão \nparticipativa e governança territorial; sustentabilidade; capacidade de comunicação e articulação com \nequipes, agricultores familiares e organizações; conhecimento sobre políticas públicas de \ndesenvolvimento rural e social; conhecimento da formulação e execução de planos de comunicação \ne gestão do conhecimento; manejo de áreas degradadas, reflorestamento e práticas de convivência \ncom o semiárido; agroecologia, comunicação institucional, relacionamento interinstitucional; e áreas \nafins. \nPERFIL P06 – ESPECIALISTA EM MONITORAMENTO E AVALIAÇÃO \nCódigo \nPerfil \nQtd. \nValor mensal \n(bolsa) \nP06 \nEspecialista em Monitoramento e Avaliação \n1 \nR$ 6.500,00 \nExperiência anterior exigida: 05 (cinco) anos de experiência em atividades relacionadas a gestão \nde projetos com foco em monitoramento e avaliação. \nConhecimentos específicos: Desenvolvimento de pesquisa aplicada a atividades nas áreas de \nplanejamento, implementação e operação de sistemas de monitoramento e avaliação de projetos;\n\n[Página 6]\nEDITAL Nº 001/2026 – EDITAL SERTÃO VIVO – FUNETEC-PB \nPágina 6 de 20 \ndefinição de indicadores, acompanhamento e execução de metas físicas, financeiras, socioambientais \ne de impacto climático e social; instrumentos e políticas públicas ambientais; análise de dados; gestão \nparticipativa e governança territorial; sustentabilidade; capacidade de comunicação e articulação com \nequipes, agricultores familiares e organizações; conhecimento sobre políticas públicas de \ndesenvolvimento rural e social; tecnologias sociais e práticas de convivência com o semiárido; \nagroecologia, e áreas afins. \nPERFIL P07 – ASSISTENTE EM MONITORAMENTO E AVALIAÇÃO \nCódigo \nPerfil \nQtd. \nValor mensal \n(bolsa) \nP07 \nAssistente em Monitoramento e Avaliação \n1 \nR$ 4.000,00 \nExperiência anterior exigida: 02 (dois) anos de experiência em atividades relacionadas a gestão \nde projetos com foco em monitoramento e avaliação. \nConhecimentos específicos: Desenvolvimento de pesquisa aplicada a atividades nas áreas de \nplanejamento, implementação e operação de sistemas de monitoramento e avaliação de projetos; \ndefinição de indicadores, acompanhamento e execução de metas físicas, financeiras, socioambientais \ne de impacto climático; instrumentos e políticas públicas ambientais; análise de dados; gestão \nparticipativa e governança territorial; sustentabilidade; capacidade de comunicação e articulação com \nequipes, agricultores familiares e organizações; conhecimento sobre políticas públicas de \ndesenvolvimento rural e social; tecnologias sociais e práticas de convivência com o semiárido; \nagroecologia, e áreas afins. \nÁREA 03 – AGROSSILVICULTURA E PRODUÇÃO RESILIENTE \nDesenvolvimento de estudos, pesquisas aplicadas, monitoramento, avaliação e sistematização de \ninformações relacionadas ao planejamento, implementação e acompanhamento de sistemas \nprodutivos resilientes e tecnologias sociais no âmbito do Projeto Sertão Vivo. Formação desejável \nem Agronomia, Engenharia Florestal, Agroecologia, Ciências Agrárias, Biologia, Geografia, \nEngenharia Ambiental, Gestão Ambiental e áreas afins. \nPERFIL P08 – ESPECIALISTA EM AGROSSILVICULTURA E PRODUÇÃO \nRESILIENTE \nCódigo \nPerfil \nQtd. \nValor mensal \n(bolsa) \nP08 \nEspecialista em Agrossilvicultura e Produção \nResiliente \n1 \nR$ 6.500,00 \nExperiência anterior exigida: 05 (cinco) anos de experiência em atividades relacionadas à \nagricultura familiar com foco em implementação de tecnologias sociais e sistemas de produção \nresiliente. \nConhecimentos específicos: Desenvolvimento de atividades de pesquisa aplicada nas áreas de \nplanejamento, implantação e acompanhamento de Sistemas Agroflorestais (SAFs) e práticas \nprodutivas resilientes ao clima no Semiárido; manejo sustentável da caatinga e restauração produtiva \nde áreas degradadas; tecnologias sociais de produção e uso eficiente da água; agroecologia, \nagricultura familiar e convivência com o semiárido; capacitação de técnicos e agricultores familiares;\n\n[Página 7]\nEDITAL Nº 001/2026 – EDITAL SERTÃO VIVO – FUNETEC-PB \nPágina 7 de 20 \nintegração entre produção, conservação ambiental e geração de renda; monitoramento de resultados \nprodutivos e ambientais; capacidade de atuação em campo, comunicação e articulação com \ncomunidades rurais, organizações sociais e equipes técnicas; conhecimento sobre políticas públicas \nde desenvolvimento rural, ambiental e climático; sustentabilidade e adaptação às mudanças do clima. \nPERFIL P09 – ASSISTENTE DE AGROSSILVICULTURA E PRODUÇÃO RESILIENTE \nCódigo \nPerfil \nQtd. \nValor mensal \n(bolsa) \nP09 \nAssistente de Agrossilvicultura e Produção \nResiliente \n1 \nR$ 4.000,00 \nExperiência anterior exigida: 02 (dois) anos de experiência em atividades relacionadas à \nagricultura familiar com foco em implementação de tecnologias sociais e sistemas de produção \nresiliente. \nConhecimentos específicos: Desenvolvimento de pesquisa aplicada para desenvolver atividades nas \náreas de planejamento, implantação e acompanhamento de Sistemas Agroflorestais (SAFs) e práticas \nprodutivas resilientes ao clima no Semiárido; manejo sustentável da caatinga e restauração produtiva \nde áreas degradadas; tecnologias sociais de produção e uso eficiente da água; agroecologia, \nagricultura familiar e convivência com o semiárido; capacitação de técnicos e agricultores familiares; \nintegração entre produção, conservação ambiental e geração de renda; monitoramento de resultados \nprodutivos e ambientais; capacidade de atuação em campo, comunicação e articulação com \ncomunidades rurais, organizações sociais e equipes técnicas; conhecimento sobre políticas públicas \nde desenvolvimento rural, ambiental e climático; sustentabilidade e adaptação às mudanças do clima. \nÁREA 04 – JUVENTUDE, GÊNERO E COMUNIDADES TRADICIONAIS \nDesenvolvimento de estudos, pesquisas aplicadas, monitoramento, avaliação e sistematização de \ninformações voltados à promoção da inclusão social e produtiva de mulheres, jovens e povos e \ncomunidades tradicionais no âmbito do Projeto Sertão Vivo, com apoio técnico ao desenvolvimento \ndas ações previstas no Projeto. Formação desejável em Ciências Sociais, Serviço Social, Psicologia, \nPedagogia, Antropologia, Comunicação Social, Gestão Pública, Direito, Desenvolvimento Rural e \náreas afins. \nPERFIL P10 – ESPECIALISTA EM JUVENTUDE, GÊNERO E COMUNIDADES \nTRADICIONAIS \nCódigo \nPerfil \nQtd. \nValor mensal \n(bolsa) \nP10 \nEspecialista em Juventude, Gênero e Comunidades \nTradicionais \n1 \nR$ 6.500,00 \nExperiência anterior exigida: 05 (cinco) anos de experiência em atividades e/ou projetos \nrelacionados à agricultura familiar ou que contemplem iniciativas de inclusão de públicos \nprioritários. \nConhecimentos específicos: Conhecimento em pesquisa aplicada, monitoramento, avaliação e \nsistematização de informações voltadas à inclusão social, produtiva e territorial de mulheres, jovens\n\n[Página 8]\nEDITAL Nº 001/2026 – EDITAL SERTÃO VIVO – FUNETEC-PB \nPágina 8 de 20 \ne povos e comunidades tradicionais; planejamento e implementação de estratégias de equidade de \ngênero e fortalecimento da juventude rural; metodologias participativas e educação popular; \nmediação social e articulação comunitária; promoção de processos formativos e de protagonismo \nsocial; monitoramento de indicadores sociais e de equidade; conhecimento sobre direitos humanos, \npolíticas públicas sociais e de desenvolvimento rural; atuação em contextos territoriais vulneráveis; \ncapacidade de diálogo intercultural, escuta qualificada e comunicação com comunidades tradicionais, \nagricultores familiares e organizações locais; sustentabilidade social e fortalecimento da governança \nterritorial. \n4. DOS REQUISITOS DE ACESSO \n4.1. São requisitos para participação neste Processo Seletivo Simplificado, além dos previstos no item \n3.2: \n● Ser maior de 18 (dezoito) anos; \n● Possuir a formação acadêmica exigida para o perfil pretendido, devidamente concluída e \ncomprovada por diploma ou certificado de conclusão de curso reconhecido pelo MEC; \n● Comprovar o tempo mínimo de experiência profissional exigido para o perfil pretendido, \nconforme indicado nos quadros do item 3; \n● Não incorrer nas hipóteses de impedimento previstas neste Edital. \n5. DAS INSCRIÇÕES \n5.1. As inscrições são gratuitas e deverão ser realizadas exclusivamente por meio de envio de \ndocumentação para o e-mail selecaosertaovivo@funetec.com, com o assunto \"Inscrição Edital \nnº 001/2026 – EDITAL SERTÃO VIVO – Perfil [código do perfil]\", no período estabelecido \nno cronograma constante do item 10 deste Edital. \n5.2. O(a) candidato(a) deverá anexar, em arquivo único, em formato PDF, os seguintes documentos, \nna ordem a seguir: \n● a) Formulário de inscrição preenchido (Anexo I); \n● b) Currículo Lattes ou currículo profissional atualizado, acompanhado de documentos \ncomprobatórios da experiência e formação declaradas; \n● c) Cópia do diploma ou certificado de conclusão do curso exigido, devidamente registrado; \n● d) Cópia de documento de identidade oficial com foto e CPF; \n● e) Comprovante de residência atualizado; \n● f) Comprovantes de experiência profissional (declarações, certidões, contratos, carteira de \ntrabalho ou documento equivalente) compatíveis com o perfil pretendido; \n● g) Termo de Ciência e Concordância com o Edital, devidamente assinado.\n\n[Página 9]\nEDITAL Nº 001/2026 – EDITAL SERTÃO VIVO – FUNETEC-PB \nPágina 9 de 20 \n5.3. Somente será permitida a inscrição em mais de um perfil se o(a) candidato(a) enviar \ndocumentação específica e completa para cada perfil pretendido, em mensagens de e-mail \ndistintas. \n5.4. Não será permitido, em nenhuma hipótese, o envio de documentação complementar àquela \napresentada no ato da inscrição. \n5.5. Serão eliminados, sem direito a recurso, os(as) candidatos(as) cuja inscrição estiver incompleta, \nilegível, fora do prazo ou que não comprove os requisitos mínimos exigidos para o perfil \npretendido. \n5.6. A FUNETEC-PB não se responsabilizará por inscrições não recebidas em decorrência de falhas \ntécnicas, de comunicação ou de responsabilidade exclusiva do(a) candidato(a). \n6. DA SELEÇÃO E DOS CRITÉRIOS DE AVALIAÇÃO \n6.1. A seleção deverá fundamentar-se na qualificação técnica, na experiência comprovada e na \ncompatibilidade do perfil profissional com as atividades a serem desenvolvidas, assegurando \nampla publicidade, isonomia e observância aos princípios da legalidade, impessoalidade, \nmoralidade, publicidade e eficiência, a ser realizada pela contratada e equipe técnica do projeto a \npartir da análise curricular, entrevista e seleção final. \n6.2. O processo seletivo será composto por 2 (duas) etapas, ambas de caráter eliminatório e \nclassificatório: \n● Etapa I – Análise Curricular e Documental; \n● Etapa II – Entrevista. \n6.3. A Etapa I consiste na verificação do cumprimento dos requisitos obrigatórios e na pontuação dos \ntítulos e da experiência profissional comprovada, conforme o Quadro de Pontuação constante \ndo Anexo III. \n6.4. Serão convocados(as) para a Etapa II os(as) candidatos(as) melhor classificados(as) na Etapa I, \nem número a ser definido pela Comissão de Seleção. \n6.5. A Etapa II será realizada por comissão de avaliadores formada por representantes da FUNETEC-\nPB, da Coordenação do Projeto e, quando aplicável, da SEMAS/PB, podendo ocorrer de forma \npresencial ou remota, por videoconferência, conforme definido na convocação. \nLocal/forma da entrevista: [A DEFINIR PELA COORDENAÇÃO DO PROJETO] \n6.6. A classificação final resultará da soma dos pontos obtidos na Etapa I e na Etapa II, conforme o \nQuadro de Pontuação a seguir.\n\n[Página 10]\nEDITAL Nº 001/2026 – EDITAL SERTÃO VIVO – FUNETEC-PB \nPágina 10 de 20 \nEtapa I \nCritério de avaliação \nPontuação \nMáximo \nI \nExperiência profissional comprovada na área do perfil, \nalém do tempo mínimo exigido no item 4 deste Edital \n0,5 ponto \npor \nsemestre \ncompleto \ncomprovado \n3,0 \nI \nCursos de aperfeiçoamento, especialização, mestrado ou \ndoutorado correlatos ao perfil \n0,5 ponto \npor \ncertificação \napresentada \n1,0 \nI \nExperiência em projetos financiados por organismos \ninternacionais, políticas públicas de desenvolvimento \nrural, ambiental ou social \n0,25 ponto \npor \nexperiência \ncomprovada \n1,0 \nTOTAL PARCIAL \n5,0 \nEtapa II \nCritério de avaliação \nPontuação \nMáximo \nII \nConhecimentos técnicos específicos do perfil pretendido \nAvaliação \nda banca \n2,0 \nII \nComunicação, capacidade de articulação institucional e \naderência ao perfil de atitudes e habilidades do bolsista \ndescrito no Termo de Referência do projeto \nAvaliação \nda banca \n2,0 \nII \nDisponibilidade, motivação e alinhamento com os \nobjetivos do Projeto Sertão Vivo \nAvaliação \nda banca \n1,0 \nTOTAL GERAL \n10,0 \n \n6.7. Serão eliminados(as) do processo seletivo os(as) candidatos(as) que não comparecerem à \nentrevista na data e horário designados, não cabendo segunda chamada. \n7. DOS CRITÉRIOS DE DESEMPATE \nEm caso de igualdade de pontuação final entre candidatos(as) para o mesmo perfil, o desempate \nobservará, sucessivamente: \n● a) Maior tempo de experiência profissional comprovada na área do perfil pretendido; \n● b) Candidato(a) de maior idade. \n8. DOS RECURSOS \n8.1. É assegurado ao(à) candidato(a) o direito de interpor recurso contra o resultado de cada etapa do \nprocesso seletivo, no prazo estabelecido no cronograma constante do item 10.\n\n[Página 11]\nEDITAL Nº 001/2026 – EDITAL SERTÃO VIVO – FUNETEC-PB \nPágina 11 de 20 \n8.2. Os recursos deverão ser encaminhados, por escrito, ao e-mail selecaosertaovivo@funetec.com, \nconforme modelo constante do Anexo II, não sendo aceitos recursos apresentados fora do prazo \nou por outro meio. \n8.3. A interposição de recurso não permite o envio de documentação complementar, sendo restrita à \nreavaliação do material previamente apresentado. \n8.4. Os recursos serão julgados pela Comissão de Seleção, e o resultado será divulgado no site \nhttps://funetec.org.br/, conforme cronograma deste Edital. \n9. DA POLÍTICA ANTIFRAUDE, ANTICORRUPÇÃO E DE COMBATE AO ASSÉDIO E \nÀ EXPLORAÇÃO E ABUSO SEXUAL \n9.1. Em cumprimento à Política do Fundo Internacional de Desenvolvimento Agrícola (FIDA) sobre \nPrevenção de Fraude e Corrupção em suas Atividades e Operações, todos os(as) candidatos(as) e \nbolsistas selecionados(as) deverão observar os mais elevados padrões de ética e integridade, sendo \nvedada a prática de atos fraudulentos, corruptos, colusivos, coercitivos ou obstrutivos em qualquer \netapa deste processo seletivo. \n9.2. O(a) candidato(a) convocado(a) para assinatura do Termo de Compromisso deverá preencher e \napresentar o Formulário de Autocertificação constante do Anexo VI, atestando a inexistência de \ncondenações, sanções administrativas, suspensões ou conflitos de interesse que o(a) impeçam de \nparticipar de atividades financiadas pelo FIDA. \n9.3. É estritamente proibida a utilização de recursos, bens ou serviços relacionados ao Projeto para \nfins ilícitos, inclusive lavagem de dinheiro ou financiamento ao terrorismo, nos termos da Política \ndo FIDA de Prevenção à Lavagem de Dinheiro e ao Financiamento do Terrorismo. \n9.4. Todos os(as) participantes deverão observar integralmente a Política do FIDA sobre Prevenção \ne Resposta ao Assédio Sexual e à Exploração e Abuso Sexual, sendo obrigatória a comunicação \nimediata de qualquer incidente relacionado ao tema ocorrido durante a execução da bolsa. \n9.5. O descumprimento das disposições deste item poderá resultar na desclassificação do(a) \ncandidato(a), na rescisão do Termo de Compromisso e na aplicação das demais medidas cabíveis, \nsem prejuízo de eventual comunicação ao FIDA e aos órgãos de controle. \n9.6. Todos os participantes deste processo de seleção, deverão observar os mais elevados padrões de \nética e integridade, conforme estabelecido no Manual de Implementação do Projeto (MIP). \n9.7. São consideradas práticas proibidas: práticas corruptas, fraudulentas, colusivas, coercitivas e \nobstrutivas, conforme definidas na referida política. A ocorrência de qualquer dessas práticas \npoderá resultar na desclassificação do candidato, na invalidação do processo de seleção ou na \naplicação de sanções, inclusive a declaração de inelegibilidade para participar de futuras \natividades financiadas ou gerenciadas pelo FIDA. \n9.8. Os participantes deverão cooperar integralmente com eventuais investigações conduzidas pelo \nFIDA, incluindo o fornecimento de informações, documentos e acesso a registros relacionados \nao processo competitivo. Também deverão declarar previamente quaisquer penalidades ou\n\n[Página 12]\nEDITAL Nº 001/2026 – EDITAL SERTÃO VIVO – FUNETEC-PB \nPágina 12 de 20 \ncondenações relevantes, bem como comissões ou taxas pagas a terceiros em conexão com este \nprocesso. \n9.9. Os proponentes selecionados devem observar integralmente a Política do FIDA de Prevenção à \nLavagem de Dinheiro e ao Financiamento do Terrorismo. É estritamente proibida a utilização de \nrecursos, bens ou serviços relacionados ao Projeto para fins ilícitos, inclusive lavagem de \ndinheiro, financiamento ao terrorismo ou descumprimento de sanções aplicáveis. O \ndescumprimento desta obrigação poderá resultar em desclassificação, rescisão contratual e demais \nmedidas cabíveis. \n9.10. Em conformidade com as diretrizes do Fundo Internacional de Desenvolvimento Agrícola \n(FIDA), este Edital estabelece que todos os beneficiários de financiamento, incluindo o \ncontratante, consultores, bolsistas, parceiros de implementação, prestadores de serviços, \nfornecedores, subcontratados, subconsultores, bem como quaisquer de seus agentes (declarados \nou não) e membros da equipe, deverão observar integralmente a Política do FIDA sobre \nPrevenção e Resposta ao Assédio Sexual e à Exploração e Abuso Sexual. \n9.11. Para os fins desta cláusula, e conforme a Política mencionada, atualizada periodicamente, \nadotam-se as seguintes definições: \nI. Assédio Sexual: Qualquer investida sexual inadequada, solicitação de favores sexuais ou \noutra conduta verbal, não verbal ou física de natureza sexual que interfira indevidamente no \ndesempenho profissional, seja utilizada como condição de trabalho ou crie um ambiente \nlaboral intimidatório, hostil ou ofensivo. \nII. Exploração e Abuso Sexual: Refere-se ao abuso — ou tentativa de abuso — de uma situação \nde vulnerabilidade, de uma relação de poder desigual ou da confiança de uma pessoa para fins \nsexuais, incluindo, mas não se limitando à obtenção de vantagens materiais, sociais ou \npolíticas por meio da exploração sexual de terceiros (exploração sexual); bem como qualquer \nato de natureza sexual que envolva intrusão física ou ameaça de intrusão física, cometido \nmediante força, em condições de desigualdade ou sob coação (abuso sexual). \n9.12. As pessoas selecionadas deverão adotar todas as medidas cabíveis para prevenir e coibir o \nassédio sexual e a exploração e abuso sexual por parte de qualquer pessoa envolvida direta ou \nindiretamente na execução do Projeto. \n9.13. É obrigatória a comunicação imediata ao contratante e ao FIDA de qualquer incidente \nrelacionado ao assédio sexual ou à exploração e abuso sexual ocorrido durante ou anteriormente \nà execução do contrato, incluindo condenações, medidas disciplinares, sanções ou investigações \npertinentes. \n9.14. O contratante reserva-se o direito de adotar todas as medidas que considerar adequadas, \ninclusive a rescisão contratual, com base em atos comprovados de assédio sexual ou exploração \ne abuso sexual que estejam relacionados à execução do contrato. \n9.15. O contratado deverá declarar previamente quaisquer sanções, condenações, medidas \ndisciplinares ou antecedentes criminais relacionados ao tema.\n\n[Página 13]\nEDITAL Nº 001/2026 – EDITAL SERTÃO VIVO – FUNETEC-PB \nPágina 13 de 20 \n10. DO TERMO DE COMPROMISSO, DAS DIÁRIAS E DA CONVOCAÇÃO \n10.1. O(a) candidato(a) aprovado(a) somente poderá iniciar suas atividades após a assinatura do \nTermo de Compromisso de Bolsista (Anexo IV), no qual estarão estabelecidos os direitos, \ndeveres, duração da bolsa, valores, produtos esperados e regras de desligamento. \n10.2. A convocação dos(as) candidatos(as) aprovados(as) obedecerá rigorosamente à ordem de \nclassificação por perfil e ocorrerá conforme a necessidade e a disponibilidade orçamentária do \nProjeto Sertão Vivo, não havendo obrigatoriedade de convocação imediata de todos(as) os(as) \nclassificados(as) no ato da homologação do resultado final. \n10.3. Os(as) candidatos(as) classificados(as) além do número de vagas ofertadas para cada perfil \ncomporão cadastro de reserva, podendo ser convocados(as), a qualquer tempo durante a vigência \ndeste Edital, exclusivamente conforme a necessidade do Projeto e a disponibilidade de recursos \nfinanceiros, respeitada a ordem de classificação. \n10.4. O(a) candidato(a) convocado(a) que não se manifestar no prazo de 2 (dois) dias úteis será \nconsiderado(a) desistente, sendo convocado(a) o(a) próximo(a) candidato(a) da lista de \nclassificação. \n10.5. A FUNETEC-PB prestará suporte administrativo contínuo aos(às) bolsistas quanto à concessão \nde diárias, passagens e deslocamentos em campo, observados os parâmetros e valores definidos \nno Termo de Referência do Projeto e a comprovação da necessidade do deslocamento. \n10.6. O afastamento do(a) bolsista por mais de 3 (três) dias, sem justificativa, poderá implicar o \ncancelamento da bolsa e a imediata convocação do(a) próximo(a) candidato(a) da lista de \nclassificação. \n11. DO CRONOGRAMA \n11.1. O presente Processo Seletivo Simplificado observará, em regra, o cronograma abaixo, admitida \nprorrogação excepcional, devidamente motivada e registrada, previamente dialogada com a \nSEMAS/PB, nos termos do Termo de Referência do Projeto. O prazo compreendido entre o \nencerramento das inscrições e a divulgação do Resultado Final não poderá ultrapassar 30 (trinta) dias \ncorridos, contados da data de publicação deste Edital. \nEtapa \nData prevista \nPublicação do Edital \n14/08/2026 \nPrazo para impugnação do Edital \n15/08/2026 a 16/08/2026 \nResultado da impugnação \n17/08/2026 \nPeríodo de inscrições \n18/08/2026 a 23/08/2026 às 23h59 \nEtapa I – Análise Curricular e Documental \n24/08/2026 a 26/08/2026 \nDivulgação do resultado preliminar da Etapa I \n27/08/2026 \nInterposição de recursos contra o resultado da Etapa I \n28/08/2026\n\n[Página 14]\nEDITAL Nº 001/2026 – EDITAL SERTÃO VIVO – FUNETEC-PB \nPágina 14 de 20 \nDivulgação do resultado dos recursos da Etapa I \n31/08/2026 \nEtapa II – Entrevistas \n01/09/2026 a 02/09/2026 \nDivulgação do resultado preliminar da Etapa II \n04/09/2026 \nInterposição de recursos contra o resultado da Etapa II \n05/09/2026 \nDivulgação do Resultado Final da Seleção \n08/09/2026 \nConvocação e assinatura do Termo de Compromisso \n14/09/2026 \n11.2. A convocação dos(as) bolsistas aprovados(as) para assinatura do T\n...[truncado para limite de contexto JSON]"
+}

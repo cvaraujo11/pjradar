@@ -1,0 +1,265 @@
+{
+  "id": 8203,
+  "entity": "ISPN",
+  "year": "2024",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PJ",
+  "status_window": "HISTORICO_2024",
+  "score": 39.4,
+  "title": "2412 TdR Consultoria Análise dados MapBiomasAlertas.docx",
+  "filename": "2412-TdR-Consultoria-Analise-dados-MapBiomasAlertas.docx.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/ISPN/2024/2412-TdR-Consultoria-Analise-dados-MapBiomasAlertas.docx.pdf",
+  "source_url": "https://ispn.org.br/wp-content/uploads/2024/12/2412-TdR-Consultoria-Analise-dados-MapBiomasAlertas.docx.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:29",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "2024",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "1. OBJETIVO\nEste Termo de Referência visa a contratação de consultoria para análise de autodeclarações\nde desmatamento, supressão de vegetação nativa e uso alternativo do solo da região do\nMatopiba inseridos no banco de dados do Mapbiomas.",
+    "escopo_e_entregaveis": "metodologia.\n10\ndias\napós\nassinatura\nde\ncontrato\n20%\nProduto 02\nRelatório contendo: a) análise quantitativa e\nanálise\nde\nconformidade\nlegal\ndos\ndocumentos autodeclaratórios da base do\nMapbiomas\npor\nUF\ndo\nMatopiba;\ne\nb)\nlistagem\nde\nmunicípios\nque\nestão\n30 dias após a\nassinatura\ndo\ncontrato\n50%\n3\n\n[Página 4]\nconcedendo\nlicenças\nde\nsupressão\ne\ndesmate de vegetação nativa e análise da\ncompetência\ndesses\nmunicípios\npara\na\nconcessão de licenças\nProduto 05\nPolicy brief para fins de incidência política\n60\napós\na\nassinatura\ndo\ncontrato\n30%",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "b) Desenvolvimento: desenvolvimento regional, urbano e rural, gênero, minorias, educação"
+        ],
+        [
+          "contextualizada, saúde e ambiente, sociedade civil, inovação e segurança alimentar."
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "O ISPN se organiza em cinco Programas: Programa Iniciativas Comunitárias, Programa"
+        ],
+        [
+          "Maranhão, Programa Povos Indígenas, Programa Sociobiodiversidade e Programa Cerrado."
+        ],
+        [
+          "O Programa Cerrado é dedicado à ampliação da proteção e conservação do bioma,"
+        ],
+        [
+          "promovendo a integração entre ações de proteção ambiental, desenvolvimento sustentável e"
+        ],
+        [
+          "respeito aos direitos dos povos indígenas, de povos e comunidades tradicionais e agricultores"
+        ],
+        [
+          "familiares, que desempenham um papel fundamental na conservação do bioma."
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "O Programa visa apoiar esse público no acesso a direitos, territórios e recursos naturais. Além"
+        ],
+        [
+          "disso, visa influenciar políticas públicas que assegurem os direitos dessas comunidades,"
+        ],
+        [
+          "buscando promover uma melhoria na qualidade de vida e na autonomia desses povos."
+        ],
+        [
+          "A partir de uma abordagem que une saberes e práticas tradicionais, gestão de conhecimento e"
+        ],
+        [
+          "incidência em políticas públicas, o Programa busca consolidar estratégias efetivas para a"
+        ],
+        [
+          "preservação desse bioma e para contribuir com a redução de seu desmatamento."
+        ],
+        [
+          "Desmatamento do Cerrado"
+        ],
+        [
+          "O principal problema ambiental do Cerrado é o desmatamento extremamente acelerado e com"
+        ],
+        [
+          "níveis muito baixos de controle, dificultando muito a implementação da Lei de Proteção da"
+        ],
+        [
+          "Vegetação Nativa. As principais evidências de descontrole do desmatamento, tanto legal"
+        ],
+        [
+          "(autorizado) quanto ilegal (não-autorizado), podem ser observadas em diversos aspectos da"
+        ],
+        [
+          "atuação dos governos estaduais e federal, listadas a seguir:"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "● Falta de critérios socioambientais na emissão de ASVs: muitos estados emitem"
+        ],
+        [
+          "Autorizações de Supressão de Vegetação (ASVs) sem critérios claros ou fiscalização"
+        ],
+        [
+          "adequada, resultando na destruição de áreas ecologicamente sensíveis e violação de"
+        ],
+        [
+          "territórios de povos e comunidades tradicionais."
+        ],
+        [
+          "● Há um déficit de normas que garantam a proteção de áreas fundamentais, e muitas"
+        ],
+        [
+          "dessas autorizações são concedidas sem considerar o impacto socioambiental a longo"
+        ],
+        [
+          "prazo."
+        ],
+        [
+          "● Ausência de padronização entre os estados: Cada estado adota diferentes critérios para"
+        ],
+        [
+          "a emissão de ASVs, assim como diferentes prazos de vigência, o que gera disparidade"
+        ],
+        [
+          "nos processos de autorização e dificulta o controle e a mensuração dos impactos"
+        ],
+        [
+          "gerados por esses desmatamentos autorizados. Estados como Bahia, Goiás e"
+        ],
+        [
+          "Tocantins, por exemplo, possuem critérios que variam drasticamente, com grandes"
+        ],
+        [
+          "áreas sendo autorizadas para supressão."
+        ],
+        [
+          "● Falta de monitoramento do cumprimento das autorizações emitidas e do vencimento"
+        ],
+        [
+          "das mesmas."
+        ],
+        [
+          "● Ausência de padronização das bases de dados."
+        ],
+        [
+          "● Grande diversidade de instrumentos e documentos relativos à supressão, tais como:"
+        ],
+        [
+          "ASV, AES, UAS, LUAR, DAIA, AA, AIA, LO."
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "A plataforma MapBiomas Alertas identifica polígonos de desmatamento, independente de sua"
+        ],
+        [
+          "legalidade, e a pedido do setor do agronegócio, criou uma funcionalidade na plataforma para"
+        ],
+        [
+          "que proprietários rurais possam incluir informações relativas à autorização desses"
+        ],
+        [
+          "desmatamentos. São vários os tipos autorizativos apresentados pelos proprietários rurais para"
+        ],
+        [
+          "justificar que essas áreas com alerta de desmatamento apontadas pelo Mapbiomas Alertas"
+        ],
+        [
+          "possuem autorização de desmate e possam continuar acessando crédito rural, pois não"
+        ],
+        [
+          "estariam na ilegalidade."
+        ],
+        [
+          "O Mapbiomas faz uma checagem da legalidade utilizando os dados do SINAFLOR e os"
+        ],
+        [
+          "fornecidos pelos estados sobre ASVs, porém, ainda assim, diversos alertas caem em"
+        ],
+        [
+          "propriedades sem informação disponível nas bases públicas, e por isso os proprietários"
+        ],
+        [
+          "complementam a informação enviando ativamente ao Mapbiomas suas autorizações. Há"
+        ],
+        [
+          "indícios de que grande parte desses documentos autorizativos não sejam legais. Desta forma,"
+        ],
+        [
+          "a presente consultoria visa analisar esse conjunto de documentos autorizativos visando"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "identificar as principais tipologias de documentos autorizativos e sistematizar os diferentes tipos"
+        ],
+        [
+          "de irregularidade, produzindo um policy brief com análise da situação."
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Produto",
+          "Descrição",
+          "Prazo",
+          "Percentual de pagamento"
+        ],
+        [
+          "Produto 01",
+          "Plano de Trabalho com cronograma contendo descrição de atividades e metodologia.",
+          "10 dias após assinatura de contrato",
+          "20%"
+        ],
+        [
+          "Produto 02",
+          "Relatório contendo: a) análise quantitativa e análise de conformidade legal dos documentos autodeclaratórios da base do Mapbiomas por UF do Matopiba; e b) listagem de municípios qu",
+          "30 dias após a assinatura do contrato",
+          "50%"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "",
+          "concedendo licenças de supressão e desmate de vegetação nativa e análise da competência desses municípios para a concessão de licenças",
+          "",
+          ""
+        ],
+        [
+          "Produto 05",
+          "Policy brief para fins de incidência política",
+          "60 após a assinatura do contrato",
+          "30%"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nTERMO DE REFERÊNCIA\nCONTRATAÇÃO DE SERVIÇOS DE CONSULTORIA PARA CONDUZIR ANÁLISE DE\nDADOS DE AUTORIZAÇÕES DE DESMATAMENTO NA BASE DE DADOS DO MAPBIOMAS\nALERTAS,\nNO\nÂMBITO\nDO\nPROGRAMA\nCERRADO\nDO\nINSTITUTO\nSOCIEDADE,\nPOPULAÇÃO E NATUREZA.\n1. OBJETIVO\nEste Termo de Referência visa a contratação de consultoria para análise de autodeclarações\nde desmatamento, supressão de vegetação nativa e uso alternativo do solo da região do\nMatopiba inseridos no banco de dados do Mapbiomas.\n2.CONTEXTO\nISPN\nO ISPN é um centro de pesquisa e documentação independente, sem fins lucrativos,sediado\nem Brasília, e tem como objetivo central contribuir para a viabilização do desenvolvimento\nsustentável com maior equidade social e equilíbrio ambiental. O Instituto atua no campo\necossocial, com foco nos povos e comunidades tradicionais e agricultores familiares e suas\norganizações. Sua missão é contribuir para viabilizar o desenvolvimento sustentável com maior\nequidade social e equilíbrio ambiental, por meio da democratização do acesso a recursos\nfinanceiros, conhecimentos e informações de forma adaptada à realidade e às necessidades\ndesse público, e da busca pelo fortalecimento da relação entre pesquisadores e comunidades.\nO ISPN promove a articulação política em diversos níveis e setores do campo ecossocial, como\nredes da sociedade civil e espaços de elaboração, implementação e avaliação de políticas\npúblicas.\nEm\ntodas\nas\nesferas\ne\nbiomas, suas ações são fundamentadas na ética,\ncompromisso, respeito e no diálogo de saberes.\nAs áreas de atuação do ISPN são:\na) Meio Ambiente e Sociedade: políticas socioambientais, gestão ambiental, meios de vida\nsustentáveis, agroecologia e fortalecimento organizacional de agricultores familiares,\npovos e comunidades tradicionais.  \nb) Desenvolvimento: desenvolvimento regional, urbano e rural, gênero, minorias, educação\ncontextualizada, saúde e ambiente, sociedade civil, inovação e segurança alimentar.\nO ISPN se organiza em cinco Programas: Programa Iniciativas Comunitárias, Programa\nMaranhão, Programa Povos Indígenas, Programa Sociobiodiversidade e Programa Cerrado.\nO\nPrograma Cerrado é dedicado à ampliação da proteção e conservação do bioma,\npromovendo a integração entre ações de proteção ambiental, desenvolvimento sustentável e\nrespeito aos direitos dos povos indígenas, de povos e comunidades tradicionais e agricultores\nfamiliares, que desempenham um papel fundamental na conservação do bioma. \n1\n\n[Página 2]\nO Programa visa apoiar esse público no acesso a direitos, territórios e recursos naturais. Além\ndisso, visa influenciar políticas públicas que assegurem os direitos dessas comunidades,\nbuscando promover uma melhoria na qualidade de vida e na autonomia desses povos.\nA partir de uma abordagem que une saberes e práticas tradicionais, gestão de conhecimento e\nincidência em políticas públicas, o Programa busca consolidar estratégias efetivas para a\npreservação desse bioma e para contribuir com a redução de seu desmatamento.\nDesmatamento do Cerrado\nO principal problema ambiental do Cerrado é o desmatamento extremamente acelerado e com\nníveis muito baixos de controle, dificultando muito a implementação da Lei de Proteção da\nVegetação Nativa. As principais evidências de descontrole do desmatamento, tanto legal\n(autorizado) quanto ilegal (não-autorizado), podem ser observadas em diversos aspectos da\natuação dos governos estaduais e federal, listadas a seguir:\n●\nFalta de critérios socioambientais na emissão de ASVs: muitos estados emitem\nAutorizações de Supressão de Vegetação (ASVs) sem critérios claros ou fiscalização\nadequada, resultando na destruição de áreas ecologicamente sensíveis e violação de\nterritórios de povos e comunidades tradicionais.\n●\nHá um déficit de normas que garantam a proteção de áreas fundamentais, e muitas\ndessas autorizações são concedidas sem considerar o impacto socioambiental a longo\nprazo.\n●\nAusência de padronização entre os estados: Cada estado adota diferentes critérios para\na emissão de ASVs, assim como diferentes prazos de vigência, o que gera disparidade\nnos processos de autorização e dificulta o controle e a mensuração dos impactos\ngerados\npor\nesses desmatamentos autorizados. Estados como Bahia, Goiás e\nTocantins, por exemplo, possuem critérios que variam drasticamente, com grandes\náreas sendo autorizadas para supressão.\n●\nFalta de monitoramento do cumprimento das autorizações emitidas e do vencimento\ndas mesmas.\n●\nAusência de padronização das bases de dados.\n●\nGrande diversidade de instrumentos e documentos relativos à supressão, tais como:\nASV, AES, UAS, LUAR, DAIA, AA, AIA, LO.\nA plataforma MapBiomas Alertas identifica polígonos de desmatamento, independente de sua\nlegalidade, e a pedido do setor do agronegócio, criou uma funcionalidade na plataforma para\nque\nproprietários\nrurais\npossam\nincluir\ninformações\nrelativas\nà\nautorização\ndesses\ndesmatamentos. São vários os tipos autorizativos apresentados pelos proprietários rurais para\njustificar que essas áreas com alerta de desmatamento apontadas pelo Mapbiomas Alertas\npossuem autorização de desmate e possam continuar acessando crédito rural, pois não\nestariam na ilegalidade.\nO Mapbiomas faz uma checagem da legalidade utilizando os dados do SINAFLOR e os\nfornecidos pelos estados sobre ASVs, porém, ainda assim, diversos alertas caem em\npropriedades sem informação disponível nas bases públicas, e por isso os proprietários\ncomplementam a informação enviando ativamente ao Mapbiomas suas autorizações. Há\nindícios de que grande parte desses documentos autorizativos não sejam legais. Desta forma,\na presente consultoria visa analisar esse conjunto de documentos autorizativos visando\n2\n\n[Página 3]\nidentificar as principais tipologias de documentos autorizativos e sistematizar os diferentes tipos\nde irregularidade, produzindo um policy brief com análise da situação.\n3. ATIVIDADES A SEREM REALIZADAS\nAtividades a serem desenvolvidas pela CONTRATADA:\nI.\nAnalisar e sistematizar as diferentes tipologias de documentos autodeclaratórios de\nautorização de supressão de vegetação nativa (e documentos correlatos como ASV,\nAES, UAS, LUAR, DAIA, AA, AIA, LO) contidos nas bases de dados do MapBiomas\nAlertas para os estados do MATOPIBA.\nII.\nProduzir relatório contendo:\na. análise de conformidade legal dos documentos autodeclaratórios, identificando\nos\ntipos\nde\nirregularidade\nencontrados,\ncomo\npor\nexemplo:\nfalta\nde\ncorrespondência entre data do alerta de desmatamento e data da vigência do\ndocumento autorizativo; forma e validade do documento apresentado; órgão\nexpedidor da licença não adequado (como secretarias de municípios não\nautorizados); presença ou não de informações sobre o cumprimento das\nnormas ambientais, ausência de procedimentos para mitigação e reparação\nquando necessário; dentre outros\nb. listagem de municípios que concedem licenças de supressão e desmate\nincluindo verificação de competência e conformidade da autorização estadual\npara o município.\nIII.\nProduzir policy brief com síntese dos achados do trabalho de no máximo 15 páginas\npara fins de incidência política.\nOutras atividades correlatas não relacionadas acima poderão ser inseridas para o\nbom andamento dos serviços.\n4. PRODUTOS E PRAZOS:\nProduto\nDescrição\nPrazo\nPercentual de\npagamento\nProduto 01\nPlano\nde\nTrabalho\ncom\ncronograma\ncontendo\ndescrição\nde\natividades\ne\nmetodologia.\n10\ndias\napós\nassinatura\nde\ncontrato\n20%\nProduto 02\nRelatório contendo: a) análise quantitativa e\nanálise\nde\nconformidade\nlegal\ndos\ndocumentos autodeclaratórios da base do\nMapbiomas\npor\nUF\ndo\nMatopiba;\ne\nb)\nlistagem\nde\nmunicípios\nque\nestão\n30 dias após a\nassinatura\ndo\ncontrato\n50%\n3\n\n[Página 4]\nconcedendo\nlicenças\nde\nsupressão\ne\ndesmate de vegetação nativa e análise da\ncompetência\ndesses\nmunicípios\npara\na\nconcessão de licenças\nProduto 05\nPolicy brief para fins de incidência política\n60\napós\na\nassinatura\ndo\ncontrato\n30%\n5. PRAZO DE EXECUÇÃO\nA vigência do contrato será de 4 meses. Caso seja interesse das partes, o selecionado para a\nrealização deste serviço poderá ter seu contrato prorrogado sem necessidade de novo\nprocesso seletivo.\n6. PAGAMENTO DOS HONORÁRIOS\nO pagamento se dará mediante parcelas mensais de acordo com contrato firmado entre as\npartes e do relatório de atividades mensais. O valor será pago, em até 10 dias úteis, após a\nvalidação e aceite do respectivo relatório mensal de atividades por parte do ISPN.\nAs despesas de viagem serão custeadas pelo ISPN, de acordo com sua política de viagem.\n7. QUALIFICAÇÃO\nPara realizar este trabalho é necessário:\n●\nSer profissional com formação superior nas áreas das ciências agrárias, biológicas ou\nsociais com nível de pós-graduação;\n●\nTer conhecimento aprofundado sobre o bioma Cerrado;\n●\nAmplo conhecimento sobre a Lei de Proteção da Vegetação Nativa;\n●\nTer experiência profissional de, no mínimo, 8 anos com os temas listados neste termo\nde referência;\n●\nTer experiência com pesquisa e análise de dados para elaboração de textos e artigos e\nexcelente capacidade de escrita;\n●\nTer boa capacidade de organização, síntese e objetividade;\n4\n\n[Página 5]\n8. SELEÇÃO\nA seleção será realizada por Comissão composta por membros da equipe do ISPN, que farão a\nanálise das propostas financeiras e do currículo profissional.\n9. RECEBIMENTO DE PROPOSTAS\nAs pessoas jurídicas interessadas devem encaminhar as propostas por e-mail contendo:\nI.Currículo Profissional;\nII. Proposta financeira detalhando o preço de referência de cada atividade.\nOs documentos para seleção deverão ser enviados por e-mail, em formato PDF, com os\nrespectivos\nlinks\npara\nportfólios\ne\noutros\nmateriais\ncomprobatórios,\npara\no\ne-mail\nisabel@ispn.org.br, até às 18:00h, horário de Brasília/DF, do dia 20 de janeiro de 2025. No\nprocesso de seleção de propostas, poderão ser solicitados documentos adicionais que\ncomprovem a experiência descrita nos currículos.\n10. CÓDIGO DE CONDUTA\nA gestão interna da contratante visa promover a equidade de oportunidade e de perspectivas,\nindependente da identidade de gênero, orientação sexual, etnia, condição de saúde, origem\nsocial, religião ou idade. A diversidade de seu pessoal, assim como um ambiente corporativo\nregrado pelo respeito e apreço mútuos, representa para a contratante um sinal de êxito e\nexcelência em seu trabalho. A contratante prioriza a indicação de mulheres, de LGBTI, pessoas\nnegras e indígenas, e pessoas com deficiência para palestras, representações, entrevistas e\nvagas de emprego.\nAssim, o(a) consultor(a) ou empresa selecionado(a) deverá respeitar a diversidade de gênero,\norientação sexual, etnia, condição de saúde, classe social, religião e idade e assumir atitudes\nque, com efeito multiplicador, ajudará a promover a igualdade entre os diversos atores\nenvolvidos na consultoria deste TdR, adotando as seguintes posturas:\nPostura pessoal:\n●Escute e dê crédito a ideias de colegas de trabalho, independentemente de gênero,\norientação sexual, etnia, condição de saúde, origem social, religião ou idade, mantenha\na atenção para situações de vulnerabilidade, respeite sua oportunidade de fala e apoie\nas ideias de suas colegas de trabalho;\n●Fale sobre assuntos relacionados a gênero, escute e tenha empatia com quem é vítima\nde desigualdades – em especial as mulheres, leia sobre o tema e incentive essa\ndiscussão nos espaços que circula, seja na empresa, organização, reuniões ou\npalestras;\n5\n\n[Página 6]\n●Questione e combata o assédio sexual, seja um exemplo de respeito às mulheres e não\nse cale diante da denúncia ou testemunho a um assédio;\nAo prestar o serviço:\n●Seja um exemplo de respeito aos direitos das mulheres, de LGBTI, das pessoas negras e\nindígenas, pessoas com deficiência e idosas;\n●Procure estar sempre informada(o) sobre as políticas de promoção da equidade de\ngênero\nem\nseu\nambiente\nde\ntrabalho,\nbusque\ndivulgá-las\ne\nrespeitá-las.\nA\nimplementação\nde\nestratégias de promoção de equidade de gênero visa uma\ntransformação de cultura interna e pode impactar também externamente.\n \n \n6"
+}

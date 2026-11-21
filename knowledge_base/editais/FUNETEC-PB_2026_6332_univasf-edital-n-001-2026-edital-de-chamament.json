@@ -1,0 +1,1095 @@
+{
+  "id": 6332,
+  "entity": "FUNETEC-PB",
+  "year": "2026",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PJ",
+  "status_window": "RECENTE_2026",
+  "score": 23.5,
+  "title": "24/02/2026 UNIVASF - EDITAL Nº 001/2026 - EDITAL DE CHAMAMENTO PÚBLICO PARA CONTRATAÇÃO DE PROFISSIONAIS NAS ÁREAS DE CI",
+  "filename": "univasf-edital-n-001-2026-edital-de-chamamento-p-blico-para-contrata-o-de-profissionais-nas-reas-de-ci-ncias-sociais-aplicadas-ci-ncias-agr.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNETEC-PB/2026/univasf-edital-n-001-2026-edital-de-chamamento-p-blico-para-contrata-o-de-profissionais-nas-reas-de-ci-ncias-sociais-aplicadas-ci-ncias-agr.pdf",
+  "source_url": "https://www.funetec.org.br/editais/baixar/217712279153a07b953bf91a02d8702d_1108.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:46:57",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 9893.6,
+    "max_value_formatted": "R$ 9.893,60",
+    "all_values_mentioned": [
+      "R$ 9.893,60",
+      "R$ 6.662,03"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "10/03/2026",
+    "all_dates_mentioned": [
+      "01/04/2026",
+      "10/03/2026",
+      "13/03/2026",
+      "16/03/2026",
+      "20/03/2026",
+      "23/03/2026",
+      "25/02/2026",
+      "26/03/2026",
+      "27/03/2026",
+      "31/03/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "assunto: Dúvida Edital Nº 001/2026 até a data limite de 10/03/2026 e \nserão respondidas em até 24h; \n12.2. A inscrição no Processo Seletivo é gratuito e implicará o conhecimento e a tácita \naceitação das condições contidas neste Edital e estabelecidas pelas Instruções \naqui citadas, pelo que o candidato não poderá alegar desconhecimento. \n \n \nJoão Pessoa/PB, 24 de fevereiro de 2025.\n\n[Página 12]\nFundação reconhecida de Utilidade Pública – Lei Nº 11.553 de 10/10/2008 – PMJP Lei Nº 10.868/2017 de 01/04/2017 - PB \nAv. Piauí, 75 – Bairro dos Estados –CEP- 58030-331 – João Pessoa – PB - Fone (83) 3222-3933/3222-3942 \nCNPJ: 02.168.943/0001-53 \n \n \n \n \nANEXO I \n \nCARTA DE APRESENTAÇÃO/INTERESSE – INFORMAÇÕES MÍNIMAS \nNECESSÁRIAS \n \n \nDESTINATÁRIO: FUNDAÇÃO DE EDUCAÇÃO TECNOLÓGICA E CULTURAL DA \nPARAÍBA – FUNETEC/PB \nAPRESENTAÇÃO: AO NÚCLEO DE GESTÃO DE PROJETOS SOCIAIS – NGPS, SITUADO \nÀ AV. JOSÉ DE SÁ",
+    "escopo_e_entregaveis": "atividades previstas para 01/04/2026. \n \n7. DA VALIDADE DO PROCESSO SELETIVO \n7.1. O processo seletivo terá validade de 03 (três) meses, contados da data inicial do \nedital 001/2026 – EDITAL DE CHAMAMENTO PÚBLICO PARA \nCONTRATAÇÃO DE PROFISSIONAIS NAS ÁREAS DE CIÊNCIAS \nSOCIAIS APLICADAS, CIÊNCIAS AGRÁRIAS E ENGENHARIAS, \npublicado em 25/02/2026, podendo ser renovado por igual período. \n \n8. DA ENTREGA DE DOCUMENTOS PARA CONTRATAÇÃO \n8.1. Os candidatos aprovados nesta seleção deverão possuir idade mínima de 18 \nanos e entregar a documentação listada abaixo, até a data de 31/03/2026, para \ncontratação e exercício da função: \n8.1.1. Cópia legível e original dos documentos pessoais: RG, CPF, TÍTULO \nDE ELEITOR, com a respectiva comprovação de quitação eleitoral e \npara os candidatos masculinos acrescentar a CARTEIRA DE \nRESERVISTA, com comprovação de sua quitação com as obrigações\n\n[Página 10]\nFundação reconhecida de Utilidade Pública – Lei Nº 11.553 de 10/10/2008 – PMJP Lei Nº 10.868/2017 de 01/04/2017 - PB \nAv. Piauí, 75 – Bairro dos Estados –CEP- 58030-331 – João Pessoa – PB - Fone (83) 3222-3933/3222-3942 \nCNPJ: 02.168.943/0001-53 \n \nmilitares; \n8.1.2. Comprovante do nível de escolaridade e habilitação profissional em \nconsonância com o exigido para a vaga ofertada neste Edital; \n8.1.3. Atestado médico dos candidatos portadores de deficiência física, \ndeclarando a deficiência de que é portador, com expressa referência ao \ncódigo correspondente de CID (Classificação Internacional de Doença), \ne que a mesma é compatível com as atribuições da vaga. \n \n9. DA CONTRATAÇÃO \n \n9.1. Os candidatos aprovados serão convocados de acordo com o resultado. \n9.2. Este Processo Seletivo destina-se a contratação imediata tipo CLT, e formação de \ncadastro reserva, para o preenchimento das vagas listadas no Quadro 1. \n9.3. Considerando o princípio da continuidade do serviço, conforme necessidade deste e \nrespeitando a ordem de classificação, os candidatos aprovados serão chamados para \npreenchimento de vagas, liberadas ou criadas, durante a validade deste Processo \nSeletivo. \n9.4. Se houver desistência de candidato convocado para contratação, será chamado o \npróximo na ordem de classificação. \n \n10. DO CADASTRO RESERVA \n \n10.1. Os candidatos aprovados neste edital formarão um cadastro reserva, cuja admissão \nestará condicionada à liberação e/ou à criação futura de vagas no praz",
+    "habilitacao_e_qualificacao_tecnica": "habilitação profissional em \nconsonância com o exigido para a vaga ofertada neste Edital; \n8.1.3. Atestado médico dos candidatos portadores de deficiência física, \ndeclarando a deficiência de que é portador, com expressa referência ao \ncódigo correspondente de CID (Classificação Internacional de Doença), \ne que a mesma é compatível com as atribuições da vaga. \n \n9. DA CONTRATAÇÃO \n \n9.1. Os candidatos aprovados serão convocados de acordo com o resultado. \n9.2. Este Processo Seletivo destina-se a contratação imediata tipo CLT, e formação de \ncadastro reserva, para o preenchimento das vagas listadas no Quadro 1. \n9.3. Considerando o princípio da continuidade do serviço, conforme necessidade deste e \nrespeitando a ordem de classificação, os candidatos aprovados serão chamados para \npreenchimento de vagas, liberadas ou criadas, durante a validade deste Processo \nSeletivo. \n9.4. Se houver desistência de candidato convocado para contratação, será chamado o \npróximo na ordem de classificação. \n \n10. DO CADASTRO RESERVA \n \n10.1. Os candidatos aprovados neste edital formarão um cadastro reserva, cuja admissão \nestará condicionada à liberação e/ou à criação futura de vagas no prazo de validade \ndeste PROJETO. \n10.2. A utilização do cadastro reserva obedecerá, rigorosamente, a ordem de classificação \nfinal no site, respeitado o preenchimento das vagas.",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": "Inscrições: (25/02/2026 a 13/03/2026) \nAs inscrições serão admitidas única e exclusivamente pelo e-mail: \nselecaorh@funetec.com \n \n3.2. Avaliação e Entrevista: (16/03/2026 a 26/03/2026) \nA avaliação possui caráter eliminatório e a entrevista possui caráter eliminatório e \nclassificatório, e consistirá: \n3.2.1. Análise/avaliação curricular e comprovação de experiência; \n3.2.2. Análise/avaliação de carta de apresentação/interesse; \n3.2.3. Entrevista com o candidato por meio do Google Meet. \n \n3."
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "ORDEM",
+          "FUNÇÃO",
+          "ÁREA PRIORITÁRIA",
+          "Nº DE VAGAS",
+          "CADASTRO RESERVA",
+          "REMUNERAÇÃO",
+          "",
+          "LOTAÇÃO",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "FIXA",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "PRESENCIAL",
+          ""
+        ],
+        [
+          "1",
+          "Gerente de Planejamento e Monitoramento – com ênfase em Reinserção Produtiva em Comunidades Agrícolas",
+          "Ciências Sociais Aplicadas, Agrárias e Engenharias",
+          "01",
+          "03",
+          "R$ 9.893,60",
+          "IPESB/UNIVASF – Juazeiro/BA",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "Inspetor fiscal – com ênfase em Sustentabilidade Socioprodutiva e mercados para a",
+          "Ciências Sociais Aplicadas, Agrárias e Engenharias",
+          "01",
+          "03",
+          "R$ 6.662,03",
+          "NGPS/UNIVASF – Petrolina/PE",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "ÁREA"
+        ],
+        [
+          "PRIORITÁRIA"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Nº DE"
+        ],
+        [
+          "VAGAS"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "CADASTRO"
+        ],
+        [
+          "RESERVA"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "",
+          "Agricultura Familiar",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "Inspetor Fiscal – com ênfase em Assistência Técnica e Extensão Rural (ATER) de Base Agroecológica com foco na Agricultura Familiar",
+          "Ciências Agrárias e Engenharias",
+          "01",
+          "03",
+          "R$ 6.662,03",
+          "NGPS/UNIVASF – Petrolina/PE"
+        ],
+        [
+          "4",
+          "Inspetor Fiscal – com ênfase em Assistência Técnica e Extensão Rural (ATER) de Base Agroecológica com foco em manejo de cultivos irrigados.",
+          "Ciências Agrárias e Engenharias",
+          "01",
+          "03",
+          "R$ 6.662,03",
+          "NGPS/UNIVASF – Petrolina/PE"
+        ],
+        [
+          "5",
+          "Inspetor Fiscal – com ênfase em Assistência Técnica e Extensão Rural (ATER) de Base Agroecológica com foco em produtos de base biológica.",
+          "Ciências Agrárias e Engenharias",
+          "01",
+          "03",
+          "R$ 6.662,03",
+          "IPESB/UNIVASF – Juazeiro/BA"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "DADOS DA VAGA",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Função",
+          "",
+          "",
+          "Gerente de Planejamento e Monitoramento – com ênfase em Reinserção SocioProdutiva em Comunidades Agrícolas",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "1 Vaga Imediata"
+        ],
+        [
+          "DESCRIÇÃO DAS ATIVIDADES A SEREM EXECUTADAS",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Atuar na elaboração de planejamentos e monitoramentos estratégicos a curto, médio e longo prazo;",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Elaborar planos de ação e estratégias de reinserção socioprodutiva em comunidades rurais;",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Planejar e gerir projetos de reinserção socioprodutiva com foco em geração de renda e segurança alimentar, alinhados às",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "necessidades das comunidades atendidas;",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Definir indicadores de impacto social, econômico e ambiental, implementando processos que garantam o monitoramento",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "contínuo e a avaliação dos impactos das ações nas comunidades de atuação;",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Monitorar a execução de ações de capacitação, implantação de unidades de produção, implantação de lotes irrigados, busca",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "de mercados, acesso a crédito, comercialização, tecnologias agrícolas, assistência técnica e outras definidas pelo projeto;",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Articular parcerias com cooperativas, associações, órgãos públicos, ONGs, empresas privadas e instituições financeiras;",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Promover oficinas e treinamentos voltados ao empreendedorismo rural e práticas agrícolas sustentáveis e inovadoras;",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Identificar gargalos produtivos e propor soluções inovadoras para aumentar a competitividade das comunidades atendidas;",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Integrar diferentes áreas do projeto para garantir alinhamento",
+          "",
+          "",
+          "",
+          ";",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Gerir as informações geradas pelo projeto de modo a produzir relatórios periódicos de resultados e propor eventuais ajustes",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "metodológicos estratégicos;",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Realizar tratamento e análise de dados de modo a apresentar gráficos comparativos, de resultados, entre outros;",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "",
+          "",
+          "Produzir relatórios gerenciais e dashboards para apresentação à coordenação utilizando ferramentas de análise de dados e",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "softwares de gestão.",
+          "",
+          ""
+        ],
+        [
+          "REQUISITOS ESPECÍFICOS",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          " Mestrado Concluído em Desenvolvimento Rural, Agroecologia, Gestão de Projetos e/ou áreas afins;  Experiência mínima de 2 (dois) anos: Atuação prévia em projetos de desenvolvimen",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "COMPETÊNCIAS COMPORTAMENTAIS",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          " Visão sistêmica e capacidade de integrar aspectos sociais, ambientais e econômicos;  Liderança colaborativa e habilidade de engajamento comunitário;  Comunicação clara e empáti",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "PERFIL DESEJADO",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Profissional com sólida experiência em planejamento, gestão e monitoramento de projetos voltados ao desenvolvimento rural e",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "agroecológico, capaz de alinhar estratégias institucionais às necessidades das comunidades agrícolas e rurais. Deve ter postura",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "integradora, habilidade para transformar planos em processos estratégicos metodológicos e efetivos e comprometimento com a",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "reinserção socioprodutiva como ferramenta de inclusão social, fortalecimento da agricultura familiar e transição para sistemas de",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "produção mais justos, sustentáveis e ambientalmente responsáveis.",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Visão sistêmica e capacidade de integrar aspectos sociais, ambientais e econômicos;"
+        ],
+        [
+          "Liderança colaborativa e habilidade de engajamento comunitário;"
+        ],
+        [
+          "Comunicação clara e empática, com foco em mediação de interesses diversos com diferentes atores;"
+        ],
+        [
+          "Proatividade e inovação na busca de soluções sustentáveis;"
+        ],
+        [
+          "Atuação facilitada em equipe interdisciplinar."
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "DADOS DA VAGA",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Função",
+          "",
+          "",
+          "",
+          "Inspetor fiscal – com ênfase em Sustentabilidade Socioprodutiva e mercados para a Agricultura Familiar",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "DESCRIÇÃO DAS ATIVIDADES A SEREM EXECUTADAS",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          " Desenvolver estudo de viabilidade enconômica de empreendimentos agrícolas e elaboração de orçamentos (planilhas de",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "custo de produção e comercialização);",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          " Realizar análise de mercado para comercialização da produção no contexto da agricltura familiar;",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Atuar na inserção dos produtos da agricultura familiar nos mercados institucionais, convencionais, alternativos e redes de",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "economia solidária;",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Atuar no mapeamento de possíveis acessos aos mercados institucionais e redes da economia solidária no contexto",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "produtivo de cada comunidade (Lotes Irrigados e Unidades Demonstrativas de Produção);",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          " Atuar na análise de valor comercial associados ao marketing e boas práticas;",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Atuar e ministrar oficinas e treinamentos voltados ao empreendedorismo rural e práticas agrícolas sustentáveis e",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "inovadoras;",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          " Atuar no fortalecimento de cooperativas, associações e redes de comercialização e inserção no Sistema Participativo de",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Garantia (SPG)/Certificação de Orgânico e Rastreabilidade;",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          " Produzir indicadores sociais, econômicos e organizacionais vinculados as atividades de reinserção socioprodutiva nos",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "territórios de atuação;",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Monitorar os processos implementados na sua área de atuação;",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Elaborar relatório de campo de acordo com as atividades realizadas.",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "REQUISITOS ESPECÍFICOS",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          " Experiência mínima de 1 (um) ano: Atuação prévia em projetos de desenvolvimento comunitário por meio da agricultura familiar;  Experiência em extensão rural e assistência técnic",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "COMPETÊNCIAS COMPORTAMENTAIS",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Proatividade e inovação na busca de soluções sustentáveis;",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          " Atuação facilitada em equipe interdisciplinar.",
+          "Atuação facilitada em equipe interdisciplinar.",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "Experiência em extensão rural e assistência técnica com foco no fortalecimento da cadeia produtiva (produção,"
+        ],
+        [
+          "beneficiamento e comercialização de produtos da agricultura familiar);"
+        ],
+        [
+          "Experiência em análise de mercados para agricultura familiar;"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "DADOS DA VAGA",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Função",
+          "",
+          "",
+          "Inspetor Fiscal – com ênfase em Assistência Técnica e Extensão Rural (ATER) de Base Agroecológica com foco na Agricultura Familiar",
+          "",
+          "1 Vaga Imediata",
+          ""
+        ],
+        [
+          "DESCRIÇÃO DAS ATIVIDADES A SEREM EXECUTADAS",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          " Atuar no apoio à elaboração de planos estratégicos de atendimento as ações e atividades a serem executadas no projeto",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "tendo por base o princípio da sustentabilidade socioeconômica e ambiental;",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          " Atuar no apoio do diagnóstico e concepção de planos estratégicos de unidades produtivas em comunidades atendidas pelo",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "projeto;",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          " Atuar no levantamento de demandas, identificação de novas temáticas e execução de processos formativos junto às",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "famílias e suas organizações representativas;",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          " Atuar na elaboração e execução dos planos estratégicos realizando as montagem e instalações necessárias de Unidades",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Produtivas em comunidades atendidas pelo projeto;",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          " Propor e executar ações específicas, tais como: campanhas educativas, multirões, dias de campo, intercâmbios, entre",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "outras, no âmbito das ações desenvolvidas pelo projeto;",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          " Propor e elaborar materiais técnicos necessários ao desenvolvimento das atividades;",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          " Atuar no desenvolvimento e aplicação de tecnologias sociais junto as comunidades atendidas pelo Projeto;",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          " Realizar articulação de ações junto à instituições públicas e da sociedade civil que atuam nas áreas de agroecologia e",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "desenvolvimento rural sustentável;",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          " Orientar e monitorar os processos implementados na sua área de atuação, coletando dados relacionados à produção,",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "produtividade, destino da comercialização, preços praticados, dentre outros;",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          " Sistematizar ações de campo de acordo com os Planos de Ação bem como das atividades realizadas e os dados coletados",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "em visitas técnicas, os quais serão necessários à alimentação dos relatórios gerenciais emitidos pelo projeto.",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "REQUISITOS ESPECÍFICOS",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          " Experiência mínima de 1 (um) ano: Atuação prévia com Assistência Técnica e Extensão Rural (ATER) de base Agroecológica em projetos de desenvolvimento comunitário por meio da agri",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "COMPETÊNCIAS COMPORTAMENTAIS",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Proatividade e inovação na busca de soluções sustentáveis;",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          " Atuação facilitada em equipe interdisciplinar.",
+          "Atuação facilitada em equipe interdisciplinar.",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "Experiência em ministrar cursos, capacitações e treinamentos para comunidades rurais;"
+        ],
+        [
+          "Domínio da Política Nacional de Assistência Técnica e Extensão Rural – PNATER, metodologias de atuação em ATER e"
+        ],
+        [
+          "outros documentos pertinentes;"
+        ],
+        [
+          "Capacidade de atuar como educador, organizando trocas de experiências entre produtores e capacitando as famílias para"
+        ],
+        [
+          "inovações no campo;"
+        ],
+        [
+          "Conhecimento teórico e prático sobre manejo do solo, controle de pragas, adubação orgânica e técnicas de plantio direto,"
+        ],
+        [
+          "visando maior produtividade com menos custos;"
+        ],
+        [
+          "Conhecimento sobre as tecnologias de produção voltadas para cultivos irrigados, horticultura agroecológica, produção de"
+        ],
+        [
+          "forragens, apicultura e criação de galinhas, dentre outras alternativas de diversificação produtiva;"
+        ],
+        [
+          "Capacidade analítica e crítica diante de diferentes contextos produtivos organizacionais, culturais e sociais;"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nFundação reconhecida de Utilidade Pública – Lei Nº 11.553 de 10/10/2008 – PMJP Lei Nº 10.868/2017 de 01/04/2017 - PB \nAv. Piauí, 75 – Bairro dos Estados –CEP- 58030-331 – João Pessoa – PB - Fone (83) 3222-3933/3222-3942 \nCNPJ: 02.168.943/0001-53 \n \nEDITAL Nº 001/2026 \n \nEDITAL DE CHAMAMENTO PÚBLICO PARA CONTRATAÇÃO DE \nPROFISSIONAIS NAS ÁREAS DE CIÊNCIAS SOCIAIS APLICADAS, CIÊNCIAS \nAGRÁRIAS E ENGENHARIAS \n \nA Fundação de Educação Tecnológica e Cultural da Paraíba – FUNETEC/PB, tendo \ncelebrado contrato com a Universidade Federal do Vale do São Francisco - UNIVASF, e \nconsiderando as normas contidas no presente Edital, TORNA PÚBLICO que estarão abertas \nas inscrições do PROCESSO SELETIVO SIMPLIFICADO para CONTRATAÇÃO \nIMEDIATA TIPO CLT para as funções de Gerente de Planejamento e de Inspetores Fiscais \ncom experiência de atuação na Agricultura Familiar e formação de Cadastro Reserva, \nselecionados por ordem classificatória, para a prestação de serviços ao Núcleo de Gestão \nde Projetos Sociais – NGPS/UNIVASF, situado à Av. José de Sá Maniçoba, s/n, Centro, \nPetrolina-PE, constituindo a Regulamentação do Processo Seletivo na forma prevista no \npresente EDITAL e instruções que o integram. \n \n1. DOS REQUISITOS MÍNIMOS: \n• \nMestrado para a Função de Gerente de Planejamento e Monitoramento com \nformação na área indicada como prioritária ou em áreas afins; \n• \nGraduação para as Funções de Inspetores Fiscais com formação na área indicada \ncomo prioritária ou em áreas afins; \n• \nCurrículo atualizado; \n• \nExperiência Comprovada nas características da função que irá concorrer observado o \ntempo mínimo indicado nos requisitos específicos de cada função. \n \n2. DAS FUNÇÕES, FORMAÇÃO PRIORITÁRIA, QUANTITATIVO DE \nVAGAS, REMUNERAÇÃO, LOTAÇÃO E REQUISITOS ESPECÍFICOS \nDE CADA VAGA \n \nORDEM \nFUNÇÃO \nÁREA \nPRIORITÁRIA \nNº DE \nVAGAS \nCADASTRO \nRESERVA \nREMUNERAÇÃO \nLOTAÇÃO \nFIXA \nPRESENCIAL \n1 \nGerente de Planejamento \ne Monitoramento – com \nênfase em Reinserção \nProdutiva \nem \nComunidades Agrícolas \nCiências Sociais \nAplicadas, \nAgrárias e \nEngenharias \n01 \n03 \nR$ 9.893,60 \nIPESB/UNIVASF \n– Juazeiro/BA \n2 \nInspetor fiscal – com \nênfase \nem \nSustentabilidade \nSocioprodutiva \ne \nmercados \npara \na \nCiências Sociais \nAplicadas, \nAgrárias e \nEngenharias \n01 \n03 \nR$ 6.662,03 \nNGPS/UNIVASF \n– Petrolina/PE\n\n[Página 2]\nFundação reconhecida de Utilidade Pública – Lei Nº 11.553 de 10/10/2008 – PMJP Lei Nº 10.868/2017 de 01/04/2017 - PB \nAv. Piauí, 75 – Bairro dos Estados –CEP- 58030-331 – João Pessoa – PB - Fone (83) 3222-3933/3222-3942 \nCNPJ: 02.168.943/0001-53 \n \nAgricultura Familiar \n3 \nInspetor Fiscal – com \nênfase em Assistência \nTécnica e Extensão Rural \n(ATER) \nde \nBase \nAgroecológica com foco \nna Agricultura Familiar \nCiências \nAgrárias e \nEngenharias \n01 \n03 \nR$ 6.662,03 \nNGPS/UNIVASF \n– Petrolina/PE \n4 \nInspetor Fiscal – com \nênfase em Assistência \nTécnica e Extensão Rural \n(ATER) \nde \nBase \nAgroecológica com foco \nem manejo de cultivos \nirrigados. \nCiências \nAgrárias e \nEngenharias \n01 \n03 \nR$ 6.662,03 \nNGPS/UNIVASF \n– Petrolina/PE \n5 \nInspetor Fiscal – com \nênfase em Assistência \nTécnica e Extensão Rural \n(ATER) \nde \nBase \nAgroecológica com foco \nem produtos de base \nbiológica. \nCiências \nAgrárias e \nEngenharias \n01 \n03 \nR$ 6.662,03 \nIPESB/UNIVASF \n– Juazeiro/BA \nQuadro 1 \n \n \n \n2.1 \nDo Regime de Contratação \n \nA Contratação será regida pela Consolidação das Leis do Trabalho - CLT. \n \n2.2 \nDo Detalhamento das Funções \n \nDADOS DA VAGA \nFunção \nGerente de Planejamento e Monitoramento – com ênfase em \nReinserção SocioProdutiva em Comunidades Agrícolas \n1 Vaga Imediata \nDESCRIÇÃO DAS ATIVIDADES A SEREM EXECUTADAS \n \n \nAtuar na elaboração de planejamentos e monitoramentos estratégicos a curto, médio e longo prazo; \n \nElaborar planos de ação e estratégias de reinserção socioprodutiva em comunidades rurais; \n \nPlanejar e gerir projetos de reinserção socioprodutiva com foco em geração de renda e segurança alimentar, alinhados às \nnecessidades das comunidades atendidas; \n \nDefinir indicadores de impacto social, econômico e ambiental, implementando processos que garantam o monitoramento \ncontínuo e a avaliação dos impactos das ações nas comunidades de atuação; \n \nMonitorar a execução de ações de capacitação, implantação de unidades de produção, implantação de lotes irrigados, busca \nde mercados, acesso a crédito, comercialização, tecnologias agrícolas, assistência técnica e outras definidas pelo projeto; \n \nArticular parcerias com cooperativas, associações, órgãos públicos, ONGs, empresas privadas e instituições financeiras; \n \nPromover oficinas e treinamentos voltados ao empreendedorismo rural e práticas agrícolas sustentáveis e inovadoras; \n \nIdentificar gargalos produtivos e propor soluções inovadoras para aumentar a competitividade das comunidades atendidas; \n \nIntegrar diferentes áreas do projeto para garantir alinhamento; \n \nGerir as informações geradas pelo projeto de modo a produzir relatórios periódicos de resultados e propor eventuais ajustes \nmetodológicos estratégicos; \n \nRealizar tratamento e análise de dados de modo a apresentar gráficos comparativos, de resultados, entre outros;\n\n[Página 3]\nFundação reconhecida de Utilidade Pública – Lei Nº 11.553 de 10/10/2008 – PMJP Lei Nº 10.868/2017 de 01/04/2017 - PB \nAv. Piauí, 75 – Bairro dos Estados –CEP- 58030-331 – João Pessoa – PB - Fone (83) 3222-3933/3222-3942 \nCNPJ: 02.168.943/0001-53 \n \n \nProduzir relatórios gerenciais e dashboards para apresentação à coordenação utilizando ferramentas de análise de dados e \nsoftwares de gestão. \n \nREQUISITOS ESPECÍFICOS \n \n \nMestrado Concluído em Desenvolvimento Rural, Agroecologia, Gestão de Projetos e/ou áreas afins; \n \nExperiência mínima de 2 (dois) anos: Atuação prévia em projetos de desenvolvimento comunitário, reinserção \nsocioprodutiva ou agricultura familiar; \n \nExperiência com Planejamento Estratégico e gestão por resultados; \n \nDomínio sobre a Legislação e Políticas Públicas para Agricultura Familiar; \n \nDomínio sobre Programas de Fomento Agrícola; \n \nAmplo Conhecimento sobre reinserção socioprodutiva de agricultores familiares; \n \nConhecimento sobre sistemas agroflorestais, manejo orgânico e práticas regenerativas. \n \nConhecimento sobre Programas de Crédito Agrícola para Agricultura Familiar; \n \nConhecimento sobre empreendedorismo rural, práticas agrícolas sustentáveis e tecnologias sociais; \n \nConhecimento sobre produção, beneficiamento e comercialização de produtos da agricultura familiar; \n \nConhecimento sobre mercados institucionais com foco no Programa de Aquisição de Alimentos (PAA) e Programa \nNacional de Alimentação Escolar (PNAE) e suas bases legais; \n \nCapacidade analítica e crítica diante de diferentes contextos produtivos organizacionais, culturais e sociais; \n \nConhecimento sobre Editais e Programas (Federais e Estaduais) para Agricultura Familiar; \n \nHabilidade em metodologias participativas e planejamento comunitário; \n \nHabilidade intermediária-avançada no Pacote Office (Word, Excel, PowerPoint e outros); \n \nHabilidade com ferramentas de monitoramento socioeconômico e análise de impacto; \n \nHabilidade com Looker Studio, Power BI e outras ferramentas de dashboard; \n \nBoa comunicação e escrita; \n \nEscrita de Artigos e Documentos Científicos; \n \nCarteira Nacional de Habilitação na categoria “B”; \n \nHaverá necessidade de entrega de Carta de Apresentação/Interesse; \n \nHaverá necessidade de entrega de um relatório suscinto em Power BI que expresse hipoteticamente o potencial de \ngeração de renda da agricultura familiar no Nordeste. \n \nCOMPETÊNCIAS COMPORTAMENTAIS \n \n \nVisão sistêmica e capacidade de integrar aspectos sociais, ambientais e econômicos; \n \nLiderança colaborativa e habilidade de engajamento comunitário; \n \nComunicação clara e empática, com foco em mediação de interesses diversos com diferentes atores; \n \nProatividade e inovação na busca de soluções sustentáveis; \n \nAtuação facilitada em equipe interdisciplinar. \nPERFIL DESEJADO \n \nProfissional com sólida experiência em planejamento, gestão e monitoramento de projetos voltados ao desenvolvimento rural e \nagroecológico, capaz de alinhar estratégias institucionais às necessidades das comunidades agrícolas e rurais. Deve ter postura \nintegradora, habilidade para transformar planos em processos estratégicos metodológicos e efetivos e comprometimento com a \nreinserção socioprodutiva como ferramenta de inclusão social, fortalecimento da agricultura familiar e transição para sistemas de \nprodução mais justos, sustentáveis e ambientalmente responsáveis.\n\n[Página 4]\nFundação reconhecida de Utilidade Pública – Lei Nº 11.553 de 10/10/2008 – PMJP Lei Nº 10.868/2017 de 01/04/2017 - PB \nAv. Piauí, 75 – Bairro dos Estados –CEP- 58030-331 – João Pessoa – PB - Fone (83) 3222-3933/3222-3942 \nCNPJ: 02.168.943/0001-53 \n \nDADOS DA VAGA \nFunção \nInspetor fiscal – com ênfase em Sustentabilidade Socioprodutiva e \nmercados para a Agricultura Familiar \n1 Vaga Imediata \nDESCRIÇÃO DAS ATIVIDADES A SEREM EXECUTADAS \n \n \nDesenvolver estudo de viabilidade enconômica de empreendimentos agrícolas e elaboração de orçamentos (planilhas de \ncusto de produção e comercialização); \n \nRealizar análise de mercado para comercialização da produção no contexto da agricltura familiar; \n \nAtuar na inserção dos produtos da agricultura familiar nos mercados institucionais, convencionais, alternativos e redes de \neconomia solidária; \n \nAtuar no mapeamento de possíveis acessos aos mercados institucionais e redes da economia solidária no contexto \nprodutivo de cada comunidade (Lotes Irrigados e Unidades Demonstrativas de Produção); \n \nAtuar na análise de valor comercial associados ao marketing e boas práticas; \n \nAtuar e ministrar oficinas e treinamentos voltados ao empreendedorismo rural e práticas agrícolas sustentáveis e \ninovadoras; \n \nAtuar no fortalecimento de cooperativas, associações e redes de comercialização e inserção no Sistema Participativo de \nGarantia (SPG)/Certificação de Orgânico e Rastreabilidade; \n \nProduzir indicadores sociais, econômicos e organizacionais vinculados as atividades de reinserção socioprodutiva nos \nterritórios de atuação; \n \nMonitorar os processos implementados na sua área de atuação; \n \nElaborar relatório de campo de acordo com as atividades realizadas. \n \nREQUISITOS ESPECÍFICOS \n \nExperiência mínima de 1 (um) ano: Atuação prévia em projetos de desenvolvimento comunitário por meio da \nagricultura familiar; \n \nExperiência em extensão rural e assistência técnica com foco no fortalecimento da cadeia produtiva (produção, \nbeneficiamento e comercialização de produtos da agricultura familiar); \n \nExperiência em análise de mercados para agricultura familiar; \n \nConhecimento sobre Programas de Crédito Agrícola para Agricultura Familiar; \n \nConhecimento sobre empreendedorismo rural, práticas agrícolas sustentáveis e tecnologias sociais; \n \nConhecimento sobre produção, beneficiamento e comercialização de produtos da agricultura familiar; \n \nConhecimento sobre mercados institucionais com foco no Programa de Aquisição de Alimentos (PAA) e Programa \nNacional de Alimentação Escolar (PNAE) e suas bases legais; \n \nCapacidade analítica e crítica diante de diferentes contextos produtivos organizacionais, culturais e sociais; \n \nHabilidade intermediária-avançada no Pacote Office (Word, Excel, PowerPoint e outros); \n \nBoa comunicação e escrita; \n \nCarteira Nacional de Habilitação na categoria “B”; \n \nHaverá necessidade de entrega de Carta de Apresentação/Interesse; \n \nHaverá necessidade de entrega de um modelo de Análise de Mercado com dados hipotéticos de uma unidade \nprodutiva de 1 hectare (ha) frente a um município de referência. (A cultura e o munícipio de referência fica a \ncritério do candidato). \n \nCOMPETÊNCIAS COMPORTAMENTAIS \n \n \nProatividade e inovação na busca de soluções sustentáveis; \n \nAtuação facilitada em equipe interdisciplinar.\n\n[Página 5]\nFundação reconhecida de Utilidade Pública – Lei Nº 11.553 de 10/10/2008 – PMJP Lei Nº 10.868/2017 de 01/04/2017 - PB \nAv. Piauí, 75 – Bairro dos Estados –CEP- 58030-331 – João Pessoa – PB - Fone (83) 3222-3933/3222-3942 \nCNPJ: 02.168.943/0001-53 \n \nDADOS DA VAGA \nFunção \nInspetor Fiscal – com ênfase em Assistência Técnica e Extensão Rural \n(ATER) de Base Agroecológica com foco na Agricultura Familiar \n1 Vaga Imediata \nDESCRIÇÃO DAS ATIVIDADES A SEREM EXECUTADAS \n \n \nAtuar no apoio à elaboração de planos estratégicos de atendimento as ações e atividades a serem executadas no projeto \ntendo por base o princípio da sustentabilidade socioeconômica e ambiental; \n \nAtuar no apoio do diagnóstico e concepção de planos estratégicos de unidades produtivas em comunidades atendidas pelo \nprojeto; \n \nAtuar no levantamento de demandas, identificação de novas temáticas e execução de processos formativos junto às \nfamílias e suas organizações representativas; \n \nAtuar na elaboração e execução dos planos estratégicos realizando as montagem e instalações necessárias de Unidades \nProdutivas em comunidades atendidas pelo projeto; \n \nPropor e executar ações específicas, tais como: campanhas educativas, multirões, dias de campo, intercâmbios, entre \noutras, no âmbito das ações desenvolvidas pelo projeto; \n \nPropor e elaborar materiais técnicos necessários ao desenvolvimento das atividades; \n \nAtuar no desenvolvimento e aplicação de tecnologias sociais junto as comunidades atendidas pelo Projeto; \n \nRealizar articulação de ações junto à instituições públicas e da sociedade civil que atuam nas áreas de agroecologia e \ndesenvolvimento rural sustentável; \n \nOrientar e monitorar os processos implementados na sua área de atuação, coletando dados relacionados à produção, \nprodutividade, destino da comercialização, preços praticados, dentre outros; \n \nSistematizar ações de campo de acordo com os Planos de Ação bem como das atividades realizadas e os dados coletados \nem visitas técnicas, os quais serão necessários à alimentação dos relatórios gerenciais emitidos pelo projeto. \n \nREQUISITOS ESPECÍFICOS \n \nExperiência mínima de 1 (um) ano: Atuação prévia com Assistência Técnica e Extensão Rural (ATER) de base \nAgroecológica em projetos de desenvolvimento comunitário por meio da agricultura familiar; \n \nExperiência em ministrar cursos, capacitações e treinamentos para comunidades rurais; \n \nDomínio da Política Nacional de Assistência Técnica e Extensão Rural – PNATER, metodologias de atuação em ATER e \noutros documentos pertinentes; \n \nCapacidade de atuar como educador, organizando trocas de experiências entre produtores e capacitando as famílias para \ninovações no campo; \n \nConhecimento teórico e prático sobre manejo do solo, controle de pragas, adubação orgânica e técnicas de plantio direto, \nvisando maior produtividade com menos custos; \n \nConhecimento sobre as tecnologias de produção voltadas para cultivos irrigados, horticultura agroecológica, produção de \nforragens, apicultura e criação de galinhas, dentre outras alternativas de diversificação produtiva; \n \nCapacidade analítica e crítica diante de diferentes contextos produtivos organizacionais, culturais e sociais; \n \nHabilidade intermediária-avançada no Pacote Office (Word, Excel, PowerPoint e outros); \n \nBoa comunicação e escrita; \n \nCarteira Nacional de Habilitação na categoria “B”; \n \nHaverá necessidade de entrega de Carta de Apresentação/Interesse; \n \nHaverá necessidade de apresentação de Proposta de Modelo de Caderneta e Planilha de Acompanhamento da \nProdução da Agricultura Familiar para Utilização em atividades de Campo. \n \nCOMPETÊNCIAS COMPORTAMENTAIS \n \n \nProatividade e inovação na busca de soluções sustentáveis; \n \nAtuação facilitada em equipe interdisciplinar.\n\n[Página 6]\nFundação reconhecida de Utilidade Pública – Lei Nº 11.553 de 10/10/2008 – PMJP Lei Nº 10.868/2017 de 01/04/2017 - PB \nAv. Piauí, 75 – Bairro dos Estados –CEP- 58030-331 – João Pessoa – PB - Fone (83) 3222-3933/3222-3942 \nCNPJ: 02.168.943/0001-53 \n \nDADOS DA VAGA \nFunção \nInspetor Fiscal – com ênfase em Assistência Técnica e Extensão Rural \n(ATER) de Base Agroecológica com foco em manejo de cultivos irrigados. \n1 Vaga Imediata \nDESCRIÇÃO DAS ATIVIDADES A SEREM EXECUTADAS \n \n \nAtuar na orientação e aplicação de técnicas objetivando otimizar cultivos, com foco no desenvolvimento e produção de \nlavouras, hortas, pomares, pastagens, dentre outros; \n \nPrestar serviços de ATER com ênfase em manejo e produção, sistemas de cultivos, variedades mais adaptadas ao clima, \nsolo e sistema de irrigação, assim como técnicas de colheita e pós colheita; \n \nAtuar nas ações de proteção dos cultivos contra doenças, pragas e plantas invasoras, com habilidades voltadas para o \nmanejo integrado, tendo por base a visão sistêmica do sistema agrícola e fundamentação nos principios da agroecologia; \n \nDesenvolver protocolos de monitoramento e controle fitossanitário em unidades produtivas; \n \nDesenvolver protocolos de monitoramento das condições relacionadas à nutrição vegetal dos cultivos implantados na área \nde abrangência do projeto, prestando as orientações técnicas necessárias para a prática da adubação em níveis adequados; \n \nAtuar na elaboração e execução de planos estratégicos de atendimento as ações e atividades a serem executadas no âmbito \nprojeto tendo por base o princípio da sustentabilidade socioeconômica e ambiental; \n \nAtuar no apoio do diagnóstico e concepção de planos estratégicos de unidades produtivas em comunidades; \n \nPropor e executar ações específicas, tais como: campanhas educativas, multirões, dias de campo, intercâmbios, entre \noutras, no âmbito das ações desenvolvidas pelo projeto; \n \nPropor e elaborar materiais técnicos necessários ao desenvolvimento das atividades; \n \nAtuar no desenvolvimento e aplicação de tecnologias sociais junto as comunidades atendidas pelo Projeto; \n \nRealizar articulação de ações junto à instituições públicas e da sociedade civil que atuam nas áreas de agroecologia e \ndesenvolvimento rural sustentável; \n \nOrientar e monitorar os processos implementados na sua área de atuação, coletando dados relacionados à produção, \nprodutividade, destino da comercialização, preços praticados, dentre outros; \n \nSistematizar ações de campo de acordo com os Planos de Ação bem como das atividades realizadas e os dados coletados \nem visitas técnicas, os quais serão necessários à alimentação dos relatórios gerenciais emitidos pelo projeto. \n \nREQUISITOS ESPECÍFICOS \n \nExperiência mínima de 1 (um) ano: Atuação prévia com Assistência Técnica e Extensão Rural (ATER) de base \nAgroecológica em áreas irrigadas em projetos de desenvolvimento comunitário por meio da agricultura familiar; \n \nConhecimento sobre sistemas de plantios e tecnologias de produção voltadas para a fruticultura irrigada, horticultura, \nprodução de forragens, entre outros; \n \nExperiência em Manejo de pragas, doenças e plantas invasoras; \n \nExperiência em ministrar cursos, capacitações e treinamentos para comunidades rurais; \n \nDomínio da Política Nacional de Assistência Técnica e Extensão Rural – PNATER, metodologias de atuação em ATER e \noutros documentos pertinentes; \n \nCapacidade analítica e crítica diante de diferentes contextos produtivos organizacionais, culturais e sociais; \n \nHabilidade intermediária-avançada no Pacote Office (Word, Excel, PowerPoint e outros); \n \nBoa comunicação e escrita; \n \nCarteira Nacional de Habilitação na categoria “B”; \n \nHaverá necessidade de entrega de Carta de Apresentação/Interesse; \n \nHaverá necessidade de Apresentação de um plano de manejo integrado para pragas e doenças de 06 culturas da \nagricultura familiar devendo constar frutíferas, hortaliças e grãos. \n \nCOMPETÊNCIAS COMPORTAMENTAIS \n \n \nProatividade e inovação na busca de soluções sustentáveis; \n \nAtuação facilitada em equipe interdisciplinar.\n\n[Página 7]\nFundação reconhecida de Utilidade Pública – Lei Nº 11.553 de 10/10/2008 – PMJP Lei Nº 10.868/2017 de 01/04/2017 - PB \nAv. Piauí, 75 – Bairro dos Estados –CEP- 58030-331 – João Pessoa – PB - Fone (83) 3222-3933/3222-3942 \nCNPJ: 02.168.943/0001-53 \n \nDADOS DA VAGA \nFunção \nInspetor Fiscal – com ênfase em Assistência Técnica e Extensão Rural \n(ATER) de Base Agroecológica com foco em Produtos de Base \nBiológica. \n1 Vaga Imediata \nDESCRIÇÃO DAS ATIVIDADES A SEREM EXECUTADAS \n \n \nDesenvolver bioinsumos a base de microorganismos, extratos vegetais e outras substâncias de origem biológica para o \ncontrole de pragas, doenças e plantas invasoras, assim como para processos relacionados ao manejo nutricional de cultivos \nirrigados e em regime de sequeiro; \n \nDesenvolver junto aos demais técnicos de campo protocolos de utilização dos bioinsumos para controle fitossanitário e \nmanejo nutricional das culturas, com indicação do uso de produtos de base biológica mais adequados nas unidades \nprodutivas na área de abrangência do projeto; \n \nSistematizar os dados resultantes dos processos de produção em laboratório,assim como sua aplicação em campo, a partir \ndesenvolvimento das atividades previstas nos planos de ação; \n \nApoiar a gestão de unidades de produção de bioinsumos nas áreas de abrangência do projeto, monitorando a \nprodução,organizando as demandas e destinando os produtos; \n \nPropor, articular e executar ações específicas da temática de bioinsumos, tais como: campanhas educativas, dias de campo, \nintercâmbios, entre outras, nas localidades atendidas pelo projeto; \n \nPropor e elaborar materiais técnicos relacionados à temática de bioinsumos necessários ao desenvolvimento das atividades; \n \nRealizar articulação de ações junto à instituições que atuam nas áreas de produção de insumos de origem biológica, a \nexemplo daquelas voltadas para o ensino, a pesquisa e a extensão; \n \nMonitorar os processos implementados na sua área de atuação; \n \nSistematizar ações de campo de acordo com os Planos de Ação bem como das atividades realizadas e os dados coletados \nem visitas técnicas, os quais serão necessários à alimentação dos relatórios gerenciais emitidos pelo projeto; \n \nElaborar relatórios de campo e laboratório de acordo com as atividades realizadas, conforme periodicidade estabelecida \npela coordenação do projeto. \n \nREQUISITOS ESPECÍFICOS \n \nExperiência mínima de 1 (um) ano: Atuação prévia em produção, orientação e aplicação de bioinsumos para uso na \nagricultura irrigada e em regime de sequeiro; \n \nExperiência em aplicação prática de conceitos teóricos relacionados ao desenvolvimento de ações em laboratório, tais \ncomo: preparo de amostras; análise química e física de produtos, operação de equipamentos, registros de dados, \nsegurança, manuseio, dentre outros; \n \nConhecimento sobre fisiologia vegetal de cultivos irrigados e em regime de sequeiro, bem como as respostas dessas \nculturas ao tratamento com produtos de origem biológica; \n \nExperiência em Manejo de pragas, doenças e plantas invasoras a partir de insumos de origem biológica; \n \nExperiência em ministrar cursos, capacitações e treinamentos para comunidades rurais; \n \nDomínio da Política Nacional de Assistência Técnica e Extensão Rural – PNATER, metodologias de atuação em ATER \ne outros documentos pertinentes; \n \nCapacidade analítica e crítica diante de diferentes contextos produtivos organizacionais, culturais e sociais; \n \nHabilidade intermediária-avançada no Pacote Office (Word, Excel, PowerPoint e outros); \n \nBoa comunicação e escrita; \n \nCarteira Nacional de Habilitação na categoria “B”; \n \nHaverá necessidade de entrega de Carta de Apresentação/Interesse; \n \nHaverá necessidade de entrega de uma Proposta de Produção de um Biosinsumo com metodologia, utilizando \nbiorreator, sistema de produção em larga escala e formulação para aplicação em campo. \n \nCOMPETÊNCIAS COMPORTAMENTAIS \n \n \nProatividade e inovação na busca de soluções sustentáveis; \n \nAtuação facilitada em equipe interdisciplinar.\n\n[Página 8]\nFundação reconhecida de Utilidade Pública – Lei Nº 11.553 de 10/10/2008 – PMJP Lei Nº 10.868/2017 de 01/04/2017 - PB \nAv. Piauí, 75 – Bairro dos Estados –CEP- 58030-331 – João Pessoa – PB - Fone (83) 3222-3933/3222-3942 \nCNPJ: 02.168.943/0001-53 \n \n3. DO CRONOGRAMA \nO cronograma do Processo Seletivo está sequenciado a seguir: \n \n3.1. Inscrições: (25/02/2026 a 13/03/2026) \nAs inscrições serão admitidas única e exclusivamente pelo e-mail: \nselecaorh@funetec.com \n \n3.2. Avaliação e Entrevista: (16/03/2026 a 26/03/2026) \nA avaliação possui caráter eliminatório e a entrevista possui caráter eliminatório e \nclassificatório, e consistirá: \n3.2.1. Análise/avaliação curricular e comprovação de experiência; \n3.2.2. Análise/avaliação de carta de apresentação/interesse; \n3.2.3. Entrevista com o candidato por meio do Google Meet. \n \n3.3. Resultado: (27/03/2026) \nSerá publicado no site eletrônico https://www.funetec.com/ \n \n4. DAS INSCRIÇÕES \n4.1. Local: As inscrições serão admitidas única e exclusivamente pelo e-mail: \nselecaorh@funetec.com. \n4.2. No assunto do e-mail deverá ser inserido o Número do Edital e a função \npretendida. \n4.3. Só serão aceitos os currículos encaminhados a partir do dia 25/02/2026 até as \n23:59h do dia 13/03/2026. \n4.4. Currículo: Deverá ser enviado o currículo atualizado com comprovação das \nformações acadêmicas. \n4.5. Deverá ser enviada no ato da Inscrição: \n4.5.1. Carta de Apresentação/Interesse para todas as funções; \n4.5.2. Instrumentos criados pelo candidato que expressem seu conhecimento \ne atuação na área prioritária de desempenho da função. \n4.6. Todas as informações prestadas são de total responsabilidade do candidato. \n \n5. DA AVALIAÇÃO E ENTREVISTA \n5.1. A avaliação será de caráter eliminatório, será feita pela banca composta por \nrepresentante do RH da Fundação e pelo Coordenador do Projeto. \n5.1.1. Serão verificadas as informações contidas nos currículos apresentados \npelos candidatos;\n\n[Página 9]\nFundação reconhecida de Utilidade Pública – Lei Nº 11.553 de 10/10/2008 – PMJP Lei Nº 10.868/2017 de 01/04/2017 - PB \nAv. Piauí, 75 – Bairro dos Estados –CEP- 58030-331 – João Pessoa – PB - Fone (83) 3222-3933/3222-3942 \nCNPJ: 02.168.943/0001-53 \n \n5.1.2. Serão avaliados conhecimentos, experiência, qualificação \ncorrespondente ao exigido para a função; \n5.1.3. Será avaliada a capacidade de escrita por meio da carta de \napresentação/interesse, conforme Anexo I. \n5.1.4. Será avaliada a capacidade de criação de instrumentos de trabalho por \nmeio dos modelos solicitados especificamente para cada função. \n5.1.5. A carta de apresentação/interesse e os modelos de instrumentos são de \napresentação obrigatória e devem ser enviadas no ato da inscrição, o \nnão envio acarreta desclassificação do processo seletivo. \n5.2. O resultado dos candidatos aptos para entrevista será divulgado até o dia \n20/03/2026, no site eletrônico https://www.funetec.com/. \n5.3. A entrevista será de caráter eliminatório e classificatório e ocorrerá entre os dias \n23/03/2026 e 26/03/2026. \n5.4. Os candidatos que tiverem os currículos selecionados serão entrevistados \natravés do Google Meet. \n \n6. DO RESULTADO \n6.1. O resultado do Processo Seletivo será publicado no site eletrônico \nhttps://www.funetec.com/ na data de 27/03/2026 com chamada para \napresentação de documentos para contratação até dia 31/03/2026 e início das \natividades previstas para 01/04/2026. \n \n7. DA VALIDADE DO PROCESSO SELETIVO \n7.1. O processo seletivo terá validade de 03 (três) meses, contados da data inicial do \nedital 001/2026 – EDITAL DE CHAMAMENTO PÚBLICO PARA \nCONTRATAÇÃO DE PROFISSIONAIS NAS ÁREAS DE CIÊNCIAS \nSOCIAIS APLICADAS, CIÊNCIAS AGRÁRIAS E ENGENHARIAS, \npublicado em 25/02/2026, podendo ser renovado por igual período. \n \n8. DA ENTREGA DE DOCUMENTOS PARA CONTRATAÇÃO \n8.1. Os candidatos aprovados nesta seleção deverão possuir idade mínima de 18 \nanos e entregar a documentação listada abaixo, até a data de 31/03/2026, para \ncontratação e exercício da função: \n8.1.1. Cópia legível e original dos documentos pessoais: RG, CPF, TÍTULO \nDE ELEITOR, com a respectiva comprovação de quitação eleitoral e \npara os candidatos masculinos acrescentar a CARTEIRA DE \nRESERVISTA, com comprovação de sua quitação com as obrigações\n\n[Página 10]\nFundação reconhecida de Utilidade Pública – Lei Nº 11.553 de 10/10/2008 – PMJP Lei Nº 10.868/2017 de 01/04/2017 - PB \nAv. Piauí, 75 – Bairro dos Estados –CEP- 58030-331 – João Pessoa – PB - Fone (83) 3222-3933/3222-3942 \nCNPJ: 02.168.943/0001-53 \n \nmilitares; \n8.1.2. Comprovante do nível de escolaridade e habilitação profissional em \nconsonância com o exigido para a vaga ofertada neste Edital; \n8.1.3. Atestado médico dos candidatos portadores de deficiência física, \ndeclarando a deficiência de que é portador, com expressa referência ao \ncódigo correspondente de CID (Classificação Internacional de Doença), \ne que a mesma é compatível com as atribuições da vaga. \n \n9. DA CONTRATAÇÃO \n \n9.1. Os candidatos aprovados serão convocados de acordo com o resultado. \n9.2. Este Processo Seletivo destina-se a contratação imediata tipo CLT, e formação de \ncadastro reserva, para o preenchimento das vagas listadas no Quadro 1. \n9.3. Considerando o princípio da continuidade do serviço, conforme necessidade deste e \nrespeitando a ordem de classificação, os candidatos aprovados serão chamados para \npreenchimento de vagas, liberadas ou criadas, durante a validade deste Processo \nSeletivo. \n9.4. Se houver desistência de candidato convocado para contratação, será chamado o \npróximo na ordem de classificação. \n \n10. DO CADASTRO RESERVA \n \n10.1. Os candidatos aprovados neste edital formarão um cadastro reserva, cuja admissão \nestará condicionada à liberação e/ou à criação futura de vagas no prazo de validade \ndeste PROJETO. \n10.2. A utilização do cadastro reserva obedecerá, rigorosamente, a ordem de classificação \nfinal no site, respeitado o preenchimento das vagas. \n \n11. CRITÉRIO DE ELIMINAÇÃO \n \nSerá eliminado em qualquer tempo o candidato que: \n \n11.1. \nNão apresentar documento comprobatório do currículo apresentado; \n11.2. \nApresentar formação que não atende às exigências do edital; \n11.3. \nApresentar documento com rasura ou ilegível; \n11.4. \nMão apresentar Carta de Apresentação/Interesse; \n11.5. \nNão apresentar Modelo de Instrumento solicitado para a função a qual\n\n[Página 11]\nFundação reconhecida de Utilidade Pública – Lei Nº 11.553 de 10/10/2008 – PMJP Lei Nº 10.868/2017 de 01/04/2017 - PB \nAv. Piauí, 75 – Bairro dos Estados –CEP- 58030-331 – João Pessoa – PB - Fone (83) 3222-3933/3222-3942 \nCNPJ: 02.168.943/0001-53 \n \nestá concorrendo; \n11.6. \nNão atender aos requisitos de avalição; \n11.7. \nNão informar o número do edital e nome da vaga pretendida no assunto \ndo e-mail. \n \n12. \nDAS DISPOSIÇÕES FINAIS \n \n12.1. Dúvidas poderão ser enviadas pelo e-mail: selecaorh@funetec.com , com o \nseguinte assunto: Dúvida Edital Nº 001/2026 até a data limite de 10/03/2026 e \nserão respondidas em até 24h; \n12.2. A inscrição no Processo Seletivo é gratuito e implicará o conhecimento e a tácita \naceitação das condições contidas neste Edital e estabelecidas pelas Instruções \naqui citadas, pelo que o candidato não poderá alegar desconhecimento. \n \n \nJoão Pessoa/PB, 24 de fevereiro de 2025.\n\n[Página 12]\nFundação reconhecida de Utilidade Pública – Lei Nº 11.553 de 10/10/2008 – PMJP Lei Nº 10.868/2017 de 01/04/2017 - PB \nAv. Piauí, 75 – Bairro dos Estados –CEP- 58030-331 – João Pessoa – PB - Fone (83) 3222-3933/3222-3942 \nCNPJ: 02.168.943/0001-53 \n \n \n \n \nANEXO I \n \nCARTA DE APRESENTAÇÃO/INTERESSE – INFORMAÇÕES MÍNIMAS \nNECESSÁRIAS \n \n \nDESTINATÁRIO: FUNDAÇÃO DE EDUCAÇÃO TECNOLÓGICA E CULTURAL DA \nPARAÍBA – FUNETEC/PB \nAPRESENTAÇÃO: AO NÚCLEO DE GESTÃO DE PROJETOS SOCIAIS – NGPS, SITUADO \nÀ AV. JOSÉ DE SÁ MANIÇOBA, S/N, CENTRO, PETROLINA-PE. \n \n \nINTRODUÇÃO \nDESENVOLVIMENTO \nCONCLUSÃO \n \n \nNOME CANDIDATO \nEMAIL CANDIDATO \nTELEFONE CANDIDATO"
+}

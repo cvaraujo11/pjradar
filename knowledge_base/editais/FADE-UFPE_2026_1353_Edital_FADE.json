@@ -1,0 +1,355 @@
+{
+  "id": 1353,
+  "entity": "FADE-UFPE",
+  "year": "2026",
+  "axis": "TI_DADOS",
+  "modality": "PF_BOLSA_DTI",
+  "status_window": "ABERTO_OU_PRAZO_NOV_DEZ_2026",
+  "score": 50.7,
+  "title": "Edital_FADE_&.pdf",
+  "filename": "Edital_FADE_&.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FADE-UFPE/2026/Edital_FADE_&.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:46:34",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 11828.55,
+    "max_value_formatted": "R$ 11.828,55",
+    "all_values_mentioned": [
+      "R$ 11.828,55",
+      "R$ 8.273,62"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "1/12/2026, 2/12/2026, 3/12/2026, 30/11/2026",
+    "all_dates_mentioned": [
+      "04/11/2026",
+      "11/11/2026",
+      "13/11/2026",
+      "16/11/2026",
+      "30/11/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "[Página 1]\n1 \nEDITAL CLT Nº 106/2026 - PROCESSO SELETIVO PARA A FORMAÇÃO DE CADASTRO RESERVA PARA \nPROJETOS APOIADOS PELA Fade-UFPE \n \n \nA Fundação de Apoio ao Desenvolvimento da Universidade Federal de Pernambuco (Fade-UFPE) informa que no período \nde 4 de novembro de 2026 até às 23h e 59 minutos do dia 11 de novembro de 2026, estarão abertas as inscrições para \ncandidatos a vagas para compor o Cadastro de Reserva, para possível atuação nos projetos do Centro de Informática \napoiados pela Fade-UFPE. \n \n \n1. DAS VAGAS, PERFIL DE FORMAÇÃO E REQUISITOS \n \nVagas \nRequisitos Básicos \nRequisitos Desejados \nCarga \nHorária E \nLocal \nTipo \nRemuneração \nCadastro \nde Reserva \npara \nLíder \nTécnico \n \n \n(i) Certificado \nou \nDiploma \nde \ngraduação expedido por Instituição \nde Ensino reconhecida pelo Ministério \nda Educação (MEC) e devidamente \nregistrado nas áreas de Ciência da \nComputação, \nSistemas \nde \nInformação, \nEngenharia \nda \nComputação ou áreas relacionadas; \n \n(ii) Inglês intermediário; \n \n \n(iii) Experiência mínima de trabalho \nde 24 meses em desenvolvimento de \nSoftware e Metodologias Ágeis. \n \n(i) \nMestrado \nconcluído \nem \ninstituição \nde \nensino \nsuperior \nreconhecida \npelo \nMEC",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Vagas",
+          "Requisitos Básicos",
+          "Requisitos Desejados",
+          "Carga Horária E Local",
+          "Tipo",
+          "Remuneração"
+        ],
+        [
+          "Cadastro de Reserva para Líder Técnico",
+          "(i) Certificado ou Diploma de graduação expedido por Instituição de Ensino reconhecida pelo Ministério da Educação (MEC) e devidamente registrado nas áreas de Ciência da Computação",
+          "(i) Mestrado concluído em instituição de ensino superior reconhecida pelo MEC ou de reconhecimento internacional, nas áreas de Ciência da Computação, Sistemas de Informação, Engenh",
+          "40 horas semanais. Segunda à sexta. Híbrido. Local: Centro de Informátic a da UFPE",
+          "Cadastro de Reserva com validade de 4 meses, a contar da homologaçã o do resultado.",
+          "Faixa Salarial R$ 8.273,62 a R$ 11.828,55"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "(i) Mestrado concluído em"
+        ],
+        [
+          "instituição de ensino superior"
+        ],
+        [
+          "reconhecida pelo MEC ou de"
+        ],
+        [
+          "reconhecimento internacional, nas"
+        ],
+        [
+          "áreas de Ciência da Computação,"
+        ],
+        [
+          "Sistemas de Informação, Engenharia"
+        ],
+        [
+          "da Computação, Engenharia"
+        ],
+        [
+          "Eletrônica ou áreas relacionadas."
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "(i) Certificado ou Diploma de"
+        ],
+        [
+          "graduação expedido por Instituição"
+        ],
+        [
+          "de Ensino reconhecida pelo Ministério"
+        ],
+        [
+          "da Educação (MEC) e devidamente"
+        ],
+        [
+          "registrado nas áreas de Ciência da"
+        ],
+        [
+          "Computação, Sistemas de"
+        ],
+        [
+          "Informação, Engenharia da"
+        ],
+        [
+          "Computação ou áreas relacionadas;"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "40 horas"
+        ],
+        [
+          "semanais."
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "(ii) Experiência com controle de"
+        ],
+        [
+          "versionamento (Git) e outras"
+        ],
+        [
+          "ferramentas de desenvolvimento de"
+        ],
+        [
+          "software (Poetry, Venv, Docker,"
+        ],
+        [
+          "FastAPI, Jira, Click Up, VSCode, e"
+        ],
+        [
+          "seus equivalentes);"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Cadastro de"
+        ],
+        [
+          "Reserva com"
+        ],
+        [
+          "validade de"
+        ],
+        [
+          "4 meses, a"
+        ],
+        [
+          "contar da"
+        ],
+        [
+          "homologaçã"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Líder"
+        ],
+        [
+          "Técnico"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "(iii) Conhecimento da operação do"
+        ],
+        [
+          "sistema operacional Linux;"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Centro de"
+        ],
+        [
+          "nformátic"
+        ],
+        [
+          "a da UFPE"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "(iii) Experiência mínima de trabalho"
+        ],
+        [
+          "de 24 meses em desenvolvimento de"
+        ],
+        [
+          "Software e Metodologias Ágeis."
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "(iv) Experiência de desenvolvimento"
+        ],
+        [
+          "de software integrado a grandes"
+        ],
+        [
+          "modelos de linguagem (LLMs);"
+        ],
+        [
+          "Conhecimento em Inteligência"
+        ],
+        [
+          "Artificial, particularmente redes"
+        ],
+        [
+          "neurais profundas e LLMs;"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Atividade",
+          "",
+          "",
+          "Data Inicial",
+          "",
+          "",
+          "",
+          "Data Final",
+          "",
+          ""
+        ],
+        [
+          "Publicação do edital",
+          "",
+          "",
+          "04/11/2026",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1ª Etapa - Inscrições",
+          "",
+          "",
+          "",
+          "04/11/2026",
+          "",
+          "",
+          "",
+          "11/11/2026",
+          ""
+        ],
+        [
+          "",
+          "Divulgação 1ª Etapa + Convocação 2ª Etapa",
+          "",
+          "",
+          "",
+          "13/11/2026",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2ª Etapa",
+          "",
+          "",
+          "",
+          "16/11/2026",
+          "",
+          "",
+          "",
+          "30/11/2026",
+          ""
+        ],
+        [
+          "Resultado 2ª Etapa",
+          "",
+          "",
+          "",
+          "",
+          "1/12/2026",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Interposição Recurso",
+          "",
+          "",
+          "",
+          "",
+          "2/12/2026",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Resultado Final",
+          "",
+          "",
+          "",
+          "",
+          "3/12/2026",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\n1 \nEDITAL CLT Nº 106/2026 - PROCESSO SELETIVO PARA A FORMAÇÃO DE CADASTRO RESERVA PARA \nPROJETOS APOIADOS PELA Fade-UFPE \n \n \nA Fundação de Apoio ao Desenvolvimento da Universidade Federal de Pernambuco (Fade-UFPE) informa que no período \nde 4 de novembro de 2026 até às 23h e 59 minutos do dia 11 de novembro de 2026, estarão abertas as inscrições para \ncandidatos a vagas para compor o Cadastro de Reserva, para possível atuação nos projetos do Centro de Informática \napoiados pela Fade-UFPE. \n \n \n1. DAS VAGAS, PERFIL DE FORMAÇÃO E REQUISITOS \n \nVagas \nRequisitos Básicos \nRequisitos Desejados \nCarga \nHorária E \nLocal \nTipo \nRemuneração \nCadastro \nde Reserva \npara \nLíder \nTécnico \n \n \n(i) Certificado \nou \nDiploma \nde \ngraduação expedido por Instituição \nde Ensino reconhecida pelo Ministério \nda Educação (MEC) e devidamente \nregistrado nas áreas de Ciência da \nComputação, \nSistemas \nde \nInformação, \nEngenharia \nda \nComputação ou áreas relacionadas; \n \n(ii) Inglês intermediário; \n \n \n(iii) Experiência mínima de trabalho \nde 24 meses em desenvolvimento de \nSoftware e Metodologias Ágeis. \n \n(i) \nMestrado \nconcluído \nem \ninstituição \nde \nensino \nsuperior \nreconhecida \npelo \nMEC \nou \nde \nreconhecimento internacional, nas \náreas de Ciência da Computação, \nSistemas de Informação, Engenharia \nda \nComputação, \nEngenharia \nEletrônica ou áreas relacionadas. \n(ii) \nExperiência com controle de \nversionamento \n(Git) \ne \noutras \nferramentas de desenvolvimento de \nsoftware (Poetry, Venv, Docker, \nFastAPI, Jira, Click Up, VSCode, e \nseus equivalentes); \n(iii) Conhecimento da operação do \nsistema operacional Linux; \n \n(iv) Experiência de desenvolvimento \nde software integrado a grandes \nmodelos \nde \nlinguagem \n(LLMs); \nConhecimento \nem \nInteligência \nArtificial, \nparticularmente \nredes \nneurais profundas e LLMs; \n \n(v) Conhecimento em Python; \n \n40 horas \nsemanais. \n \nSegunda à \nsexta. \n \nHíbrido. \n \nLocal: \nCentro de \nInformátic\na da UFPE \nCadastro de \nReserva com \nvalidade de \n 4 meses, a \ncontar da \nhomologaçã\no do \nresultado. \nFaixa Salarial \n \n \nR$ 8.273,62 \na \nR$ 11.828,55 \n \n1.1 \nDescrição das atividades: Responsável por liderar e orientar tecnicamente a equipe, planejar e distribuir tarefas \ncom base no planejamento estratégico e nas metas, alinhando critérios de aceite. Executará e supervisionará as atividades \ntécnicas do projeto — do desenvolvimento de softwares e sistemas à avaliação de performance e qualidade —, \ncoordenará a integração contínua via Git e dará suporte à estrutura de banco de dados. Deverá manter a documentação \natualizada, produzir relatórios sobre os sistemas e as inovações desenvolvidos e manter-se atualizado quanto a \nferramentas, linguagens e padrões de engenharia de software, incluindo práticas de integração e desenvolvimento com \nIA e LLMs. \n \n1.2 \nAo se inscrever, o (a) candidato (a) aceita as normas e condições estabelecidas neste Edital, das quais não poderá \nalegar desconhecimento. O conhecimento das normas contidas neste edital é requisito essencial para participação em \nquaisquer das etapas deste Processo Seletivo. O (A) candidato (a) que, por qualquer motivo, deixar de atender a qualquer \ncondição, obrigação ou norma aqui estabelecida, a qualquer tempo, será eliminado do certame. \n \n1.3 \nO enquadramento salarial será de acordo com os requisitos e pontuação do quadro constante no item 2.2.7.1.3. \n \n1.4 \nSão oferecidos benefícios de Vale Alimentação, Assistência Médica e Odontológica, Previdência Privada, Auxílio \nCreche assim como convênios e parcerias com parques, faculdades, cursos de inglês e farmácias. \n \n \n2. DO PROCESSO SELETIVO \n \n2.1 CRONOGRAMA\n\n[Página 2]\n2 \nAtividade \nData Inicial \nData Final \nPublicação do edital \n04/11/2026 \n1ª Etapa - Inscrições \n04/11/2026 \n11/11/2026 \nDivulgação 1ª Etapa + Convocação 2ª Etapa \n13/11/2026 \n2ª Etapa \n16/11/2026 \n30/11/2026 \nResultado 2ª Etapa \n1/12/2026 \nInterposição Recurso \n2/12/2026 \nResultado Final \n3/12/2026 \n \n \n2.2 ETAPAS \n \n2.2.1 O Processo Seletivo será composto de duas etapas, onde a segunda etapa compreende 3 fases, conforme quadro \nabaixo: \n \nETAPA \nDESCRIÇÃO \nTIPO/CARÁTER \nPONTUAÇÃO \nMÍNIMA \n(ELIMINATÓRIA) \nPONTUAÇÃO MÁXIMA \n01 \nInscrições \nClassificatória \n0 \nInscrito (a) \n02 \nFase 1 | Análise Documental \nEliminatória \n50 \n100 \nFase 2 | Provas \nEliminatória \n70 \n100 \nFase 3 | Entrevista \nEliminatória \n80 \n100 \n \n2.2.2 \nPara efeito de classificação será considerada a soma dos pontos da análise documental, mais a pontuação obtida \nna prova, mais a pontuação obtida na entrevista. \n \n2.2.3 \n Em caso de empate, a classificação dos candidatos se dará mediante a aplicação sucessiva dos seguintes critérios, \nem favor do (a) candidato (a) que possuir maior pontuação obtida na entrevista ou, permanecendo o empate, o (a) \ncandidato (a) com a maior idade. \n \n2.2.4 \nO resultado do Processo Seletivo será divulgado no endereço eletrônico www.fade.org.br, na data prevista no \ncronograma deste Edital. \n \n2.2.5 \nO (A) candidato (a) selecionado (a) para compor o cadastro de reserva de vagas será convocado por e-mail para \napresentar, na data e local informados pela Fade-UFPE, os seguintes documentos obrigatórios: \n \nI. Carteira de Identidade ou CNH; \nII. CPF; \nIII. Curriculum Vitae atualizado e comprovado; \nIV. Histórico escolar; \nV. Diploma ou comprovação de escolaridade; \nVI. Comprovante de Residência; \nVII. RNE (Registro Nacional de Estrangeiro), se for o caso, e \nVIII. Para o(a) candidato(a) autodeclarado(a) pessoa portadora de deficiência na etapa de inscrições, a autodeclaração \noriginal e o laudo médico original ou em cópia autenticada em cartório. \n \n2.2.6 PRIMEIRA ETAPA | INSCRIÇÕES \n \n2.2.6.1 As inscrições deverão ser feitas por meio do formulário eletrônico disponível acessando o link: \nhttps://bit.ly/inscricaoedital106_2026 \n \n2.2.6.2 No ato da inscrição o (a) candidato (a) deverá obrigatoriamente anexar os seguintes documentos: \n \nI. Curriculum Vitae ou Lattes; \nII. Documentação comprobatória da escolaridade (diploma, certificado de conclusão e/ou comprovante de matrícula); \nIII. Apenas para os(a) candidatos que se enquadrarem como pessoas com deficiência, enviar a autodeclaração no modelo \nanexo, preenchida e assinada, acompanhada do laudo médico original ou cópia autenticada em cartório atestando a\n\n[Página 3]\n3 \nespécie e o grau ou nível da deficiência que possui, com expressa referência ao código correspondente da Classificação \nInternacional de Doenças. Deverá constar no laudo médico que a deficiência se enquadra na previsão do art. 4° e seus \nincisos do Decreto n° 3.298, de 20 de dezembro de 1999 e suas alterações. Caso não entregue o laudo médico em \nconformidade, o(a) candidato(a) participará somente da ampla concorrência. \n \n2.2.6.3 \nAs informações inseridas no ato de inscrição são de inteira responsabilidade do candidato e corresponderão à \nmanifestação expressa da verdade, sem prejuízo de eventual responsabilização civil e criminal caso se verifique falsidade \nnas informações, declarações e documentos apresentados. \n \n2.2.6.4 \nAo se inscrever neste Processo Seletivo, o candidato autoriza a Fade-UFPE a realizar o tratamento de seus \nDados Pessoais com a finalidade de atender às condições e obrigações estabelecidas neste Edital e Processo Seletivo. \n \n2.2.7 \nSEGUNDA ETAPA | AVALIAÇÃO \n \n2.2.7.1 \nFASE 1 | AVALIAÇÃO DOCUMENTAL \n \n2.2.7.1.1 \n Ao ser convocado (a) para a segunda etapa, o (a) candidato (a), caso não tenha inserido no formulário de \ninscrição, deverá obrigatoriamente enviar por e-mail, em até 24 horas, a documentação técnica comprobatória da sua \nexperiência, de acordo com as informações que forneceu em seu currículo e no formulário preenchido no ato da \ninscrição. \n \nSegue a relação de documentos, a título exemplificativo: \nI. Comprovação de tempo de serviço e experiência profissional CLT (cópia da página da CTPS com registro); \nII. Declaração de prestação de serviços em órgão público, em papel timbrado, assinada pelo setor de Recursos Humanos do \nórgão ou pelo dirigente máximo da entidade; \nIII. Recibos de Pagamentos de Autônomo (RPA) ou contrato de prestação de serviços (no caso de prestadores de serviços \nautônomos); \nIV. Comprovação da experiência de estágio (cópia do termo de estágio assinado por todas as partes envolvidas \n(Faculdade/Aluno/Órgão Interveniente/Concedente); \nV. Certificados/declarações de capacitação e de participação em eventos na área de atuação da vaga, emitidas por entidades \ncredenciadas pelo MEC; (vi) Comprovação de período de experiência como bolsista de pesquisa ou inovação (cópia do \nTermo de Bolsa assinado por todas as partes envolvidas). \n \n2.2.7.1.2 \nA apresentação da documentação técnica original a que se refere o item anterior se dará no ato da \ncontratação. \n \n2.2.7.1.3 \nA análise da documentação técnica será realizada por profissionais habilitados e conforme critérios \nestabelecidos no quadro abaixo: \nDocumentação \nQuantidade máxima de \nitens/ano a serem \nconsiderados \nValor unitário dos \npontos atribuídos por \nsemestre/título \nValor máximo de \npontos a serem \natribuídos \nMESTRADO CONCLUÍDO EM COMPUTAÇÃO \n(TÍTULO) \n1 \n20 \n20 \nEXPERIÊNCIA EM DESENVOLVIMENTO \nDE SW (SEMESTRE) \n8 \n2,5 \n20 \nEXPERIÊNCIA EM DESENVOLVIMENTO COM \nLLMs (SEMESTRE) \n2 \n10 \n20 \nCONHECIMENTO EM INTELIGÊNCIA \nARTIFICIAL (TÍTULO OU SEMESTRE) \n4 \n5 \n20 \nEXPERIÊNCIA COM FERRAMENTAS DE \nDESENVOLVIMENTO DE SW \n(TÍTULO OU SEMESTRE) \n4 \n2,5 \n10 \nEXPERIÊNCIA COM METODOLOGIAS ÁGEIS \n(SEMESTRE) \n4 \n2,5 \n10 \nTotal máximo de pontos na análise curricular \n- \n- \n100\n\n[Página 4]\n4 \n \n \n2.2.7.1.4 \nA classificação dar-se-á na ordem decrescente dos pontos alcançados por cada candidato (a), após a análise \ncurricular, sem aproveitamento de fração, a pontuação mínima exigida para aprovação nesta fase é de 50 pontos, sendo \n10 pontos em Desenvolvimento de SW e 10 pontos em Metodologias Ágeis. \n \n2.2.7.2 \nFASE 2 | PROVA \n \n2.2.7.2.1 Serão convocados para a segunda fase até 5 (cinco) primeiros candidatos inscritos e classificados na fase 1 e \nque atenderem aos requisitos básicos da vaga estabelecidos no quadro do item 1. Os demais poderão ser convocados \nnas hipóteses de eliminação dos primeiros classificados e assim sucessivamente. \n \n2.2.7.2.2 \n Será aplicada uma prova de forma presencial, para avaliação de conhecimentos técnicos, composta por \nperguntas objetivas e/ou subjetivas, assim como de uma redação em inglês consistirá na elaboração de texto em \nLíngua Inglesa (tema sugerido pela comissão de elaboração), com o mínimo de 250 palavras e aplicação de Teste \nPsicológico para medir o nível de atenção e/ou verificação do perfil do candidato. \n \n2.2.7.2.3 O candidato terá de 360 (trezentos e sessenta) minutos para a resolução das atividades. \n \n2.2.7.2.4 Os conhecimentos específicos que serão avaliados na prova técnica são: \n \nAssuntos: \nI.Conceitos gerais sobre engenharia de software \nII.Programação com Python \nIII.Raciocínio lógico \nIV.Aprendizado de Máquina e Inteligência Artificial \nV.Grandes Modelos de Linguagem \n \n \n Bibliografia e sites de Referência: \nVI. Russel, S.; Norvig, P. Inteligência Artificial, Ed. Campus, 2003. \nVII.Rosa, J. L. G. Fundamentos da Inteligência Artificial, LTC, 2011. \nVIII.Bishop, C. M. Pattern Recognition and Machine Learning. Springer, 2006. \nIX.Engenharia de software moderna; Marco Tulio Valente. \nX.Vídeos do curso Introduction to Software and Systems Engineering, disponível em \nhttps://pauloborba.cin.ufpe.br/#courses. \nXI.Introduction to Algorithms, 3rd Edition (MIT Press); Thomas H. Cormen. \nXII.Python Crash Course: A Hands-On, Project-Based Introduction to Programming; 2nd Edition; Eric Matthes. \nXIII.Python Fluente: Programação Clara, Concisa e Eficaz; 1ª Edição; Luciano Ramalho. \nXIV.Build LLM Applications; 1ª edição; Hamza Farooq; 2025 \nXV.Building LLMs for Production: Enhancing LLM Abilities and Reliability with Prompting, Fine-Tuning, and RAG; 1ª \nEdição; Louis-François Bouchard e Louie Peters; 2024 \n \n \n2.2.7.2.5 \n A pontuação mínima para aprovação nesta fase é de 70 pontos para a prova técnica e a redação e quanto ao \nTeste Psicológico sendo apto ou inapto. \n \n2.2.7.3 FASE 3 | ENTREVISTA \n \n2.2.7.3.1 \n Serão entrevistados apenas os candidatos aprovados na fase 2 deste Processo Seletivo, sendo convocados até \n5 candidatos classificados. \n \n2.2.7.3.2 \nAs entrevistas serão individuais, a critério da FADE, e realizadas de forma presencial ou remota por \nferramenta selecionada pela comissão, tais como: WhatsApp ou Google Meet, agendada com antecedência de no mínimo \n24 horas, no dia e horário informado pela FADE por meio de mensagem enviada para o e-mail informado pelo (a) \ncandidato (a) no ato da inscrição. O envio do e-mail será considerado como aviso efetivo, independentemente da \nconfirmação de recebimento pelo (a) candidato (a). \n \n2.2.7.3.3 \nA entrevista será conduzida por uma comissão composta pela coordenação do projeto e/ou profissionais \natuantes no projeto. \n \n2.2.7.3.4 \nNa entrevista serão avaliados os pontos da trajetória profissional citados no currículo, o conhecimento do \n(a) candidato (a) sobre a área de desenvolvimento em geral e seus conhecimentos e habilidades para o desenvolvimento \ndas atividades, conforme critério e pontuação abaixo:\n\n[Página 5]\n5 \nCritério \nPontuação \nHabilidades Comportamentais \n20 \nHabilidades Técnicas na Prática \n25 \nComunicação Eficaz \n10 \nInteligência Emocional \n15 \nContextualização dos dados informados no ato de inscrição \n5 \nComunicação verbal em inglês \n25 \n \n2.2.7.3.5 A pontuação mínima para aprovação nesta fase é de 80 pontos. \n \n3. DO RECURSO \n \n3.1 É facultado ao (à) candidato (a) interpor recurso ao resultado de cada etapa do processo seletivo, impreterivelmente \nno prazo de até 24 (vinte e quatro) horas a partir da divulgação do resultado, para o e-mail \ndocumentosedital@fade.org.br. \n \n3.2 Será considerado documento, para fins de interposição de recurso, exclusivamente o formulário de recurso anexo \na este Edital, devidamente preenchido e assinado pelo (a) candidato (a). Demais documentos enviados para fins de \nrecurso não serão recebidos e analisados. \n \n3.3 As respostas das interposições de recurso serão publicadas no site da FADE, indicando o CPF do (a) candidato (a) \ne o posicionamento como DEFERIDO ou INDEFERIDO. O detalhamento da resposta poderá ser enviado para o e-mail \ninformado pelo (a) candidato (a) no ato da inscrição, mediante solicitação formal. \n \n3.4 Em caso de posicionamento DEFERIDO, o resultado publicado será corrigido com a inclusão do (a) candidato (a) \nnas demais etapas. \n \n4. DAS DISPOSIÇÕES GERAIS \n \n4.1 É de exclusiva responsabilidade do (a) candidato (a) acompanhar a publicação de todos os atos, etapas dos editais \ne comunicados divulgados no site da Fade-UFPE a respeito do Processo Seletivo, assim como as mensagens enviadas \npor e-mail. Serão consideradas como válidas e recebidas, independentemente de confirmação, as comunicações \nenviadas pela FADE para os endereços de e-mails cadastrados pelo candidato no ato da inscrição. \n \n4.2 Os selecionados serão contratados pelo regime da Consolidação das Leis do Trabalho (CLT). Portanto, não há \nnenhum tipo de estabilidade, podendo o contrato ser rescindido a qualquer momento por qualquer uma das partes, \nconforme previsto pela CLT. \n \n4.3 O foro para dirimir quaisquer questões relacionadas à realização do Processo Seletivo de que trata este Edital será \no da cidade de Recife, PE. \n \n \n \n \nRecife, 4 de novembro de 2026. \n \n \n \nMAIRA GALDINO DA \nROCHA \nPITTA:03997206422\nAssinado de forma digital por \nMAIRA GALDINO DA ROCHA \nPITTA:03997206422 \nDados: 2026.11.04 12:16:44 -03'00'\n\n[Página 6]\n6 \nANEXO – FORMULÁRIO EXCLUSIVO PARA INTERPOSIÇÃO DE RECURSO \n(Enviar para o email documentosedital@fade.org.br) \n \n \n \n \nÀ Equipe da Fade-UFPE e Coordenação do Projeto, \n \nNOME COMPLETO DO CANDIDATO: ____________________________________________________________________________________ \n \nVAGA: __________________________________________________________________________________________________________________ \n \nSOLICITAÇÃO DE REVISÃO: \n \n( ) Primeira Etapa \n( ) Segunda Etapa \n( ) Terceira Etapa \n \nRAZÕES DO RECURSO: \n \n_________________________________________________________________________________________________________________________ \n_________________________________________________________________________________________________________________________ \n_________________________________________________________________________________________________________________________ \n_________________________________________________________________________________________________________________________ \n_________________________________________________________________________________________________________________________ \n_________________________________________________________________________________________________________________________ \n_________________________________________________________________________________________________________________________ \n_________________________________________________________________________________________________________________________ \n_________________________________________________________________________________________________________________________ \n_________________________________________________________________________________________________________________________ \n_________________________________________________________________________________________________________________________ \n_________________________________________________________________________________________________________________________ \n_________________________________________________________________________________________________________________________ \n \nINFORMAR O ITEM DO EDITAL SUPOSTAMENTE DESCUMPRIDO: \n \n_________________________________________________________________________________________________________________________ \n_________________________________________________________________________________________________________________________ \n_________________________________________________________________________________________________________________________ \n_________________________________________________________________________________________________________________________ \n \nRecife, ______ de _________ de ______. \n \n \n____________________________________ \nAssinatura\n\n[Página 7]\n7 \nANEXO – AUTODECLARAÇÃO DE PESSOA COM DEFICIÊNCIA \n(Enviar para o email: documentosedital@fade.org.br) \n \n \n \n \n \n \n \n \nEu, ____________________________________________________, carteira de identidade (RG) n° ________________, inscrito (a) no CPF sob o \nnº_______________________, para fins de inscrição no processo seletivo para cadastro de reserva em estágio nos projetos apoiados pela \nFundação de Apoio ao Desenvolvimento da Universidade Federal de Pernambuco (Fade-UFPE), conforme estabelecido no Edital, declaro \noptar pela participação na condição de candidato (a) PCD, conforme laudo médico anexo. \n \nDeclaro, ainda, estar ciente de que, em sendo constatada a não veracidade desta declaração, serei automaticamente eliminado do processo \nseletivo e excluído do cadastro de reserva, assim como será encerrada qualquer relação de estágio em andamento. \n \nRecife, ______ de _________ de ______. \n \n \n____________________________________ \nAssinatura"
+}

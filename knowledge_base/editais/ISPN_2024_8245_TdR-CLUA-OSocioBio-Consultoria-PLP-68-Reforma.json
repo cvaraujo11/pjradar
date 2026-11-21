@@ -1,0 +1,199 @@
+{
+  "id": 8245,
+  "entity": "ISPN",
+  "year": "2024",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PJ",
+  "status_window": "HISTORICO_2024",
+  "score": 49.0,
+  "title": "TdR CLUA ÓSocioBio – Consultoria PLP 68 – Reforma Tributária. (1)",
+  "filename": "TdR-CLUA-OSocioBio-Consultoria-PLP-68-Reforma-Tributaria.-1.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/ISPN/2024/TdR-CLUA-OSocioBio-Consultoria-PLP-68-Reforma-Tributaria.-1.pdf",
+  "source_url": "https://ispn.org.br/wp-content/uploads/2024/08/TdR-CLUA-OSocioBio-Consultoria-PLP-68-Reforma-Tributaria.-1.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:27",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "2024",
+    "all_dates_mentioned": [
+      "07/08/2024",
+      "08/08/2024"
+    ]
+  },
+  "sections": {
+    "objeto": "assunto: Consultoria ÓSocioBio - Assessoria Política para Reforma \nTributária. Todos os questionamentos serão respondidos em um documento único de perguntas e \nrespostas e divulgado para todos que enviaram perguntas até 08/08/2024, caso necessário. \n \n \n \n \n \n \nFábio Vaz Ribeiro de Almeida \nCoordenador Executivo \nInstituto Sociedade População e Natureza - ISPN",
+    "escopo_e_entregaveis": "ATIVIDADES PREVISTAS \n \nAs atividades a serem realizadas são: \n \n● Participar de reuniões periódicas para elaboração, alinhamento e acompanhamento do plano \nde trabalho com a equipe de advocacy do ISPN; \n● Realizar a identificação, seleção e sistematização de pontos relevantes às economias da \nsocieobiodiversidade relacionados ao Projeto de Lei Complementar nº 68, de 2024, segundo \ncritérios definidos pela equipe de advocacy do ISPN; \n● Avaliar conteúdo, risco e oportunidade, ajustes de redação e propostas de textos para \nemendas referentes ao Projeto de Lei Complementar nº 68, de 2024; \n● Mapear atores chaves, no Executivo e Legislativo, para incidência política em atenção ao \nProjeto de Lei Complementar nº 68, de 2024; \n● Apoiar a elaboração de notas técnicas, conteúdos de comunicação e diálogos políticos para \ncontribuir no aprimoramento do Projeto de Lei Complementar nº 68, de 2024; \n● Entregar relatórios de atividades dentro do prazo acordado, segundo parâmetros técnicos \ndefinidos previamente em conjunto com a equipe de advocacy do ISPN. \n \n \n5. PRODUTOS, PRAZOS E PAGAMENTOS \n \nDeverão ser apresentados pelo responsável da prestação do serviço os seguintes produtos: \n \nRelatório de \nAtividades \nDescrição \nPrevisão de \nexecução/entrega \nPercentual \nProduto 1 - Plano de \ntrabalho \nPlano de trabalho, contendo \ncronograma de atividades e \nestratégia de incidência \nEm até 5 dias após a \nassinatura do contrato \n20%\n\n[Página 3]\n3 \n \nProduto 2 - Relatório \ntécnico com análise do \nPLP 68/2024 \nAnálise do PLP 68/2024 contendo \nidentificação de pontos relevantes \npara incidência, sugestões de \nredação de emendas, e \nelaboração de Notas Técnicas. \nEm até 25 dias após a \nassinatura do contrato \n30% \nProduto 3 - Relatório \nde atividades 1 \nMonitoramento, incidência e \ndiálogos políticos a partir de \nmapeamento de atores chaves no \nExecutivo e Legislativo \nEm até 45 dias após a \nassinatura do contrato \n25% \nProduto 4 - Relatório \nde atividades 2 \nMonitoramento, incidência e \ndiálogos políticos a partir de \nmapeamento de atores chaves no \nExecutivo e Legislativo \nEm até 75 dias após a \nassinatura do contrato \n25% \n \nQualquer alteração de produtos e prazos deverão ser acordados entre as partes. \n \n6. REQUISITOS DE QUALIFICAÇÃO \n \nO serviço deverá ser prestado por pessoa jurídica com as seguintes qualificações: \n \n● experiência em assessoria política e parlamentar; \n● co",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Relatório de",
+          "",
+          "Previsão de",
+          ""
+        ],
+        [
+          "",
+          "Descrição",
+          "",
+          "Percentual"
+        ],
+        [
+          "Atividades",
+          "",
+          "execução/entrega",
+          ""
+        ],
+        [
+          "",
+          "Plano de trabalho, contendo",
+          "",
+          ""
+        ],
+        [
+          "Produto 1 - Plano de",
+          "",
+          "Em até 5 dias após a",
+          ""
+        ],
+        [
+          "",
+          "cronograma de atividades e",
+          "",
+          "20%"
+        ],
+        [
+          "trabalho",
+          "",
+          "assinatura do contrato",
+          ""
+        ],
+        [
+          "",
+          "estratégia de incidência",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "",
+          "Análise do PLP 68/2024 contendo",
+          "",
+          ""
+        ],
+        [
+          "Produto 2 - Relatório",
+          "identificação de pontos relevantes",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Em até 25 dias após a",
+          ""
+        ],
+        [
+          "técnico com análise do",
+          "para incidência, sugestões de",
+          "",
+          "30%"
+        ],
+        [
+          "",
+          "",
+          "assinatura do contrato",
+          ""
+        ],
+        [
+          "PLP 68/2024",
+          "redação de emendas, e",
+          "",
+          ""
+        ],
+        [
+          "",
+          "elaboração de Notas Técnicas.",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Monitoramento, incidência e",
+          "",
+          ""
+        ],
+        [
+          "Produto 3 - Relatório",
+          "diálogos políticos a partir de",
+          "Em até 45 dias após a",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "25%"
+        ],
+        [
+          "de atividades 1",
+          "mapeamento de atores chaves no",
+          "assinatura do contrato",
+          ""
+        ],
+        [
+          "",
+          "Executivo e Legislativo",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Monitoramento, incidência e",
+          "",
+          ""
+        ],
+        [
+          "Produto 4 - Relatório",
+          "diálogos políticos a partir de",
+          "Em até 75 dias após a",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "25%"
+        ],
+        [
+          "de atividades 2",
+          "mapeamento de atores chaves no",
+          "assinatura do contrato",
+          ""
+        ],
+        [
+          "",
+          "Executivo e Legislativo",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\n1 \n \nCONTRATAÇÃO DE SERVIÇO TÉCNICO ESPECIALIZADO PARA REALIZAÇÃO DE \nASSESSORIA POLÍTICA NO ÂMBITO DA REFORMA TRIBUTÁRIA, PARA O OBSERVATÓRIO \nDAS ECONOMIAS DA SOCIOBIODIVERSIDADE (ÓSOCIOBIO), POR MEIO DO GRANT \nFIRMADO ENTRE CLIMATE AND LAND USE ALLIANCE E O INSTITUTO SOCIEDADE, \nPOPULAÇÃO E NATUREZA – ISPN. \n \n \n \n \n1. CONTEXTO \n \nO ISPN é um centro de pesquisa e documentação independente, brasileiro, sem fins lucrativos, \nfundado em abril de 1990 e sediado em Brasília. Tem como missão contribuir para viabilizar a \nequidade social e equilíbrio ambiental, com o fortalecimento de meios de vida sustentáveis e \nestratégias de adaptação às mudanças do clima. O Instituto atua no campo ecossocial, com foco \nnos povos e comunidades tradicionais, agricultores familiares, povos indígenas e suas \norganizações. Busca contribuir para a democratização do acesso a conhecimentos, informações \ne recursos financeiros de forma adaptada à realidade e às necessidades desse público, assim \ncomo incentiva o fortalecimento da relação entre pesquisadores, gestores públicos e \ncomunidades. \n \nCom 33 anos de atuação, o ISPN é reconhecido por sua experiência e expertise em questões \nrelacionadas à conservação e ao uso sustentável da biodiversidade e seu apoio aos povos e \ncomunidades tradicionais e agricultores familiares, especialmente no bioma Cerrado, onde \nconcentrou ações até 2012. A partir de 2013 o Instituto começou a direcionar esforços e atenção \nao apoio de iniciativas de base comunitárias nos biomas Caatinga e Amazônia. Resultado dessa \nação, o ISPN contribuiu para o desenvolvimento de cadeias produtivas da sociobiodiversidade - \ncomo o baru, pequi, babaçu, buriti, entre outras - tendo desempenhado um papel importante na \narticulação e fortalecimento de organizações de base comunitária e da sociedade civil com \natuação na área socioambiental. \n \n2. JUSTIFICATIVA \n \nSociobiodiversidade é um conceito que expressa a inter-relação entre a diversidade biológica e \na diversidade de sistemas socioculturais e que se materializa por meio de bens e serviços \n(produtos finais, matérias primas ou benefícios) gerados por povos e comunidades tradicionais \ne agricultores familiares. Diante da emergência de narrativas sobre bioeconomia que favorecem \nmodelos de negócios ligados às cadeias globais de commodities, baseadas em monocultivos e \nsegregação, percebemos que é urgente e necessário promover a verdadeira economia da \nsociobiodiversidade, a que se assenta no respeito à vida e na valorização das diferentes \nestratégias de produção e reprodução baseadas no uso sustentável da biodiversidade, em \nparticular as praticadas por povos indígenas, povos e comunidades tradicionais e agricultores \nfamiliares. Fortalecer a economia da sociobiodiversidade é um dos caminhos para mitigar o \nagravamento dos cenários mais críticos de mudanças climáticas, como a perda da \nbiodiversidade, a insegurança hídrica e alimentar, o aumento de doenças transmissíveis e não-\ntransmissíveis, e das desigualdades sociais.\n\n[Página 2]\n2 \n \nAs contribuições de povos indígenas, povos e comunidades tradicionais e agricultores familiares \npara a conservação ambiental, o desenvolvimento de sistemas alimentares limpos e saudáveis, \ne a conservação dos territórios por meio de seus modos de vida, precisam ser valorizadas e \napoiadas. Para tanto, é imprescindível disseminar informações e fortalecer políticas públicas \npara impulsionar o uso sustentável da biodiversidade, inovação empresarial e financeira e \npromoção de mercados institucionais. Nesse sentido, o ISPN visa por meio desta seleção \ncontratar consultoria técnica para contribuir no processo legislativo para planejamento e \nincidência no Projeto de Lei Complementar nº 68, de 2024, no âmbito do Congresso Nacional, \nvisando propor aprimoramentos no que tange às economias da sociobiodiversidade. \n \n3. OBJETIVO \n \nContratação de serviço técnico especializado para realização de assessoria política no âmbito da \nreforma tributária, para o Observatório das Economias da Sociobiodiversidade (ÓSocioBio). \n \n4. ATIVIDADES PREVISTAS \n \nAs atividades a serem realizadas são: \n \n● Participar de reuniões periódicas para elaboração, alinhamento e acompanhamento do plano \nde trabalho com a equipe de advocacy do ISPN; \n● Realizar a identificação, seleção e sistematização de pontos relevantes às economias da \nsocieobiodiversidade relacionados ao Projeto de Lei Complementar nº 68, de 2024, segundo \ncritérios definidos pela equipe de advocacy do ISPN; \n● Avaliar conteúdo, risco e oportunidade, ajustes de redação e propostas de textos para \nemendas referentes ao Projeto de Lei Complementar nº 68, de 2024; \n● Mapear atores chaves, no Executivo e Legislativo, para incidência política em atenção ao \nProjeto de Lei Complementar nº 68, de 2024; \n● Apoiar a elaboração de notas técnicas, conteúdos de comunicação e diálogos políticos para \ncontribuir no aprimoramento do Projeto de Lei Complementar nº 68, de 2024; \n● Entregar relatórios de atividades dentro do prazo acordado, segundo parâmetros técnicos \ndefinidos previamente em conjunto com a equipe de advocacy do ISPN. \n \n \n5. PRODUTOS, PRAZOS E PAGAMENTOS \n \nDeverão ser apresentados pelo responsável da prestação do serviço os seguintes produtos: \n \nRelatório de \nAtividades \nDescrição \nPrevisão de \nexecução/entrega \nPercentual \nProduto 1 - Plano de \ntrabalho \nPlano de trabalho, contendo \ncronograma de atividades e \nestratégia de incidência \nEm até 5 dias após a \nassinatura do contrato \n20%\n\n[Página 3]\n3 \n \nProduto 2 - Relatório \ntécnico com análise do \nPLP 68/2024 \nAnálise do PLP 68/2024 contendo \nidentificação de pontos relevantes \npara incidência, sugestões de \nredação de emendas, e \nelaboração de Notas Técnicas. \nEm até 25 dias após a \nassinatura do contrato \n30% \nProduto 3 - Relatório \nde atividades 1 \nMonitoramento, incidência e \ndiálogos políticos a partir de \nmapeamento de atores chaves no \nExecutivo e Legislativo \nEm até 45 dias após a \nassinatura do contrato \n25% \nProduto 4 - Relatório \nde atividades 2 \nMonitoramento, incidência e \ndiálogos políticos a partir de \nmapeamento de atores chaves no \nExecutivo e Legislativo \nEm até 75 dias após a \nassinatura do contrato \n25% \n \nQualquer alteração de produtos e prazos deverão ser acordados entre as partes. \n \n6. REQUISITOS DE QUALIFICAÇÃO \n \nO serviço deverá ser prestado por pessoa jurídica com as seguintes qualificações: \n \n● experiência em assessoria política e parlamentar; \n● conhecimento do processo legislativo; \n● formação profissional na área de ciências políticas ou ciências sociais; \n● conhecimento relevante e experiência profissional na área socioambiental. \n \n \n7. PAGAMENTO DOS HONORÁRIOS \n \nOs valores dos serviços serão definidos a partir de negociação da Proposta Financeira a ser \napresentada pelo/a candidato/a selecionado/a. A Proposta Financeira deverá detalhar os custos \nde cada tipo de serviço ou produto. O pagamento será processado mediante apresentação dos \nprodutos, em até 10 dias úteis, após a aprovação pela equipe de advocacy do ISPN. \n \n8. RECEBIMENTO DE PROPOSTAS \n \nA presente seleção é destinada a prestadores de serviço por meio de pessoa jurídica. As \npropostas devem conter: \n \n- \nbreve apresentação da empresa; \n- \norçamento do custo total do serviço descrito; \n \nA proposta, em um único documento PDF, deverá ser enviada para o e-mail <leo@ispn.org.br>, \ncom cópia para <guilherme@ispn.org.br>, até às 18h00, horário de Brasília-DF, do dia 09 de \nagosto de 2024. \n \nDúvidas poderão ser esclarecidas pelos mesmos contatos.\n\n[Página 4]\n4 \n \n9. SELEÇÃO DAS CANDIDATURAS \n \nA seleção da empresa será realizada por Comissão composta por membros da equipe do ISPN. \nCaso seja interesse das partes, o selecionado para a realização deste serviço poderá ter seu \ncontrato prorrogado sem necessidade de novo processo seletivo. \n \n10. CÓDIGO DE CONDUTA \n \nO(a) consultor(a), prestadores(as) de serviços, ou parceiro(a) do Instituto deverá agir com ética \nem todas as suas relações e respeitar a diversidade de gênero, orientação sexual, etnia, condição \nde saúde, classe social, religião e idade e assumir atitudes que, com efeito multiplicador, ajudará \na promover a igualdade entre os diversos atores envolvidos, adotando as seguintes posturas: \n \nPostura pessoal: \n \n● Escute e dê crédito a ideias de colegas de trabalho, independentemente de gênero, orientação \nsexual, etnia, condição de saúde, origem social, religião ou idade, mantenha a atenção para \nsituações de vulnerabilidade, respeite sua oportunidade de fala e apoie as ideias de suas/seus \ncolegas de trabalho; \n● Fale sobre assuntos relacionados a gênero, escute e tenha empatia com quem é vítima de \ndesigualdades – em especial as mulheres, leia sobre o tema e incentive essa discussão nos \nespaços que circula, seja na organização, reuniões ou palestras; \n● Questione e combata o assédio sexual, seja um exemplo de respeito às mulheres e não se cale \ndiante da denúncia ou testemunho a um assédio; \n● Recuse o recebimento de presentes, dinheiro ou qualquer outro benefícios que possam \ninfluenciar a ação profissional a ser direcionada a interesses pessoais; \n● Siga as regras do país em relação ao porte e uso ilegal de drogas; \n● Questione a ideia de que existem atividades de homens e de mulheres. Nesse sentido, evite \natribuir certas atividades apenas a mulheres, simplesmente porque são tidas como “atividades \nfemininas”. \n \nPostura na prestação de serviços: \n \n● Respeite e aja de acordo com os valores do Instituto; \n● Rejeite parceiros (as) e fornecedores (as) que se utilizem de mão-de-obra escrava, infantil ou \nforçada e práticas ilícitas como fraude, suborno e corrupção; \n● Combata e denuncie qualquer ato de exploração ou abuso sexual de crianças ou adultos; \n● Combata e denuncie qualquer ato de corrupção ou tentativa de suborno ou propina; \n● Não ofereça ou autorize qualquer vantagem indevida a fornecedores (as) ou parceiros (as); \n● Respeite as pessoas de todas as raças, gêneros, classes sociais, independentemente de sua \norientação sexual, condição física e mental, afiliação religiosa ou política;\n\n[Página 5]\n5 \n \n● Seja um exemplo de respeito aos direitos das mulheres, de LGBTQIA+, das pessoas negras e \nindígenas, pessoas com deficiência e idosas; \n● Procure estar sempre informada(o) sobre as políticas de promoção da equidade de gênero em \nseu ambiente de trabalho, busque divulgá-las e respeitá-las. A implementação de estratégias \nde promoção de equidade de gênero visa uma transformação de cultura interna e pode impactar \ntambém externamente; \n● Respeite a cultura e os valores das comunidades tradicionais. \n \nPostura Corporativa: \n \n● Apoie iniciativas de acesso e permanência de mulheres, LGBTQIA+, pessoas negras indígenas, \ne pessoas com deficiência no campo do desenvolvimento sustentável, que encontram inúmeros \nobstáculos para ocuparem espaços de decisão e poder em nossa sociedade. \n \nO(a) consultor(a), prestadores(as) de serviços, ou parceiro(a) do Instituto deverá seguir também as \ndiretrizes da Política de Proteção de Pessoas em Situação de Vulnerabilidade e demais \nprocedimentos estabelecidos pelo ISPN. \n \nSigilo e Confidencialidade: \n \nO Proponente, uma vez selecionado e contratado, deverá garantir a segurança de toda e qualquer \ninformação de natureza institucional ou pessoal da Contratante e se compromete a não as divulgar \nou fornecê-las a terceiros desde o momento de seleção até todo o curso da prestação dos serviços, \na menos que autorizado formalmente e por escrito para tal. Tal obrigação estender-se-á após findo o \nprazo de vigência do Contrato. \n \nProteção de dados pessoais: \n \nAo participar, o Proponente consente em ceder ao ISPN os dados pessoais e as informações \nnecessárias para a assinatura e para garantir a divulgação e transparência ao processo seletivo. Ao \nparticipar desta seleção o Proponente DECLARA que os dados pessoais informados são verídicos e \nforam legitimamente coletados pelo ISPN para fins pré-contratuais e poderão ser tratados no âmbito \ndo processo de seleção. O ISPN se compromete a adotar as medidas necessárias para assegurar \nos direitos e princípios previstos nas leis de proteção de dados pessoais. A qualquer tempo, o \nProponente poderá solicitar ao ISPN a retificação, a alteração, bem como a exclusão de seus dados \npessoais do banco de dados, sem qualquer ônus, observando, entretanto, que a exclusão de dados \npessoais pode não ser feita de imediato, considerando que o ISPN pode estar obrigado a cumprir \ncom a legislação aplicável. O Proponente também CONSENTE que os dados pessoais recolhidos no \npresente instrumento poderão ser processados e armazenados em meio físico e digital. O ISPN é a \ninstituição responsável pelo tratamento dos dados pessoais, os quais serão tratados de forma sigilosa \ne utilizados, exclusivamente, para os fins descritos em sua política de compras, podendo, ainda, ser \ntransferidos a terceiros para o cumprimento deste fim, inclusive aqueles decorrentes de obrigações \nlegais e transparência do processo de seleção.\n\n[Página 6]\n6 \n \nDisposições Gerais: \n \nO ISPN se reserva do direito de alterar ou cancelar este processo seletivo a qualquer momento. Não \nserão permitidas subcontratações para execução deste trabalho, salvo se expressamente indicado \npelo Proponente na proposta e de forma justificada, além de igualmente expressamente autorizado \npelo ISPN. Qualquer modificação, adição ou ordem de mudança a qualquer um dos requisitos ou \ndisposições deste Termo de Referência quando da apresentação da proposta deverá ser avaliado e \naprovado pelo ISPN. Dúvidas podem ser enviadas até às 18h do dia 07/08/2024 para o e-mail: \nleo@ispn.org.br com o seguinte assunto: Consultoria ÓSocioBio - Assessoria Política para Reforma \nTributária. Todos os questionamentos serão respondidos em um documento único de perguntas e \nrespostas e divulgado para todos que enviaram perguntas até 08/08/2024, caso necessário. \n \n \n \n \n \n \nFábio Vaz Ribeiro de Almeida \nCoordenador Executivo \nInstituto Sociedade População e Natureza - ISPN"
+}

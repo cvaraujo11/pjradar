@@ -1,0 +1,134 @@
+{
+  "id": 4076,
+  "entity": "FGD",
+  "year": "2026",
+  "axis": "AMBIENTAL_CAATINGA",
+  "modality": "INDEFINIDO",
+  "status_window": "ABERTO_OU_PRAZO_NOV_DEZ_2026",
+  "score": 5.7,
+  "title": "ACESSAR - 📃 Clique aqui",
+  "filename": "1aa-retificacao-do-edital-fgd-nba-022-assinado-pdf40c7ee6c37b5274b4ecbd17b02de1db538a7d38b68e7f2babc8929db9b583057f47a5992ccfb288030fc0ca728.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FGD/2026/1aa-retificacao-do-edital-fgd-nba-022-assinado-pdf40c7ee6c37b5274b4ecbd17b02de1db538a7d38b68e7f2babc8929db9b583057f47a5992ccfb288030fc0ca728.pdf",
+  "source_url": "https://fgduque.org.br/komunixmnt/editais/1aa-retificacao-do-edital-fgd-nba-022-assinado-pdf40c7ee6c37b5274b4ecbd17b02de1db538a7d38b68e7f2babc8929db9b583057f47a5992ccfb288030fc0ca728df9484cd6ff080e86c524abe014ac2ff6b90cd.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:46:42",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "08/12/2026",
+    "all_dates_mentioned": [
+      "01/09/2026",
+      "02/09/2026",
+      "03/09/2026",
+      "04/09/2026",
+      "08/09/2026",
+      "08/12/2026",
+      "09/09/2026",
+      "10/08/2026",
+      "10/09/2026",
+      "12/08/2026",
+      "14/09/2026",
+      "16/09/2026",
+      "19/08/2026",
+      "24/08/2026",
+      "26/08/2026",
+      "27/08/2026",
+      "31/08/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "[Página 1]\n1ª RETIFICAÇÃO DO EDITAL FGD Nº 022/2026\nPROCESSO SELETIVO PARA O PROJETO SELO AZUL AMBIENTAL\nSELEÇÃO DE EMPRESAS JUNIORES DA UFERSA\nO Projeto Selo Azul Ambiental, por meio da Fundação Guimarães Duque – FGD, torna pública \na presente RETIFICAÇÃO DO EDITAL FGD Nº 022/2026, referente ao Processo Seletivo para \nSeleção de Empresas Juniores da Universidade Federal Rural do Semi-Árido – UFERSA, para \nprestação de serviços técnicos de apoio à execução do Projeto Selo Azul Ambiental.\nConsiderando a necessidade de oportunizar às Empresas Juniores regularmente inscritas a \ncomplementação e/ou regularização de certidões e documentos exigidos para fins de \nhabilitação, e visando assegurar a adequada análise documental e a isonomia entre as \nparticipantes, fica alterado o item 10 – DO CRONOGRAMA, a partir da etapa de análise \ndocumental.\nFicam mantidas, sem alteração, a data de publicação do Edital e o período de inscrição, \nencerrado em 19 de agosto de 2026.\nFica estabelecido prazo excepcional para complementação da documentação exclusivamente \nàs Empresas Juniores que realizaram sua inscrição dentro do período originalmente previsto \nno Edital.\nA complementação documental não cara",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Etapa",
+          "Responsável",
+          "Data/Período"
+        ],
+        [
+          "Publicação do Edital",
+          "FGD / Coordenação do Projeto",
+          "10/08/2026"
+        ],
+        [
+          "Período de inscrição via formulário do Anexo VIII",
+          "Empresas Juniores interessadas",
+          "12/08/2026 a 19/08/2026"
+        ],
+        [
+          "Prazo excepcional para complementação e/ou regularização de documentos e certidões pelas Empresas Juniores já inscritas",
+          "Empresas Juniores inscritas",
+          "24/08/2026 a 26/08/2026"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Análise documental, análise de capacidade técnica e avaliação classificatória da Planilha Orçamentária",
+          "Banca avaliadora / FGD",
+          "27/08/2026 a 31/08/2026"
+        ],
+        [
+          "Entrevista técnica ou apresentação institucional obrigatória",
+          "Empresas Juniores homologadas / Banca avaliadora",
+          "01/09/2026 a 02/09/2026"
+        ],
+        [
+          "Publicação do resultado preliminar",
+          "FGD / Coordenação do Projeto",
+          "03/09/2026"
+        ],
+        [
+          "Interposição de recursos",
+          "Empresas Juniores participantes",
+          "04/09/2026"
+        ],
+        [
+          "Análise dos recursos",
+          "Banca avaliadora",
+          "08/09/2026"
+        ],
+        [
+          "Publicação do resultado final",
+          "FGD / Coordenação do Projeto",
+          "09/09/2026"
+        ],
+        [
+          "Assinatura do instrumento jurídico",
+          "FGD / Empresas selecionadas",
+          "10/09/2026 a 14/09/2026"
+        ],
+        [
+          "Execução das atividades",
+          "Empresas Juniores contratadas",
+          "A partir de 16/09/2026"
+        ],
+        [
+          "Entrega dos produtos finais",
+          "Empresas Juniores contratadas",
+          "08/12/2026"
+        ],
+        [
+          "Envio de relatório final e prestação de contas, quando aplicável",
+          "Empresas Juniores contratadas",
+          "Até 30 dias após o encerramento das atividades"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\n1ª RETIFICAÇÃO DO EDITAL FGD Nº 022/2026\nPROCESSO SELETIVO PARA O PROJETO SELO AZUL AMBIENTAL\nSELEÇÃO DE EMPRESAS JUNIORES DA UFERSA\nO Projeto Selo Azul Ambiental, por meio da Fundação Guimarães Duque – FGD, torna pública \na presente RETIFICAÇÃO DO EDITAL FGD Nº 022/2026, referente ao Processo Seletivo para \nSeleção de Empresas Juniores da Universidade Federal Rural do Semi-Árido – UFERSA, para \nprestação de serviços técnicos de apoio à execução do Projeto Selo Azul Ambiental.\nConsiderando a necessidade de oportunizar às Empresas Juniores regularmente inscritas a \ncomplementação e/ou regularização de certidões e documentos exigidos para fins de \nhabilitação, e visando assegurar a adequada análise documental e a isonomia entre as \nparticipantes, fica alterado o item 10 – DO CRONOGRAMA, a partir da etapa de análise \ndocumental.\nFicam mantidas, sem alteração, a data de publicação do Edital e o período de inscrição, \nencerrado em 19 de agosto de 2026.\nFica estabelecido prazo excepcional para complementação da documentação exclusivamente \nàs Empresas Juniores que realizaram sua inscrição dentro do período originalmente previsto \nno Edital.\nA complementação documental não caracteriza reabertura do período de inscrições e não \npermitirá a inclusão de novas Empresas Juniores no processo seletivo.\n1. ALTERAÇÃO DO ITEM 10 – DO CRONOGRAMA\nOnde se lê:\n10.1 O processo seletivo observará o cronograma indicado no Quadro 1, podendo haver \nalterações por decisão da coordenação do projeto ou da FGD, mediante publicação ou \ncomunicação oficial.\nLeia-se:\n10.1 O processo seletivo observará o cronograma atualizado constante no Quadro 1 desta \nRetificação, permanecendo inalteradas as etapas já realizadas até o encerramento do período \nde inscrições.\nQUADRO 1 – CRONOGRAMA RETIFICADO\nEtapa\nResponsável\nData/Período\nPublicação do Edital\nFGD / Coordenação \ndo Projeto\n10/08/2026\nPeríodo de inscrição via formulário do \nAnexo VIII\nEmpresas Juniores \ninteressadas\n12/08/2026 a \n19/08/2026\nPrazo excepcional para complementação \ne/ou regularização de documentos e \ncertidões pelas Empresas Juniores já \ninscritas\nEmpresas Juniores \ninscritas\n24/08/2026 a \n26/08/2026\n\n[Página 2]\nAnálise documental, análise de \ncapacidade técnica e avaliação \nclassificatória da Planilha Orçamentária\nBanca avaliadora / \nFGD\n27/08/2026 a \n31/08/2026\nEntrevista técnica ou apresentação \ninstitucional obrigatória\nEmpresas Juniores \nhomologadas / Banca \navaliadora\n01/09/2026 a \n02/09/2026\nPublicação do resultado preliminar\nFGD / Coordenação \ndo Projeto\n03/09/2026\nInterposição de recursos\nEmpresas Juniores \nparticipantes\n04/09/2026\nAnálise dos recursos\nBanca avaliadora\n08/09/2026\nPublicação do resultado final\nFGD / Coordenação \ndo Projeto\n09/09/2026\nAssinatura do instrumento jurídico\nFGD / Empresas \nselecionadas\n10/09/2026 a \n14/09/2026\nExecução das atividades\nEmpresas Juniores \ncontratadas\nA partir de \n16/09/2026\nEntrega dos produtos finais\nEmpresas Juniores \ncontratadas\n08/12/2026\nEnvio de relatório final e prestação de \ncontas, quando aplicável\nEmpresas Juniores \ncontratadas\nAté 30 dias após o \nencerramento das \natividades\n2. DA COMPLEMENTAÇÃO DOCUMENTAL\n2.1 O prazo estabelecido nesta Retificação para complementação e/ou regularização \ndocumental destina-se exclusivamente às Empresas Juniores que efetuaram sua inscrição no \nperíodo previsto no Edital FGD nº 022/2026.\n2.2 Durante esse período poderão ser encaminhadas certidões, comprovantes e demais \ndocumentos necessários à regularização da habilitação documental da Empresa Júnior.\n2.3 A complementação deverá ser encaminhada para o endereço eletrônico \nazulsustentavelrn@gmail.com, com a identificação da Empresa Júnior e referência ao Edital \nFGD nº 022/2026 – Selo Azul Ambiental.\n2.4 O prazo de complementação documental não constitui reabertura das inscrições, \npermanecendo vedada a participação de Empresa Júnior que não tenha realizado inscrição até \no dia 19 de agosto de 2026.\n2.5 Encerrado o prazo de complementação, a documentação apresentada será submetida à \nanálise da banca avaliadora e da FGD, conforme as condições e critérios estabelecidos no \nEdital.\n3. DAS DEMAIS DISPOSIÇÕES\n\n[Página 3]\nPermanecem inalteradas e em pleno vigor todas as demais disposições, condições, critérios, \nexigências e anexos do Edital FGD nº 022/2026 que não tenham sido expressamente \nmodificados por esta Retificação.\nMossoró/RN, 23 de agosto de 2026.\nBLAKE CHARLES DINIZ MARQUES\nCoordenação do Projeto Selo Azul Ambiental\nALINE LIDIANE BATISTA\nFundação Guimarães Duque – FGD\nALINE LIDIANE \nBATISTA:0565\n2424400\nAssinado de forma \ndigital por ALINE \nLIDIANE \nBATISTA:05652424400 \nDados: 2026.08.24 \n10:50:24 -03'00'"
+}

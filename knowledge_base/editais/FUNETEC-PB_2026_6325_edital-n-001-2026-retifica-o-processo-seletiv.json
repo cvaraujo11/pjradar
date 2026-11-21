@@ -1,0 +1,316 @@
+{
+  "id": 6325,
+  "entity": "FUNETEC-PB",
+  "year": "2026",
+  "axis": "TI_DADOS",
+  "modality": "PF_BOLSA_DTI",
+  "status_window": "ABERTO_OU_PRAZO_NOV_DEZ_2026",
+  "score": 11.2,
+  "title": "05/11/2026 EDITAL Nº 001/2026 - RETIFICAÇÃO - PROCESSO SELETIVO SIMPLIFICADO PARA CONCESSÃO DE BOLSAS PARA ATUAÇÃO NO PR",
+  "filename": "edital-n-001-2026-retifica-o-processo-seletivo-simplificado-para-concess-o-de-bolsas-para-atua-o-no-projeto-sead-moderniza-o-e-transforma-o.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNETEC-PB/2026/edital-n-001-2026-retifica-o-processo-seletivo-simplificado-para-concess-o-de-bolsas-para-atua-o-no-projeto-sead-moderniza-o-e-transforma-o.pdf",
+  "source_url": "https://www.funetec.org.br/editais/baixar/3ac75c5d4a6282afdf2b3f76db59472d_1333.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:46:40",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "01/12/2026, 02/12/2026, 18/12/2026, 22/12/2026, 23/11/2026, 23/12/2026, 24/12/2026, 25/11/2026, 26/1",
+    "all_dates_mentioned": [
+      "01/12/2026",
+      "02/12/2026",
+      "05/11/2026",
+      "06/11/2026",
+      "09/11/2026",
+      "11/11/2026",
+      "13/11/2026",
+      "14/11/2026",
+      "17/11/2026",
+      "18/11/2026",
+      "18/12/2026",
+      "22/12/2026",
+      "23/11/2026",
+      "23/12/2026",
+      "24/12/2026",
+      "25/11/2026",
+      "26/11/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "[Página 1]\nFUNDAÇÃO DE EDUCAÇÃO TECNOLÓGICA E CULTURAL DA PARAÍBA - FUNETEC-PB \nSECRETARIA DE ESTADO DA ADMINISTRAÇÃO - SEAD PB \nEDITAL Nº 001/2026 - EDITAL SEAD - TRANSFORMAÇÃO DIGITAL \n \nRETIFICAÇÃO Nº 01/2026 \nA Comissão do Processo Seletivo regido pelo Edital nº 001/2026 - Edital SEAD - Transformação Digital \ntorna pública a presente retificação, para correção da indicação da carga horária dos perfis, esclarecer a \nforma de execução das atividades e reabrir o período de inscrições, conforme as condições a seguir. \n1. DA RETIFICAÇÃO DA CARGA HORÁRIA \n1.1. Fica retificada a indicação da carga horária constante dos quadros de vagas do item 3.4 do Edital nº \n001/2026, tanto no Núcleo 1 quanto no Núcleo 2, para que a unidade de referência seja semanal, e não \nmensal. \n1.2. Onde se lê “Carga horária mensal”, leia-se “Carga horária semanal”, observando-se, para cada perfil, \nos quantitativos abaixo: \nNúcleo \nCódigo \nPerfil \nOnde se lê \nLeia-se \n1 \nP01 \nPesquisador Apoiador \n10h mensais \n10h semanais \n1 \nP02 \nLíder em Design de Serviços \n20h mensais \n20h semanais \n1 \nP03 \nApoio em Design de serviços \n20h mensais \n20h semanais \n1 \nP04 \nFormador \n8h mensais \n8h semanais \n1 \nP05 \nApoio té",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "",
+          "Núcleo",
+          "",
+          "",
+          "Código",
+          "",
+          "",
+          "Perfil",
+          "",
+          ""
+        ],
+        [
+          "",
+          "1",
+          "",
+          "",
+          "P01",
+          "",
+          "",
+          "Pesquisador Apoiador",
+          "",
+          ""
+        ],
+        [
+          "",
+          "1",
+          "",
+          "",
+          "P02",
+          "",
+          "",
+          "Líder em Design de Serviços",
+          "",
+          ""
+        ],
+        [
+          "",
+          "1",
+          "",
+          "",
+          "P03",
+          "",
+          "",
+          "Apoio em Design de serviços",
+          "",
+          ""
+        ],
+        [
+          "",
+          "1",
+          "",
+          "",
+          "P04",
+          "",
+          "",
+          "Formador",
+          "",
+          ""
+        ],
+        [
+          "",
+          "1",
+          "",
+          "",
+          "P05",
+          "",
+          "",
+          "Apoio técnico-científico",
+          "",
+          ""
+        ],
+        [
+          "",
+          "2",
+          "",
+          "",
+          "P06",
+          "",
+          "",
+          "Pesquisador Apoiador",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "",
+          "",
+          "P07",
+          "",
+          "",
+          "",
+          "Pesquisador especialista – eixo 'Gestão das Cartas",
+          "",
+          "20h mensais"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "de Serviços'",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "",
+          "",
+          "P08",
+          "",
+          "",
+          "",
+          "Pesquisador especialista – eixo 'Comunicação",
+          "",
+          "20h mensais"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Institucional'",
+          "",
+          ""
+        ],
+        [
+          "",
+          "2",
+          "",
+          "",
+          "P09",
+          "",
+          "",
+          "Equipe Operacional",
+          "",
+          ""
+        ],
+        [
+          "",
+          "2",
+          "",
+          "",
+          "P10",
+          "",
+          "",
+          "Apoio Técnico-Científico",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "",
+          "Etapa",
+          "",
+          "",
+          "Data",
+          ""
+        ],
+        [
+          "",
+          "Publicação da Retificação",
+          "",
+          "",
+          "05/11/2026",
+          ""
+        ],
+        [
+          "",
+          "Prazo para impugnação do Edital",
+          "",
+          "",
+          "05/11/2026 a 06/11/2026",
+          ""
+        ],
+        [
+          "",
+          "Publicação do resultado das impugnações",
+          "",
+          "",
+          "06/11/2026",
+          ""
+        ],
+        [
+          "",
+          "Período de reabertura das inscrições",
+          "",
+          "",
+          "06/11/2026 a 09/11/2026",
+          ""
+        ],
+        [
+          "",
+          "Análise preliminar das inscrições",
+          "",
+          "",
+          "11/11/2026",
+          ""
+        ],
+        [
+          "",
+          "Publicação da homologação preliminar das inscrições",
+          "",
+          "",
+          "Até 13/11/2026",
+          ""
+        ],
+        [
+          "",
+          "Prazo para recurso contra a homologação preliminar",
+          "",
+          "",
+          "13/11/2026 a 14/11/2026",
+          ""
+        ],
+        [
+          "",
+          "Publicação da homologação definitiva das inscrições",
+          "",
+          "",
+          "Até 17/11/2026",
+          ""
+        ],
+        [
+          "",
+          "Análise da Etapa 1 – experiência",
+          "",
+          "",
+          "18/11/2026 a 23/11/2026",
+          ""
+        ],
+        [
+          "",
+          "Publicação do resultado preliminar da Etapa 1",
+          "",
+          "",
+          "Até 25/11/2026",
+          ""
+        ],
+        [
+          "",
+          "Prazo para recurso contra o resultado preliminar da Etapa 1",
+          "",
+          "",
+          "25/11/2026 a 26/11/2026",
+          ""
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nFUNDAÇÃO DE EDUCAÇÃO TECNOLÓGICA E CULTURAL DA PARAÍBA - FUNETEC-PB \nSECRETARIA DE ESTADO DA ADMINISTRAÇÃO - SEAD PB \nEDITAL Nº 001/2026 - EDITAL SEAD - TRANSFORMAÇÃO DIGITAL \n \nRETIFICAÇÃO Nº 01/2026 \nA Comissão do Processo Seletivo regido pelo Edital nº 001/2026 - Edital SEAD - Transformação Digital \ntorna pública a presente retificação, para correção da indicação da carga horária dos perfis, esclarecer a \nforma de execução das atividades e reabrir o período de inscrições, conforme as condições a seguir. \n1. DA RETIFICAÇÃO DA CARGA HORÁRIA \n1.1. Fica retificada a indicação da carga horária constante dos quadros de vagas do item 3.4 do Edital nº \n001/2026, tanto no Núcleo 1 quanto no Núcleo 2, para que a unidade de referência seja semanal, e não \nmensal. \n1.2. Onde se lê “Carga horária mensal”, leia-se “Carga horária semanal”, observando-se, para cada perfil, \nos quantitativos abaixo: \nNúcleo \nCódigo \nPerfil \nOnde se lê \nLeia-se \n1 \nP01 \nPesquisador Apoiador \n10h mensais \n10h semanais \n1 \nP02 \nLíder em Design de Serviços \n20h mensais \n20h semanais \n1 \nP03 \nApoio em Design de serviços \n20h mensais \n20h semanais \n1 \nP04 \nFormador \n8h mensais \n8h semanais \n1 \nP05 \nApoio técnico-científico \n20h mensais \n20h semanais \n2 \nP06 \nPesquisador Apoiador \n10h mensais \n10h semanais \n2 \nP07 \nPesquisador especialista – eixo 'Gestão das Cartas \nde Serviços' \n20h mensais \n20h semanais \n2 \nP08 \nPesquisador especialista – eixo 'Comunicação \nInstitucional' \n20h mensais \n20h semanais \n2 \nP09 \nEquipe Operacional \n20h mensais \n20h semanais \n2 \nP10 \nApoio Técnico-Científico \n20h mensais \n20h semanais \n1.3. A correção aplica-se expressamente aos quadros dos dois núcleos. Permanecem inalterados os valores \ndas bolsas, a quantidade de vagas, os requisitos, as atribuições e os prazos de duração previstos para cada \nperfil. \n2. DA MODALIDADE E DO LOCAL DE EXECUÇÃO DAS ATIVIDADES \n2.1. O item 1.7 do Edital passa a vigorar com a seguinte redação: \n“1.7. As atividades do projeto serão realizadas em caráter presencial, podendo incluir atividades remotas, \nconforme a natureza das tarefas, a demanda do projeto e as orientações da Coordenação. A execução \ncompreenderá, quando necessário, encontros presenciais nos órgãos envolvidos, reuniões, visitas técnicas, \natividades de campo, coleta de dados, oficinas, treinamentos e demais ações relacionadas ao escopo do \nprojeto.” \n3. DA REABERTURA DAS INSCRIÇÕES E DA PRESERVAÇÃO DAS INSCRIÇÕES JÁ \nREALIZADAS \n3.1. Fica reaberto o período de inscrições do Processo Seletivo Simplificado, conforme as novas datas \nindicadas no cronograma retificado constante do item 4 desta Retificação. \n3.2. As inscrições já realizadas e recebidas dentro do período originalmente previsto permanecem válidas, \nnão sendo necessário que os(as) candidatos(as) já inscritos(as) efetuem novo cadastro ou reapresentem a \ndocumentação anteriormente encaminhada.\n\n[Página 2]\n3.3. Além da divulgação da presente Retificação nos canais institucionais da FUNETEC-PB, incluindo o \nsite e as redes sociais, a Comissão de Seleção realizará o envio de comunicação por e-mail aos(às) \ncandidatos(as) inscritos(as), com a finalidade de dar ciência das alterações promovidas no Edital, \nespecialmente quanto à reabertura do período de inscrições e ao novo cronograma do processo seletivo, \nbem como solicitar que manifestem expressamente se permanecem interessados(as) em concorrer à vaga, \nconsiderando as condições estabelecidas na presente Retificação. \n3.4. Os(as) novos(as) interessados(as) deverão realizar a inscrição e encaminhar a documentação na forma \nestabelecida no item 4 do Edital, observando o novo prazo. \n3.5. Para todos os candidatos, serão consideradas as regras e condições do Edital nº 001/2026 com as \nalterações promovidas por esta Retificação. \n4. DA RETIFICAÇÃO DO CRONOGRAMA \n4.1. O item 11.1 do Edital passa a vigorar com o cronograma abaixo. \nEtapa \nData \nPublicação da Retificação \n05/11/2026 \nPrazo para impugnação do Edital \n05/11/2026 a 06/11/2026 \nPublicação do resultado das impugnações \n06/11/2026 \nPeríodo de reabertura das inscrições \n06/11/2026 a 09/11/2026 \nAnálise preliminar das inscrições \n11/11/2026 \nPublicação da homologação preliminar das inscrições \nAté 13/11/2026 \nPrazo para recurso contra a homologação preliminar \n13/11/2026 a 14/11/2026 \nPublicação da homologação definitiva das inscrições \nAté 17/11/2026 \nAnálise da Etapa 1 – experiência \n18/11/2026 a 23/11/2026 \nPublicação do resultado preliminar da Etapa 1 \nAté 25/11/2026 \nPrazo para recurso contra o resultado preliminar da Etapa 1 \n25/11/2026 a 26/11/2026 \nPublicação do resultado definitivo da Etapa 1 \nAté 01/12/2026 \nRealização da Etapa 2 – entrevistas \n02/12/2026 a 18/12/2026 \nPublicação do resultado preliminar do processo seletivo \nAté 22/12/2026 \nPrazo para recurso contra o resultado preliminar \n22/12/2026 a 23/12/2026 \nPublicação do resultado final do processo seletivo \nAté 24/12/2026 \n5. DA CARGA HORÁRIA NO SISTEMA E NO TERMO DE CONCESSÃO DE BOLSA \n5.1. Para fins de divulgação e seleção, deverá prevalecer no Edital a carga horária semanal indicada nos \nquadros do item 1.2, conforme retificado por este instrumento. \n5.2. Nos campos do sistema e no Termo de Concessão de Bolsa que exijam o registro da carga horária \nmensal, deverá ser utilizada a equivalência mensal correspondente à carga horária semanal, mediante \ncritério uniforme de conversão previamente validado pela equipe técnica. A equivalência mensal não \naltera a carga horária semanal prevista no Edital. \n6. DAS DEMAIS DISPOSIÇÕES \n6.1. Permanecem inalteradas as demais disposições do Edital nº 001/2026 que não conflitarem com a \npresente Retificação.\n\n[Página 3]\n6.2. Esta Retificação entra em vigor na data de sua publicação. \nJoão Pessoa/PB, 05 de novembro de 2026. \nCOMISSÃO DO PROCESSO SELETIVO"
+}

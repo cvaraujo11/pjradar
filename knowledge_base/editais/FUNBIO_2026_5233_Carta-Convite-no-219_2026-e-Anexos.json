@@ -1,0 +1,518 @@
+{
+  "id": 5233,
+  "entity": "FUNBIO",
+  "year": "2026",
+  "axis": "AMBIENTAL_CAATINGA",
+  "modality": "PJ",
+  "status_window": "RECENTE_2026",
+  "score": 53.6,
+  "title": "Carta-Convite-no-219_2026-e-Anexos.zip",
+  "filename": "Carta-Convite-no-219_2026-e-Anexos.zip",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNBIO/2026/Carta-Convite-no-219_2026-e-Anexos.zip",
+  "source_url": "",
+  "parser_engine": "zip+pymupdf+docx+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:55",
+  "contained_files": [
+    "Carta Convite nº 219_2026.pdf",
+    "Anexo I - nº 2026.0310.00144-2.pdf",
+    "Anexo II - Critérios avaliação.pdf",
+    "Anexo III - Modelo Experiência da Proponente.docx",
+    "Anexo IV - Modelo Proposição Técnica.docx",
+    "Anexo IX - Ficha de Cadastro.doc",
+    "Anexo V - Modelo qualificação equipe.docx",
+    "Anexo VI - Modelo para detalhamento da quantidade de horas mês.docx",
+    "Anexo VII - Modelo para composição de preços.docx",
+    "Anexo VIII - Preço por produto.docx",
+    "Anexo X - Termo de Compromisso quanto à subcontratação.docx"
+  ],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "12/11/2026",
+    "all_dates_mentioned": [
+      "03/11/2026",
+      "12/11/2026",
+      "28/10/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "1. OBJETO \nDesenvolver ações de educação ambiental na área de referência do TCSA Porto Sul, visando à \nsensibilização de diferentes públicos sobre a importância e conservação da fauna silvestre e a redução \ndas ameaças às espécies e ecossistemas associados.",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "Critérios de Avaliação de Propostas.\n\n[Página 9]\nCarta Convite nº 219/2026. \nRio de Janeiro, 21 de outubro de 2026. \nReferência: TCSA Porto Sul \nAssunto: Contratação de consultoria especializada de pessoa jurídica para realização de \ncampanha de educação ambiental para conservação da fauna silvestre na área de referência do \nTCSA Porto Sul. \n \npág. 9 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte – Quadra 04 – Pétala A – Sala 401 - Ed. Centro Empresarial Varig Brasília – \nDF - CEP: 70.714-900 \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \n7. Preço \nO valor total da proposta deve ser apresentado em reais (R$) e nele deverão estar inclusos todos e \nquaisquer custos necessários à execução do serviço conforme solicitado no TdR, bem como todos e \nquaisquer encargos, impostos, seguros e outros. \n \nO valor estimado para a contratação possui limite orçamentário previamente aprovado. Contudo, em \nconformidade com os procedimentos internos vigentes, não há previsão para divulgação desse \nmontante aos proponentes durante o processo de seleção. \nTodo e qualquer custo relacionado à elaboração e envio da proposta é de responsabilidade do \nProponente. O Funbio não está obrigado a aceitar qualquer proposta apresentada e se reserva o direito \nde cancelar o Processo de Seleção a qualquer momento anterior à assinatura do Contrato, sem incorrer \nem quaisquer responsabilidades perante a Proponente.",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "inner_file": "Anexo X - Termo de Compromisso quanto à subcontratação.docx",
+      "rows": [
+        [
+          "#",
+          "Atividade a ser subcontratada",
+          "% do valor da proposta a ser subcontratado",
+          "Item ou produto relacionado"
+        ],
+        [
+          "1",
+          "XXX",
+          "X%",
+          "XXX"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "OBS. O cadastro deverá ser efetuado com antecedência mínima de um dia útil em relação ao prazo"
+        ],
+        [
+          "final para apresentação da proposta, a fim de viabilizar sua homologação e inclusão no processo."
+        ]
+      ],
+      "inner_file": "Carta Convite nº 219_2026.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Descrição",
+          "",
+          "",
+          "Anexo"
+        ],
+        [
+          "Termo de Referência (TdR) n°",
+          "2026.0310.00144-2",
+          "",
+          "Anexo I"
+        ],
+        [
+          "Critérios de Avaliação das Propostas",
+          "",
+          "",
+          "Anexo II"
+        ],
+        [
+          "Modelo para Experiência Específica da Consultora",
+          "",
+          "",
+          "Anexo III"
+        ],
+        [
+          "Modelo para “Proposição Técnica” (apresentação da abordagem técnica e metodológica e Plano de Trabalho detalhado)",
+          "",
+          "",
+          "Anexo IV"
+        ],
+        [
+          "Modelo para detalhamento da qualificação e experiência da equipe chave",
+          "",
+          "",
+          "Anexo V"
+        ],
+        [
+          "Modelo para detalhamento da quantidade de horas mês",
+          "",
+          "",
+          "Anexo VI"
+        ],
+        [
+          "Modelo para composição dos preços",
+          "",
+          "",
+          "Anexo VII"
+        ],
+        [
+          "Planilha de preço por produto",
+          "",
+          "",
+          "Anexo VIII"
+        ],
+        [
+          "Ficha de cadastro",
+          "",
+          "",
+          "Anexo IX"
+        ],
+        [
+          "Termo de Compromisso quanto à Subcontratação",
+          "",
+          "",
+          "Anexo X"
+        ]
+      ],
+      "inner_file": "Carta Convite nº 219_2026.pdf"
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Qualidade da proposta técnica peso = 70% (setenta por cento);"
+        ],
+        [
+          "Valor financeiro da proposta peso = 30% (trinta por cento)."
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação.pdf"
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "ITEM",
+          "CRITÉRIOS DE AVALIAÇÃO DA QUALIDADE",
+          "Máximo de pontos possíveis"
+        ],
+        [
+          "A",
+          "Experiência da empresa",
+          "10"
+        ],
+        [
+          "B",
+          "Adequação do plano de trabalho e metodologia proposta ao contido no Termo de Referência",
+          "40"
+        ],
+        [
+          "C",
+          "Qualificação e Diversidade da Equipe Técnica para o Serviço",
+          "50"
+        ],
+        [
+          "Total",
+          "",
+          "100"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação.pdf"
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "QUALIFICAÇÃO E EXPERIÊNCIA DA EMPRESA",
+          "PONTUAÇÃO MÁX"
+        ],
+        [
+          "A) Experiência em projetos socioambientais sobre conservação, monitoramento e proteção da biodiversidade.",
+          "4"
+        ],
+        [
+          "B) Experiência em educação ambiental (capacitações, oficinas, processos formativos, mobilização e participação social), especialmente relacionados a temas socioambientais.",
+          "4"
+        ],
+        [
+          "C) Experiência na realização de diagnósticos, e/ou pesquisas e/ou levantamentos de campo, que incluam coleta, sistematização e análise de informações, especialmente em contextos so",
+          "2"
+        ],
+        [
+          "TOTAL PONTUAÇÃO",
+          "10"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação.pdf"
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "PROPOSTA TÉCNICA",
+          "PONTUAÇÃO MÁX"
+        ],
+        [
+          "A) Estrutura e clareza: Clareza, organização e coerência na apresentação dos objetivos, atividades, metodologia e resultados esperados.",
+          "10"
+        ],
+        [
+          "B) Consistência e viabilidade: Coerência",
+          "10"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação.pdf"
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "entre a abordagem técnica, as atividades propostas, o cronograma e os prazos previstos, demonstrando viabilidade de execução da Proposta técnica.",
+          ""
+        ],
+        [
+          "TOTAL PONTUAÇÃO",
+          "20"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação.pdf"
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "ADEQUAÇÃO METODOLÓGICA DA PROPOSTA AO CONTEÚDO DO TERMO DE REFERÊNCIA",
+          "PONTUAÇÃO MÁX"
+        ],
+        [
+          "A metodologia é apresentada de forma genérica, sem detalhamento suficiente das atividades e dos aspectos críticos do serviço, apesar de adequada ao objeto do Termo de Referência.",
+          "5"
+        ],
+        [
+          "A abordagem técnica é coerente e adequada ao serviço, embora apresente falhas pontuais que não comprometem a compreensão e a execução da proposta.",
+          "10"
+        ],
+        [
+          "A abordagem técnica é detalhada e específica para o serviço, apresentando metodologia consistente e flexível para adaptações durante a execução.",
+          "20"
+        ],
+        [
+          "TOTAL PONTUAÇÃO",
+          "20"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação.pdf"
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Formação Profissional",
+          "",
+          "",
+          "",
+          "",
+          "Experiência Profissional*",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Especificação",
+          "",
+          "Pontuação",
+          "",
+          "Especificação",
+          "Especificação",
+          "Pontuação",
+          "Pontuação",
+          ""
+        ],
+        [
+          "Nível superior em qualquer área",
+          "1",
+          "",
+          "",
+          "Experiência comprovada em Coordenação e/ou Planejamento e/ou Gestão de projetos socioambientais",
+          "",
+          "5",
+          "",
+          ""
+        ],
+        [
+          "Pós-Graduação em Gestão Ambiental, Educação, Educação Ambiental, Ciências Ambientais, Ciências Sociais ou áreas afins (Doutorado, Mestrado ou Especialização de no mínimo 360 horas)",
+          "2",
+          "",
+          "",
+          "Experiência comprovada em Organização e/ou Execução de processos formativos e/ou eventos socioambientais",
+          "",
+          "4",
+          "",
+          ""
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "",
+          "Formação Profissional",
+          "",
+          "",
+          "",
+          "Experiência Profissional*",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Especificação",
+          "",
+          "Pontuação",
+          "",
+          "Especificação",
+          "",
+          "Pontuação"
+        ],
+        [
+          "Nível superior em Ciências Biológicas ou Medicina Veterinária.",
+          "",
+          "1",
+          "",
+          "Experiência comprovada em projetos de conservação da fauna silvestre",
+          "",
+          "",
+          "4"
+        ],
+        [
+          "Pós-graduação na área de área de Zoologia, Ecologia, Biologia Animal, Conservação da Biodiversidade ou áreas correlatas desde que relacionadas à conservação da fauna e biodiversida",
+          "",
+          "2",
+          "",
+          "Experiência comprovada na elaboração de documentos técnicos como relatórios e/ou artigos e/ou materiais educativos.",
+          "",
+          "",
+          "4"
+        ],
+        [
+          "",
+          "Pontuação máxima",
+          "",
+          "3",
+          "",
+          "Pontuação máxima",
+          "",
+          "8"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "",
+          "Formação Profissional",
+          "",
+          "Experiência Profissional*",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Especificação",
+          "Pontuação",
+          "Especificação",
+          "",
+          "Pontuação"
+        ],
+        [
+          "Nível superior em qualquer área",
+          "",
+          "1",
+          "Experiência comprovada em Mediação/facilitação de processos de Educação ambiental (oficinas, eventos, cursos, campanhas educativas etc.)",
+          "",
+          "4"
+        ],
+        [
+          "Pós-graduação em Gestão Ambiental, Educação, Educação Ambiental ou Ciências Sociais. (Doutorado, Mestrado ou Especialização de no mínimo 360 horas).",
+          "",
+          "2",
+          "Experiência na elaboração e/ou colaboração e/ou produção de materiais educativos socioambientais",
+          "",
+          "2"
+        ],
+        [
+          "",
+          "",
+          "",
+          "Mobilização/articulação em contextos interinstitucionais e/ou comunitários.",
+          "",
+          "2"
+        ],
+        [
+          "",
+          "Pontuação máxima",
+          "3",
+          "Pontuação máxima",
+          "",
+          "8"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "",
+          "Formação Profissional",
+          "",
+          "Experiência Profissional*",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Especificação",
+          "Pontuação",
+          "Especificação",
+          "",
+          "Pontuação"
+        ],
+        [
+          "Nível superior em qualquer área, preferencialmente Comunicação ou Publicidade.",
+          "",
+          "1",
+          "Experiência na elaboração, produção e/ou edição de materiais de comunicação,",
+          "",
+          "5"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação.pdf"
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "",
+          "",
+          "incluindo peças gráficas, digitais, educativas e/ou institucionais. Devem ser apresentadas as devidas comprovações, bem como os links/arquivos de acesso ao material produzido.",
+          ""
+        ],
+        [
+          "Pós-graduação na área de Comunicação, Design gráfico ou Publicidade. (Doutorado, Mestrado ou Especialização de no mínimo 360 horas). *Não obrigatório.",
+          "2",
+          "Experiência na execução de eventos ou campanhas voltados à comunicação, sensibilização e mobilização social, preferencialmente em projetos socioambientais.",
+          "3"
+        ],
+        [
+          "Pontuação Máxima",
+          "3",
+          "Pontuação Máxima",
+          "8"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação.pdf"
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "Experiência na execução de"
+        ],
+        [
+          "eventos ou campanhas"
+        ],
+        [
+          "voltados à comunicação,"
+        ],
+        [
+          "sensibilização e mobilização"
+        ],
+        [
+          "social, preferencialmente em"
+        ],
+        [
+          "projetos socioambientais."
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação.pdf"
+    }
+  ],
+  "full_text": "=== ARQUIVO INTERNO: Anexo X - Termo de Compromisso quanto à subcontratação.docx ===\nTERMO DE COMPROMISSO DE SUBCONTRATAÇÃO\nEsse termo de compromisso registra a informação prévia para fins de proposta no estágio de processo seletivo.\nPelo presente instrumento, [Nome do Fornecedor], inscrito no CNPJ sob nº [●], com sede em [endereço completo], doravante denominado PROPONENTE, compromete-se a cumprir integralmente as condições abaixo relacionadas, relativas à cotação/convite nº [●], cujo objeto é [descrever objeto], referente ao processo de seleção conduzido pelo Fundo Brasileiro para a Biodiversidade – FUNBIO, denominado CONTRATANTE.\nCláusula 1 – Vedação à Subcontratação\nÉ vedada a subcontratação, total ou parcial, de serviços de terceiros para atendimento ao escopo do contrato, salvo expressa e prévia autorização por escrito da CONTRATANTE.\n1.2. Especificamente, o PROPONENTE se compromete a observar as seguintes condições:\nPessoa Jurídica MEI: É vedada a subcontratação de profissional, considerando que o objeto da contratação deverá ser executado exclusivamente pelo profissional contratado, podendo contar com o apoio de, no máximo, 1 (um) empregado.\nServiço Especializado de Pessoa Física (natureza intelectual): É vedada a subcontratação de profissional, devendo o objeto da contratação ser executado exclusivamente pela pessoa contratada;\nServiço Especializado de Pessoa Jurídica (natureza intelectual): É vedada a subcontratação. Caso haja necessidade de prestação de serviço por outra empresa, deverão ser apresentadas propostas em regime de associação de instituições para análise e aprovação prévia.\nCláusula 2 – Exceção à Subcontratação\nExceções a vedação de subcontratação:\nObras e Serviços: Caso parte do escopo seja executada por outro prestador pessoa jurídica, tal situação será considerada subcontratação e deverá seguir as regras de subcontratação, observando a necessidade de comunicação prévia e aceite expresso do CONTRATANTE emitido por Carta de Autorização de Subcontratação, fornecida pela CONTRATANTE para preenchimento.\nApresentação de Informações:\nCaso o PROPONENTE considere que o escopo da Obra ou Serviço exija subcontratação e já tenha definido o que será necessário subcontratar no momento da elaboração e apresentação de sua proposta, deve preencher os dados abaixo: Caso não esteja definido, deixar em branco.\nA autorização para subcontratação só estará formalizada, exclusivamente, por Carta de Autorização de Subcontratação emitida pelo CONTRATANTE, concomitantemente com a emissão do Contrato para assinatura.\nCláusula 3 – Responsabilidade\n3.1. O PROPONENTE, enquanto CONTRATADO, reconhece que uma possível subcontratação, não o exime de suas obrigações contratuais, permanecendo este, única e integralmente, responsável perante o CONTRATANTE pelo cumprimento de todas as cláusulas e condições pactuadas, inclusive quanto à qualidade, prazos, confidencialidade e propriedade intelectual dos resultados.\n3.2. O PROPONENTE, enquanto CONTRATADO, é integralmente responsável pela execução da totalidade do contrato firmado com o CONTRATANTE, inclusive no que se refere ao respeito às políticas de ética e integridade aplicáveis à execução do contrato bem como a danos causados ao CONTRATANTE ou a terceiros, sendo do CONTRATADO a responsabilidade “in eligendo” e “in vigilando” quanto aos seus subcontratados.\n3.3. Uma vez autorizadas as subcontratações, o PROPONENTE, enquanto CONTRATADO, fica obrigado a qualquer tempo a apresentar ao CONTRATANTE, mediante solicitação, os contratos de subcontratação pactuados.\nCláusula 4 – Penalidades\n4.1. Caso haja subcontratação, o PROPONENTE, enquanto CONTRATADO, responderá por quaisquer atos, omissões ou falhas de seus subcontratados como se fossem próprios, inclusive no que se refere a perdas e danos causados ao CONTRATANTE ou a terceiros.\nCláusula 5 – Declaração\n5.1. O PROPONENTE, ciente do exposto acima, declara que NÃO SUBCONTRATARÁ, total ou parcialmente, serviços de terceiros para atendimento ao escopo do contrato, salvo expressa e prévia autorização por escrito da CONTRATANTE.\nOu\n5.2. O PROPONENTE, mesmo ciente do exposto acima, declara que HAVERÁ necessidade de SUBCONTRATAÇÃO de serviços de terceiros para atendimento parcial ao escopo do contrato, e que apresentará o nome e CNPJ das subcontratadas através do documento de Solicitação de Autorização para Contratação, fornecido pelo CONTRATANTE, e que apenas subcontratará após a emissão da Carta de Autorização pelo CONTRATANTE.\n[Local], [Data]\n[Nome do Representante Legal]\n[Cargo][Nome da Contratada\n\n=== ARQUIVO INTERNO: Carta Convite nº 219_2026.pdf ===\n[Página 1]\nCarta Convite nº 219/2026. \nRio de Janeiro, 21 de outubro de 2026. \nReferência: TCSA Porto Sul \nAssunto: Contratação de consultoria especializada de pessoa jurídica para realização de \ncampanha de educação ambiental para conservação da fauna silvestre na área de referência do \nTCSA Porto Sul. \n \npág. 1 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte – Quadra 04 – Pétala A – Sala 401 - Ed. Centro Empresarial Varig Brasília – \nDF - CEP: 70.714-900 \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \nPrezados Senhores, \n \nA região sul do estado da Bahia, é considerada um hotspot de biodiversidade, devido à riqueza de \nespécies da flora e da fauna, com presença de espécies endêmicas e ameaçadas de extinção, já que \nabrange significativos remanescentes de mata atlântica em bom estado de conservação. Nesse contexto, \nnesta região o estado da Bahia criou as seguintes Unidades de Conservação: Parque Estadual da Serra \ndo Conduru, Parque Estadual da Ponta da Tulha, APA Costa de Itacaré-Serra Grande e APA Lagoa \nEncantada e Rio Almada. \nConsiderando que existe para esta região o projeto de implantação do Porto Sul, em 2019 foi \nassinado o Termo de Compromisso Socioambiental (TCSA) que visa promover a gestão ambiental \nintegrada e estratégica na área sob influência do Complexo Portuário e de Serviços Porto Sul, no Sul da \nBahia. \nO TCSA foi celebrado entre os compromitentes, Ministérios Públicos estadual e federal, e os \nseguintes compromissários, o estado da Bahia, por meio da Secretaria de Meio Ambiente (SEMA) e Casa \nCivil, o Instituto de Meio Ambiente e Recursos Hídricos (INEMA), o município de Ilhéus e a empresa Bahia \nMineração S/A. Neste contexto, o FUNBIO – Fundo Brasileiro para a Biodiversidade – que atua desde \n1995 em todo o território nacional, é a instituição selecionada responsável pela gestão dos recursos \nfinanceiros do TCSA Porto Sul, por meio da aquisição e contratação de bens e serviços/consultorias. \nDessa forma, convidamos os prestadores de serviços interessados, a apresentarem suas propostas, \nconforme a seguir: \n1. OBJETO \nDesenvolver ações de educação ambiental na área de referência do TCSA Porto Sul, visando à \nsensibilização de diferentes públicos sobre a importância e conservação da fauna silvestre e a redução \ndas ameaças às espécies e ecossistemas associados. \n \n2. CADASTRO E DOCUMENTAÇÃO DE CADASTRO\n\n[Página 2]\nCarta Convite nº 219/2026. \nRio de Janeiro, 21 de outubro de 2026. \nReferência: TCSA Porto Sul \nAssunto: Contratação de consultoria especializada de pessoa jurídica para realização de \ncampanha de educação ambiental para conservação da fauna silvestre na área de referência do \nTCSA Porto Sul. \n \npág. 2 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte – Quadra 04 – Pétala A – Sala 401 - Ed. Centro Empresarial Varig Brasília – \nDF - CEP: 70.714-900 \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \nCaso a empresa/instituição não esteja cadastrada no Funbio e desejar apresentar proposta para a \nrealização dos serviços, deve inicialmente cadastrar-se na Plataforma de Compras do Funbio, no \nendereço \neletrônico \nhttps://compras.cerebro.org.br/Default.aspx, \nou \natravés \ndo \n \nlink \nhttps://compras.cerebro.org.br/Empresa/CadastroExterno/ApresentacaoCadastro, \nclicando \nem \n“Cadastro”. \nAo cadastrar-se na plataforma, o participante deve incluir os documentos abaixo informados no campo \ndenominado “Documentos”, a saber: \nProva de inscrição no CNPJ; \nContrato Social / Estatuto Social; \nA empresa/instituição/Pessoa Física, deve também cadastrar-se no campo denominado “Categorias de \nProduto”, identificada como “ESTUDOS ESPECIALIZADOS”. \nApós realizar o cadastro, é necessário encaminhar e-mail para o endereço willian.edgard@funbio.org.br \ncom cópia para servicosespecializados@funbio.org.br, informando a realização do cadastro para que \nhaja a homologação e o direcionamento para a negociação, permitindo o acesso da empresa/instituição \nao Processo de Cotação. ”. No assunto do e-mail informar: “TCSA Porto Sul - Carta Convite nº 219/2026 \n– Educação Ambiental - HOMOLOGAÇÃO – 0128-10/26” \nOBS. O cadastro deverá ser efetuado com antecedência mínima de um dia útil em relação ao prazo \nfinal para apresentação da proposta, a fim de viabilizar sua homologação e inclusão no processo. \n No corpo do e-mail, deverá informar o código que foi gerado e a sua RAZÃO SOCIAL E O SEU CNPJ, se \nPessoa Jurídica ou; O NOME DO CANDIDATO E CPF, se Pessoa Física. Em seguida a proponente será \nincluída no processo de cotação para inclusão da sua proposta e acesso às demais informações sobre a \nespecificação/TdR. \nCaso a empresa já esteja cadastrada na Plataforma de Compras, deve verificar se está cadastrada nas \n“categorias de produto” identificadas como “ESTUDOS ESPECIALIZADOS” e se a documentação de \ncadastro está atualizada. \nSugerimos que o acesso seja realizado através do navegador Google Chrome.\n\n[Página 3]\nCarta Convite nº 219/2026. \nRio de Janeiro, 21 de outubro de 2026. \nReferência: TCSA Porto Sul \nAssunto: Contratação de consultoria especializada de pessoa jurídica para realização de \ncampanha de educação ambiental para conservação da fauna silvestre na área de referência do \nTCSA Porto Sul. \n \npág. 3 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte – Quadra 04 – Pétala A – Sala 401 - Ed. Centro Empresarial Varig Brasília – \nDF - CEP: 70.714-900 \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \n3. DOCUMENTAÇÃO QUE DISPONIBILIZAMOS \nDescrição \nAnexo \nTermo de Referência (TdR) n° 2026.0310.00144-2 \nAnexo I \nCritérios de Avaliação das Propostas \nAnexo II \nModelo para Experiência Específica da Consultora \nAnexo III \nModelo para “Proposição Técnica” (apresentação da abordagem técnica e \nmetodológica e Plano de Trabalho detalhado) \nAnexo IV \nModelo para detalhamento da qualificação e experiência da equipe chave \nAnexo V \nModelo para detalhamento da quantidade de horas mês \nAnexo VI \nModelo para composição dos preços \nAnexo VII \nPlanilha de preço por produto \nAnexo VIII \nFicha de cadastro \nAnexo IX \nTermo de Compromisso quanto à Subcontratação \nAnexo X \nEsta Carta Convite e seus anexos estão disponíveis dentro da linha do item, no campo “Anexos do item \nda cotação”. \nAs empresas/instituições/Pessoa Física que já estiverem cadastradas e homologadas nas “categorias \nde produto” “ESTUDOS ESPECIALIZADOS” na Plataforma de Compras do Funbio poderão identificar \nesse processo, como segue: \n \nProcesso 0128-10/26 - Contratação de consultoria especializada de pessoa jurídica para realização de \ncampanha de educação ambiental para conservação da fauna silvestre na área de referência do TCSA \nPorto Sul. \n \n4. PEDIDOS DE ESCLARECIMENTOS COMPLEMENTARES \nPedidos de Esclarecimentos complementares poderão ser solicitados até a data de 28/10/2026. As \nperguntas deverão ser direcionadas exclusivamente por e-mail para willian.edgard@funbio.org.br com \ncópia para servicosespecializados@funbio.org.br. O título do e-mail deve ser obrigatoriamente \n“Questionamentos – TCSA Porto Sul - Carta Convite nº 219/2026 – Educação Ambiental - 0128-10/26- \nNOME DA EMPRESA”. \nObs: E-mails com pedido de questionamentos, deverão obrigatoriamente ser identificados conforme \nacima. Caso não estejam, poderão ser desconsiderados. \nO Funbio prestará os esclarecimentos até a data limite de 03/11/2026, disponibilizando as respostas \nno campo “Fórum” do Processo de Cotação, e no Anexos da cotação sem identificar sua origem, \ncabendo aos potenciais proponentes acessá-los para obtê-los.\n\n[Página 4]\nCarta Convite nº 219/2026. \nRio de Janeiro, 21 de outubro de 2026. \nReferência: TCSA Porto Sul \nAssunto: Contratação de consultoria especializada de pessoa jurídica para realização de \ncampanha de educação ambiental para conservação da fauna silvestre na área de referência do \nTCSA Porto Sul. \n \npág. 4 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte – Quadra 04 – Pétala A – Sala 401 - Ed. Centro Empresarial Varig Brasília – \nDF - CEP: 70.714-900 \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \n5. Apresentação da proposta: Formato e data \nOs proponentes terão login de identificação e senha de acesso exclusivos para acessar a Plataforma de \nCompras. \nA negociação na Plataforma será do tipo fechada, ou seja, as propostas técnicas e financeiras inseridos \npelos proponentes permanecerão inacessíveis para a contratante até a data de abertura de propostas. \nO valor global da proposta deve ser apresentado em reais (R$) e nele deverão estar inclusos todos os \ncustos necessários à plena execução do serviço demandados na Especificação Técnica/TdR, tais como: \npessoal, equipamentos e infraestrutura, contratação de consultoria externa e independente, além de \ntodos e quaisquer impostos devidos, taxas, encargos, dissídios, acordos coletivos, convenção coletiva, \nseguros, obrigações legais e trabalhistas, entre outros, se for o caso. \nO conteúdo da proposta deverá ser anexado dentro do item, no campo “Anexo(s) da proposta”, na \nPlataforma de Compras do Funbio. \nObs: Não há limite para o número de arquivos a serem anexados, desde que cada um deles esteja \nlimitado ao tamanho máximo de 50mb. Também não há restrição de tipo de arquivo. \n \n5.1. \nConteúdo da proposta \n \nA proposta técnica deverá seguir o roteiro abaixo: \nFavor inserir no campo OBESERVAÇÃO da proposta a mensagem abaixo: \nConsultoria especializada de pessoa jurídica para realização de campanha de educação ambiental para \nconservação da fauna silvestre na área de referência do TCSA Porto Sul. \na) \nCarta de apresentação da proposta técnica assinada pelo representante legal da \nEmpresa/Instituição, endereçada ao Funbio, referenciando à Carta Convite nº 219/2026. Devendo \nconstar ainda o nome da pessoa responsável para contato, o telefone e o endereço eletrônico. \n \nA carta deve descrever: \ni. \nO objeto da Proposta (Não apresentar o valor);\n\n[Página 5]\nCarta Convite nº 219/2026. \nRio de Janeiro, 21 de outubro de 2026. \nReferência: TCSA Porto Sul \nAssunto: Contratação de consultoria especializada de pessoa jurídica para realização de \ncampanha de educação ambiental para conservação da fauna silvestre na área de referência do \nTCSA Porto Sul. \n \npág. 5 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte – Quadra 04 – Pétala A – Sala 401 - Ed. Centro Empresarial Varig Brasília – \nDF - CEP: 70.714-900 \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \nii. \n Que foi tomado conhecimento e que foram considerados todos os dados e informações \ncontidos nesta Carta Convite e seus anexos para a formulação da proposta; \niii. \nValidade de proposta de 75 (setenta e cinco) dias. \n \na.1) No caso de empresas / instituições associadas, deverá estar indicado de forma clara a empresa / \ninstituição líder e os respectivos percentuais de participação, demonstrado que a(s) associada(s) \nconhece(m) e concorda(m) com a proposição apresentada pela líder. Além de demonstrarem que \nestão cientes das seguintes condições: \ni. \nQue o Funbio firmará o contrato apenas com a líder, e que a integralidade dos pagamentos \nreferentes a prestação dos serviços será realizada pelo Funbio apenas para a líder; \nii. \nQue a empresa líder deverá possuir a maior expertise técnica, capacidade operacional e \nhistórico comprovado no tipo de projeto a ser executado. \niii. \n Antecipadamente à assinatura do Contrato, as empresas / instituições devem apresentar um \nContrato particular ou outro instrumento legal de formação da associação, onde estejam \nestabelecidas além das condições do item (i) acima, a distribuição e as responsabilidades das \npartes na execução dos trabalhos. \niv. \nA empresa líder deverá contribuir substancialmente com recursos humanos para o trabalho. \nv. \nCaso haja a desistência de uma das empresas antes da formalização do contrato uma outra \ndeverá assumir as suas funções com o mesmo nível de capacidade e qualidade de trabalho do \nque a empresa desistente, o que deverá ser comprovado materialmente pela líder da associação \npara o Funbio. \nvi. \nCaso os serviços não sejam realizados ou não tenham a qualidade exigida no processo, a empresa \nlíder será considerada a única responsável perante o Funbio. \n \nb) Declarações \n• \nDeclaração de inexistência de qualquer fato impeditivo a sua participação nesta seleção; \n• \nDeclaração assinada pelo representante legal da empresa / instituição, de que os profissionais \nindicados em suas propostas, se comprometem com a execução dos serviços até o final do mesmo. \nEm caso de necessidade de substituição no período de execução dos serviços por motivos de força\n\n[Página 6]\nCarta Convite nº 219/2026. \nRio de Janeiro, 21 de outubro de 2026. \nReferência: TCSA Porto Sul \nAssunto: Contratação de consultoria especializada de pessoa jurídica para realização de \ncampanha de educação ambiental para conservação da fauna silvestre na área de referência do \nTCSA Porto Sul. \n \npág. 6 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte – Quadra 04 – Pétala A – Sala 401 - Ed. Centro Empresarial Varig Brasília – \nDF - CEP: 70.714-900 \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \nmaior, a empresa / instituição se compromete a propor a substituição por outro profissional com \nqualificação igual ou superior ao substituído. \n \nc) \nDocumentos de habilitação Jurídica: \nNo caso de empresas / instituições associadas, os documentos a serem apresentados são apenas da \nempresa líder \n• \nContrato Social / Estatuto Social com cópia da identidade e CPF do(s) representante(s) da empresa/ \ninstituição; \n• \nAta de eleição dos representantes legais (se for o caso); \n• \nCópia da identidade e CPF do(s) representante(s) da empresa/ instituição; \n• \nProva de inscrição no CNPJ; \n• \nProva de inscrição no Cadastro de Contribuintes do município da sede do licitante; \n• \nProva de Regularidade Fiscal perante à Secretaria da Receita Federal e a Procuradoria Geral da \nFazenda Nacional; \n• \nProva de Regularidade Fiscal perante o município de sua sede; \n• \nCertidão Negativa de Falências e Recuperação Judicial; (do Estado Sede da Empresa) \n• \nCertificado de regularidade perante o FGTS; \n• \nCertidão perante a Justiça do Trabalho (CNDT); \n• \nFicha de cadastro PJ (Anexo) \nNo caso da ausência de algum documento de habilitação, deverá ser encaminhada justificativa que será \nsubmetida à Assessoria Jurídica do Funbio para parecer. Dependendo do parecer, a empresa / instituição \npoderá ser desabilitada. \nd) Experiência da empresa \nApontada através dos trabalhos realizados pela empresa e preenchidos conforme modelo padrão – \nAnexo III, de forma a facilitar a avaliação prevista nos critérios de avaliação das propostas - Anexo II. Em \nseguida devem estar inseridas todas as comprovações mediantes apresentação de Atestados de \nCapacidade Técnica e/ou Portfolios, ou outros que as comprovem.\n\n[Página 7]\nCarta Convite nº 219/2026. \nRio de Janeiro, 21 de outubro de 2026. \nReferência: TCSA Porto Sul \nAssunto: Contratação de consultoria especializada de pessoa jurídica para realização de \ncampanha de educação ambiental para conservação da fauna silvestre na área de referência do \nTCSA Porto Sul. \n \npág. 7 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte – Quadra 04 – Pétala A – Sala 401 - Ed. Centro Empresarial Varig Brasília – \nDF - CEP: 70.714-900 \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \ne) \nProposição Técnica (Metodologia_ Plano de Trabalho_ Cronograma físico) \nA proposição deve estar detalhada conforme modelo Anexo IV, devendo conter: \n• Análise crítica dos objetivos do Termos de Referência sobretudo no que diz respeito aos \nresultados esperados para o trabalho; \n• A proposição técnica deverá apresentar a abordagem metodológica e o programa de trabalho, \ndetalhando o passo a passo dos serviços e atividades, informando como se pretende cumprir as \ntarefas, a equipe necessária e sua repartição por atividade diferenciando as atuações contínuas \ne intermitentes, a logística, insumos empregados, de modo a assegurar a qualidade e o resultado \nesperado. \n• Cronograma físico de execução com o passo a passo dos serviços e atividades e a \ninterdependência entre eles. \nf) \nExperiência da equipe técnica \nApontada através dos Currículos dos profissionais propostos, obedecendo às qualificações e perfis do \nTdR, e preenchidos de forma a facilitar a avaliação prevista nos critérios de avaliação das propostas \n(Anexo II). Os currículos devem ser assinados pelos profissionais, e apresentados conforme modelo dos \nAnexos V. \nTodas as experiências devem ser devidamente comprovadas mediante apresentação de Atestados de \nCapacidade Técnica, relatórios, certificados, diplomas, ou documentos similares. \ng) \nDetalhamento da quantidade de horas mês da equipe principal \nApontada para cada integrante da mesma, preenchidos conforme modelo Anexo VI. \nh) \nPreencher Ficha de Cadastro, conforme Anexo IX. \ni) \nPreencher Termo de Compromisso à Subcontratação, conforme Anexo X. Para Serviços \nEspecializados (Consultoria) é vedada à Subcontratação.\n\n[Página 8]\nCarta Convite nº 219/2026. \nRio de Janeiro, 21 de outubro de 2026. \nReferência: TCSA Porto Sul \nAssunto: Contratação de consultoria especializada de pessoa jurídica para realização de \ncampanha de educação ambiental para conservação da fauna silvestre na área de referência do \nTCSA Porto Sul. \n \npág. 8 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte – Quadra 04 – Pétala A – Sala 401 - Ed. Centro Empresarial Varig Brasília – \nDF - CEP: 70.714-900 \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \nA proposta de FINANCEIRA deverá seguir o roteiro abaixo: \nO conteúdo da proposta financeira deverá ser devidamente identificado e anexado separadamente \nda Proposta Técnica, dentro do item, no campo “Anexo(s) da proposta”, na Plataforma de Compras do \nFunbio. \nj) \nCarta de apresentação da proposta de preço assinada pelo representante legal da empresa / \ninstituição, endereçada ao Funbio, referenciando à Carta Convite nº 219/2026, contendo: \ni. \n A descrição do objeto da Proposta; \nii. \n Que foram considerados todos os dados e informações contidos nesta Carta Convite e seus \nanexos para a formulação da proposta; \niii. \nO valor total da proposta, informando que estão inclusos todos e quaisquer custos necessários \na completa execução do serviço, inclusive impostos, taxas, seguros, etc.; \niv. \nValidade de proposta de 75 (setenta e cinco) dias. \ni.1) No caso de empresas / instituições associadas, deverá estar indicado de forma clara a empresa / \ninstituição líder, demonstrado que a(s) associada(s) conhece(m) e concorda(m) com os preços \napresentados pela líder. \nk) \nPlanilha com a composição detalhada dos preços, conforme Anexo VII; \nl) \nPlanilha de preços, por cada produto conforme descrito no TdR e o preço global com impostos, \nconforme Anexo VIII; \nm) Cronograma de execução físico financeiro. A proposta de cronograma físico-financeiro deve seguir \no cronograma físico apresentado na proposta técnica, e apontar as entregas dos produtos \ncondicionados a pagamentos, conforme definido no TdR. \n6. Forma de Seleção \nA seleção da proponente será feita baseada na qualidade técnica e na proposta financeira, sendo \nanalisada, conforme o Anexo II – Critérios de Avaliação de Propostas.\n\n[Página 9]\nCarta Convite nº 219/2026. \nRio de Janeiro, 21 de outubro de 2026. \nReferência: TCSA Porto Sul \nAssunto: Contratação de consultoria especializada de pessoa jurídica para realização de \ncampanha de educação ambiental para conservação da fauna silvestre na área de referência do \nTCSA Porto Sul. \n \npág. 9 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte – Quadra 04 – Pétala A – Sala 401 - Ed. Centro Empresarial Varig Brasília – \nDF - CEP: 70.714-900 \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \n7. Preço \nO valor total da proposta deve ser apresentado em reais (R$) e nele deverão estar inclusos todos e \nquaisquer custos necessários à execução do serviço conforme solicitado no TdR, bem como todos e \nquaisquer encargos, impostos, seguros e outros. \n \nO valor estimado para a contratação possui limite orçamentário previamente aprovado. Contudo, em \nconformidade com os procedimentos internos vigentes, não há previsão para divulgação desse \nmontante aos proponentes durante o processo de seleção. \nTodo e qualquer custo relacionado à elaboração e envio da proposta é de responsabilidade do \nProponente. O Funbio não está obrigado a aceitar qualquer proposta apresentada e se reserva o direito \nde cancelar o Processo de Seleção a qualquer momento anterior à assinatura do Contrato, sem incorrer \nem quaisquer responsabilidades perante a Proponente. \n8. Prazo para Acolhimento da Proposta \nO acolhimento da proposta na Plataforma de Compras será até às 17:00h do dia 12/11/2026. \nEste é o prazo limite que os interessados terão para inserir suas propostas e documentação na \nPlataforma de Compras do Funbio. \nPropostas enviadas por e-mail não serão aceitas. \nSE O FUNBIO RECEBER PROPOSTA DE PREÇO POR E-MAIL, A EMPRESA SERÁ DESCLASSIFICADA (Fica \nvedado, em qualquer circunstância, o envio ou compartilhamento do valor da proposta, por e-mail \nou por qualquer outro meio, com o Funbio). \n \n9. Declaração de vencedor \nO resultado deste processo será divulgado nesta chamada contida no site do Funbio assim que o mesmo \nfor finalizado. \n \n10. Protesto \n“Esse processo é passível de protesto ao seu resultado publicado no site do FUNBIO. O proponente que \napresentou proposta terá até 7 dias úteis, após divulgação do vencedor, para encaminhar seu protesto \natravés do e-mail: protesto.compras@funbio.org.br. Os protestos serão analisados pelo FUNBIO e\n\n[Página 10]\nCarta Convite nº 219/2026. \nRio de Janeiro, 21 de outubro de 2026. \nReferência: TCSA Porto Sul \nAssunto: Contratação de consultoria especializada de pessoa jurídica para realização de \ncampanha de educação ambiental para conservação da fauna silvestre na área de referência do \nTCSA Porto Sul. \n \npág. 10 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte – Quadra 04 – Pétala A – Sala 401 - Ed. Centro Empresarial Varig Brasília – \nDF - CEP: 70.714-900 \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \nrespondidos em até 15 dias úteis. O nosso canal de protesto não tem caráter de recurso, mas sim o \nobjetivo de acolher as ponderações de nossos proponentes para um processo constante de \naprimoramento. Toda e qualquer sugestão feita por nossos proponentes são bem-vindas para subsidiar \npossíveis melhorias contínuas em processos futuros, bem como não serão alvo de quaisquer retaliações \nàqueles que nos encaminharem tais objeções”. \n \n11. Contrato \nO contrato será firmado por preço Global e firmado com o Fundo Brasileiro para a Biodiversidade. \n \n12. Forma e Prazo de Pagamento \nOs pagamentos serão efetuados em até 10 (dez) dias úteis, contados a partir da emissão do TRA (Termo \nde Recebimento e Aceite), documento emitido pelo responsável técnico que atesta que os serviços \nforam concluídos em conformidade com o solicitado, dentro dos padrões exigidos, e contra a \napresentação do documento de cobrança (nota fiscal). \n \n13. Faturamento \nO prestador do serviço deverá emitir e encaminhar as notas fiscais/fatura ao Fundo Brasileiro para a \nBiodiversidade - Funbio, sito à Rio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: \n22.270-070, CNPJ: 03.537.443/0001-04, aos cuidados da Gestão de Contratos. \n \nEstando à disposição para quaisquer esclarecimentos e aguardamos seu contato, o mais breve possível. \n \n \nAtenciosamente, \nWillian S. Edgard \nCompras | Purchases \n+55 21 2123-5332 WhatsApp \nwillian.edgard@funbio.org.br \nfunbio.org.br \nFacebook | Instagram |  YouTube  |  LinkedIn \nAntes de imprimir, pense na sua responsabilidade com o meio ambiente \n________________________________________________\n\n[Página 11]\nCarta Convite nº 219/2026. \nRio de Janeiro, 21 de outubro de 2026. \nReferência: TCSA Porto Sul \nAssunto: Contratação de consultoria especializada de pessoa jurídica para realização de \ncampanha de educação ambiental para conservação da fauna silvestre na área de referência do \nTCSA Porto Sul. \n \npág. 11 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte – Quadra 04 – Pétala A – Sala 401 - Ed. Centro Empresarial Varig Brasília – \nDF - CEP: 70.714-900 \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \n \n \n- - - - - - - - - - FIM DO DOCUMENTO - - - - - - - - - -\n\n=== ARQUIVO INTERNO: Anexo I - nº 2026.0310.00144-2.pdf ===\n[Página 1]\nTERMO DE REFERÊNCIA \n \nCONTRATAÇÃO DE CONSULTORIA ESPECIALIZADA DE PESSOA \nJURÍDICA PARA REALIZAÇÃO DE CAMPANHA DE EDUCAÇÃO \nAMBIENTAL PARA CONSERVAÇÃO DA FAUNA SILVESTRE NA ÁREA DE \nREFERÊNCIA DO TCSA PORTO SUL \n \n1. INTRODUÇÃO \nA região sul do estado da Bahia, é considerada um hotspot de biodiversidade, devido à \nriqueza de espécies da flora e da fauna, com presença de espécies endêmicas e \nameaçadas de extinção, já que abrange significativos remanescentes de mata atlântica \nem bom estado de conservação. Nesse contexto, nesta região o estado da Bahia criou \nas seguintes Unidades de Conservação: Parque Estadual da Serra do Conduru, Parque \nEstadual da Ponta da Tulha, APA Costa de Itacaré-Serra Grande e APA Lagoa Encantada \ne Rio Almada. \nConsiderando que existe para esta região o projeto de implantação do Porto Sul, em \n2019 foi assinado o Termo de Compromisso Socioambiental (TCSA) que visa promover \na gestão ambiental integrada e estratégica na área sob influência do Complexo Portuário \ne de Serviços Porto Sul, no Sul da Bahia. \nO TCSA foi celebrado entre os compromitentes, Ministérios Públicos estadual e federal, \ne os seguintes compromissários, o estado da Bahia, por meio da Secretaria de Meio \nAmbiente (SEMA) e Casa Civil, o Instituto de Meio Ambiente e Recursos Hídricos \n(INEMA), o município de Ilhéus e a empresa Bahia Mineração S/A. Neste contexto, o \nFUNBIO – Fundo Brasileiro para a Biodiversidade – que atua desde 1995 em todo o \nterritório nacional, é a instituição selecionada responsável pela gestão dos recursos \nfinanceiros do TCSA Porto Sul, por meio da aquisição e contratação de bens e \nserviços/consultorias. \nO objetivo é assegurar o desenvolvimento sustentável, a integridade ambiental, as \nfunções ecológicas e os serviços ecossistêmicos da região, por meio de ações \nintegradas destinadas a prevenir, em escala de paisagem, danos ambientais evitáveis e \nmitigar impactos não evitáveis decorrentes da instalação do complexo portuário. \nConsiderando a riqueza biológica dessa região, torna-se necessário fortalecer ações de \nproteção dos animais silvestres, que vêm sofrendo diversas ameaças como caça, \ncaptura, aprisionamento e tráfico. Parte dessas ameaças decorre da falta de informação, \nsensibilização e consciência da população sobre o papel ecológico da fauna e sobre os \nimpactos negativos dessas práticas. Nesse contexto, a Educação Ambiental se \napresenta como ferramenta essencial para promover mudanças de valores, atitudes e \ncomportamentos, estimulando o respeito à biodiversidade e o engajamento coletivo em \nprol da conservação. \n2. OBJETIVO GERAL \nDesenvolver ações de educação ambiental na área de referência do TCSA Porto Sul, \nvisando à sensibilização de diferentes públicos sobre a importância e conservação da \nfauna silvestre e a redução das ameaças às espécies e ecossistemas associados.\n\n[Página 2]\n3. OBJETIVOS ESPECÍFICOS \n3.1 Identificar atores, instituições locais e comunidades estratégicas para a \nconservação da fauna silvestre, bem como levantar informações sobre o contexto \nlocal, de modo a fortalecer a efetividade das ações; \n3.2 Realizar Diagnóstico territorial participativo sobre a fauna silvestre da região e \npromover a sensibilização do público prioritário para sua conservação, estimulando \na reflexão crítica, o senso de pertencimento e o engajamento em ações proativas; \n3.3 Elaborar materiais educativos e de comunicação que subsidiem a atuação de \neducadores no desenvolvimento de práticas pedagógicas contextualizadas, voltadas \nà sensibilização, valorização e conservação da fauna silvestre; \n3.4 Promover estratégias de Educação Ambiental contextualizadas aos diferentes \npúblicos e territórios, ampliando o acesso a informações socioambientais e \nfortalecendo a mobilização e participação social para a proteção da fauna silvestre, \ncom respeito à diversidade étnico-racial, cultural e religiosa e às especificidades \nsocioterritoriais. \n3.5 Promover a articulação interinstitucional e atuação conjunta entre parceiros \nterritoriais, visando à continuidade e à sustentabilidade das ações de conservação \nda fauna silvestre. \n4. ÁREA DE ABRANGÊNCIA \nAs ações de Educação Ambiental devem abranger três municípios inseridos na área de \nreferência do TCSA Porto Sul - Ilhéus, Itacaré e Uruçuca, especialmente no entorno \ndas unidades de conservação. \n5. PÚBLICO \nO presente trabalho terá como público a sociedade em geral, devendo, contudo, \npriorizar representantes de segmentos sociais com atuação, vínculo ou influência nos \nterritórios de ocorrência da fauna silvestre, especialmente: \n• \nPovos e c\n...[truncado para limite de contexto JSON]"
+}

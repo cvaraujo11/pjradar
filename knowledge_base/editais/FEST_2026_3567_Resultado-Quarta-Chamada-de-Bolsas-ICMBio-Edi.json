@@ -1,0 +1,139 @@
+{
+  "id": 3567,
+  "entity": "FEST",
+  "year": "2026",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "INDEFINIDO",
+  "status_window": "RECENTE_2026",
+  "score": 50.8,
+  "title": "Resultado-Quarta-Chamada-de-Bolsas-ICMBio-Edital-003.2026_.pdf",
+  "filename": "Resultado-Quarta-Chamada-de-Bolsas-ICMBio-Edital-003.2026_.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FEST/2026/Resultado-Quarta-Chamada-de-Bolsas-ICMBio-Edital-003.2026_.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:01",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "01/04/2026",
+    "all_dates_mentioned": [
+      "01/04/2026",
+      "29/03/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "[Página 1]\n1 \n \n \n \nRESULTADO DA 4ª CHAMADA PARA SELEÇÃO DE BOLSISTAS \n \nPROJETO ESTRATÉGIAS DE CONSERVAÇÃO, RESTAURAÇÃO E MANEJO PARA A BIODIVERSIDADE \nDA CAATINGA, PAMPA E PANTANAL – GEF TERRESTRE \n \n \nEm referência à 04ª CHAMADA para concessão de bolsas de auxílio e fomento à pesquisa e ao \ndesenvolvimento tecnológico nas modalidades de Desenvolvimento Tecnológico em TICs, \nIniciação Científica - IC, Apoio Científico A, B e C, a fim de apoiar às atividades previstas no âmbito \ndo Projeto Estratégias de Conservação, Restauração e Manejo para a Biodiversidade da Caatinga, \nPampa e Pantanal – GEF Terrestre, vimos pelo presente tornar público o resultado do processo \nseletivo. \n \nVAGA \nCLASSIFICAÇÃO \nNOME DO CANDIDATO \nSELECIONADO \n401 AC D COCUC \n1º \nMonique Pinheiro Santos \n402 AC D COCUC \n1º \n2º \n3º \nGabriellle da Silva Maciel de Araújo \nIlanna Maria Holanda Almeida \nLara Lage Sanches \n403 AC D COCUC \n1º \nAntônia Kedna Nascimento Carvalho \n404 TICs B CGPEQ-COMOB \n1º \n2º \nMichele Silva Rocha \nTaiane Silva Sousa \n405 A CGCON-COPAN \n1º \nMarisa de Oliveira Novaes \n2º \nClarissa de Araújo Barreto \n406 B CGCON-COESP 2 \n1º \nDaiana Cardoso Silva \n2º \nMaria Luiza Gonçalves Santos \n3º \n4º",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "VAGA",
+          "CLASSIFICAÇÃO",
+          "",
+          "NOME DO CANDIDATO SELECIONADO"
+        ],
+        [
+          "401 AC D COCUC 1º Monique Pinheiro Santos",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1º Gabriellle da Silva Maciel de Araújo 402 AC D COCUC 2º Ilanna Maria Holanda Almeida 3º Lara Lage Sanches",
+          "",
+          "",
+          ""
+        ],
+        [
+          "403 AC D COCUC 1º Antônia Kedna Nascimento Carvalho",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1º Michele Silva Rocha 404 TICs B CGPEQ-COMOB 2º Taiane Silva Sousa",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1º Marisa de Oliveira Novaes 405 A CGCON-COPAN 2º Clarissa de Araújo Barreto",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1º Daiana Cardoso Silva 2º Maria Luiza Gonçalves Santos 406 B CGCON-COESP 2 3º Arthur de Sena Santos 4º Luan Pedro da Silva",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1º Patrícia Paludo 407 B CGCON-CEMAVE-PAN 1 2º Jonas Rafael Rodrigues Rosoni",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1º Tatiane Cristina Rech 2º Lais Ramos Barcellos 408 B CGCON-CENAP-PAN 3º Angélica Midori Sugieda 4º Fernanda Pereira de Mesquita",
+          "",
+          "",
+          ""
+        ],
+        [
+          "409 C CGCON-COPAN A - NÃO HÁ CANDIDATOS SELECIONADOS",
+          "",
+          "",
+          ""
+        ],
+        [
+          "410 C CGCON-COPAN B - NÃO HÁ CANDIDATOS SELECIONADOS",
+          "",
+          "",
+          ""
+        ],
+        [
+          "411 C CGCON-COFAU 1º Katlyn Christine Krüger",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1º Laura Gomes Albonete 412 IC-CGCON-CEPTA-Pintado Paraná 2º Sabrina Narumy Brito Sato Monitor 3º André Luiz Marques de Andrade",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "CRONOGRAMA",
+          ""
+        ],
+        [
+          "Prazo para o candidato selecionado finalizar o cadastro no sistema FEST",
+          "29/03/2026"
+        ],
+        [
+          "Prazo Previsto para Início dos Contratos",
+          "01/04/2026"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\n1 \n \n \n \nRESULTADO DA 4ª CHAMADA PARA SELEÇÃO DE BOLSISTAS \n \nPROJETO ESTRATÉGIAS DE CONSERVAÇÃO, RESTAURAÇÃO E MANEJO PARA A BIODIVERSIDADE \nDA CAATINGA, PAMPA E PANTANAL – GEF TERRESTRE \n \n \nEm referência à 04ª CHAMADA para concessão de bolsas de auxílio e fomento à pesquisa e ao \ndesenvolvimento tecnológico nas modalidades de Desenvolvimento Tecnológico em TICs, \nIniciação Científica - IC, Apoio Científico A, B e C, a fim de apoiar às atividades previstas no âmbito \ndo Projeto Estratégias de Conservação, Restauração e Manejo para a Biodiversidade da Caatinga, \nPampa e Pantanal – GEF Terrestre, vimos pelo presente tornar público o resultado do processo \nseletivo. \n \nVAGA \nCLASSIFICAÇÃO \nNOME DO CANDIDATO \nSELECIONADO \n401 AC D COCUC \n1º \nMonique Pinheiro Santos \n402 AC D COCUC \n1º \n2º \n3º \nGabriellle da Silva Maciel de Araújo \nIlanna Maria Holanda Almeida \nLara Lage Sanches \n403 AC D COCUC \n1º \nAntônia Kedna Nascimento Carvalho \n404 TICs B CGPEQ-COMOB \n1º \n2º \nMichele Silva Rocha \nTaiane Silva Sousa \n405 A CGCON-COPAN \n1º \nMarisa de Oliveira Novaes \n2º \nClarissa de Araújo Barreto \n406 B CGCON-COESP 2 \n1º \nDaiana Cardoso Silva \n2º \nMaria Luiza Gonçalves Santos \n3º \n4º \nArthur de Sena Santos \nLuan Pedro da Silva \n407 B CGCON-CEMAVE-PAN 1 \n1º \n2º \nPatrícia Paludo \nJonas Rafael Rodrigues Rosoni \n408 B CGCON-CENAP-PAN \n1º \n2º \n3º \n4º \nTatiane Cristina Rech \nLais Ramos Barcellos \nAngélica Midori Sugieda \nFernanda Pereira de Mesquita \n409 C CGCON-COPAN A \n- \nNÃO HÁ CANDIDATOS SELECIONADOS \n410 C CGCON-COPAN B \n- \nNÃO HÁ CANDIDATOS SELECIONADOS \n411 C CGCON-COFAU \n1º \nKatlyn Christine Krüger \n412 IC-CGCON-CEPTA-Pintado Paraná \nMonitor \n1º \n2º \n3º \nLaura Gomes Albonete \nSabrina Narumy Brito Sato \nAndré Luiz Marques de Andrade \n \nRessaltamos que, conforme planilha, foram apresentados todos os candidatos considerados aptos \nà seleção para maior transparência do processo seletivo em questão, a fim de se executarem as \npossíveis futuras convocações e contratações de forma mais ágil.\n\n[Página 2]\n2 \n \n \nO(a) selecionado(a) deve aguardar o contato da Fundação Espírito-santense de \nTecnologia – FEST, instituição contratada para a gestão das bolsas, para os devidos procedimentos \nrelativos à efetiva contratação. \n \nOs(as) candidatos(as) selecionados(as), acima listados, após contato da FEST, deverão \nimpreterivelmente no prazo de 5 dias corridos preencher os formulários e anexar as \ndocumentações pessoais para anexação de dados ao Sistema Pelicano, cumprindo com os devidos \nprocedimentos obrigatórios para a efetivação da contratação da Bolsa de Pesquisa, por meio da \nFundação Espírito-santense de Tecnologia – FEST. \n \nAo encaminhar os documentos acima listados, os bolsistas selecionados estão automaticamente \nautorizando o tratamento de seus dados pessoais fornecidos aos orientadores e sua transferência \npara a FEST para os fins específicos do Projeto Estratégias de Conservação, Restauração e Manejo \npara a Biodiversidade da Caatinga, Pampa e Pantanal – GEF Terrestre. \n \nCaso os formulários e os documentos solicitados não sejam encaminhados conforme as orientações \nanteriores e dentro do prazo indicado, ou haja desistência do primeiro colocado, o segundo \ncolocado, e assim por diante, poderá ser convocado seguindo o cronograma. \n \n \nCRONOGRAMA \nPrazo para o candidato selecionado finalizar o cadastro \nno sistema FEST \n29/03/2026 \nPrazo Previsto para Início dos Contratos \n01/04/2026 \n \n \n \nVitória – ES, 19 de março de 2026. \n \n \n \n \n \n \n \nARMANDO BIONDO FILHO \nSUPERINTENDENTE \nAssinado digitalmente por ARMANDO BIONDO \nFILHO:37671740730\nDN: C=BR, O=ICP-Brasil, \nOU=videoconferencia, OU=11717421000154, \nOU=Secretaria da Receita Federal do Brasil - \nRFB, OU=ARLIDERSIS, OU=RFB e-CPF A3, \nCN=ARMANDO BIONDO FILHO:37671740730\nRazão: Eu sou o autor deste documento\nLocalização: sua localização de assinatura aqui\nData: 2026-03-19 14:58:29\nFoxit PhantomPDF Versão: 9.7.1\nARMANDO \nBIONDO FILHO:\n37671740730"
+}

@@ -1,0 +1,220 @@
+{
+  "id": 3432,
+  "entity": "FEST",
+  "year": "2025",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "INDEFINIDO",
+  "status_window": "HISTORICO_2025",
+  "score": 86.2,
+  "title": "Anexo-I-Planilha-disponibilidade-das-bolsas.pdf",
+  "filename": "Anexo-I-Planilha-disponibilidade-das-bolsas.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FEST/2025/Anexo-I-Planilha-disponibilidade-das-bolsas.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:12",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 7800.0,
+    "max_value_formatted": "R$ 7.800,00",
+    "all_values_mentioned": [
+      "R$ 7.800,00",
+      "R$ 5.200,00"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "2025",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "[Página 1]\nVAGA \nQU\nAN\nT \nDURAÇÃO \nESTIMADA \n(Meses) \nLOCAL \nATUAÇÃO \nCARGA \nHORÁRIA \nREQUISITO E ATIVIDADES PREVISTAS \nApoio científico B - Divisão de Voluntariado - DIVOL - Nível Mestrado – R$ 5.200,00 \nB - DIVOL \n1 \n12 \n(possibilidad\ne de \nprorrogação \npor igual \nperíodo) \nSede do ICMBio \n- Brasília/DF \n(possibilidade \nde trabalho \nremoto) \n40 horas \nsemanais \nProjeto de Pesquisa: Gestão do conhecimento para aprimoramento da gestão socioambiental nas \nUnidades de Conservação Federais do ICMBio \n \nObjetivo relacionado ao SUBPROJETO 3 - Fortalecimento da gestão participativa e de \nterritórios sobrepostos (CGSAM): Promover a gestão de dados e informações relacionados ao \nPrograma de Voluntariado do ICMBio, que se configura como importante estratégia de participação \nsocial na gestão das UCs federais, e gerando subsídios e propostas para aprimoramento do \nPrograma. \n \nQualificação mínima exigida e requisitos da vaga: \nNível superior completo e mestrado em qualquer área, desde que tenha: \n \n1) Experiência em trabalhos relacionados à análise e gestão de informação; \n2) Experiência em trabalhos relacionado à gestão de Unidades de Conservação e/ou conservação \nda biodiversidade; e \n3) I",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "VAGA",
+          "",
+          "",
+          "QU",
+          "",
+          "",
+          "DURAÇÃO",
+          "",
+          "LOCAL ATUAÇÃO",
+          "CARGA HORÁRIA"
+        ],
+        [
+          "",
+          "",
+          "",
+          "AN",
+          "",
+          "",
+          "ESTIMADA",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "T",
+          "",
+          "",
+          "(Meses)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Apoio científico B - Divisão de Voluntariado - DIVOL - Nível Mestrado – R$ 5.200,00",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "B - DIVOL",
+          "",
+          "1",
+          "",
+          "",
+          "12 (possibilidad e de prorrogação por igual período)",
+          "",
+          "",
+          "Sede do ICMBio - Brasília/DF (possibilidade de trabalho remoto)",
+          "40 horas semanais"
+        ],
+        [
+          "",
+          "Apoio científico B - Coordenação de Promoção da Participação Social - COPAR - Nível Mestrado – R$ 5.200,00",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "1",
+          "",
+          "",
+          "12 (possibilidad",
+          "",
+          "",
+          "Sede do ICMBio - Brasília/DF",
+          "40 horas semanais"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "LOCAL"
+        ],
+        [
+          "ATUAÇÃO"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "CARGA"
+        ],
+        [
+          "HORÁRIA"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "B - COPAR",
+          "",
+          "",
+          "e de prorrogação por igual período)",
+          "(possibilidade de trabalho remoto)",
+          "",
+          "Objetivo relacionado ao SUBPROJETO 3 - Fortalecimento da gestão participativa e de territórios sobrepostos (CGSAM): Apoiar a gestão de dados e informações a respeito dos Conselhos ",
+          ""
+        ],
+        [
+          "",
+          "Apoio científico B - Coordenação de Gestão e Compatibilização de Direitos em Territórios Tradicionais - COGCOT - Nível Mestrado – R$ 5.200,00",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "B - COGCOT",
+          "",
+          "2",
+          "12 (possibilidad e de prorrogação por igual período)",
+          "Sede do ICMBio - Brasília/DF (possibilidade de trabalho remoto)",
+          "40 horas semanais",
+          "Projeto de Pesquisa: Gestão do conhecimento para aprimoramento da gestão socioambiental nas Unidades de Conservação Federais do ICMBio Objetivo relacionado ao SUBPROJETO 3 - Fortal",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "1) Mestrado em áreas correlatas ao objetivo da bolsa; 2) Experiência com processos de participação social na gestão pública; 3) Experiência com protocolos de acompanhamento e monit",
+          ""
+        ],
+        [
+          "",
+          "Apoio científico A - Coordenação-Geral de Gestão Socioambiental - CGSAM - Nível Doutorado – R$ 7.800,00",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "1",
+          "12",
+          "Sede do ICMBio - Brasília/DF (possibilidade de trabalho remoto)",
+          "40 horas semanais",
+          "Projeto de Pesquisa: Gestão do conhecimento para aprimoramento da gestão socioambiental nas Unidades de Conservação Federais do ICMBio Objetivo relacionado ao SUBPROJETO 3 - Fortal",
+          ""
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nVAGA \nQU\nAN\nT \nDURAÇÃO \nESTIMADA \n(Meses) \nLOCAL \nATUAÇÃO \nCARGA \nHORÁRIA \nREQUISITO E ATIVIDADES PREVISTAS \nApoio científico B - Divisão de Voluntariado - DIVOL - Nível Mestrado – R$ 5.200,00 \nB - DIVOL \n1 \n12 \n(possibilidad\ne de \nprorrogação \npor igual \nperíodo) \nSede do ICMBio \n- Brasília/DF \n(possibilidade \nde trabalho \nremoto) \n40 horas \nsemanais \nProjeto de Pesquisa: Gestão do conhecimento para aprimoramento da gestão socioambiental nas \nUnidades de Conservação Federais do ICMBio \n \nObjetivo relacionado ao SUBPROJETO 3 - Fortalecimento da gestão participativa e de \nterritórios sobrepostos (CGSAM): Promover a gestão de dados e informações relacionados ao \nPrograma de Voluntariado do ICMBio, que se configura como importante estratégia de participação \nsocial na gestão das UCs federais, e gerando subsídios e propostas para aprimoramento do \nPrograma. \n \nQualificação mínima exigida e requisitos da vaga: \nNível superior completo e mestrado em qualquer área, desde que tenha: \n \n1) Experiência em trabalhos relacionados à análise e gestão de informação; \n2) Experiência em trabalhos relacionado à gestão de Unidades de Conservação e/ou conservação \nda biodiversidade; e \n3) Iniciativa, boa comunicação, capacidade de síntese, organização, capacidade de inovação e \nhabilidade para trabalhos em equipe. \n \nAtividades previstas: \n1) Análise das informações disponíveis no banco de dados do Sistema de Gestão do Programa de \nVoluntariado do ICMBio; \n2) Análise das demandas institucionais para efetiva implementação do Programa de voluntariado \nnas unidades; \n3) Apoio às reuniões para implementação dos objetivos estratégicos do voluntariado priorizados \npara 2025; \n4) Levantamento dos recursos necessários e definição de mecanismos para viabilizar a captação \nde recursos para implementação do Programa de Voluntariado; \n5) Atividades relacionadas ao aprimoramento dos dados e informações disponibilizadas à \nsociedade sobre o Programa de Voluntariado; \n6) Elaboração de propostas de melhorias a serem implementadas no âmbito do Programa de \nVoluntariado; \nApoio científico B - Coordenação de Promoção da Participação Social - COPAR - Nível Mestrado – R$ 5.200,00 \n \n \n1 \n12 \n(possibilidad\nSede do ICMBio \n- Brasília/DF \n40 horas \nsemanais \nProjeto de Pesquisa: Gestão do conhecimento para aprimoramento da gestão socioambiental nas \nUnidades de Conservação Federais do ICMBio\n\n[Página 2]\nB - \nCOPAR \ne de \nprorrogação \npor igual \nperíodo) \n(possibilidade \nde trabalho \nremoto) \nObjetivo relacionado ao SUBPROJETO 3 - Fortalecimento da gestão participativa e de \nterritórios sobrepostos (CGSAM): Apoiar a gestão de dados e informações a respeito dos \nConselhos Gestores de Unidades de Conservação (UC) federais e auxiliar na aplicação dos \nprotocolos de monitoramento e avaliação da efetividade destas instâncias de participação social \nna gestão das UC. \n \nQualificação mínima exigida e requisitos da vaga: \nPara realização das atividades é necessário que o (a) candidato (a) tenha nível superior completo em \ncurso das ciências humanas (Ciências Sociais, Ciência Política, Sociologia, etc.) ou de Tecnologia \nda Informação. É necessário que tenha: \n1) Mestrado em áreas correlatas ao objetivo da bolsa; \n2) Experiência com processos de participação social na gestão pública; \n3) Experiência em trabalhos relacionados a banco de dados e sistemas de gestão de informação; \n4) Experiência com a elaboração de Planilhas Dinâmicas (Power BI); \n5) Iniciativa, organização, capacidade de inovação e facilidade de trabalho em equipe. \n \nAtividades previstas: \n1) Análise dos métodos atualmente utilizados para coleta e tratamento de dados e \ninformações sobre Conselhos Gestores pelo ICMBio; \n2) Elaboração de propostas de melhorias para a coleta e tratamento desses dados; \n3) Elaboração de planilhas dinâmicas (Power BI) com a aplicação de filtros e questões \napontadas pela equipe orientadora; \n4) Apoio na aplicação dos protocolos de monitoramento e avaliação da efetividade dos \nConselhos Gestores; \n5) Apoio na articulação com as equipes técnicas locais e regionais do ICMBio; \n6) Atualização e manutenção de base de dados sobre a aplicação destes protocolos. \nApoio científico B - Coordenação de Gestão e Compatibilização de Direitos em Territórios Tradicionais - COGCOT - Nível Mestrado – R$ 5.200,00 \nB - \nCOGCOT \n2 \n12 \n(possibilidad\ne de \nprorrogação \npor igual \nperíodo) \nSede do ICMBio \n- Brasília/DF \n(possibilidade \nde trabalho \nremoto) \n40 horas \nsemanais \nProjeto de Pesquisa: Gestão do conhecimento para aprimoramento da gestão socioambiental nas \nUnidades de Conservação Federais do ICMBio \n \nObjetivo relacionado ao SUBPROJETO 3 - Fortalecimento da gestão participativa e de territórios \nsobrepostos (CGSAM): Apoiar a gestão e organização de informações a respeito das interfaces e \nsobreposições territoriais com povos e comunidades tradicionais (PCT) nas unidades de \nconservação (UC) de proteção integral federais através da análise e sistematização de dados \nprovenientes de acompanhamento e monitoramento de Termos de Compromisso (TC) e da \nimplementação de planos de gestão socioambiental de sobreposições territoriais. \n \nQualificação mínima exigida e requisitos da vaga: \nPara realização das atividades é necessário que os (as) candidatos (as) tenham nível superior \ncompleto em curso das ciências humanas (Ciências Sociais, Geografia, Ciência Política, Sociologia, \nAntropologia, etc.), ou ambientais (Ciências Biológicas, Agronômicas ou Florestal) ou ainda em \nTecnologia da Informação e mestrado stricto senso. É necessário que tenha:\n\n[Página 3]\n1) Mestrado em áreas correlatas ao objetivo da bolsa; \n2) Experiência com processos de participação social na gestão pública; \n3) Experiência com protocolos de acompanhamento e monitoramento de instrumentos de gestão \nterritorial; \n4) Experiência em trabalhos relacionados a banco de dados e sistemas de gestão de informação; \n5) Experiência com a elaboração de Planilhas Dinâmicas (Power BI); e \n6) Iniciativa, organização, capacidade de inovação e facilidade de trabalho em equipe. \n \nAtividades previstas: \n1) Análise dos métodos atualmente utilizados para coleta e tratamento de dados e informações \nsobre as interfaces e sobreposições territoriais; \n2) Elaboração de propostas de melhorias para a coleta e tratamento desses dados; \n3) Apoio na construção participativa de indicadores para promover o fortalecimento da gestão de \nterritórios sobrepostos; \n4) Apoio na articulação com as equipes técnicas locais e regionais do ICMBio; \n5) Apoio na aplicação dos protocolos de acompanhamento e monitoramento de TC e dos planos \nde gestão socioambiental; \n6) Apoio na aplicação dos protocolos de caracterização de Povos e Comunidades em Unidades de \nConservação; \n7) Identificar instituições potencialmente parceiras para o monitoramento de TC e para a \ncaracterização de Povos e Comunidades em Unidades de Conservação, bem como apoiar a \narticulação com essas instituições; \n8) Organização e alimentação de um banco de dados para inserção das informações geradas nas \natividades de elaboração, acompanhamento e monitoramento dos TC e de construção dos \nplanos de gestão socioambiental; \n9) Manutenção de base de dados sobre a aplicação destes protocolos, atualizada; \n10) Elaboração de planilhas dinâmicas (Power BI) com a aplicação de filtros e questões apontadas \npela equipe orientadora; \n11) Sistematização e análise das informações produzidas nos processos de elaboração dos \nplanos específicos e de acompanhamento e monitoramento dos TC. \n \nApoio científico A - Coordenação-Geral de Gestão Socioambiental - CGSAM - Nível Doutorado – R$ 7.800,00 \n \n1 \n12 \nSede do ICMBio \n- Brasília/DF \n(possibilidade \nde trabalho \nremoto) \n40 horas \nsemanais \nProjeto de Pesquisa: Gestão do conhecimento para aprimoramento da gestão socioambiental nas \nUnidades de Conservação Federais do ICMBio \n \nObjetivo relacionado ao SUBPROJETO 3 - Fortalecimento da gestão participativa e de territórios \nsobrepostos (CGSAM): Integrar os dados e informações a respeito dos Conselhos Gestores de \nUnidades de Conservação (UC) federais, do Programa de Voluntariado do ICMBio, das interfaces e \nsobreposições territoriais com povos e comunidades tradicionais (PCT) nas unidades de\n\n[Página 4]\nconservação (UC) de proteção integral federais e da caracterização dos povos e comunidades nas \nunidades de conservação, e fazer uma análise comparativa e propositiva para as ações da CGSAM. \n \nQualificação mínima exigida e requisitos da vaga: \nPara realização das atividades é necessário que o (a) candidato (a) tenha nível superior completo e \ndoutorado em qualquer área. É desejável que tenha: \n1) Experiência em trabalhos relacionados à análise e gestão de informação; \n2) Experiência em trabalhos relacionado à gestão de Unidades de Conservação e/ou conservação \nda biodiversidade; \n3) Experiência com a elaboração de Planilhas Dinâmicas (Power BI); \n4) Experiência com processos de participação social na gestão pública; \n5) Experiência com protocolos de acompanhamento e monitoramento de instrumentos de gestão \nterritorial; e \n6) Iniciativa, boa comunicação, capacidade de síntese, organização, capacidade de inovação e \nhabilidade para trabalhos em equipe. \n \nAtividades previstas: \n1) Análise e integração das informações levantadas sobre Conselhos Gestores, a Gestão do \nPrograma de Voluntariado do ICMBio; os Acordos de Compatibilização de Direitos em territórios \nsobrepostos e a caracterização de Povos e Comunidades em Unidades de Conservação, bem \ncomo de outros temas concernente à CGSAM; \n2) Análise e integração das propostas de melhorias para a coleta e tratamento dos dados e \ninformações dos temas referentes à CGSAM; \n3) Análise e integração das planilhas dinâmicas (Power BI) propostas para as áreas temáticas da \nCGSAM; \n4) Apoio na aplicação dos protocolos de monitoramento e avaliação, bem como construção \nparticipativa de indicadores, das áreas temáticas da CGSAM; \n5) Apoio na integração dos dados dos diferentes eixos temáticos do Projeto; \n6) Levantamento de possíveis alternativas e parceiros para a captação de recursos voltados às \nações da CGSAM; \n \nAssinado digitalmente por ARMANDO BIONDO \nFILHO:37671740730\nND: C=BR, O=ICP-Brasil, OU=Secretaria da Receita \nFederal do Brasil - RFB, OU=RFB e-CPF A3, OU=AC \nSERASA RFB, OU=08598360000149, OU=PRESENCIAL,\nCN=ARMANDO BIONDO FILHO:37671740730\nRazão: Eu sou o autor deste documento\nLocalização: \nData: 2025.04.22 17:46:45-03'00'\nFoxit PDF Reader Versão: 2024.2.0\nARMANDO BIONDO \nFILHO:3767174073\n0"
+}

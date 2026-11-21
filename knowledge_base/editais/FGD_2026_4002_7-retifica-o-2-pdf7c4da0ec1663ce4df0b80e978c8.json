@@ -1,0 +1,704 @@
+{
+  "id": 4002,
+  "entity": "FGD",
+  "year": "2026",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "INDEFINIDO",
+  "status_window": "RECENTE_2026",
+  "score": 19.8,
+  "title": "ACESSAR - 📃 Clique aqui",
+  "filename": "7-retifica-o-2-pdf7c4da0ec1663ce4df0b80e978c89ef5c421cec255c6ce4270dcec7fe6c7ec6f8a816bc4a12891a99476e2546346f99fe3c26f73ebf98e6763092075465.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FGD/2026/7-retifica-o-2-pdf7c4da0ec1663ce4df0b80e978c89ef5c421cec255c6ce4270dcec7fe6c7ec6f8a816bc4a12891a99476e2546346f99fe3c26f73ebf98e6763092075465.pdf",
+  "source_url": "https://fgduque.org.br/komunixmnt/editais/7-retifica-o-2-pdf7c4da0ec1663ce4df0b80e978c89ef5c421cec255c6ce4270dcec7fe6c7ec6f8a816bc4a12891a99476e2546346f99fe3c26f73ebf98e6763092075465d33ce4.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:07",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "2026",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "[Página 1]\n7ª RETIFICAÇÃO \nPROCESSO SELETIVO PARA O PROJETO: DOM HELDER CÂMARA (PDHC) III – \nSUSTENTABILIDADE E INOVAÇÃO NO SEMIÁRIDO \n \n \nDIVULGAÇÃO DOS RESULTADOS POR TERRITÓRIO – EDITAL Nº 08/2026 \n \nA Comissão Organizadora do Processo Seletivo, no uso de suas atribuições legais e \nestatutárias, torna pública a presente retificação do resultado final do certame, e considerando \na constatação de uma inconsistência sistêmica operacional na rotina de processamento e \nexportação do banco de dados na publicação anterior e que o sistema computou e publicou \nde forma isolada apenas a nota referente à etapa de Análise Oral, omitindo a nota ponderada \nda Carta de Apresentação e, consequentemente, gerando médias finais equivocadas e \ndistorções na ordem classificatória; considerando , ainda, o dever de autotutela administrativa \nque enseja que a Administração possui o poder-dever de rever e corrigir os seus próprios atos \nquando eivados de erros materiais ou ilegalidades, conforme os ditames da Súmula 473 (\"A \nadministração pode anular seus próprios atos, quando eivados de vícios que os tornam \nilegais, porque deles não se originam direitos; ou revogá-los, por motivo de conveniência ou \no",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Po s.",
+          "Nº Inscrição",
+          "Nome Completo",
+          "Modalidade",
+          "Nota Média",
+          "Situação"
+        ],
+        [
+          "1°",
+          "INS-20260411-U9 GH",
+          "Antonio Douglas Jesus da Silva",
+          "Concorrência Geral",
+          "100,00",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "2°",
+          "INS-20260413-DH N5",
+          "João Eumar da Costa Filho",
+          "Concorrência Geral",
+          "100,00",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "3°",
+          "INS-20260404-7EF C",
+          "MELISSY KAIANNY DOS SANTOS PINHEIRO",
+          "Concorrência Geral",
+          "87,33",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "4°",
+          "INS-20260408-HM ZH",
+          "Camile Ferreira de Oliveira",
+          "Concorrência Geral",
+          "70,00",
+          "Classificado (a)"
+        ],
+        [
+          "5°",
+          "INS-20260413-6O RG",
+          "beatriz Fernandes de negreiros",
+          "Concorrência Geral",
+          "63,33",
+          "Classificado (a)"
+        ],
+        [
+          "6°",
+          "INS-20260410-8KV B",
+          "Maria Vitoria de Andrade Sousa",
+          "Concorrência Geral",
+          "0,00",
+          "Não classificado (a) Item 5.10 do edital"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Po s.",
+          "Nº Inscrição",
+          "Nome Completo",
+          "Modalidade",
+          "Nota Média",
+          "Situação"
+        ],
+        [
+          "1°",
+          "INS-20260412 -66Q E",
+          "Maria Cibele Lima Ferro",
+          "PCT",
+          "93,67",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "2°",
+          "INS-2026041 3-JJS 6",
+          "Sofia Monteiro Silva",
+          "Concorrência Geral",
+          "89,00",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "3°",
+          "INS-20260401 -SA QV",
+          "Caroline Tavares Neto de Brito",
+          "Concorrência Geral",
+          "87,00",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "4°",
+          "INS-20260413 -14T V",
+          "Michelle Siqueira Nobre",
+          "Concorrência Geral",
+          "85,33",
+          "Classificado (a)"
+        ],
+        [
+          "5°",
+          "INS-20260413 -L01 A",
+          "Italo Vinicius dos Santos Silva",
+          "PCT",
+          "83,67",
+          "Classificado (a)"
+        ],
+        [
+          "6°",
+          "INS-20260413 -4X3 F",
+          "Beatriz dos Anjos Pereira",
+          "Concorrência Geral",
+          "81,33",
+          "Classificado (a)"
+        ],
+        [
+          "7°",
+          "INS-20260413 -N5 N4",
+          "ITALO SAMUEL DOS SANTOS OLIVEIRA",
+          "Concorrência Geral",
+          "78,33",
+          "Classificado (a)"
+        ],
+        [
+          "8°",
+          "INS-20260412 -Q8F 1",
+          "Maria Suellen dos Santos Ferreira",
+          "Concorrência Geral",
+          "0,00",
+          "Não classificado (a) Item 5.10 do edital"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Po s.",
+          "Nº Inscrição",
+          "Nome Completo",
+          "Modalidade",
+          "Nota Média",
+          "Situação"
+        ],
+        [
+          "1°",
+          "INS-202604 09-EN 6D",
+          "Wandrey de Sousa Martins",
+          "Concorrência Geral",
+          "96,67",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "2°",
+          "INS-202604 02-D2 OR",
+          "WANDERSON SILVA MONTEIRO",
+          "Concorrência Geral",
+          "94,33",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "3°",
+          "INS-202604 10-T12 8",
+          "Maria vitória Costa Oliveira",
+          "PCT",
+          "90,67",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "4°",
+          "INS-202604 11-ZY4 W",
+          "Gabrielly Silva da Costa",
+          "Concorrência Geral",
+          "87,00",
+          "Classificado (a)"
+        ],
+        [
+          "5°",
+          "INS-202604 13-NF VF",
+          "Vitória Gabriely Correia Sousa",
+          "Concorrência Geral",
+          "87,00",
+          "Classificado (a)"
+        ],
+        [
+          "6°",
+          "INS-202604 10-V5 QT",
+          "Klay Ruan Monteles Zientarski",
+          "Concorrência Geral",
+          "79,17",
+          "Classificado (a)"
+        ],
+        [
+          "7°",
+          "INS-202604 13-0D1 G",
+          "João Eduardo dos Santos Galdino",
+          "Concorrência Geral",
+          "0,00",
+          "Não classificado (a) Item 5.10 do edital"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Po s.",
+          "Nº Inscrição",
+          "Nome Completo",
+          "Modalidade",
+          "Nota Média",
+          "Situação"
+        ],
+        [
+          "1°",
+          "INS-20260412- ZF7 7",
+          "Viviane Vasconcelos dos Santos",
+          "Concorrência Geral",
+          "100,00",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "2°",
+          "INS-20260413- YV4 Q",
+          "Josiel Ventura Alves",
+          "PCT",
+          "100,00",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "3°",
+          "INS-20260413- 262 U",
+          "Clara Felícia Diniz Brandão",
+          "Concorrência Geral",
+          "100,00",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "4°",
+          "INS-20260413- 4R AH",
+          "ANA BEATRIZ SOARES DE ARAÚJO",
+          "Concorrência Geral",
+          "86,67",
+          "Classificado (a)"
+        ],
+        [
+          "5°",
+          "INS-20260411- VN9 N",
+          "Lavinia correia de lemos",
+          "Concorrência Geral",
+          "80,67",
+          "Classificado (a)"
+        ],
+        [
+          "6°",
+          "INS-20260413- 537 5",
+          "Ione Larisa de frança ferreira",
+          "Concorrência Geral",
+          "70,00",
+          "Não classificado (a) Item 5.10 do edital"
+        ],
+        [
+          "7°",
+          "INS-20260406- OB 0Q",
+          "Juliana Oliveira Ramos",
+          "Concorrência Geral",
+          "0,00",
+          "Não classificado (a) Item 5.10 do edital"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Po s.",
+          "Nº Inscrição",
+          "Nome Completo",
+          "Modalidade",
+          "Nota Média",
+          "Situação"
+        ],
+        [
+          "1°",
+          "INS-2026040 2-TZD D",
+          "Cássia Ferreira Lima",
+          "Concorrência Geral",
+          "89,33",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "2°",
+          "INS-2026040 2-3M 1A",
+          "Alfrady Souza Santos",
+          "Concorrência Geral",
+          "88,33",
+          "Classificado (a) e convocado (a)"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "3°",
+          "INS-2026041 3-US 6R",
+          "Marcelo Anjos da Silva",
+          "Concorrência Geral",
+          "76,67",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "4°",
+          "INS-2026041 0-XU ZH",
+          "Leysle Lyane Sousa Santos",
+          "Concorrência Geral",
+          "70,00",
+          "Classificado (a)"
+        ],
+        [
+          "5°",
+          "INS-2026041 3-V3 M3",
+          "Marcos Rodrigues da Cunha",
+          "PCT",
+          "65,00",
+          "Não classificado (a) Item 5.10 do edital"
+        ],
+        [
+          "6°",
+          "INS-20260413 -GK XW",
+          "Elane Joaquina Moreira Valois",
+          "Concorrência Geral",
+          "0,00",
+          "Não classificado (a) Item 5.10 do edital"
+        ],
+        [
+          "7°",
+          "INS-2026041 3-GG 03",
+          "DIJALDO COSTA PIRES NETO",
+          "Concorrência Geral",
+          "0,00",
+          "Não classificado (a) Item 5.10 do edital"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "Po s.",
+          "Nº Inscrição",
+          "Nome Completo",
+          "Modalidade",
+          "Nota Média",
+          "Situação"
+        ],
+        [
+          "1°",
+          "INS-20260413-MR73",
+          "Maria gabriella Bezerra da Silva",
+          "Concorrência Geral",
+          "100,00",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "2°",
+          "INS-20260413-S3ZA",
+          "RAYANE DA SILVA MEDEIROS",
+          "Concorrência Geral",
+          "98,33",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "3°",
+          "INS-20260413-0TDV",
+          "Marinara Carneiro Tavares",
+          "Concorrência Geral",
+          "96,67",
+          "Classificado (a)"
+        ],
+        [
+          "4°",
+          "INS-20260413-IB4X",
+          "João Paulo de Melo Silva",
+          "PCT",
+          "95,00",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "5°",
+          "INS-20260402-1MLK",
+          "Emiliano Augusto Pinheiro Silva",
+          "Concorrência Geral",
+          "91,67",
+          "Classificado (a)"
+        ],
+        [
+          "6°",
+          "INS-20260413-OG8 O",
+          "Marciele da Silva Dionizio",
+          "Concorrência Geral",
+          "84,33",
+          "Classificado (a)"
+        ],
+        [
+          "7°",
+          "INS-20260413-LXZA",
+          "Manuel Henrique Felipe De Paula",
+          "PCT",
+          "56,67",
+          "Não classificado (a) Item 5.10 do edital"
+        ],
+        [
+          "8°",
+          "INS-20260413-4844",
+          "ERLY SILVA FREIRE",
+          "Concorrência Geral",
+          "0,00",
+          "Não classificado (a) Item 5.10 do edital"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "Po s.",
+          "Nº Inscrição",
+          "Nome Completo",
+          "Modalidade",
+          "Nota Média",
+          "Situação"
+        ],
+        [
+          "1°",
+          "INS-20260413-K6 N7",
+          "Marília Gabriela Rodrigues da Silva",
+          "Concorrênci a Geral",
+          "99,00",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "2°",
+          "INS-20260413-E6A Q",
+          "CARLOS EDUARDO RAMALHO PINHEIRO",
+          "Concorrênci a Geral",
+          "92,67",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "3°",
+          "INS-20260413-1Q U3",
+          "MATEUS PACHECO DA VEIGA",
+          "Concorrênci a Geral",
+          "91,33",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "4°",
+          "INS-20260413-48F Q",
+          "Priscila da Silva Soares",
+          "Concorrênci a Geral",
+          "84,67",
+          "Classificado (a)"
+        ],
+        [
+          "5°",
+          "INS-20260413-3KT I",
+          "Maria Eduarda Moreira",
+          "PCT",
+          "60,00",
+          "Não classificado (a) Item 5.10 do edital"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "6°",
+          "INS-20260413-772 Z",
+          "José Eduardo Lemes da Silva",
+          "Concorrênci a Geral",
+          "0,00",
+          "Não classificado (a) Item 5.10 do edital"
+        ],
+        [
+          "7°",
+          "INS-20260413-UU LW",
+          "André Mendes Batista",
+          "Concorrênci a Geral",
+          "0,00",
+          "Não classificado (a) Item 5.10 do edital"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "Pos.",
+          "Nº Inscrição",
+          "Nome Completo",
+          "Modalidade",
+          "Nota Média",
+          "Situação"
+        ],
+        [
+          "1°",
+          "INS-20260413-Y ZJN",
+          "Raquel Soares da Silva",
+          "Concorrência Geral",
+          "97,00",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "2°",
+          "INS-20260408-D 2FA",
+          "Luiz André de Oliveira Moura",
+          "Concorrência Geral",
+          "93,33",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "3°",
+          "INS-20260331-IC MX",
+          "Marcelo Felix Feitosa Ricardo",
+          "Concorrência Geral",
+          "91,00",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "4°",
+          "INS-20260407-P SEA",
+          "Micaele Da Silva Leite",
+          "Concorrência Geral",
+          "68,67",
+          "Classificado (a)"
+        ],
+        [
+          "5°",
+          "INS-20260413-F K8H",
+          "Alessa Santos de Goes",
+          "Concorrência Geral",
+          "0,00",
+          "Não classificado (a) Item 5.10 do edital"
+        ],
+        [
+          "6°",
+          "INS-20260413-70 W9",
+          "Wilma Soares Pereira",
+          "Concorrência Geral",
+          "0,00",
+          "Não classificado (a) Item 5.10 do edital"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "Po s.",
+          "Nº Inscrição",
+          "Nome Completo",
+          "Modalidade",
+          "Nota Média",
+          "Situação"
+        ],
+        [
+          "1°",
+          "INS-20260413-K5J 5",
+          "ANDRÉ ALISON DE MEDEIROS PEREIRA",
+          "Concorrência Geral",
+          "97,33",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "2°",
+          "INS-20260412-PD L0",
+          "WILLIAN WESLLEY DA SILVA",
+          "Concorrência Geral",
+          "96,33",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "3°",
+          "INS-20260413-QY DH",
+          "RAIANE DOS SANTOS",
+          "PCT",
+          "96,00",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "4°",
+          "INS-20260410-OE BB",
+          "Daniele Dos Santos",
+          "PCT",
+          "83,67",
+          "Classificado (a)"
+        ],
+        [
+          "5°",
+          "INS-20260404-UL9 E",
+          "Levi Abias Martins de Oliveira",
+          "Concorrência Geral",
+          "83,00",
+          "Classificado (a)"
+        ],
+        [
+          "6°",
+          "INS-20260413-LQ OL",
+          "Marcilio Faustino da Silva",
+          "Concorrência Geral",
+          "81,33",
+          "Classificado (a)"
+        ],
+        [
+          "7°",
+          "INS-20260409-4D Y7",
+          "Ellen Maria Aguiar Moreira",
+          "PCT",
+          "71,67",
+          "Não classificado (a) Item 5.10 do edital"
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "rows": [
+        [
+          "Po s.",
+          "Nº Inscrição",
+          "Nome Completo",
+          "Modalidade",
+          "Nota Média",
+          "Situação"
+        ],
+        [
+          "1°",
+          "INS-20260413-FC4 N",
+          "Vinicius Onorato Carvalho",
+          "Concorrência Geral",
+          "90,67",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "2°",
+          "INS-20260412-WT GC",
+          "Thomás Estima de Sousa",
+          "Concorrência Geral",
+          "82,33",
+          "Classificado (a) e convocado (a)"
+        ],
+        [
+          "3°",
+          "INS-20260410-Z1F D",
+          "Rainara Priscila da Silva",
+          "PCT",
+          "0,17",
+          "Não classificado (a) Item 5.10 do edital"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\n7ª RETIFICAÇÃO \nPROCESSO SELETIVO PARA O PROJETO: DOM HELDER CÂMARA (PDHC) III – \nSUSTENTABILIDADE E INOVAÇÃO NO SEMIÁRIDO \n \n \nDIVULGAÇÃO DOS RESULTADOS POR TERRITÓRIO – EDITAL Nº 08/2026 \n \nA Comissão Organizadora do Processo Seletivo, no uso de suas atribuições legais e \nestatutárias, torna pública a presente retificação do resultado final do certame, e considerando \na constatação de uma inconsistência sistêmica operacional na rotina de processamento e \nexportação do banco de dados na publicação anterior e que o sistema computou e publicou \nde forma isolada apenas a nota referente à etapa de Análise Oral, omitindo a nota ponderada \nda Carta de Apresentação e, consequentemente, gerando médias finais equivocadas e \ndistorções na ordem classificatória; considerando , ainda, o dever de autotutela administrativa \nque enseja que a Administração possui o poder-dever de rever e corrigir os seus próprios atos \nquando eivados de erros materiais ou ilegalidades, conforme os ditames da Súmula 473 (\"A \nadministração pode anular seus próprios atos, quando eivados de vícios que os tornam \nilegais, porque deles não se originam direitos; ou revogá-los, por motivo de conveniência ou \noportunidade...\") e da Súmula 346 (\"A Administração Pública pode declarar a nulidade dos \nseus próprios atos\"); e, considerado , por fim, que a presente retificação é medida imperativa \npara restabelecer a estrita observância aos princípios constitucionais da legalidade, isonomia, \nimpessoalidade e transparência (Art. 37, caput, da CF/88), assegurando que o resultado reflita \ncom exatidão os critérios de avaliação previamente estipulados no Edital regulador, decide \nRETIFICAR O RESULTADO FINAL DO PROCESSO SELETIVO PARA O PROJETO: DOM \nHELDER CÂMARA (PDHC) III – SUSTENTABILIDADE E INOVAÇÃO NO SEMIÁRIDO, regido \npelo Edital FGD n° 08/2026, conforme Tabela de Pontuação abaixo.​\n​\n​\n​\nA Comissão Organizadora lamenta profundamente o equívoco operacional e apresenta \nsinceras desculpas aos candidatos e demais interessados pelos transtornos ocasionados, \nreafirmando seu compromisso inarredável com a lisura, moralidade e justiça na condução de \ntodas as fases deste certame.​\n​\n​\n​\n​\n​\n​\n​\n​\n​\nEm estrito respeito aos princípios constitucionais do contraditório e da ampla defesa \n(Art. 5º, inciso LV, da CF/88), e considerando que a presente retificação altera \nsignificativamente as notas e a ordem de classificação preliminar, fica formalmente reaberto o \nprazo para interposição de recursos contra o resultado final. Os candidatos que se sentirem \nprejudicados poderão protocolar suas razões recursais no prazo de até 2 (dois) dias úteis, \ncontados a partir do primeiro dia útil subsequente à publicação deste ato administrativo.\n\n[Página 2]\nOnde se lê: \nTerritório: Alto Oeste \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nTerritório: Bacia Leiteira \nPo s. \nNº Inscrição \nNome Completo \nModalidade \nNota Média \nSituação \n1° \nINS-20260412\n-66Q E \nMaria Cibele Lima Ferro \nPCT \n93,67 \nClassificado (a) e \nconvocado (a) \n2° \nINS-2026041\n3-JJS 6 \nSofia Monteiro Silva \nConcorrência \nGeral \n89,00 \nClassificado (a) e \nconvocado (a) \n3° \nINS-20260401\n-SA QV \nCaroline Tavares Neto de \nBrito \nConcorrência \nGeral \n87,00 \nClassificado (a) e \nconvocado (a) \n4° \nINS-20260413\n-14T V \nMichelle Siqueira Nobre \nConcorrência \nGeral \n85,33 \nClassificado (a) \n5° \nINS-20260413\n-L01 A \nItalo Vinicius dos Santos \nSilva \nPCT \n83,67 \nClassificado (a) \n6° \nINS-20260413\n-4X3 F \nBeatriz dos Anjos Pereira \nConcorrência \nGeral \n81,33 \nClassificado (a) \n7° \nINS-20260413\n-N5 N4 \nITALO \nSAMUEL \nDOS \nSANTOS OLIVEIRA \nConcorrência \nGeral \n78,33 \nClassificado (a) \n8° \nINS-20260412\n-Q8F 1 \nMaria Suellen dos Santos \nFerreira \nConcorrência \nGeral \n0,00 \nNão classificado (a) \nItem 5.10 do edital \n \n \n \n \nPo\ns. \nNº Inscrição \nNome Completo \nModalidade \nNota Média \nSituação \n1° \nINS-20260411-U9\nGH \nAntonio Douglas Jesus da Silva \nConcorrência \nGeral \n100,00 \nClassificado (a) e \nconvocado (a) \n2° \nINS-20260413-DH\nN5 \nJoão Eumar da Costa Filho \nConcorrência \nGeral \n100,00 \nClassificado (a) e \nconvocado (a) \n3° \nINS-20260404-7EF\nC \nMELISSY KAIANNY DOS SANTOS \nPINHEIRO \nConcorrência \nGeral \n87,33 \nClassificado (a) e \nconvocado (a) \n4° \nINS-20260408-HM\nZH \nCamile Ferreira de Oliveira \nConcorrência \nGeral \n70,00 \nClassificado (a) \n5° \nINS-20260413-6O\nRG \nbeatriz Fernandes de negreiros \nConcorrência \nGeral \n63,33 \nClassificado (a) \n6° \nINS-20260410-8KV\nB \nMaria Vitoria de Andrade Sousa \nConcorrência \nGeral \n0,00 \nNão classificado \n(a) Item 5.10 do \nedital\n\n[Página 3]\nTerritório: Baixo Parnaíba \nPo \ns. \nNº Inscrição \nNome Completo \nModalidade \nNota \nMédia \nSituação \n1° \nINS-202604\n09-EN 6D \nWandrey de Sousa Martins \nConcorrência \nGeral \n96,67 \nClassificado (a) e \nconvocado (a) \n2° \nINS-202604\n02-D2 OR \nWANDERSON \nSILVA \nMONTEIRO \nConcorrência \nGeral \n94,33 \nClassificado (a) e \nconvocado (a) \n3° \nINS-202604\n10-T12 8 \nMaria vitória Costa Oliveira \nPCT \n90,67 \nClassificado (a) e \nconvocado (a) \n4° \nINS-202604\n11-ZY4 W \nGabrielly Silva da Costa \nConcorrência \nGeral \n87,00 \nClassificado (a) \n5° \nINS-202604\n13-NF VF \nVitória \nGabriely \nCorreia \nSousa \nConcorrência \nGeral \n87,00 \nClassificado (a) \n6° \nINS-202604\n10-V5 QT \nKlay \nRuan \nMonteles \nZientarski \nConcorrência \nGeral \n79,17 \nClassificado (a) \n7° \nINS-202604\n13-0D1 G \nJoão Eduardo dos Santos \nGaldino \nConcorrência \nGeral \n0,00 \nNão classificado (a) \nItem 5.10 do edital \n \nTerritório: Cariri Ocidental \nPo \ns. \nNº Inscrição \nNome Completo \nModalidade \nNota \nMédia \nSituação \n1° \nINS-20260412-\nZF7 7 \nViviane Vasconcelos dos \nSantos \nConcorrência \nGeral \n100,00 \nClassificado (a) e \nconvocado (a) \n2° \nINS-20260413-\nYV4 Q \nJosiel Ventura Alves \nPCT \n100,00 \nClassificado (a) e \nconvocado (a) \n3° \nINS-20260413-\n262 U \nClara \nFelícia \nDiniz \nBrandão \nConcorrência \nGeral \n100,00 \nClassificado (a) e \nconvocado (a) \n4° \nINS-20260413-\n4R AH \nANA BEATRIZ SOARES \nDE ARAÚJO \nConcorrência \nGeral \n86,67 \nClassificado (a) \n5° \nINS-20260411-\nVN9 N \nLavinia correia de lemos \nConcorrência \nGeral \n80,67 \nClassificado (a) \n6° \nINS-20260413-\n537 5 \nIone Larisa de frança \nferreira \nConcorrência \nGeral \n70,00 \nNão classificado (a) \nItem 5.10 do edital \n7° \nINS-20260406-\nOB 0Q \nJuliana Oliveira Ramos \nConcorrência \nGeral \n0,00 \nNão classificado (a) \nItem 5.10 do edital \n \nTerritório: Chapada Diamantina \nPo \ns. \nNº Inscrição \nNome Completo \nModalidade \nNota \nMédia \nSituação \n1° \nINS-2026040\n2-TZD D \nCássia Ferreira Lima \nConcorrência \nGeral \n89,33 \nClassificado (a) e \nconvocado (a) \n2° \nINS-2026040\n2-3M 1A \nAlfrady Souza Santos \nConcorrência \nGeral \n88,33 \nClassificado (a) e \nconvocado (a)\n\n[Página 4]\n3° \nINS-2026041\n3-US 6R \nMarcelo Anjos da Silva \nConcorrência \nGeral \n76,67 \nClassificado (a) e \nconvocado (a) \n4° \nINS-2026041\n0-XU ZH \nLeysle Lyane Sousa Santos \nConcorrência \nGeral \n70,00 \nClassificado (a) \n5° \nINS-2026041\n3-V3 M3 \nMarcos Rodrigues da Cunha \nPCT \n65,00 \nNão classificado (a) Item \n5.10 do edital \n6° \nINS-20260413\n-GK XW \nElane Joaquina Moreira Valois \nConcorrência \nGeral \n0,00 \nNão classificado (a) Item \n5.10 do edital \n7° \nINS-2026041\n3-GG 03 \nDIJALDO \nCOSTA \nPIRES \nNETO \nConcorrência \nGeral \n0,00 \nNão classificado (a) Item \n5.10 do edital \n \nTerritório: Mato Grande \n \nTerritório: Médio Jequitinhonha \nPo s. \nNº Inscrição \nNome Completo \nModalidade \nNota Média Situação \n1° \nINS-20260413-K6 N7 \nMarília Gabriela Rodrigues da \nSilva \nConcorrênci\na Geral \n99,00 \nClassificado (a) e \nconvocado (a) \n2° \nINS-20260413-E6A Q \nCARLOS \nEDUARDO \nRAMALHO PINHEIRO \nConcorrênci\na Geral \n92,67 \nClassificado (a) e \nconvocado (a) \n3° \nINS-20260413-1Q U3 \nMATEUS \nPACHECO \nDA \nVEIGA \nConcorrênci\na Geral \n91,33 \nClassificado (a) e \nconvocado (a) \n4° \nINS-20260413-48F Q \nPriscila da Silva Soares \nConcorrênci\na Geral \n84,67 \nClassificado (a) \n5° \nINS-20260413-3KT I \nMaria Eduarda Moreira \nPCT \n60,00 \nNão classificado (a) Item \n5.10 do edital \nPo\ns. \nNº Inscrição \nNome Completo \nModalidade \nNota Média \nSituação \n1° \nINS-20260413-MR73 \nMaria gabriella Bezerra da Silva \nConcorrência Geral \n100,00 \nClassificado (a) e \nconvocado (a) \n2° \nINS-20260413-S3ZA \nRAYANE DA SILVA MEDEIROS \nConcorrência Geral \n98,33 \nClassificado (a) e \nconvocado (a) \n3° \nINS-20260413-0TDV \nMarinara Carneiro Tavares \nConcorrência Geral \n96,67 \nClassificado (a) \n4° \nINS-20260413-IB4X \nJoão Paulo de Melo Silva \nPCT \n95,00 \nClassificado (a) e \nconvocado (a) \n5° \nINS-20260402-1MLK \nEmiliano Augusto Pinheiro Silva \nConcorrência Geral \n91,67 \nClassificado (a) \n6° \nINS-20260413-OG8\nO \nMarciele da Silva Dionizio \nConcorrência Geral \n84,33 \nClassificado (a) \n7° \nINS-20260413-LXZA \nManuel Henrique Felipe De Paula \nPCT \n56,67 \nNão classificado \n(a) Item 5.10 do \nedital \n8° \nINS-20260413-4844 \nERLY SILVA FREIRE \nConcorrência Geral \n0,00 \nNão classificado \n(a) Item 5.10 do \nedital\n\n[Página 5]\n6° \nINS-20260413-772 Z \nJosé Eduardo Lemes da Silva \nConcorrênci\na Geral \n0,00 \nNão classificado (a) Item \n5.10 do edital \n7° \nINS-20260413-UU LW \nAndré Mendes Batista \nConcorrênci\na Geral \n0,00 \nNão classificado (a) Item \n5.10 do edital \n \nTerritório: Médio Sertão \n \nTerritório: Potengi \nPo s. \nNº Inscrição \nNome Completo \nModalidade \nNota \nMédia \n Situação \n1° \nINS-20260413-K5J \n5 \nANDRÉ ALISON DE MEDEIROS \nPEREIRA \nConcorrência \nGeral \n97,33 \nClassificado (a) e \nconvocado (a) \n2° \nINS-20260412-PD \nL0 \nWILLIAN WESLLEY DA SILVA \nConcorrência \nGeral \n96,33 \nClassificado (a) e \nconvocado (a) \n3° \nINS-20260413-QY \nDH \nRAIANE DOS SANTOS \nPCT \n96,00 \nClassificado (a) e \nconvocado (a) \n4° \nINS-20260410-OE \nBB \nDaniele Dos Santos \nPCT \n83,67 \nClassificado (a) \n5° \nINS-20260404-UL9 \nE \nLevi Abias Martins de Oliveira \nConcorrência \nGeral \n83,00 \nClassificado (a) \n6° \nINS-20260413-LQ \nOL \nMarcilio Faustino da Silva \nConcorrência \nGeral \n81,33 \nClassificado (a) \n7° \nINS-20260409-4D \nY7 \nEllen Maria Aguiar Moreira \nPCT \n71,67 \nNão classificado (a) \nItem 5.10 do edital \n \n \n \n \nPos. \nNº Inscrição \nNome Completo \nModalidade \nNota \nMédia \nSituação \n1° \nINS-20260413-Y\nZJN \nRaquel Soares da Silva \nConcorrência Geral \n97,00 \nClassificado (a) e convocado \n(a) \n2° \nINS-20260408-D\n2FA \nLuiz André de Oliveira Moura \nConcorrência Geral \n93,33 \nClassificado (a) e convocado \n(a) \n3° \nINS-20260331-IC\nMX \nMarcelo Felix Feitosa Ricardo \nConcorrência Geral \n91,00 \nClassificado (a) e convocado \n(a) \n4° \nINS-20260407-P\nSEA \nMicaele Da Silva Leite \nConcorrência Geral \n68,67 \nClassificado (a) \n5° \nINS-20260413-F\nK8H \nAlessa Santos de Goes \nConcorrência Geral \n0,00 \nNão classificado (a) Item \n5.10 do edital \n6° \nINS-20260413-70\nW9 \nWilma Soares Pereira \nConcorrência Geral \n0,00 \nNão classificado (a) Item \n5.10 do edital\n\n[Página 6]\nTerritório: Serra do Teixeira (Princesa) \nPo \ns. \nNº Inscrição \nNome Completo \nModalidade \nNota \nMédia \n Situação \n1° \nINS-20260413-FC4 N \nVinicius Onorato Carvalho \nConcorrência Geral \n90,67 \nClassificado (a) e \nconvocado (a) \n2° \nINS-20260412-WT GC \nThomás Estima de Sousa \nConcorrência Geral \n82,33 \nClassificado (a) e \nconvocado (a) \n3° \nINS-20260410-Z1F D \nRainara Priscila da Silva \nPCT \n0,17 \nNão classificado (a) Item \n5.10 do edital \n \nTerritório: Sertão Central de Pernambuco \n \nTerritório: Sertão de Itaparica \nPo s. \nNº Inscrição \nNome Completo \nModalidade \nNota \nMédia \nSituação \n1° \nINS-20260401-FY8 8 \nKainey Mirelle da Silva Souza \nConcorrência Geral \n86,67 \nClassificado (a) e \nconvocado (a) \n2° \nINS-20260408-AO \nTT \nJose antonio da Silva Santos \nConcorrência Geral \n77,67 \nClassificado (a) e \nconvocado (a) \n3° \nINS-20260414-N56 \nQ \nDeyvid \nJeferson \nSantos \nAlmeida \nConcorrência Geral \n68,67 \nClassificado (a) e \nconvocado (a) \n \nPo\ns. \nNº Inscrição \nNome Completo \nModalidade \nNota Média \n Situação \n1° \nINS-20260411-72Y\nH \nCLARA REGINA DA SILVA \nConcorrência Geral \n96,67 \nClassificado (a) e \nconvocado (a) \n2° \nINS-20260413-7ZX\nC \nANDRÉ FELIPE DA SILVA SOUZA \nConcorrência Geral \n90,67 \nClassificado (a) e \nconvocado (a) \n3° \nINS-20260413-PD\nB9 \nNayra Thaislene Pereira Gomes \nConcorrência Geral \n89,00 \nClassificado (a \n4° \nINS-20260413-9JA\nV \nMILLENA LOPES DE SOUZA \nConcorrência Geral \n88,33 \nClassificado (a \n5° \nINS-20260409-VU\n0W \nDanilo Vidal Pereira \nConcorrência Geral \n86,67 \nClassificado (a) \n6° \nINS-20260413-NQ\nQ1 \nJanicleide da Silva Oliveira \nPCT \n86,67 \nClassificado (a) e \nconvocado (a) \n7° \nINS-20260414-O6\nGF \nFABIA MARIA DE OLIVEIRA \nPCT \n80,00 \nClassificado (a) \n8° \nINS-20260413-Z7T\nB \nCELLY MARIA DA SILVA \nPCT \n0,00 \nNão classificado \n(a) Item 5.10 do \nedital \n9° \nINS-20260413-8L4\n1 \nMARIA ASSUNCENA BEZERRA COELHO \nConcorrência Geral \n0,00 \nNão classificado \n(a) Item 5.10 do \nedital\n\n[Página 7]\nLeia-se: \nTerritório: Alto Oeste \n \nTerritório: Bacia Leiteira \nPo\ns. \nNº Inscrição \nNome do Candidato \nModalidade \nCarta de \nApresen\ntação \nAnálise \nOral \nMédia Final \nSituação \n1° \nINS-20260413-DHN5 \nJOÃO EUMAR DA COSTA \nFILHO \nConcorrência \nGeral \n87,00 \n100,00 \n93,50 \nClassificad\no (a) e \nconvocado \n(a) \n2° \nINS-20260404-7EFC \nMELISSY KAIANNY DOS \nSANTOS PINHEIRO \nConcorrência \nGeral \n91,33 \n87,33 \n89,33 \nClassificad\no (a) e \nconvocado \n(a) \n3° \nINS-20260411-U9GH \nANTONIO DOUGLAS JESUS \nDA SILVA \nConcorrência \nGeral \n69,33 \n100,00 \n84,67 \nClassificad\no (a) e \nconvocado \n(a) \n4° \nINS-20260413-6ORG \nBEATRIZ FERNANDES DE \nNEGREIROS \nConcorrência \nGeral \n92,33 \n63,33 \n77,83 \nClassificad\no (a) \n5° \nINS-20260408-HMZH \nCAMILE FERREIRA DE \nOLIVEIRA \nConcorrência \nGeral \n59,50 \n70,00 \n64,75 \nNão \nclassificado \n(a) Item 5.10 \ndo edital \n6° \nINS-20260410-8KVB \nMARIA VITORIA DE \nANDRADE SOUSA \nConcorrência \nGeral \n72,33 \n0,00 \n36,17 \nNão \nclassificado \n(a) Item 5.10 \ndo edital \nPo\ns. \nNº Inscrição \nNome do Candidato \nModalidade \nCarta de \nApresen\ntação \nAnálise \nOral \nMédia \nFinal \nSituação \n1° \nINS-20260401-\nSAQV \nCAROLINE TAVARES NETO DE \nBRITO \nConcorrência \nGeral \n98,33 \n87,00 \n92,67 \nClassificado \n(a) e \nconvocado (a) \n2° \nINS-20260412-\n66QE \nMARIA CIBELE LIMA FERRO \nPCT \n80,00 \n93,67 \n86,84 \nClassificado \n(a) e \nconvocado (a) \n3° \nINS-20260413-\nL01A \nITALO VINICIUS DOS SANTOS \nSILVA \nPCT \n88,67 \n83,67 \n86,17 \nClassificado \n(a) \n4° \nINS-20260413-\n14TV \nMICHELLE SIQUEIRA NOBRE \nConcorrência \nGeral \n86,00 \n85,33 \n85,67 \nClassificado \n(a) e \nconvocado (a) \n5° \nINS-20260413-\nJJS6 \nSOFIA MONTEIRO SILVA \nConcorrência \nGeral \n80,00 \n89,00 \n84,50 \nClassificado \n(a)\n\n[Página 8]\nTerritório: Baixo Parnaíba \n \nTerritório: Cariri Ocidental \n6° \nINS-20260413-\nN5N4 \nITALO SAMUEL DOS SANTOS \nOLIVEIRA \nConcorrência \nGeral \n84,33 \n78,33 \n81,33 \nClassificado \n(a) \n7° \nINS-20260413-\n4X3F \nBEATRIZ DOS ANJOS PEREIRA \nConcorrência \nGeral \n64,00 \n81,33 \n72,66 \nClassificado \n(a) \n8° \nINS-20260412-\nQ8F1 \nMARIA SUELLEN DOS SANTOS \nFERREIRA \nConcorrência \nGeral \n65,33 \n0,00 \n32,67 \nNão \nclassificado \n(a) Item 5.10 \ndo edital \nPo\ns. \nNº Inscrição \nNome do Candidato \nModalidade \nCarta de \nApresen\ntação \nAnálise \nOral \nMédia Final \nSituação \n1° \nINS-20260413-\nNFVF \nVITÓRIA GABRIELY CORREIA \nSOUSA \nConcorrência \nGeral \n91,00 \n87,00 \n89,00 \nClassificad\no (a) e \nconvocado \n(a) \n2° \nINS-20260402-\nD2OR \nWANDERSON SILVA MONTEIRO \nConcorrência \nGeral \n83,00 \n94,33 \n88,67 \nClassificad\no (a) e \nconvocado \n(a) \n3° \nINS-20260409-\nEN6D \nWANDREY DE SOUSA MARTINS \nConcorrência \nGeral \n69,00 \n96,67 \n82,84 \nClassificad\no (a) \n4° \nINS-20260411-\nZY4W \nGABRIELLY SILVA DA COSTA \nConcorrência \nGeral \n71,67 \n87,00 \n79,34 \nClassificad\no (a) \n5° \nINS-20260410-\nT128 \nMARIA VITÓRIA COSTA \nOLIVEIRA \nPCT \n62,83 \n90,67 \n76,75 \nClassificad\no (a) e \nconvocado \n(a) \n6° \nINS-20260410-\nV5QT \nKLAY RUAN MONTELES \nZIENTARSKI \nConcorrência \nGeral \n73,33 \n79,17 \n76,25 \nClassificad\no (a) \n7° \nINS-20260413-\n0D1G \nJOÃO EDUARDO DOS SANTOS \nGALDINO \nConcorrência \nGeral \n76,33 \n0,00 \n38,17 \nNão \nclassificado \n(a) Item 5.10 \ndo edital \nPo\ns. \nNº Inscrição \nNome do Candidato \nModalidade \nCarta de \nApresen\ntação \nAnálise \nOral \nMédia Final \nSituação \n1° \nINS-20260413-\nYV4Q \nJOSIEL VENTURA ALVES \nPCT \n93,33 \n100,00 \n96,67 \nClassificad\no (a) e \nconvocado \n(a)\n\n[Página 9]\nTerritório: Chapada Diamantina \n2° \nINS-20260412-\nZF77 \nVIVIANE VASCONCELOS DOS \nSANTOS \nConcorrência \nGeral \n90,67 \n100,00 \n95,34 \nClassificad\no (a) e \nconvocado \n(a) \n3° \nINS-20260413-\n262U \nCLARA FELÍCIA DINIZ BRANDÃO \nConcorrência \nGeral \n88,33 \n100,00 \n94,17 \nClassificad\no (a) e \nconvocado \n(a) \n4° \nINS-20260413-\n4RAH \nANA BEATRIZ SOARES DE \nARAÚJO \nConcorrência \nGeral \n90,00 \n86,67 \n88,34 \nClassificad\no (a) \n5° \nINS-20260411-\nVN9N \nLAVINIA CORREIA DE LEMOS \nConcorrência \nGeral \n76,33 \n80,67 \n78,50 \nClassificad\no (a) \n6° \nINS-20260413-\n5375 \nIONE LARISA DE FRANÇA \nFERREIRA \nConcorrência \nGeral \n76,33 \n70,00 \n73,16 \nClassificad\no (a) \n7° \nINS-20260406-\nOB0Q \nJULIANA OLIVEIRA RAMOS \nConcorrência \nGeral \n84,00 \n0,00 \n42,00 \nNão \nclassificado \n(a) Item 5.10 \ndo edital \nPo\ns. \nNº Inscrição \nNome do Candidato \nModalidade \nCarta de \nApresen\ntação \nAnálise \nOral \nMédia \nFinal \nSituação \n1° \nINS-20260402-\nTZDD \nCÁSSIA FERREIRA LIMA \nConcorrência \nGeral \n88,33 \n89,33 \n88,83 \nClassificado \n(a) e \nconvocado (a) \n2° \nINS-20260402-\n3M1A \nALFRADY SOUZA SANTOS \nConcorrência \nGeral \n88,33 \n88,33 \n88,33 \nClassificado \n(a) e \nconvocado (a) \n3° \nINS-20260413-\nUS6R \nMARCELO ANJOS DA SILVA \nConcorrência \nGeral \n86,67 \n76,67 \n81,67 \nClassificado \n(a) e \nconvocado (a) \n4° \nINS-20260410-\nXUZH \nLEYSLE LYANE SOUSA SANTOS \nConcorrência \nGeral \n89,33 \n70,00 \n79,66 \nClassificado \n(a) \n5° \nINS-20260413-\nV3M3 \nMARCOS RODRIGUES DA \nCUNHA \nPCT \n55,67 \n65,00 \n60,34 \nNão \nclassificado (a) \nItem 5.10 do \nedital \n6° \nINS-20260413-\nGKXW \nELANE JOAQUINA MOREIRA \nVALOIS \nConcorrência \nGeral \n82,00 \n0,00 \n41,00 \nNão \nclassificado (a) \nItem 5.10 do \nedital \n7° \nINS-20260413-\nGG03 \nDIJALDO COSTA PIRES NETO \nConcorrência \nGeral \n57,33 \n0,00 \n28,67 \nNão \nclassificado (a) \nItem 5.10 do \nedital\n\n[Página 10]\nTerritório: Mato Grande \n \n \n \n \n \n \n \n \n \n \nPo\ns. \nNº Inscrição \nNome do Candidato \nModalidade \nCarta de \nApresen\ntação \nAnálise \nOral \nMédia Final \nSituação \n1° \nINS-20260413-\nMR73 \nMARIA GABRIELLA BEZERRA DA \nSILVA \nConcorrência \nGeral \n98,50 \n100,00 \n99,25 \nClassificado \n(a) e \nconvocado \n(a) \n2° \nINS-20260413-\nS3ZA \nRAYANE DA SILVA MEDEIROS \nConcorrência \nGeral \n93,25 \n98,33 \n95,79 \nClassificado \n(a) e \nconvocado \n(a) \n3° \nINS-20260413-I\nB4X \nJOÃO PAULO DE MELO SILVA \nPCT \n87,00 \n95,00 \n91,00 \nClassificado \n(a) e \nconvocado(\na) \n4° \nINS-20260402-\n1MLK \nEMILIANO AUGUSTO PINHEIRO \nSILVA \nConcorrência \nGeral \n82,75 \n91,67 \n87,21 \nClassificado \n(a) \n5° \nINS-20260413-\n0TDV \nMARINARA CARNEIRO TAVARES \nConcorrência \nGeral \n77,25 \n96,67 \n86,96 \nClassificado \n(a) \n6° \nINS-20260413-\nOG8O \nMARCIELE DA SILVA DIONIZIO \nConcorrência \nGeral \n82,75 \n84,33 \n83,54 \nClassificado \n(a) \n7° \nINS-20260413-\nLXZA \nMANUEL HENRIQUE FELIPE DE \nPAULA \nPCT \n78,83 \n56,67 \n67,75 \nNão \nclassificado \n(a) Item 5.10 \ndo edital \n8° \nINS-20260413-\n4844 \nERLY SILVA FREIRE \nConcorrência \nGeral \n79,83 \n0,00 \n39,92 \nNão \nclassificado \n(a) Item 5.10 \ndo edital\n\n[Página 11]\nTerritório: Médio Jequitinhonha \n \nTerritório: Médio Sertão \nPo\ns. \nNº Inscrição \nNome do Candidato \nModalidade \nCarta de \nApresen\ntação \nAnálise \nOral \nMédia Final \nSituação \n1° \nINS-20260413-\nE6AQ \nCARLOS EDUARDO RAMALHO \nPINHEIRO \nConcorrência \nGeral \n94,33 \n92,67 \n93,50 \nClassificad\no (a) e \nconvocado \n(a) \n2° \nINS-20260413-\n1QU3 \nMATEUS PACHECO DA VEIGA \nConcorrência \nGeral \n73,33 \n91,33 \n82,33 \nClassificad\no (a) e \nconvocado \n(a) \n3° \nINS-20260413-\nK6N7 \nMARÍLIA GABRIELA RODRIGUES \nDA SILVA \nConcorrência \nGeral \n63,00 \n99,00 \n81,00 \nClassificad\no (a) \n4° \nINS-20260413-\n3KTI \nMARIA EDUARDA MOREIRA \nPCT \n69,67 \n60,00 \n64,84 \nClassificad\no (a) e \nconvocado \n(a) \n5° \nINS-20260413-\n48FQ \nPRISCILA DA SILVA SOARES \nConcorrência \nGeral \n35,00 \n84,67 \n59,84 \nNão \nclassificado \n(a) Item \n5.10 do \nedital \n6° \nINS-20260413-\n772Z \nJOSÉ EDUARDO LEMES DA \nSILVA \nConcorrência \nGeral \n48,33 \n0,00 \n24,17 \nNão \nclassificado \n(a) Item \n5.10 do \nedital \n7° \nINS-20260413-\nUULW \nANDRÉ MENDES BATISTA \nConcorrência \nGeral \n39,00 \n0,00 \n19,50 \nNão \nclassificado \n(a) Item \n5.10 do \nedital \nPo\ns. \nNº Inscrição \nNome do Candidato \nModalidade \nCarta de \nApresen\ntação \nAnálise \nOral \nMédia Final \nSituação \n1° \nINS-20260413-\nYZJN \nRAQUEL SOARES DA SILVA \nConcorrência \nGeral \n90,00 \n97,00 \n93,50 \nClassificado \n(a) e \nconvocado \n(a) \n2° \nINS-20260331-I\nCMX \nMARCELO FELIX FEITOSA \nRICARDO \nConcorrência \nGeral \n89,00 \n91,00 \n90,00 \nClassificado \n(a) e \nconvocado \n(a) \n3° \nINS-20260408-\nD2FA \nLUIZ ANDRÉ DE OLIVEIRA \nMOURA \nConcorrência \nGeral \n84,33 \n93,33 \n88,83 \nClassificado \n(a) e\n\n[Página 12]\nTerritório: Potengi \n \n \n \n \n \nconvocado \n(a) \n4° \nINS-20260407-\nPSEA \nMICAELE DA SILVA LEITE \nConcorrência \nGeral \n88,67 \n68,67 \n78,67 \nClassificado \n(a) \n5° \nINS-20260413-\nFK8H \nALESSA SANTOS DE GOES \nConcorrência \nGeral \n81,67 \n0,00 \n40,84 \nNão \nclassificado \n(a) Item 5.10 \ndo edital \n6° \nINS-20260413-\n70W9 \nWILMA SOARES PEREIRA \nConcorrência \nGeral \n81,33 \n0,00 \n40,67 \nNão \nclassificado \n(a) Item 5.10 \ndo edital \nPo\ns. \nNº Inscrição \nNome do Candidato \nModalidade \nCarta de \nApresen\ntação \nAnálise \nOral \nMédia Final \nSituação \n1° \nINS-20260412-\nPDL0 \nWILLIAN WESLLEY DA SILVA \nConcorrência \nGeral \n94,33 \n96,33 \n95,33 \nClassificado \n(a) e \nconvocado \n(a) \n2° \nINS-20260413-\nK5J5 \nANDRÉ ALISON DE MEDEIROS \nPEREIRA \nConcorrência \nGeral \n75,00 \n97,33 \n86,17 \nClassificado \n(a) e \nconvocado \n(a) \n3° \nINS-20260404-\nUL9E \nLEVI ABIAS MARTINS DE \nOLIVEIRA \nConcorrência \nGeral \n83,33 \n83,00 \n83,17 \nClassificado \n(a) \n4° \nINS-20260413-\nQYDH \nRAIANE DOS SANTOS \nPCT \n68,33 \n96,00 \n82,17 \nClassificado \n(a) e \nconvocado \n(a) \n5° \nINS-20260410-\nOEBB \nDANIELE DOS SANTOS \nPCT \n78,33 \n83,67 \n81,00 \nClassificado \n(a) \n6° \nINS-20260413-\nLQOL \nMARCILIO FAUSTINO DA SILVA \nConcorrência \nGeral \n79,00 \n81,33 \n80,16 \nClassificado \n(a) \n7° \nINS-20260409-\n4DY7 \nELLEN MARIA AGUIAR MOREIRA \nPCT \n82,00 \n71,67 \n76,84 \nClassificado \n(a)\n\n[Página 13]\nTerritório: Serra do Teixeira (Princesa) \n \nTerritório: Sertão Central de Pernambuco \nPo\ns. \nNº Inscrição \nNome do Candidato \nModalidade \nCarta de \nApresen\ntação \nAnálise \nOral \nMédia Final \nSituação \n1° \nINS-20260413-\nFC4N \nVINICIUS HONORATO \nCARVALHO \nConcorrência \nGeral \n85,00 \n90,67 \n87,84 \nClassificado \n(a) e \nconvocado \n(a) \n2° \nINS-20260412-\nWTGC \nTHOMÁS ESTIMA DE SOUSA \nConcorrência \nGeral \n81,67 \n82,33 \n82,00 \nClassificado \n(a) e \nconvocado \n(a) \n3° \nINS-20260410-\nZ1FD \nRAINARA PRISCILA DA SILVA \nPCT \n71,67 \n0,17 \n35,92 \nNão \nclassificado \n(a) Item 5.10 \ndo edital \nPo\ns. \nNº Inscrição \nNome do Candidato \nModalidade \nCarta de \nApresen\ntação \nAnálise \nOral \nMédia \nFinal \nSituação \n1° \nINS-20260411-\n72YH \nCLARA REGINA DA SILVA \nConcorrência \nGeral \n85,17 \n96,67 \n90,92 \nClassificado (a) \ne convocado \n(a) \n2° \nINS-20260413-\n7ZXC \nANDRÉ FELIPE DA SILVA SOUZA \nConcorrência \nGeral \n87,67 \n90,67 \n89,17 \nClassificado (a) \ne convocado \n(a) \n3° \nINS-20260413-\nPDB9 \nNAYRA THAISLENE PEREIRA \nGOMES \nConcorrência \nGeral \n86,00 \n89,00 \n87,50 \nClassificado (a) \n4° \nINS-20260409-\nVU0W \nDANILO VIDAL PEREIRA \nConcorrência \nGeral \n84,83 \n86,67 \n85,75 \nClassificado (a) \n5° \nINS-20260413-\n9JAV \nMILLENA LOPES DE SOUZA \nConcorrência \nGeral \n78,17 \n88,33 \n83,25 \nClassificado (a) \n6° \nINS-20260414-\nO6GF \nFABIA MARIA DE OLIVEIRA \nPCT \n80,67 \n80,00 \n80,34 \nClassificado (a) \ne convocado \n(a) \n7° \nINS-20260413-\nNQQ1 \nJANICLEIDE DA SILVA OLIVEIRA \nPCT \n73,33 \n86,67 \n80,00 \nClassificado (a) \n8° \nINS-20260413-\nZ7TB \nCELLY MARIA DA SILVA \nPCT \n83,67 \n0,00 \n41,84 \nNão \nclassificado (a) \nItem 5.10 do \nedital \n9° \nINS-20260413-\n8L41 \nMARIA ASSUNCENA BEZERRA \nCOELHO \nConcorrência \nGeral \n77,50 \n0,00 \n38,75 \nNão \nclassificado (a) \nItem 5.10 do \nedital\n\n[Página 14]\nTerritório: Sertão de Itaparica \n \nMossoró, 11 de junho de 2026. \nComissão Organizadora \nPo\ns. \nNº Inscrição \nNome do Candidato \nModalidade \nCarta de \nApresen\ntação \nAnálise \nOral \nMédia \nFinal \nSituação \n1° \nINS-20260408-\nAOTT \nJOSE ANTONIO DA SILVA \nSANTOS \nConcorrência \nGeral \n94,33 \n77,67 \n86,00 \nClassificado \n(a) e \nconvocado (a) \n2° \nINS-20260401-\nFY88 \nKAINEY MIRELLE DA SILVA \nSOUZA \nConcorrência \nGeral \n80,00 \n86,67 \n83,34 \nClassificado \n(a) e \nconvocado (a) \n3° \nINS-20260414-\nN56Q \nDEYVID JEFERSON SANTOS \nALMEIDA \nConcorrência \nGeral \n81,33 \n68,67 \n75,00 \nClassificado \n(a) e \nconvocado (a)"
+}

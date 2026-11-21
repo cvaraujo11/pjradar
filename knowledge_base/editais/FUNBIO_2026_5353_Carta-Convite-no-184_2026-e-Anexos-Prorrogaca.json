@@ -1,0 +1,603 @@
+{
+  "id": 5353,
+  "entity": "FUNBIO",
+  "year": "2026",
+  "axis": "AMBIENTAL_CAATINGA",
+  "modality": "PJ",
+  "status_window": "RECENTE_2026",
+  "score": 69.3,
+  "title": "Carta-Convite-no-184_2026-e-Anexos-Prorrogacao.zip",
+  "filename": "Carta-Convite-no-184_2026-e-Anexos-Prorrogacao.zip",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNBIO/2026/Carta-Convite-no-184_2026-e-Anexos-Prorrogacao.zip",
+  "source_url": "",
+  "parser_engine": "zip+pymupdf+docx+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:50",
+  "contained_files": [
+    "Respostas aos Pedidos de Esclarecimentos.pdf",
+    "Anexo I - TdR nº 2026.0219.00099-4.pdf",
+    "Anexo II - Critérios avaliação Consultoria .pdf",
+    "Anexo III - Modelo Experiência da Proponente.docx",
+    "Anexo IV - Modelo Proposição Técnica.docx",
+    "Anexo IX - Ficha de Cadastro.doc",
+    "Anexo V - Modelo qualificação equipe.docx",
+    "Anexo VI - Modelo para detalhamento da quantidade de horas mês.docx",
+    "Anexo VII - Modelo para composição de preços.docx",
+    "Anexo VIII - Preço por produto.docx",
+    "Carta Convite nº 184_2026.pdf"
+  ],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "28/09/2026",
+    "all_dates_mentioned": [
+      "04/09/2026",
+      "11/09/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "1. OBJETIVO \nContratação de pessoa jurídica especializada em educação ambiental, comunicação \nsocioambiental e produção de materiais educativos para elaboração e implementação de \nações previstas no Plano de Educação Ambiental da Reserva Biológica de Ibirapuitã (PEA-\nRBI), e ações de articulação institucional voltadas à sensibilização ambiental e valorização da \nUnidade de Conservação junto às comunidades do entorno e demais públicos de interesse.",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 5,
+      "rows": [
+        [
+          "N°",
+          "Produto",
+          "Prazo de entrega (dias a partir da assinatura do contrato)",
+          "% do valor do contrato"
+        ],
+        [
+          "1",
+          "Plano de trabalho aprovado",
+          "15",
+          "0%"
+        ],
+        [
+          "2",
+          "Levantamento de informações e estrutura dos materiais",
+          "70",
+          "20%"
+        ],
+        [
+          "3",
+          "Texto Preliminar dos Conteúdos Técnicos e Educativos",
+          "100",
+          "30%"
+        ],
+        [
+          "4",
+          "Projeto gráfico",
+          "180",
+          "50%"
+        ]
+      ],
+      "inner_file": "Anexo I - TdR nº 2026.0219.00099-4.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "OBS. O cadastro deverá ser efetuado com antecedência mínima de um dia útil em relação ao prazo"
+        ],
+        [
+          "final para apresentação da proposta, a fim de viabilizar sua homologação e inclusão no processo."
+        ]
+      ],
+      "inner_file": "Carta Convite nº 184_2026.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Descrição",
+          "Anexo"
+        ],
+        [
+          "Termo de Referência (TdR) n° 2026.0219.00099-4",
+          "Anexo I"
+        ],
+        [
+          "Critérios de Avaliação das Propostas",
+          "Anexo II"
+        ],
+        [
+          "Modelo para Experiência Específica da Consultora",
+          "Anexo III"
+        ],
+        [
+          "Modelo para “Proposição Técnica” (apresentação da abordagem técnica e metodológica e Plano de Trabalho detalhado)",
+          "Anexo IV"
+        ],
+        [
+          "Modelo para detalhamento da qualificação e experiência da equipe chave",
+          "Anexo V"
+        ],
+        [
+          "Modelo para detalhamento da quantidade de horas mês",
+          "Anexo VI"
+        ],
+        [
+          "Modelo para composição dos preços",
+          "Anexo VII"
+        ],
+        [
+          "Planilha de preço por produto",
+          "Anexo VIII"
+        ],
+        [
+          "Ficha de cadastro",
+          "Anexo IX"
+        ]
+      ],
+      "inner_file": "Carta Convite nº 184_2026.pdf"
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Qualidade da proposta técnica peso = 70% (setenta por cento);"
+        ],
+        [
+          "Valor financeiro da proposta peso = 30% (trinta por cento)."
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação Consultoria .pdf"
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "ITEM",
+          "CRITÉRIOS DE AVALIAÇÃO DA QUALIDADE",
+          "Máximo de pontos possíveis"
+        ],
+        [
+          "A",
+          "Experiência da empresa",
+          "10"
+        ],
+        [
+          "B",
+          "Adequação do plano de trabalho e metodologia proposta ao contido no Termo de Referência",
+          "40"
+        ],
+        [
+          "C",
+          "Qualificação da Equipe Técnica para o Serviço",
+          "50"
+        ],
+        [
+          "Total",
+          "",
+          "100"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação Consultoria .pdf"
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "QUALIFICAÇÃO E EXPERIÊNCIA DA EMPRESA",
+          "PONTUAÇÃO MÁX"
+        ],
+        [
+          "a) Tempo de experiência de construção de curso na modalidade de EaD de no mínimo d e 1 (um) ano.",
+          "3"
+        ],
+        [
+          "b) Experiência na elaboração de cursos na modalidade à distância e/ou semipresencial para empresas ou instituições públicas ou p rivadas de no mínimo 1 (um) curso.",
+          "3"
+        ],
+        [
+          "c) Experiência em execução de trabalhos gráficos para sites ou ambientes virtuais de aprendizagem",
+          "4"
+        ],
+        [
+          "TOTAL PONTUAÇÃO",
+          "10"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação Consultoria .pdf"
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "PLANO DE TRABALHO",
+          "PONTUAÇÃO MÁX"
+        ],
+        [
+          "Apresentação de todas as atividades no cronograma de atividades.",
+          "10"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação Consultoria .pdf"
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "O Plano de trabalho é realista e consistente com a abordagem técnica. Os prazos do projeto são considerados.",
+          "15"
+        ],
+        [
+          "O Plano de trabalho apresenta pontos decisivos, sequência e o sincronismo das atividades são muito bem definidos, indicando que a consultora considerou otimização do uso dos recurs",
+          "20"
+        ],
+        [
+          "TOTAL PONTUAÇÃO",
+          "20"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação Consultoria .pdf"
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "ADEQUAÇÃO METODOLÓGICA DA PROPOSTA AO CONTEÚDO DO TERMO DE REFERÊNCIA",
+          "PONTUAÇÃO MÁX"
+        ],
+        [
+          "A abordagem técnica e/ou a metodologia para realizar as principais atividades indicadas no TDR são inadequadas ou mal detalhadas, indicando que a empresa não compreendeu aspectos i",
+          "10"
+        ],
+        [
+          "A maneira de realizar as diferentes atividades do TDR é apresentada de forma genérica. A abordagem apresentada é generalista, não padronizada de forma específica para o serviço em ",
+          "15"
+        ],
+        [
+          "A abordagem técnica é bem detalhada, e a metodologia é padronizada de forma específica para o serviço em questão, sendo flexível o bastante para permitir sua adaptação às mudanças ",
+          "20"
+        ],
+        [
+          "TOTAL PONTUAÇÃO",
+          "20"
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação Consultoria .pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "",
+          "Formação Profissional",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Experiência Profissional*",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Especificação",
+          "",
+          "",
+          "Pontuação",
+          "",
+          "",
+          "Especificação",
+          "",
+          ""
+        ],
+        [
+          "Doutorado em áreas relacionadas à conservação da biodiversidade, educação ambiental ou gestão de unidades de conservação",
+          "",
+          "",
+          "5",
+          "",
+          "",
+          "Experiência comprovada na coordenação de projetos de educação ambiental, interpretação ambiental, comunicação socioambiental ou produção de materiais educativos.",
+          "",
+          "",
+          "3,5"
+        ],
+        [
+          "Mestrado em áreas relacionadas à conservação da biodiversidade, educação ambiental ou gestão de unidades de conservação",
+          "",
+          "",
+          "3",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Especialização ou Curso em gestão de projetos",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Pontuação máxima",
+          "",
+          "",
+          "10",
+          "",
+          "",
+          "Pontuação máxima",
+          "",
+          ""
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação Consultoria .pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "",
+          "Formação Profissional",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Experiência Profissional*",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Especificação",
+          "",
+          "",
+          "Pontuação",
+          "",
+          "",
+          "Especificação",
+          "",
+          ""
+        ],
+        [
+          "Pós-graduação",
+          "",
+          "",
+          "3",
+          "",
+          "",
+          "Experiência comprovada em materiais educativos, científicos ou institucionais.",
+          "",
+          "",
+          "3"
+        ],
+        [
+          "Cursos que, somados, totalizem pelo menos 180 horas, em Design Gráfico (0,5 pontos para cada curso que totalize 180 horas)",
+          "",
+          "",
+          "1",
+          "",
+          "",
+          "Execução de trabalho gráficos para ações de educação ambiental (0,5 pontos cada trabalho)",
+          "",
+          "",
+          "2"
+        ],
+        [
+          "",
+          "Pontuação máxima",
+          "",
+          "",
+          "4",
+          "",
+          "",
+          "Pontuação máxima",
+          "",
+          ""
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação Consultoria .pdf"
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "",
+          "Formação Profissional",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Experiência Profissional*",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Especificação",
+          "",
+          "",
+          "Pontuação",
+          "",
+          "",
+          "Especificação",
+          "",
+          ""
+        ],
+        [
+          "Especialização em educação ambiental",
+          "",
+          "",
+          "2",
+          "",
+          "",
+          "Participação em pelo menos 3 projetos de elaboração de materiais educativos ou ações de educação ambiental, que abordem inclusão e participação popular.",
+          "",
+          "",
+          "3"
+        ],
+        [
+          "Formação em metodologias participativas e educação não formal.",
+          "",
+          "",
+          "1",
+          "",
+          "",
+          "Experiência em ações de educação ambiental relacionadas à conservação da biodiversidade, áreas protegidas ou unidades de conservação",
+          "",
+          "",
+          "2"
+        ],
+        [
+          "",
+          "Pontuação máxima",
+          "",
+          "",
+          "3",
+          "",
+          "",
+          "Pontuação máxima",
+          "",
+          ""
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação Consultoria .pdf"
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "",
+          "Formação Profissional",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Experiência Profissional*",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Especificação",
+          "",
+          "",
+          "Pontuação",
+          "",
+          "",
+          "Especificação",
+          "",
+          ""
+        ],
+        [
+          "Doutorado em Ecologia, Conservação da Biodiversidade ou áreas afins.",
+          "",
+          "",
+          "5",
+          "",
+          "",
+          "5 anos de atuação em conservação da biodiversidade, pesquisa e gestão de unidades de conservação ou políticas públicas ambientais.",
+          "",
+          "",
+          "3"
+        ],
+        [
+          "Mestrado em Ecologia, Conservação da Biodiversidade ou áreas afins.",
+          "",
+          "",
+          "3",
+          "",
+          "",
+          "Experiência profissional em unidades de conservação ou áreas protegidas.",
+          "",
+          "",
+          "2"
+        ],
+        [
+          "Especialização em Ecologia, Conservação da Biodiversidade ou áreas afins.",
+          "",
+          "",
+          "2",
+          "",
+          "",
+          "Experiência profissional em atividades de conservação da biodiversidade do Bioma Pampa.",
+          "",
+          "",
+          "2"
+        ],
+        [
+          "",
+          "Pontuação máxima",
+          "",
+          "",
+          "10",
+          "",
+          "",
+          "Pontuação máxima",
+          "",
+          ""
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação Consultoria .pdf"
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "Deverá constar em cada atestado: nome (razão social), CNPJ e endereço completo da"
+        ],
+        [
+          "Contratante e da Contratada; características do trabalho realizado (denominação,"
+        ],
+        [
+          "natureza, descrição e finalidade); local de execução dos serviços; período de realização"
+        ],
+        [
+          "(dd/mm/aa a dd/mm/aa); metodologia e recursos utilizados; data da emissão, nome, cargo,"
+        ],
+        [
+          "telefone e assinatura do responsável pela emissão do atestado."
+        ],
+        [
+          "A formação da equipe técnica será comprovada por meio da apresentação de cópia"
+        ],
+        [
+          "autenticada de diploma/certificado reconhecido pelo Ministério da Educação ou"
+        ],
+        [
+          "certificados correspondentes a especialidade."
+        ]
+      ],
+      "inner_file": "Anexo II - Critérios avaliação Consultoria .pdf"
+    },
+    {
+      "inner_file": "Anexo III - Modelo Experiência da Proponente.docx",
+      "rows": [
+        [
+          "Período do Serviço/Contrato (data de início – mês e ano - e data final – mês e ano)",
+          "Nome do serviço/contrato/Projeto e breve descrição",
+          "Nome e telefone do contato para verificação da informação",
+          "Nome do contratante",
+          "Região de atuação",
+          "Principais Produtos Entregues"
+        ]
+      ]
+    }
+  ],
+  "full_text": "=== ARQUIVO INTERNO: Anexo I - TdR nº 2026.0219.00099-4.pdf ===\n[Página 1]\nTERMO DE REFERÊNCIA CONSULTORIA PJ \n \n \nTERMO DE REFERÊNCIA PARA CONTRATAÇÃO DE CONSULTORIA PESSOA JURÍDICA \nESPECIALIZADA QUE IRÁ SUBSIDIAR A ELABORAÇÃO DE PRODUTOS PARA SEREM \nUTILIZADOS EM AÇÕES DE EDUCAÇÃO AMBIENTAL DA RESERVA BIOLÓGICA DO IBIRAPUITÃ, \nNO \nMUNICÍPIO \nDE \nALEGRETE/RS, \nNO \nÂMBITO \nDO \nPROJETO \nGEF \n– \nTERRESTRE/COMPONENTE 2. \n \n \nAlegrete/RS, 11 de agosto de 2026 \n \n1. OBJETIVO \nContratação de pessoa jurídica especializada em educação ambiental, comunicação \nsocioambiental e produção de materiais educativos para elaboração e implementação de \nações previstas no Plano de Educação Ambiental da Reserva Biológica de Ibirapuitã (PEA-\nRBI), e ações de articulação institucional voltadas à sensibilização ambiental e valorização da \nUnidade de Conservação junto às comunidades do entorno e demais públicos de interesse. \n \n2. ANTECEDENTES E CONTEXTO \n \nO Projeto GEF Terrestre - Estratégias de Conservação, Restauração e Manejo para a \nBiodiversidade da Caatinga, Pampa e Pantanal, é coordenado pelo Departamento de Áreas \nProtegidas da Secretaria de Biodiversidade (DAP/SBio) do Ministério do Meio Ambiente \n(MMA) e teve duração prevista de 5 anos (2018-2023), sendo prorrogado até o maio de \n2027. É financiado com recursos do Fundo Global para o Meio Ambiente (GEF) e tem o \nBanco Interamericano de Desenvolvimento (BID) como agência implementadora, além do \nFundo Brasileiro para a Biodiversidade (FUNBIO) como agência executora. O GEF Terrestre \ntem por objetivo promover a conservação efetiva da biodiversidade em ecossistemas \nterrestres, com foco nos biomas Caatinga, Pampa e Pantanal, por meio do fortalecimento da \ngestão de Unidades de Conservação (UCs), da recuperação de áreas degradadas e da \nconservação de espécies ameaçadas. \n \nO Plano de Educação Ambiental da Reserva Biológica de Ibirapuitã é uma ação \nplanejada dentro do componente 2 do Projeto Manejo de Unidades de Conservação e Áreas \nAdjacentes. A Reserva Biológica de Ibirapuitã foi criada pelo Decreto Estadual n° 24.622, de \n10 de junho de 1976, e está localizada no município de Alegrete/RS. A Unidade de \nConservação tem origem no antigo Núcleo Agrícola Estadual do Ibirapuitã. Seu objetivo de\n\n[Página 2]\ncriação é preservar as espécies animais e vegetais ocorrentes na fronteira oeste do RS, bem \ncomo à realização de estudos e pesquisas objetivando a manutenção da integridade dos \necossistemas do território estadual. Conta também com o objetivo de promover a proteção \ndos serviços ambientais por ela fornecidos como regulação hídrica, regulação climática, \npolinização, serviço de provisão de peixes, entre outros, conforme a proposta de Plano de \nManejo recentemente elaborado. O território é composto por áreas de campos arbustivos, \ncampos pastejados, áreas com afloramentos rochosos e floresta aluviais do Rio Ibirapuitã. \nNo seu entorno, vivem pequenos produtores de pecuária familiar, bem como produtores de \nmaior porte, ocupando suas áreas com plantio de soja e criação de pecuária extensiva. Um \ndos desafios enfrentados pela gestão é o desconhecimento ou a falta de entendimento da \nimportância da Unidade de Conservação no território no qual ela pertence, por parte da \ncomunidade em geral. \n \nO Plano de Educação Ambiental é uma oportunidade de a gestão trabalhar questões \nrelevantes para a conservação ambiental, envolvendo a comunidade do entorno imediato e \na estabelecida na zona de amortecimento da Unidade. A consultoria deste TdR deve \nabordar a educomunicação socioambiental no seu Plano de Educação Ambiental, como \ndefinido nas oficinas de planejamento do Plano de Manejo da Unidade, tendo em vista a \nfalta de infraestrutura local para atingir o público-alvo, através da elaboração de materiais \neducativos na construção de conhecimentos a respeito da Unidade, de conservação de \necossistemas e seus serviços ecológicos, de sustentabilidade, conservação de recursos \nhídricos, biodiversidade e mudanças climáticas. \n \n 3. ESCOPO DO TRABALHO/ATIVIDADES/PRODUTOS - \nAtividade 1: Metodologia/reunião para elaboração do Plano de Trabalho \nA empresa contratada deverá participar de reunião técnica virtual com a Equipe de Gestão \nda Reserva Biológica de Ibirapuitã e com o Grupo de Trabalho responsável pelo \nacompanhamento do Projeto GEF-Terrestre na SEMA/RS, visando alinhar as diretrizes, \nmetodologia, cronograma e produtos da contratação.com a Equipe de Gestão da Reserva \nBiológica de Ibirapuitã e com o Grupo de Trabalho responsável pelo acompanhamento do \nProjeto GEF-Terrestre na SEMA/RS, visando alinhar as diretrizes, metodologia, cronograma e \nprodutos da contratação. \nApós a reunião, a contratada receberá os documentos e informações disponíveis \npara subsidiar os trabalhos, incluindo Plano de Manejo, legislação aplicável, bases \ncartográficas, materiais institucionais e demais informações pertinentes. A reunião ocorrerá \npor videoconferência. \nO Plano de Trabalho deverá conter, no mínimo: \n• metodologia de execução; \n• cronograma detalhado; \n• descrição das etapas de elaboração dos produtos; \n• procedimentos de validação junto à fiscalização;\n\n[Página 3]\n• identificação da equipe técnica responsável. \n \nProduto 1 \nPlano de Trabalho aprovado pela equipe técnica da SEMA. \n \nAtividade 2: Levantamento de informações e estrutura dos materiais \nCom base nas informações disponibilizadas pela gestão da Unidade e em pesquisa \ncomplementar realizada pela contratada, deverá ser realizado a concepção, redação, \nprojeto gráfico e diagramação e entrega dos materiais de educação ambiental voltados à \nsensibilização e disseminação de conhecimentos relacionados à Reserva Biológica de \nIbirapuitã, observando diferentes públicos de interesse tais como comunidade local, \ninstituições de ensino, visitantes e sociedade em geral. \nOs materiais deverão utilizar linguagem acessível, conteúdo cientificamente embasado, \nrecursos visuais atrativos e estratégias de comunicação adequadas à educação ambiental, \ncontemplando a identidade visual institucional definida pelo contratante. \nOs materiais informativos devem conter mapas, fotos e informações importantes sobre a \nUnidade e deverão abordar, no mínimo, temas como: \n➢ Biodiversidade da Reserva Biológica de Ibirapuitã; \n• \nCaracterização geral da unidade de conservação; \n• \nPrincipais ecossistemas e ambientes naturais protegidos; \n• \nImportância ecológica da Reserva para a conservação do Bioma Pampa; \n• \nPapel da unidade na proteção de espécies, habitats e processos ecológicos. \n \n➢ Espécies da fauna e flora nativas; \n• Espécies representativas da fauna e flora local; \n• Espécies endêmicas, raras, ameaçadas ou de interesse para conservação; \n• Funções ecológicas das espécies nos ecossistemas; \n• Relações ecológicas entre fauna, flora e ambiente. \n \n➢ Serviços ecossistêmicos; \n• Conceito de serviços ecossistêmicos; \n• Benefícios fornecidos pelos ecossistemas naturais à sociedade; \n• Regulação climática; \n• Conservação dos solos; \n• Polinização; \n• Produção de água; \n• Manutenção da biodiversidade e bem-estar humano. \n \n➢ Recursos hídricos; \n• Importância dos recursos hídricos presentes na região; \n• Relação entre vegetação nativa e conservação da água; \n• Ciclo hidrológico;\n\n[Página 4]\n• \nProteção de nascentes, cursos d'água e áreas úmidas; \n• Uso sustentável e conservação dos recursos hídricos. \n• \n➢ Mudanças climáticas; \n• \nConceitos básicos sobre mudanças climáticas; \n• \nRelação entre conservação ambiental e adaptação climática; \n• \nPapel dos ecossistemas do Pampa na mitigação dos impactos climáticos; \n• Desafios e oportunidades para a conservação frente às mudanças climáticas. \n \n➢ Conservação da biodiversidade; \n• \nConceitos e princípios da conservação da biodiversidade; \n• \nPrincipais ameaças aos ecossistemas naturais; \n• \nEspécies exóticas invasoras; \n• \nFragmentação de habitats; \n• Importância da participação social na conservação. \n \n➢ Áreas protegidas e categorias de Unidades de Conservação; Sistema Nacional de \nUnidades de Conservação (SNUC); \n• \nObjetivos das unidades de conservação; \n• \nDiferenças entre categorias de proteção integral e uso sustentável; \n• \nImportância das áreas protegidas para a conservação da natureza; \n• Papel da Reserva Biológica de Ibirapuitã no sistema de áreas protegidas. \n \n➢ Valorização do Bioma Pampa; \n• \nCaracterísticas ecológicas e culturais do Bioma Pampa; \n• \nSingularidade de sua biodiversidade; \n• \nImportância socioambiental do bioma; \n• \nDesafios para sua conservação; \n• Valorização do patrimônio natural regional. \n \n➢ Cultura regional associada à conservação ambiental; \n• \nRelações históricas entre comunidades locais e o território; \n• \nConhecimentos e práticas tradicionais compatíveis com a conservação; \n• \nElementos culturais associados à paisagem do Pampa; \n• Integração entre patrimônio natural e patrimônio cultural. \n \n➢ Práticas sustentáveis. \n• \nUso responsável dos recursos naturais; \n• \nConsumo consciente; \n• \nGestão de resíduos; \n• \nConservação do solo e da água; \n• \nBoas práticas ambientais aplicáveis ao cotidiano; \n• \nAções individuais e coletivas para promoção da sustentabilidade.\n\n[Página 5]\nProduto 2: Pesquisa, Levantamento de Conteúdo e Estrutura dos Materiais \nProduto 3: Texto Preliminar dos Conteúdos Educativos \nAtividade 3: Elaboração do Projeto Gráfico e Versão Piloto dos Materiais \nCom base no conteúdo dos produtos 2 e 3 deverá ser elaborado os modelos materiais \ngráficos para a produção de banners e folhetos informativos sobre a UC e materiais \ndidáticos \npara \natividades \nde \neducação \nambiental. \nDeverá ser realizada o desenvolvimento de identidade visual para campanhas educativas, \ncriação e diagramação de banners, faixas e materiais de comunicação visual; \nCriação, diagramação e arte-finalização de folhetos educativos, folders, cartilhas resumidas \ne materiais informativos; \nTratamento e adequação de imagens, ilustrações, ícones e elementos gráficos. \nAdaptação dos materiais para diferentes formatos e dimensões. \nRevisões e ajustes das artes conforme orientações fornecidas pela equipe gestora. \nPreparação dos arquivos finais para impressão e para divulgação em meios digitais. \n \nProduto 4: \nProjeto Gráfico aprovado \n \n4. RESULTADOS, PAGAMENTO E CRONOGRAMA \nA empresa de consultoria deverá cumprir as atividades listadas e realizar as atividades \ndescritas, apresentando como resultado os produtos especificados nos prazos relacionados, \nconforme exemplo a seguir: \n \nN° \nProduto \nPrazo de entrega (dias a \npartir da assinatura do \ncontrato) \n% do valor do \ncontrato \n1 \nPlano de trabalho aprovado \n15 \n0% \n2 \n Levantamento de informações \ne estrutura dos materiais \n70 \n20% \n3 \nTexto Preliminar dos Conteúdos \nTécnicos e Educativos \n100 \n30% \n4 \nProjeto gráfico \n180 \n50%\n\n[Página 6]\nOs produtos somente serão considerados entregues após aprovação formal da equipe \ntécnica da SEMA. \nA equipe técnica terá até 15 dias úteis para análise dos produtos. \nCaso sejam identificadas pendências ou necessidade de ajustes, a contratada terá até 10 \ndias úteis para apresentação da versão revisada. \nO pagamento de cada parcela ficará condicionado à aprovação do respectivo produto. \nAs atividades descritas neste TdR serão desempenhadas no prazo de 180 dias, de acordo \ncom o cronograma de entrega dos produtos. O contrato terá vigência de 200 dias a partir da \ndata de sua assinatura. Serão deduzidos, no ato dos pagamentos os descontos es pulados \npor lei. O consultor deverá encaminhar uma cópia de todos os produtos para o Funbio, em \nmeio digital (por e-mail, para D1contratos@funbio.org.br, geferrestre@funbio.org.br e \nreserva- ibirapuita@sema.rs.gov.br), devidamente aprovados pelo grupo de trabalho do \nProjeto na DUC/SEMA. O pagamento será feito em até 10 (dez) dias úteis, contados a partir \ndo recebimento, no Funbio, do documento de cobrança (quando empresa: nota \nfiscal/fatura) e do Termo de Recebimento e Aceite - TRA (documento emitido pelo \nbeneficiário, responsável pelo recebimento e aceite, atestando que os serviços foram \nprestados em conformidade com as especificações solicitadas, quantidades e etapas, se for \no caso). \n \n5. FORMA DE APRESENTAÇÃO \nOs Produtos devem ser entregues em formato digital. Os textos devem ser em .docx ou .odt \ne pdf, e os mapas devem ser em imagem com seu arquivo georreferenciado em .kml e \nshape file. \nOs documentos textuais deverão ser apresentados em: \n• PDF; \n• DOCX ou ODT. \n \nOs materiais gráficos deverão ser entregues: \n• em PDF de alta resolução para impressão; \n• em arquivos editáveis abertos (Adobe InDesign, Illustrator, Photoshop ou softwares \nequivalentes). \n \nTodos os materiais produzidos deverão conter identidade visual aprovada pela \nSEMA/RS e deverão conter a logo do Projeto GEF Terrestre. \nOs direitos patrimoniais de todos os materiais produzidos serão integralmente cedidos à \nSEMA/RS e ao FUNBIO, sem custos adicionais.\n\n[Página 7]\n6. INSUMOS NECESSÁRIOS \nO trabalho de pesquisa, organização e elaboração dos materiais ficarão a cargo da \ncontratada, assim como deslocamento para realização de reuniões, alimentação e \ntransporte. A gestão da Unidade disponibilizará os dados e informações em sua posse \npertinentes à elaboração dos produtos. A equipe da Unidade e do GT apoiarão o trabalho da \ncontratada. \n7. QUALIFICAÇÃO PJ \nA empresa deverá comprovar experiência mínima em, pelo menos, uma das seguintes \náreas: \n• educação ambiental; \n• comunicação socioambiental; \n• produção de materiais educativos; \n• elaboração de projetos educativos; \n \nA equipe técnica mínima deverá ser composta por: \nProfissional 1: Coordenador Técnico do Projeto \nEste profissional será responsável por coordenar a execução dos trabalhos; garantir a \nintegração entre as diferentes etapas e profissionais; realizar interlocução com o \ncontratante; supervisionar a qualidade técnica dos produtos; consolidar e validar as \nentregas. \nQualificação mínima: Graduação em Biologia, Ecologia, Gestão Ambiental, Engenharia Flo-\nrestal, Geografia, Educação Ambiental ou áreas correlatas. \nDesejável: Especialização, mestrado ou doutorado em áreas relacionadas à conservação da \nbiodiversidade, educação ambiental ou gestão de unidades de conservação. \nCursos em gestão de projetos. \nExperiência Profissional: \n5 anos de Experiência profissional; \nExperiência comprovada na coordenação de projetos de educação ambiental, interpretação \nambiental, comunicação socioambiental ou produção de materiais educativos. \nProfissional 2: Designer Gráfico / Designer de Informação \nQualificação mínima: Graduação ou curso técnico em Design Gráfico, Design de \nComunicação, Design Digital ou área afim.\n\n[Página 8]\nExperiência profissional: \n5 anos de experiência profissional; \nExperiência comprovada em materiais educativos, científicos ou institucionais. \nProfissional 3: Especialista em Educação Ambiental \nO profissional será responsável pela concepção metodológica dos materiais educativos; \nadequação dos conteúdos aos diferentes públicos; elaboração de propostas pedagógicas e \natividades educativas; revisão didático-pedagógica dos materiais. \nQualificação mínima: Graduação em Pedagogia, Ciências Biológicas, Educação Ambiental, \nGeografia ou áreas correlatas. \nEspecialização em Educação Ambiental. \nFormação em metodologias participativas e educação não formal. \nExperiência profissional: \nNo \nmínimo \n5 \nanos \nde \nexperiência \nem \neducação \nambiental. \nParticipação em pelo menos 3 projetos de elaboração de materiais educativos ou ações de \neducação ambiental, que abordem inclusão e participação popular. \nProfissional 4: Especialista em Biodiversidade e Conservação \nO profissional será responsável pelo levantamento bibliográfico; produção e validação dos \nconteúdos científicos; elaboração dos conteúdos sobre fauna, flora, ecologia e conservação; \nrevisão técnica dos materiais \nQualificação mínima: Bacharelado ou Licenciatura em Biologia, Engenharia Florestal, \nGeografia, Geologia, Gestão Ambiental ou áreas correlatas. \nEspecialização, mestrado ou doutorado em Ecologia, Conservação da Biodiversidade ou \náreas afins. \nExperiência profissional: \nNo mínimo 5 anos de atuação em conservação da biodiversidade, pesquisa e gestão de \nunidades de conservação ou políticas públicas ambientais. \n \n8. RESPONSABILIDADE TÉCNICA \nO acompanhamento do serviço descrito nesta especificação será de responsabilidade da \nDivisão de Unidades de Conservação, do Departamento de Biodiversidade da Secretaria \nEstadual do Meio Ambiente e Infraestrutura do Estado do Rio Grande do Sul.\n\n[Página 9]\n9. ANEXOS \n9.1. ANEXO 1 – MODELO DE CURRÍCULO SUGERIDO (PARA PJ) \nVisando a qualidade da análise comparativa dos currículos, sugerimos que o currículo não \nultrapasse 03 páginas, fonte Time News Roman 10. Não pode ser currículo lattes. \nAbaixo um Modelo de apresentação de currículo. \n• Dados da Contratada (nome, CNPJ, data de criação da empresa, endereço, telefones de \ncontato e e-mail). \n• Segmento de atuação da contratada. \n• Dados pessoais da equipe (nome completo, data de nascimento, endereço, telefones de \ncontato e e-mail). \n• Formação acadêmica da equipe (começar a partir da mais recente). \n• Pós-graduação (instituição, ano, título da monografia/dissertação/tese e orientador). \n• Graduação (instituição e ano). \n• Atuação profissional da equipe envolvida (começar a partir da mais recente) Instituição, \nlocal, cargo, ano e tempo de trabalho, vínculo institucional e atividades desenvolvidas.\n\n=== ARQUIVO INTERNO: Carta Convite nº 184_2026.pdf ===\n[Página 1]\nCarta Convite nº 184/2026. \nRio de Janeiro, 26 de agosto de 2026. \nReferência: GEF Terrestre \nAssunto: Contratação de serviço especializado pessoa jurídica que irá subsidiar a elaboração de \nprodutos para serem utilizados em ações de Educação Ambiental da Reserva Biológica do \nIbirapuitã, no Município de Alegrete/RS, no âmbito do Projeto GEF – Terrestre/Componente 2. \n \npág. 1 de 10 \n \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte – Quadra 04 – Pétala A – Sala 401 - Ed. Centro Empresarial Varig Brasília – \nDF - CEP: 70.714-900 \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \nPrezados Senhores, \n \nO Projeto GEF Terrestre - Estratégias de Conservação, Restauração e Manejo para a Biodiversidade \nda Caatinga, Pampa e Pantanal, é coordenado pelo Departamento de Áreas Protegidas da Secretaria de \nBiodiversidade (DAP/SBio) do Ministério do Meio Ambiente (MMA) e teve duração prevista de 5 anos \n(2018-2023), sendo prorrogado até o maio de 2027. É financiado com recursos do Fundo Global para o \nMeio Ambiente (GEF) e tem o Banco Interamericano de Desenvolvimento (BID) como agência \nimplementadora, além do Fundo Brasileiro para a Biodiversidade (FUNBIO) como agência executora. O \nGEF Terrestre tem por objetivo promover a conservação efetiva da biodiversidade em ecossistemas \nterrestres, com foco nos biomas Caatinga, Pampa e Pantanal, por meio do fortalecimento da gestão de \nUnidades de Conservação (UCs), da recuperação de áreas degradadas e da conservação de espécies \nameaçadas. \n \nO Plano de Educação Ambiental da Reserva Biológica de Ibirapuitã é uma ação planejada dentro \ndo componente 2 do Projeto Manejo de Unidades de Conservação e Áreas Adjacentes. A Reserva \nBiológica de Ibirapuitã foi criada pelo Decreto Estadual n° 24.622, de 10 de junho de 1976, e está \nlocalizada no município de Alegrete/RS. A Unidade de Conservação tem origem no antigo Núcleo \nAgrícola Estadual do Ibirapuitã. Seu objetivo de criação é preservar as espécies animais e vegetais \nocorrentes na fronteira oeste do RS, bem como à realização de estudos e pesquisas objetivando a \nmanutenção da integridade dos ecossistemas do território estadual. Conta também com o objetivo de \npromover a proteção dos serviços ambientais por ela fornecidos como regulação hídrica, regulação \nclimática, polinização, serviço de provisão de peixes, entre outros, conforme a proposta de Plano de \nManejo recentemente elaborado. O território é composto por áreas de campos arbustivos, campos \npastejados, áreas com afloramentos rochosos e floresta aluviais do Rio Ibirapuitã. No seu entorno, vivem \npequenos produtores de pecuária familiar, bem como produtores de maior porte, ocupando suas áreas \ncom plantio de soja e criação de pecuária extensiva. Um dos desafios enfrentados pela gestão é o \ndesconhecimento ou a falta de entendimento da importância da Unidade de Conservação no território \nno qual ela pertence, por parte da comunidade em geral. \n \nO Plano de Educação Ambiental é uma oportunidade de a gestão trabalhar questões relevantes \npara a conservação ambiental, envolvendo a comunidade do entorno imediato e a estabelecida na zona \nde amortecimento da Unidade. A consultoria deste TdR deve abordar a educomunicação socioambiental\n\n[Página 2]\nCarta Convite nº 184/2026. \nRio de Janeiro, 26 de agosto de 2026. \nReferência: GEF Terrestre \nAssunto: Contratação de serviço especializado pessoa jurídica que irá subsidiar a elaboração de \nprodutos para serem utilizados em ações de Educação Ambiental da Reserva Biológica do \nIbirapuitã, no Município de Alegrete/RS, no âmbito do Projeto GEF – Terrestre/Componente 2. \n \npág. 2 de 10 \n \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte – Quadra 04 – Pétala A – Sala 401 - Ed. Centro Empresarial Varig Brasília – \nDF - CEP: 70.714-900 \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \nno seu Plano de Educação Ambiental, como definido nas oficinas de planejamento do Plano de Manejo \nda Unidade, tendo em vista a falta de infraestrutura local para atingir o público-alvo, através da \nelaboração de materiais educativos na construção de conhecimentos a respeito da Unidade, de \nconservação de ecossistemas e seus serviços ecológicos, de sustentabilidade, conservação de recursos \nhídricos, biodiversidade e mudanças climáticas. \nO FUNBIO, como Agente Financeiro, é o responsável pela gestão financeira do Programa, \ncontratações e aquisições e dessa forma, convidamos os prestadores de serviços interessados, a \napresentarem suas propostas, conforme a seguir: \n1. OBJETO \nContratação de pessoa jurídica especializada em educação ambiental, comunicação socioambiental e \nprodução de materiais educativos para elaboração e implementação de ações previstas no Plano de \nEducação Ambiental da Reserva Biológica de Ibirapuitã (PEA-RBI), e ações de articulação institucional \nvoltadas à sensibilização ambiental e valorização da Unidade de Conservação junto às comunidades do \nentorno e demais públicos de interesse. \n2. CADASTRO E DOCUMENTAÇÃO DE CADASTRO \nCaso a empresa/instituição não esteja cadastrada no Funbio e desejar apresentar proposta para a \nrealização dos serviços, deve inicialmente cadastrar-se na Plataforma de Compras do Funbio, no \nendereço \neletrônico \nhttps://compras.cerebro.org.br/Default.aspx, \nou \natravés \ndo \n \nlink \nhttps://compras.cerebro.org.br/Empresa/CadastroExterno/ApresentacaoCadastro, \nclicando \nem \n“Cadastro”. \nAo cadastrar-se na plataforma, o participante deve incluir os documentos abaixo informados no campo \ndenominado “Documentos”, a saber: \nProva de inscrição no CNPJ; \nContrato Social / Estatuto Social; \nA empresa/instituição/Pessoa Física, deve também cadastrar-se no campo denominado “Categorias de \nProduto”, identificada como “ESTUDOS ESPECIALIZADOS”. \nApós realizar o cadastro, é necessário encaminhar e-mail para o endereço willian.edgard@funbio.org.br \ncom cópia para servicosespecializados@funbio.org.br, informando a realização do cadastro para que\n\n[Página 3]\nCarta Convite nº 184/2026. \nRio de Janeiro, 26 de agosto de 2026. \nReferência: GEF Terrestre \nAssunto: Contratação de serviço especializado pessoa jurídica que irá subsidiar a elaboração de \nprodutos para serem utilizados em ações de Educação Ambiental da Reserva Biológica do \nIbirapuitã, no Município de Alegrete/RS, no âmbito do Projeto GEF – Terrestre/Componente 2. \n \npág. 3 de 10 \n \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte – Quadra 04 – Pétala A – Sala 401 - Ed. Centro Empresarial Varig Brasília – \nDF - CEP: 70.714-900 \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \nhaja a homologação e o direcionamento para a negociação, permitindo o acesso da empresa/instituição \nao Processo de Cotação. ”. No assunto do e-mail informar: “GEF Terrestre - Carta Convite nº 184/2026 \n– Educação ambiental_PEA-RBI - HOMOLOGAÇÃO – 0123-08/26” \nOBS. O cadastro deverá ser efetuado com antecedência mínima de um dia útil em relação ao prazo \nfinal para apresentação da proposta, a fim de viabilizar sua homologação e inclusão no processo. \n No corpo do e-mail, deverá informar o código que foi gerado e a sua RAZÃO SOCIAL E O SEU CNPJ. Em \nseguida a proponente será incluída no processo de cotação para inclusão da sua proposta e acesso às \ndemais informações sobre o TdR. \nCaso a empresa já esteja cadastrada na Plataforma de Compras, deve verificar se está cadastrada nas \n“categorias de produto” identificadas como “ESTUDOS ESPECIALIZADOS” e se a documentação de \ncadastro está atualizada. \nSugerimos que o acesso seja realizado através do navegador Google Chrome. \n3. DOCUMENTAÇÃO QUE DISPONIBILIZAMOS \n \nDescrição \nAnexo \nTermo de Referência (TdR) n° 2026.0219.00099-4 \nAnexo I \nCritérios de Avaliação das Propostas \nAnexo II \nModelo para Experiência Específica da Consultora \nAnexo III \nModelo para “Proposição Técnica” (apresentação da abordagem técnica e \nmetodológica e Plano de Trabalho detalhado) \nAnexo IV \nModelo para detalhamento da qualificação e experiência da equipe chave \nAnexo V \nModelo para detalhamento da quantidade de horas mês \nAnexo VI \nModelo para composição dos preços \nAnexo VII \nPlanilha de preço por produto \nAnexo VIII \nFicha de cadastro \nAnexo IX \nEsta Carta Convite e seus anexos estão disponíveis dentro da linha do item, no campo “Anexos do item \nda cotação”. \nAs empresas/instituições que já estiverem cadastradas e homologadas nas “categorias de produto” \n“ESTUDOS ESPECIALIZADOS” na Plataforma de Compras do Funbio poderão identificar esse processo, \ncomo segue:\n\n[Página 4]\nCarta Convite nº 184/2026. \nRio de Janeiro, 26 de agosto de 2026. \nReferência: GEF Terrestre \nAssunto: Contratação de serviço especializado pessoa jurídica que irá subsidiar a elaboração de \nprodutos para serem utilizados em ações de Educação Ambiental da Reserva Biológica do \nIbirapuitã, no Município de Alegrete/RS, no âmbito do Projeto GEF – Terrestre/Componente 2. \n \npág. 4 de 10 \n \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte – Quadra 04 – Pétala A – Sala 401 - Ed. Centro Empresarial Varig Brasília – \nDF - CEP: 70.714-900 \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \nProcesso 0123-08/26 - Contratação de pessoa jurídica especializada em educação ambiental, \ncomunicação socioambiental e produção de materiais educativos para elaboração e implementação \nde ações previstas no Plano de Educação Ambiental da Reserva Biológica de Ibirapuitã (PEA-RBI). \n \n4. PEDIDOS DE ESCLARECIMENTOS COMPLEMENTARES \nPedidos de Esclarecimentos complementares poderão ser solicitados até a data de 04/09/2026. As \nperguntas deverão ser direcionadas exclusivamente por e-mail para willian.edgard@funbio.org.br com \ncópia para servicosespecializados@funbio.org.br. O título do e-mail deve ser obrigatoriamente \n“Questionamentos – GEF Terrestre - Carta Convite nº 184/2026 – Educação ambiental_PEA-RBI - 0123-\n08/26 - NOME DA EMPRESA”. \nObs: E-mails com pedido de questionamentos, deverão obrigatoriamente ser identificados conforme \nacima. Caso não estejam, poderão ser desconsiderados. \nO Funbio prestará os esclarecimentos até a data limite de 11/09/2026, disponibilizando as respostas \nno campo “Fórum” do Processo de Cotação, e no Anexos da cotação sem identificar sua origem, \ncabendo aos potenciais proponentes acessá-los para obtê-los. \n5. Apresentação da proposta: Formato e data \nOs proponentes terão login de identificação e senha de acesso exclusivos para acessar a Plataforma de \nCompras. \nA negociação na Plataforma será do tipo fechada, ou seja, as propostas técnicas e financeiras inseridos \npelos proponentes permanecerão inacessíveis para a contratante até a data de abertura de propostas. \nO valor global da proposta deve ser apresentado em reais (R$) e nele deverão estar inclusos todos os \ncustos necessários à plena execução do serviço demandados no TdR, tais como: pessoal, equipamentos \ne infraestrutura, além de todos e quaisquer impostos devidos, taxas, encargos, seguros, obrigações \nlegais e trabalhistas, entre outros, se for o caso. \nO conteúdo da proposta deverá ser anexado dentro do item, no campo “Anexo(s) da proposta”, na \nPlataforma de Compras do Funbio. \nObs: Não há limite para o número de arquivos a serem anexados, desde que cada um deles esteja \nlimitado ao tamanho máximo de 50mb. Também não há restrição de tipo de arquivo.\n\n[Página 5]\nCarta Convite nº 184/2026. \nRio de Janeiro, 26 de agosto de 2026. \nReferência: GEF Terrestre \nAssunto: Contratação de serviço especializado pessoa jurídica que irá subsidiar a elaboração de \nprodutos para serem utilizados em ações de Educação Ambiental da Reserva Biológica do \nIbirapuitã, no Município de Alegrete/RS, no âmbito do Projeto GEF – Terrestre/Componente 2. \n \npág. 5 de 10 \n \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte – Quadra 04 – Pétala A – Sala 401 - Ed. Centro Empresarial Varig Brasília – \nDF - CEP: 70.714-900 \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n5.1. \nConteúdo da proposta \n \nA proposta técnica deverá seguir o roteiro abaixo: \nFavor inserir no campo OBESERVAÇÃO da proposta a mensagem abaixo: \nServiço especializado em educação ambiental, comunicação socioambiental e produção de materiais \neducativos para elaboração e implementação de ações previstas no Plano de Educação Ambiental da \nReserva Biológica de Ibirapuitã (PEA-RBI). \na) \nCarta de apresentação da proposta técnica assinada pelo representante legal da \nEmpresa/Instituição, endereçada ao Funbio, referenciando à Carta Convite nº 184/2026. Devendo \nconstar ainda o nome da pessoa responsável para contato, o telefone e o endereço eletrônico. \n \nA carta deve descrever: \ni. \nO objeto da Proposta (Não apresentar o valor); \nii. \n Que foi tomado conhecimento e que foram considerados todos os dados e informações \ncontidos nesta Carta Convite e seus anexos para a formulação da proposta; \niii. \nValidade de proposta de 75 (setenta e cinco) dias. \n \na.1) No caso de empresas / instituições associadas, deverá estar indicado de forma clara a empresa / \ninstituição líder e os respectivos percentuais de participação, demonstrado que a(s) associada(s) \nconhece(m) e concorda(m) com a proposição apresentada pela líder. Além de demonstrarem que \nestão cientes das seguintes condições: \ni. \nQue o Funbio firmará o contrato apenas com a líder, e que a integralidade dos pagamentos \nreferentes a prestação dos serviços será realizada pelo Funbio apenas para a líder; \nii. \nQue a empresa líder deverá possuir a maior expertise técnica, capacidade operacional e \nhistórico comprovado no tipo de projeto a ser executado. \niii. \n Antecipadamente à assinatura do Contrato, as empresas / instituições devem apresentar um \nContrato particular ou outro instrumento legal de formação da associação, onde estejam \nestabelecidas além das condições do item (i) acima, a distribuição e as responsabilidades das \npartes na execução dos trabalhos. \niv. \nA empresa líder deverá contribuir substancialmente com recursos humanos para o trabalho.\n\n[Página 6]\nCarta Convite nº 184/2026. \nRio de Janeiro, 26 de agosto de 2026. \nReferência: GEF Terrestre \nAssunto: Contratação de serviço especializado pessoa jurídica que irá subsidiar a elaboração de \nprodutos para serem utilizados em ações de Educação Ambiental da Reserva Biológica do \nIbirapuitã, no Município de Alegrete/RS, no âmbito do Projeto GEF – Terrestre/Componente 2. \n \npág. 6 de 10 \n \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro - RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte – Quadra 04 – Pétala A – Sala 401 - Ed. Centro Empresarial Varig Brasília – \nDF - CEP: 70.714-900 \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \nv. \nCaso haja a desistência de uma das empresas antes da formalização do contrato uma outra \ndeverá assumir as suas funções com o mesmo nível de capacidade e qualidade de trabalho do \nque a empresa desistente, o que deverá ser comprovado materialmente pela líder da associação \npara o Funbio. \nvi. \nCaso os serviços não sejam realizados ou não tenham a qualidade exigida no processo, a empresa \nlíder será considerada a única responsável perante o Funbio. \n \nb) Declarações \n• \nDeclaração de inexistência de qualquer fato impeditivo a sua participação nesta seleção; \n• \nDeclaração assinada pelo representante legal da empresa / instituição, de que os profissionais \nindicados em suas propostas, se comprometem com a execução dos serviços até o final do mesmo. \nEm caso de necessidade de substituição no período de execução dos serviços por motivos de força \nmaior, a empresa / instituição se compromete a propor a substituição por outro profissional com \nqualificação igual ou superior ao substituído. \n \nc) \nDocumentos de habilitação Jurídica: \nNo caso de empresas / instituições associadas, os documentos a serem apresentados são apenas da \nempresa líder \n• \nContrato Social / Estatuto Social com cópia da identidade e CPF do(s) representante(s) da empresa/ \ninstituição; \n• \nAta de eleição dos representantes legais (se for o caso); \n• \nCópia da identidade e CPF do(s) representante(s) da empresa/ instituição; \n• \nProva de inscrição no CNPJ; \n• \nProva de inscrição no Cadastro de Contribuintes do município da sede do licitante; \n• \nProva de Regularidade Fiscal perante à Secretaria da Receita Federal e a Procuradoria Geral da \nFazenda Nacional; \n• \nProva de Regularidade Fiscal perante o município de sua sede; \n• \nCertidão Negativa de Falências e Recuperação Judicial; (do Estado Sede da Empresa) \n• \nCertificado de regularidade perante o FGTS; \n• \nCertidão perante a Justiça do Trabalho (CNDT); \n• \nFicha de cadastro PJ (Anexo)\n\n[Página 7]\nCarta Convite nº 184/2026. \nRio de Janeiro, 26 de agosto de 2026. \nReferência: GEF Terrestre \nAssunto: Contratação de serviço especializado pessoa jurídica que irá subsidiar a elaboração de \nprodutos para serem utilizados em ações de Educação Ambiental da Reserva Biológica do \nIbirapu\n...[truncado para limite de contexto JSON]"
+}

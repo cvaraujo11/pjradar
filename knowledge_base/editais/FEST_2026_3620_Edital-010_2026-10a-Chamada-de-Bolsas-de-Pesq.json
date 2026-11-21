@@ -1,0 +1,154 @@
+{
+  "id": 3620,
+  "entity": "FEST",
+  "year": "2026",
+  "axis": "AMBIENTAL_CAATINGA",
+  "modality": "PF_BOLSA_DTI",
+  "status_window": "ABERTO_OU_PRAZO_NOV_DEZ_2026",
+  "score": 46.8,
+  "title": "Edital-010.2026-10a-Chamada-de-Bolsas-de-Pesquisa-GEF-Terrestre.pdf_ASS_BIONDO.pdf",
+  "filename": "Edital-010.2026-10a-Chamada-de-Bolsas-de-Pesquisa-GEF-Terrestre.pdf_ASS_BIONDO.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FEST/2026/Edital-010.2026-10a-Chamada-de-Bolsas-de-Pesquisa-GEF-Terrestre.pdf_ASS_BIONDO.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:46:35",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "21/11/2026, 25/11/2026, 30/11/2026, 30/12/2026",
+    "all_dates_mentioned": [
+      "07/01/2027",
+      "16/11/2026",
+      "21/11/2026",
+      "25/11/2026",
+      "30/11/2026",
+      "30/12/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "1. OBJETIVO \n1.1. Conceder bolsa de auxílio e fomento à pesquisa na(s) modalidade(s) Desenvolvimento \nTecnológico em TICS aplicados à Conservação da Flora e Funga Nacional - DTI, visando apoiar a \nimplementação das ações previstas no âmbito do Projeto GEF Terrestre.",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "LOCAL",
+          "Nº DE VAGAS"
+        ],
+        [
+          "Centro Nacional de Conservação da Flora do Instituto de Pesquisas Jardim Botânico do Rio de Janeiro (CNCFlora/JBRJ) Rio de Janeiro/RJ",
+          "1"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "CRONOGRAMA",
+          ""
+        ],
+        [
+          "Publicação da Chamada e Início da inscrição",
+          "16/11/2026"
+        ],
+        [
+          "Prazo para envio de dúvidas e perguntas à Chamada",
+          "21/11/2026"
+        ],
+        [
+          "Prazo para publicação das respostas",
+          "25/11/2026"
+        ],
+        [
+          "Prazo final para inscrição",
+          "Até 30/11/2026"
+        ],
+        [
+          "Prazo para Análise Curricular e Entrevista",
+          "Até 30/12/2026"
+        ],
+        [
+          "Prazo para divulgação do resultado",
+          "Até 07/01/2027"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "CRITÉRIO DE SELEÇÃO",
+          "PONTUAÇÃO"
+        ],
+        [
+          "Curriculum Vitae",
+          ""
+        ],
+        [
+          "Formação acadêmica equivalente à exigência da vaga pretendida, incluindo o conhecimento de língua estrangeira, se aplicável",
+          "Critério Eliminatório"
+        ],
+        [
+          "Formação acadêmica complementar à exigida para a vaga",
+          "0 – 3"
+        ],
+        [
+          "Experiência (tempo e relevância) em trabalhos equivalentes ao objeto da vaga",
+          "0 – 4"
+        ],
+        [
+          "Experiência na área geográfica de atuação específica da vaga e conhecimento das condições locais",
+          "0 – 1"
+        ],
+        [
+          "Total de Pontos análise curricular",
+          "Até 8"
+        ],
+        [
+          "Entrevista",
+          ""
+        ],
+        [
+          "Disponibilidade para a execução do trabalho no local de atuação da bolsa e realização de viagens relativas ao trabalho",
+          "Critério Eliminatório"
+        ],
+        [
+          "Conhecimento sobre o objeto do trabalho",
+          "0 – 1"
+        ],
+        [
+          "Capacidade de expressão e síntese",
+          "0 – 0,5"
+        ],
+        [
+          "Apresentação de razões para ocupação da vaga",
+          "0 – 0,5"
+        ],
+        [
+          "Total de Pontos entrevista",
+          "Até 2"
+        ],
+        [
+          "PONTUAÇÃO TOTAL",
+          "Até 10"
+        ],
+        [
+          "● A pontuação final será obtida por meio da soma algébrica dos critérios de seleção do Curriculum Vitae e da entrevista; ● Somente os(as) candidatos que obtiverem minimamente 70% d",
+          ""
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.gefterrestre@funbio.org.br\n \n \nEDITAL N.º 010/2026 – “Projeto Estratégias de Conservação, Restauração e \nManejo para a Biodiversidade da Caatinga, Pampa e Pantanal - GEF Terrestre” \n \n10ª CHAMADA DE BOLSAS DE PESQUISA \n \n \nLOCAL \nNº DE VAGAS \nCentro Nacional de Conservação da Flora do Instituto de Pesquisas Jardim \nBotânico do Rio de Janeiro (CNCFlora/JBRJ) Rio de Janeiro/RJ \n1 \n \nCRONOGRAMA \nPublicação da Chamada e Início da inscrição \n16/11/2026 \nPrazo para envio de dúvidas e perguntas à Chamada\n21/11/2026\nPrazo para publicação das respostas\n25/11/2026\nPrazo final para inscrição\nAté 30/11/2026\nPrazo para Análise Curricular e Entrevista \nAté 30/12/2026 \nPrazo para divulgação do resultado \nAté 07/01/2027 \n \nA Fundação Espírito-santense de Tecnologia – FEST, torna pública a presente Chamada para a concessão \nde bolsas de auxílio e fomento à pesquisa e ao desenvolvimento tecnológico no âmbito do Projeto \nEstratégias de Conservação, Restauração e Manejo para a Biodiversidade da Caatinga, Pampa e Pantanal - \nGEF Terrestre, nos termos aqui estabelecidos. \n \n1. OBJETIVO \n1.1. Conceder bolsa de auxílio e fomento à pesquisa na(s) modalidade(s) Desenvolvimento \nTecnológico em TICS aplicados à Conservação da Flora e Funga Nacional - DTI, visando apoiar a \nimplementação das ações previstas no âmbito do Projeto GEF Terrestre. \n \n2. INFORMAÇÕES DO PROJETO \n2.1. O Projeto Estratégias de Conservação, Restauração e Manejo para a Biodiversidade da \nCaatinga, Pampa e Pantanal - GEF Terrestre atua nos três biomas com menor representatividade no Sistema \nNacional de Unidades de Conservação: Pampa, Pantanal e Caatinga. Projeto é financiado pelo Fundo Global \npara o Meio Ambiente (GEF), coordenado pelo Ministério do Meio Ambiente e Mudança do Clima (MMA), \ntem o Banco Interamericano de Desenvolvimento (BID) como agência implementadora e o Fundo Brasileiro\n\n[Página 2]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.gefterrestre@funbio.org.br\n \n \npara a Biodiversidade (FUNBIO) como agência executora. \nIniciado em 2018, o Projeto tem previsão de execução de sete anos com objetivo de melhorar a \nconservação nos três biomas por meio da expansão do Sistema Nacional de Unidades de Conservação e da \nintegração com outras estratégias de conservação: os Planos de Ação Nacionais para espécies ameaçadas \ne a restauração de áreas degradadas. \nO GEF Terrestre apoia Unidades de Conservação federais, Centros de Pesquisa do ICMBio, Instituto \nde Pesquisas Jardim Botânico do Rio de Janeiro, Órgãos Estaduais do Meio Ambiente e organizações do \nterceiro setor, com coordenação técnica do Ministério do Meio Ambiente e Mudança do Clima. \nPara o pleno alcance o objetivo, o Projeto é desenvolvido e implementado através de cinco \ncomponentes: (1) Criação de Unidades de Conservação; (2) Fortalecimento da gestão de Unidades de \nConservação e manejo do fogo; (3) Recuperação de áreas degradadas; (4) Avaliação do risco de extinção \nda fauna e da flora; e (5) Integração com comunidades locais. \nO Projeto prevê o apoio de Bolsas de Pesquisas no âmbito do Componente 4, implementadas pelo \nInstituto de Pesquisas Jardim Botânico do Rio de Janeiro (JBRJ). \n2.2. No âmbito do Projeto GEF Terrestre e considerando as competências legais, são atribuições \ndo JBRJ: \na. a elaboração de Planos de Ação Nacionais territoriais; \nb. a implementação de ações estratégicas dos PANs tanto já elaborados quanto dos novos planos \nterritoriais; \nc. \no monitoramento da implementação dos PANs; \nd. a avaliação e atualização do estado de conservação das espécies ameaçadas de extinção; \ne. a consolidação do portal da biodiversidade. \n2.3. Visando apoiar as ações previstas no Projeto GEF Terrestre, a Fundação Espírito-santense de \nTecnologia – FEST, fundação de apoio credenciada ao JBRJ, foi contratada para realizar a gestão de bolsas \nde apoio à pesquisa, em vários níveis de conhecimento. \n3. NORMAS GERAIS \n3.1. As bolsas são voltadas para auxílio e fomento à pesquisa e ao desenvolvimento tecnológico, \nvisando apoiar a implementação das ações previstas no âmbito do Projeto GEF Terrestre. \n3.2. Para a efetiva concessão da bolsa, em nenhum dos casos é permitido que o bolsista seja \nservidor público, mantenha durante a vigência da bolsa vínculo empregatício de qualquer natureza (exceto \nno caso previsto na Portaria conjunta CAPES/CNPq Nº 1 de 15 de julho de 2010, bem como os artigos 9º e \n14-A da Lei nº 13.243, de 11 de janeiro de 2016), ou acumule bolsa de outra agência de fomento. De forma \ncomplementar, é expressamente proibido que bolsistas de um projeto atuem em outros serviços \n(contratações locais – PJ, Autônomo, Serviços PJ ou Consultorias) custeados com recursos de um mesmo\n\n[Página 3]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.gefterrestre@funbio.org.br\n \n \nprojeto executado pelo FUNBIO. \n3.3. Compete aos(às) orientadores(as)/Coordenadores(as) orientar os(as) bolsistas em todas as \nfases do trabalho. \n3.4. Os(as) bolsistas poderão ser dispensados a qualquer tempo, caso este(a) não cumpra suas \nobrigações e atividades acordadas no Plano de Trabalho. \n3.5. As informações referentes ao(s) tipo(s) de bolsas(s), valor(es), vigência, local de atuação, carga \nhorária, requisitos exigidos e atividades previstas são apresentados na planilha “DISPONIBILIDADE DA \nBOLSA”, constante do anexo I. \n3.6. Os(as) bolsistas selecionados deverão executar as atividades previstas em seu “Plano de \nTrabalho”, seguir ao disposto no “Manual de Orientações Gerais para Contratação de Bolsas de Pesquisa \npelo Funbio – para o Projeto GEF Terrestre” e na “Política de Bolsas do Funbio”, documentos que serão \ndisponibilizados após a formalização do contrato de Bolsa de Pesquisa. \n3.7. Esta Chamada terá 02 (dois) anos, à contar a partir da data de publicação do resultado final, \ncomo tempo máximo permitido para acionar o seu cadastro de reserva. \n \n4. INSCRIÇÃO \n4.1 Os(as) interessados(as) deverão, obrigatoriamente, efetivar sua inscrição por meio do Formulário \nde Inscrição online, disponível através do link https://forms.gle/sn5eame572mhhG8K6. No próprio \nformulário, deve-se informar: \n Nome Completo; \n E-mail (por onde será realizada toda comunicação referente a este edital); \n Número do Cadastro de Pessoas Físicas (CPF); \n Telefone para contato (com DDD); \n Link de acesso para o seu currículo cadastrado na plataforma Lattes/CNPq; \n Upload da cópia do RG ou CNH; \n Curriculum vitae (PDF com no máximo duas páginas - não é o Lattes); \n Última declaração, certidão ou diploma de escolaridade compatível com a área de formação \ne nível de bolsa pretendida. \nOs documentos comprobatórios deverão ser nomeados da seguinte forme: nome do arquivo do \n“documento_nome do candidato” (ex. Curriculum vitae Fulano de Tal). Apenas serão aceitas as inscrições \ncompletas submetidas até as 23h59min do dia 30/11/2026 (horário de Brasília).\n\n[Página 4]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.gefterrestre@funbio.org.br\n \n \n4.1.1. As informações prestadas são de inteira responsabilidade do(a) candidato(a) e deverão estar \nem conformidade com o currículo atualizado disponível na Plataforma Lattes/CNPq. \n4.2. Todos os documentos e informações solicitadas no Formulário de Inscrição online devem ser \nenviadas no ato da inscrição. Caso o(a) candidato(a) deixe de encaminhar qualquer informação, será \nconsiderado inapto(a) e, portanto, automaticamente eliminado(a) do processo seletivo. \n4.3. A Fundação Espírito-santense de Tecnologia – FEST não se responsabiliza por problemas \ntécnicos relacionados à conexão de internet ou aos computadores dos(as) candidatos(as) durante o \nprocesso de inscrição. \n4.4. Em caso de problemas relacionados ao formulário, o(a) candidato(a) deverá capturar a tela \ncontendo o erro e encaminhá-la para o e-mail bolsas.gefterrestre@funbio.org.br no momento da inscrição, \nacompanhada de um breve relato do problema encontrado. \n4.5. Os dados pessoais fornecidos pelos(as) candidatos(as) serão tratados pela Fundação Espírito-\nsantense de Tecnologia – FEST, JBRJ e Funbio em conformidade com a Lei Geral de Proteção de Dados \n(LGPD). \n \n5. RECEBIMENTO DE PERGUNTAS E RESPOSTAS \n5.1. Dúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail \nbolsas.gefterrestre@funbio.org.br, até as 23h59min do dia 21/11/2026 (horário de Brasília), indicando no \nassunto: “Dúvidas Chamada nº 10 – Edital 010/2026”. \n5.2. As devidas respostas serão publicadas no site da Fundação até o dia 25/11/2026 (horário de \nBrasília). \n \n6. SELEÇÃO \n6.1. O processo de seleção será constituído por duas etapas: análise curricular e entrevista; \n6.2. A primeira fase da seleção será a análise dos currículos submetidos à Chamada; \n6.3. Somente os(as) candidatos(as) que obtiverem minimamente 70% da pontuação referente à \nanálise curricular, serão convocados(as) para a segunda fase da seleção, composta pela entrevista; \n6.4. Somente os(as) candidatos(as) que obtiverem minimamente 70% da pontuação total \n(somatório da análise curricular e entrevista), serão classificados(as) e considerados(as) aptos(as) para \nconvocação; \n6.5. Os candidatos(as) serão avaliados(as) e classificados(as) segundo a adequação aos requisitos \nessenciais e desejáveis para as respectivas vagas, e conforme os critérios de seleção e entrevista \napresentados na tabela a seguir:\n\n[Página 5]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.gefterrestre@funbio.org.br\n \n \nCRITÉRIO DE SELEÇÃO \nPONTUAÇÃO \nCurriculum Vitae \nFormação acadêmica equivalente à exigência da vaga pretendida, incluindo o \nconhecimento de língua estrangeira, se aplicável \nCritério \nEliminatório \nFormação acadêmica complementar à exigida para a vaga \n0 – 3 \nExperiência (tempo e relevância) em trabalhos equivalentes ao objeto da \nvaga \n0 – 4 \nExperiência na área geográfica de atuação específica da vaga e conhecimento \ndas condições locais \n0 – 1 \nTotal de Pontos análise curricular \nAté 8 \nEntrevista \nDisponibilidade para a execução do trabalho no local de atuação da bolsa e \nrealização de viagens relativas ao trabalho \nCritério \nEliminatório \nConhecimento sobre o objeto do trabalho \n0 – 1 \nCapacidade de expressão e síntese \n0 – 0,5 \nApresentação de razões para ocupação da vaga \n0 – 0,5 \nTotal de Pontos entrevista \nAté 2 \nPONTUAÇÃO TOTAL \nAté 10 \n● A pontuação final será obtida por meio da soma algébrica dos critérios de seleção do \nCurriculum Vitae e da entrevista; \n● Somente os(as) candidatos que obtiverem minimamente 70% da pontuação total serão \nclassificados(as) em ordem decrescente a partir da pontuação final. Em caso de empate, \nvencerá o que tem maior experiência comprovada relacionada ao objetivo da vaga. \n \nImportante: o fato do(a) candidato(a) ser considerado(a) apto(a) não configura em vínculo ou \ncompromisso para a realização dos serviços futuros, visto que a convocação para as bolsas dependerá da \nclassificação do(a) candidato(a) e do número de vagas ofertadas. \nPor se tratar de um edital de chamamento oriundo de financiamento privado, não se aplica a etapa \nde recursos por parte dos(as) candidatos(as). Assim, é importante que os(as) interessados(as) estejam \natentos às exigências deste certame e às regras da seleção, tal como para o e-mail e telefone de contato e \ncronograma de seleção e divulgação dos resultados. \nComplementa-se que não serão disponibilizadas as pontuações e/ou rankings advindos das \navaliações intermediárias ou finais, não havendo a obrigatoriedade de comunicação com os(as) \ncandidatos(as) não selecionados(as) sobre os resultados da análise curricular e da entrevista. \n \n7. RESULTADO \n7.1. O resultado do processo seletivo será divulgado na página eletrônica do da Fundação Espírito-\n\n[Página 6]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.gefterrestre@funbio.org.br\n \n \nsantense de Tecnologia – FEST, disponível na Internet no endereço https://fest.org.br/editais/, conforme \ncronograma disposto nesta Chamada. \n \n8. \nDA CONCESSÃO DAS BOLSAS \n8.1. Os(as) bolsistas selecionados(as) receberão um e-mail com orientações para o preenchimento \ndo requerimento da bolsa e a assinatura do Plano de Trabalho via Portal. Neste momento, o (a) bolsista \ndeverá revisar os dados e documentos pré-cadastrados no ato da inscrição, sendo de sua responsabilidade \nmantê-los atualizados. \n8.2. Se os documentos solicitados não forem encaminhados conforme as orientações e dentro do \nprazo indicado, ou se houver desistência por parte do(a) primeiro(a) colocado(a), o(a) segundo(a) \ncolocado(a) poderá ser convocado(a), seguindo-se a mesma sequência para os(as) demais classificados(as). \n8.3. A implementação da bolsa concedida somente poderá ocorrer depois de cumpridas todas as \nexigências pelos(as) candidatos(as), não sendo autorizado o pagamento de meses retroativos. \n \n9. \nCANCELAMENTO DA CONCESSÃO \nA concessão da bolsa poderá ser cancelada a qualquer tempo pela Fundação Espírito-santense de \nTecnologia – FEST a pedido dos(as) Orientadores(as)/Coordenadores(as) ou do Funbio, por ocorrência \ndurante sua implementação de fato que justifique o cancelamento, sem prejuízo de outras providências \ncabíveis em decisão devidamente fundamentada, ou caso o(a) bolsista não apresente desempenho \ncondizente com as atividades previstas no respectivo Plano de Trabalho. \n \n10. ANEXOS \nANEXO I – Planilha de Disponibilidade da Bolsa \nANEXO II – Plano de Trabalho do Bolsista \n \n \n \n \n \n \nARMANDO BIONDO FILHO \nSuperintendente \nAssinado digitalmente por ARMANDO BIONDO \nFILHO:37671740730\nDN: C=BR, O=ICP-Brasil, \nOU=videoconferencia, OU=11717421000154, \nOU=Secretaria da Receita Federal do Brasil - \nRFB, OU=ARLIDERSIS, OU=RFB e-CPF A3, \nCN=ARMANDO BIONDO FILHO:37671740730\nRazão: Eu revisei este documento\nLocalização: sua localização de assinatura aqui\nData: 2026-11-16 14:50:58\nFoxit PhantomPDF Versão: 9.7.1\nARMANDO \nBIONDO FILHO:\n37671740730"
+}

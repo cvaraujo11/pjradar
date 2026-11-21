@@ -1,0 +1,39 @@
+{
+  "id": 7407,
+  "entity": "FUNPEC",
+  "year": "2026",
+  "axis": "TI_DADOS",
+  "modality": "PJ",
+  "status_window": "RECENTE_2026",
+  "score": 7.5,
+  "title": "48.-ATA-4a-SESSAO.pdf",
+  "filename": "48.-ATA-4a-SESSAO.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNPEC/2026/48.-ATA-4a-SESSAO.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:44",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 316422.3,
+    "max_value_formatted": "R$ 316.422,30",
+    "all_values_mentioned": [
+      "R$ 316.422,30",
+      "R$ 236.700,00",
+      "R$ 236.640,00"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "2026",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "[Página 1]\nATA DA 4ª SESSÃO PÚBLICA – SELEÇÃO PÚBLICA Nº 21/2026 – FUNPEC \nAos 06 (seis) dias do mês de novembro de 2026, às 09h00 (horário de Brasília), realizou-se, por meio \nde videoconferência, a 4ª Sessão Pública da Seleção Pública nº 21/2026 – FUNPEC, cujo objeto é a \n\"AQUISIÇÃO DE EQUIPAMENTOS DE INFORMÁTICA\", com valor estimado global de R$ 316.422,30 \n(trezentos e dezesseis mil, quatrocentos e vinte e dois reais e trinta centavos), conforme as \nespecificações e condições estabelecidas no Instrumento Convocatório. A sessão foi conduzida pela \nComissão de Seleção Pública, designada por meio do Ato da Diretoria Geral nº 017/2026, de 22 de \njunho de 2026, composta pelos membros Sr. Francisco Alexandre Magno de Medeiros Costa, Sr. Franco \nAnderson Pontes de Souza e Sr. Tiago Victor da Silva. Declarada aberta a sessão e iniciados os trabalhos \nàs 09h05, a Comissão informou que o objetivo do ato seria divulgar formalmente a Decisão acerca dos \nRecursos Administrativos e Contrarrazões interpostos na fase anterior, bem como dar prosseguimento \nao certame. Procedeu-se à leitura da síntese da Decisão da Comissão: 1. Julgamento do Recurso \n(PUBLITEK TECNOLOGIA LTDA.): Fundamentada no",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [],
+  "full_text": "[Página 1]\nATA DA 4ª SESSÃO PÚBLICA – SELEÇÃO PÚBLICA Nº 21/2026 – FUNPEC \nAos 06 (seis) dias do mês de novembro de 2026, às 09h00 (horário de Brasília), realizou-se, por meio \nde videoconferência, a 4ª Sessão Pública da Seleção Pública nº 21/2026 – FUNPEC, cujo objeto é a \n\"AQUISIÇÃO DE EQUIPAMENTOS DE INFORMÁTICA\", com valor estimado global de R$ 316.422,30 \n(trezentos e dezesseis mil, quatrocentos e vinte e dois reais e trinta centavos), conforme as \nespecificações e condições estabelecidas no Instrumento Convocatório. A sessão foi conduzida pela \nComissão de Seleção Pública, designada por meio do Ato da Diretoria Geral nº 017/2026, de 22 de \njunho de 2026, composta pelos membros Sr. Francisco Alexandre Magno de Medeiros Costa, Sr. Franco \nAnderson Pontes de Souza e Sr. Tiago Victor da Silva. Declarada aberta a sessão e iniciados os trabalhos \nàs 09h05, a Comissão informou que o objetivo do ato seria divulgar formalmente a Decisão acerca dos \nRecursos Administrativos e Contrarrazões interpostos na fase anterior, bem como dar prosseguimento \nao certame. Procedeu-se à leitura da síntese da Decisão da Comissão: 1. Julgamento do Recurso \n(PUBLITEK TECNOLOGIA LTDA.): Fundamentada no Parecer Técnico nº 01/2026, emitido pela equipe \nde TI do projeto solicitante, a Comissão constatou que, embora o computador ofertado (HP ProDesk 2 \nG1i SFF) possua desempenho adequado, a utilização do chipset Intel H770 mantém inativos os recursos \nda plataforma Intel vPro em nível de hardware. Como o Termo de Referência exigiu expressamente o \npadrão Intel vPro, a proposta descumpriu a vinculação formal exigida, resultando no provimento do \nrecurso interposto e na consequente DESCLASSIFICAÇÃO da proposta da empresa PUBLITEK \nTECNOLOGIA LTDA. 2. Análise da Licitante Subsequente (GRUPO PINHEIRO ZORDAN DISTRIBUIÇÃO): \nSeguindo a ordem de classificação, procedeu-se à verificação da documentação da empresa GRUPO \nPINHEIRO ZORDAN DISTRIBUIÇÃO (CNPJ nº 43.582.918/0001-07), detentora de proposta no valor \nglobal de R$ 236.640,00. Analisada a documentação de habilitação, verificou-se a ausência da \ndeclaração obrigatória referente ao item 9.3.4, alínea 'c', do instrumento convocatóriol, o que resultou \nna sua INABILITAÇÃO. 3. Análise da Licitante Subsequente (TIC MAKER COMÉRCIO E SERVIÇOS DE TI \nLTDA.): Dando sequência à ordem classificatória, procedeu-se à verificação da documentação da \nparticipante TIC MAKER COMÉRCIO E SERVIÇOS DE TI LTDA. (CNPJ nº 28.622.432/0001-53), com \nproposta no valor global de R$ 236.700,00. A proposta comercial já havia sido aprovada tecnicamente \npela equipe do projeto, encontra-se dentro do valor estimado e sua documentação de habilitação \napresentou-se integralmente em conformidade com as exigências do instrumento convocatório. \nDiante do transcurso do prazo de validade das propostas previsto no instrumento convocatório (90 \ndias), a Comissão questionou ao representante da empresa TIC MAKER COMÉRCIO E SERVIÇOS DE TI \nLTDA. se a participante confirmava e mantinha o valor global ofertado de R$ 236.700,00. O \nrepresentante da empresa TIC MAKER solicitou à Comissão o prazo de 01 (um) dia útil para manifestar-\nse formalmente quanto à manutenção do valor ofertado. O prazo foi diferido e concedido pela \nComissão de Seleção Pública, considerando a expiração do prazo original de validade das propostas \nem razão das etapas recursais do certame. Ficou informado, que a comissão divulgará os próximos \nprocedimentos para dar prosseguimento ao processo Seleção Pública. Nada mais havendo a tratar, a \nComissão declarou encerrada a sessão às 09h13, lavrando-se a presente ata que, após lida e achada \nem conformidade, vai assinada pelos membros da Comissão de Seleção Pública da FUNPEC. \nCOMISSÃO DE SELEÇÃO PÚBLICA – FUNPEC \n \nFrancisco Alexandre Magno de Medeiros Costa \n \nFranco Anderson Pontes de Souza \n \nTiago Victor da Silva\n\n[Página 2]\nDocumento digital finalizado por Francisco Alexandre Magno de Medeiros Costa (***.999.364-**) em 6 de Novembro de 2026, às 13:48.\nAssinatura de Documento Digitalizado\nDados do Documento\nDescrição:\nATA 4ª SESSÃO SP 21/2026\nCriado por:\nFrancisco Alexandre Magno de Medeiros Costa (***.999.364-**) em 6 de Novembro\nde 2026 às 13:03\nNome do Arquivo Original:\n48. ATA 4ª SESSÃO.pdf\nMd5 Checksum do Arquivo\nOriginal:\n97aa013e21a9807cd0fdb9b3547f32c0\nDocumento assinado eletronicamente por Franco Anderson Pontes de Sousa, CPF:\n***.280.754-**, em 6 de Novembro de 2026, às 13:12, conforme horário oficial de\nBrasília.\nDocumento assinado eletronicamente por Tiago Victor da Silva, CPF: ***.397.324-**,\nem 6 de Novembro de 2026, às 13:11, conforme horário oficial de Brasília.\nDocumento assinado eletronicamente por Francisco Alexandre Magno de Medeiros\nCosta, CPF: ***.999.364-**, em 6 de Novembro de 2026, às 13:04, conforme horário\noficial de Brasília.\nA autenticidade deste documento pode ser conferida no site https://docssign.funpec.br/,\ninformando o código verificador 6F512AE2 e o código CRC 581B4A41."
+}

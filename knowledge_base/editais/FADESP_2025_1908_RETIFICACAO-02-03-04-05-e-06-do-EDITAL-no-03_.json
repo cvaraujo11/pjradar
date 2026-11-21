@@ -1,0 +1,551 @@
+{
+  "id": 1908,
+  "entity": "FADESP",
+  "year": "2025",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "INDEFINIDO",
+  "status_window": "HISTORICO_2025",
+  "score": 78.7,
+  "title": "RETIFICAÇÂO 02, 03, 04, 05 e 06 do EDITAL nº 03.2025",
+  "filename": "RETIFICACAO-02-03-04-05-e-06-do-EDITAL-no-03.2025.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FADESP/2025/RETIFICACAO-02-03-04-05-e-06-do-EDITAL-no-03.2025.pdf",
+  "source_url": "https://portalfadesp.org.br/wp-content/uploads/2025/12/RETIFICACAO-02-03-04-05-e-06-do-EDITAL-no-03.2025.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:18",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 9320.0,
+    "max_value_formatted": "R$ 9.320,00",
+    "all_values_mentioned": [
+      "R$ 9.320,00",
+      "R$ 7.080,00",
+      "R$ 9,32",
+      "R$ 4,32"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "2025",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "[Página 1]\nRETIFICAÇÂO 02 do EDITAL nº 03/2025 – ITV DS \n \n Onde se lê: \n \nProjeto: Cavidades - Refinando Amostragem de Morcegos \n BOLSA 2 \nModalidade: Treinamento Técnico IV-A (TT-IV-A) \nDuração: 12 meses \nRegime: Remoto \nVagas: 1 \nSupervisor: Lucas Felipe Ferraro Cardoso \nRequisitos Obrigatórios: Graduação na área de computação (Ciência da Computação,\nSistemas de Informação, Engenharia da Computação ou correlatos). Ao menos 4 anos de\nexperiência ou mestrado na área. Programação em Python e experiência com bibliotecas de\ntratamento de dados e processamento de sinais. Experiência com container Docker.\nConhecimento em aprendizado de máquinas. Experiência de desenvolvimento de software \ncom Git. \nRequisitos Desejáveis: Possuir ou estar cursando Doutorado. Experiência com CI/CD \n(preferencialmente Git Actions). Experiência com utilização de recursos Microsoft Azure. \nExperiência com Deep learning para dados acústicos. \nAtividades e responsabilidades: Elaboração de relatórios, documentação de software,\ntextos técnicos e artigos científicos. Desenvolvimento, aprimoramento e implantação de\nprocessos de ETL sobre dados a partir de fontes públicas e/ou internas no ITV-DS. \nDesenvolvimento,",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Projeto: Cavidades - Refinando Amostragem de Morcegos"
+        ],
+        [
+          "BOLSA 2"
+        ],
+        [
+          "Modalidade: Treinamento Técnico IV-A (TT-IV-A) Duração: 12 meses Regime: Remoto Vagas: 1 Supervisor: Lucas Felipe Ferraro Cardoso"
+        ],
+        [
+          "Requisitos Obrigatórios: Graduação na área de computação (Ciência da Computação, Sistemas de Informação, Engenharia da Computação ou correlatos). Ao menos 4 anos de experiência ou "
+        ],
+        [
+          "Requisitos Desejáveis: Possuir ou estar cursando Doutorado. Experiência com CI/CD (preferencialmente Git Actions). Experiência com utilização de recursos Microsoft Azure. Experiênc"
+        ],
+        [
+          "Atividades e responsabilidades: Elaboração de relatórios, documentação de software, textos técnicos e artigos científicos. Desenvolvimento, aprimoramento e implantação de processos"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Projeto: Cavidades - Refinando Amostragem de Morcegos"
+        ],
+        [
+          "BOLSA 2"
+        ],
+        [
+          "Modalidade: Treinamento Técnico IV-A (TT-IV-A) Valor: R$ 7.080,00 Duração: 12 meses Regime: Remoto Vagas: 1 Supervisor: Lucas Felipe Ferraro Cardoso"
+        ],
+        [
+          "Requisitos Obrigatórios: Graduação na área de computação (Ciência da Computação, Sistemas de Informação, Engenharia da Computação ou correlatos). Ao menos 4 anos de experiência ou "
+        ],
+        [
+          "Requisitos Desejáveis: Possuir ou estar cursando Doutorado. Experiência com CI/CD (preferencialmente Git Actions). Experiência com utilização de recursos Microsoft Azure. Experiênc"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "",
+          "Projeto: Bioeconomia para territórios de Mineração e Reconversão Ambiental",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "BOLSA 1",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Modalidade: Pós-Doutorado (PD-BR)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Valor: R$ 9.320,00",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Duração: 12 meses",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Regime: Presencial",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Vagas: 1",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Supervisor: Rosa De Nazaré Paes Da Silva",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Requisitos Obrigatórios: Formação acadêmica em Direito, doutorado em Direito",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Requisitos Desejáveis: Experiência em Geotecnologias e desenvolvimento de SIG",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "- Sistema de Informação Geográfica e habilidade para atividade em campo",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Atividades e responsabilidades: Coletar, processar, analisar grande volume de",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "dados primários e secundários de maneira integrada entre espaço, território e normas",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "jurídicas, para a compreensão das particularidades geográficas e ambientais do",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "território para fins de garantia jurídica.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "BOLSA 2",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Modalidade: Treinamento Técnico IV-A (TT-IV-A)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Valor: R$ 7.080,00",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Duração: 12 meses",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Regime: Presencial",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Vagas: 1",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Supervisor: Rosa De Nazaré Paes Da Silva",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Requisitos Obrigatórios: Formação acadêmica em economia, administração com",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "mestrado ou doutorado em desenvolvimento econômico",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Requisitos Desejáveis: Experiência com estudos sobre cadeias de produção da agrobiodiverside e habilidade para atividade em campo",
+          "Requisitos Desejáveis: Experiência com estudos sobre cadeias de produção da",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "agrobiodiverside e habilidade para atividade em campo",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Atividades e responsabilidades: Realizar estudo sobre valoração econômica de",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "ativos da biodiversidade com o objetivo de atribuir valor monetário aos serviços",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "ecossistêmicos e recursos naturais fornecidos pela biodiversidade e sistemas",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "tradicionais de produção agrícola. Com vistas a integração e conservação da",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "natureza nas decisões econômicas e políticas públicas",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Solicitação de exclusão das 2 vagas acima referente ao projeto: Bioeconomia"
+        ],
+        [
+          "para territórios de Mineração e Reconversão Ambiental."
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Projeto: Riscos Hidrológicos e Climáticos"
+        ],
+        [
+          "BOLSA 1"
+        ],
+        [
+          "Modalidade: Pós-Doutorado (PD-BR) Valor: R$ 9,320.00 Duração: 12 Regime: Híbrido Vagas: 1 Supervisor: Paulo Rogenes Monteiro Pontes"
+        ],
+        [
+          "Requisitos Obrigatórios: (1) Doutorado completo em ciências ambientais ou áreas afins; (2) Graduação em engenharia ou meteorologia; (3) Leitura de inglês avançado; (4) Experiência "
+        ],
+        [
+          "Requisitos Desejáveis: (1) Experiência avançada ou intermediária em estatística e análise de dados; (2) Experiência no uso do Google Earth Engine. (3) Experiência com dados de usos"
+        ],
+        [
+          "Atividades e responsabilidades: Adquirir e avaliar produtos de previsão de precipitação de curto prazo (até 15 dias); preparar as bases de dados de previsão para uso na modelagem h"
+        ],
+        [
+          "BOLSA 4"
+        ],
+        [
+          "Modalidade: Treinamento Técnico IV (TT-IV) Valor: R$ 4,320.00 Duração: 12 Regime: Presencial Vagas: 1 Supervisor: Paulo Rogenes Monteiro Pontes"
+        ],
+        [
+          "Requisitos Obrigatórios: (1) Mestre em Ciências Ambientais ou áreas afins; (2) Graduação em Engenharia Ambiental; (3) Conhecimento em estatística; (4) Conhecimento em Geoprocessame"
+        ],
+        [
+          "Requisitos Desejáveis: (1) Experiência em programação; (2) Experiência com aquisição de dados hidrológicos a partir de sensoriamento remoto; (3) Experiência correlacionando dados d"
+        ],
+        [
+          "Atividades e responsabilidades: Realizar análises de dados. Apoiar/participar das publicações técnico-científicas."
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "",
+          ": (1) Experiência avançada ou intermediária em estatística e"
+        ],
+        [
+          "análise de dados; (2) Experiência no uso do Google Earth Engine. (3) Experiência com",
+          ""
+        ],
+        [
+          "dados de usos múltiplos de água (demanda, consumo, retirada); (4) Experiência com",
+          ""
+        ],
+        [
+          "indicadores topográficos (HAND e TWI).",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "Projeto: Riscos Hidrológicos e Climáticos",
+          "",
+          ""
+        ],
+        [
+          "BOLSA 1",
+          "",
+          ""
+        ],
+        [
+          "Modalidade: Pós-Doutorado (PD-BR) Valor: R$ 9,320.00 Duração: 12 Regime: Híbrido Vagas: 1 Supervisor: Paulo Rogenes Monteiro Pontes",
+          "",
+          ""
+        ],
+        [
+          "Requisitos Obrigatórios: (1) Doutorado completo em ciências ambientais ou áreas afins; (2) Graduação em engenharia ou meteorologia; (3) Leitura de inglês avançado; (4) Experiência ",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Requisitos Desejáveis: (1) Experiência avançada ou intermediária em estatística e",
+          ""
+        ],
+        [
+          "",
+          "análise de dados; (2) Experiência no uso do Google Earth Engine. (3) Experiência com",
+          ""
+        ],
+        [
+          "",
+          "dados de precipitação obtidos por sensoriamento remoto; (4) Experiência com previsão",
+          ""
+        ],
+        [
+          "",
+          "de chuva e vazão.",
+          ""
+        ],
+        [
+          "Atividades e responsabilidades: Adquirir e avaliar produtos de previsão de precipitação de curto prazo (até 15 dias); preparar as bases de dados de previsão para uso na modelagem h",
+          "",
+          ""
+        ],
+        [
+          "BOLSA 4",
+          "",
+          ""
+        ],
+        [
+          "Modalidade: Treinamento Técnico IV (TT-IV) Valor: R$ 4,320.00 Duração: 12 Regime: Presencial Vagas: 1 Supervisor: Paulo Rogenes Monteiro Pontes",
+          "",
+          ""
+        ],
+        [
+          "Requisitos Obrigatórios: (1) Graduação em Engenharia Ambiental; (2) Conhecimento em estatística; (3) Conhecimento em Geoprocessamento e Sensoriamento Remoto usando GEE; (4) Conheci",
+          "",
+          ""
+        ],
+        [
+          "Requisitos Desejáveis: (1) Mestre em Ciências Ambientais ou áreas afins; (2) Experiência em programação; (3) Experiência com aquisição de dados hidrológicos a partir de sensoriamen",
+          "",
+          ""
+        ],
+        [
+          "Atividades e responsabilidades: Realizar análises de dados. Apoiar/participar das publicações técnico-científicas.",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "Projeto: Plantomics: Ferramentas ômicas aplicadas à conservação e manejo"
+        ],
+        [
+          "de plantas endêmicas e ameaçadas"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "BOLSA 3",
+          ""
+        ],
+        [
+          "Modalidade: Treinamento Técnico V (TT-V) Valor: R$ 9.320,00 Duração: 12 meses Regime: Remoto Vagas: 1 Supervisor: Sibelle Torres Vilaca",
+          ""
+        ],
+        [
+          "",
+          "Requisitos Obrigatórios: Doutorado em Biologia, Genética, Ciências da"
+        ],
+        [
+          "",
+          "Computação, ou áreas afins, com experiência na área de Bioinformática;"
+        ],
+        [
+          "",
+          "Familiaridade com análise de dados genômicos; Experiência em ambientes"
+        ],
+        [
+          "",
+          "GNU/Linux e uso de servidores HPC; Familiaridade com linguagens de programação"
+        ],
+        [
+          "",
+          "(R, Python, etc); Capacidade de trabalhar em um ambiente interdisciplinar e"
+        ],
+        [
+          "",
+          "colaborativo, bem como a capacidade de discutir questões e fornecer soluções para"
+        ],
+        [
+          "",
+          "cientistas com diferentes formações; Excelente habilidade de comunicação verbal e"
+        ],
+        [
+          "",
+          "escrita científica em português e inglês."
+        ],
+        [
+          "Requisitos Desejáveis: Experiência com dados genômicos long-reads (PacBio e Nanopore) e short reads (Illumina); Experiência com montagem e curadoria de genomas de plantas com dados",
+          ""
+        ],
+        [
+          "Atividades e responsabilidades: Montagem de genomas a nível cromossômico. Conduzir análises e interpretar dados de genoma de referência, transcriptomas e genomas populacionais. Rea",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "Projeto: Plantomics: Ferramentas ômicas aplicadas à conservação e manejo"
+        ],
+        [
+          "de plantas endêmicas e ameaçadas"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "BOLSA 3"
+        ],
+        [
+          "Modalidade: Treinamento Técnico V (TT-V) Valor: R$ 9.320,00 Duração: 12 meses Regime: Remoto Vagas: 1 Supervisor: Sibelle Torres Vilaca"
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "rows": [
+        [
+          "Requisitos Obrigatórios: Experiência na área de Bioinformática; Familiaridade com análise de dados genômicos; Experiência em ambientes GNU/Linux e uso de servidores HPC; Familiarid"
+        ],
+        [
+          "Requisitos Desejáveis: Experiência com dados genômicos long-reads (PacBio e Nanopore) e short reads (Illumina); Experiência com montagem e curadoria de genomas de plantas com dados"
+        ],
+        [
+          "Atividades e responsabilidades: Montagem de genomas a nível cromossômico. Conduzir análises e interpretar dados de genoma de referência, transcriptomas e genomas populacionais. Rea"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nRETIFICAÇÂO 02 do EDITAL nº 03/2025 – ITV DS \n \n Onde se lê: \n \nProjeto: Cavidades - Refinando Amostragem de Morcegos \n BOLSA 2 \nModalidade: Treinamento Técnico IV-A (TT-IV-A) \nDuração: 12 meses \nRegime: Remoto \nVagas: 1 \nSupervisor: Lucas Felipe Ferraro Cardoso \nRequisitos Obrigatórios: Graduação na área de computação (Ciência da Computação,\nSistemas de Informação, Engenharia da Computação ou correlatos). Ao menos 4 anos de\nexperiência ou mestrado na área. Programação em Python e experiência com bibliotecas de\ntratamento de dados e processamento de sinais. Experiência com container Docker.\nConhecimento em aprendizado de máquinas. Experiência de desenvolvimento de software \ncom Git. \nRequisitos Desejáveis: Possuir ou estar cursando Doutorado. Experiência com CI/CD \n(preferencialmente Git Actions). Experiência com utilização de recursos Microsoft Azure. \nExperiência com Deep learning para dados acústicos. \nAtividades e responsabilidades: Elaboração de relatórios, documentação de software,\ntextos técnicos e artigos científicos. Desenvolvimento, aprimoramento e implantação de\nprocessos de ETL sobre dados a partir de fontes públicas e/ou internas no ITV-DS. \nDesenvolvimento, manutenção e implantação de softwares e pipelines de dados. \n \n Leia-se: \n \nProjeto: Cavidades - Refinando Amostragem de Morcegos \n BOLSA 2 \nModalidade: Treinamento Técnico IV-A (TT-IV-A) \nValor: R$ 7.080,00 \nDuração: 12 meses \nRegime: Remoto \nVagas: 1 \nSupervisor: Lucas Felipe Ferraro Cardoso \nRequisitos Obrigatórios: Graduação na área de computação (Ciência da Computação,\nSistemas de Informação, Engenharia da Computação ou correlatos). Ao menos 4 anos de\nexperiência ou mestrado na área. Programação em Python e experiência com bibliotecas de\ntratamento de dados e processamento de sinais. Experiência com container Docker.\nConhecimento em aprendizado de máquinas. Experiência de desenvolvimento de software \ncom Git. \nRequisitos Desejáveis: Possuir ou estar cursando Doutorado. Experiência com CI/CD \n(preferencialmente Git Actions). Experiência com utilização de recursos Microsoft Azure. \nExperiência com Deep learning para dados acústicos.\n\n[Página 2]\nAtividades e responsabilidades: Elaboração de relatórios, documentação de software,\ntextos técnicos e artigos científicos. Desenvolvimento, aprimoramento e implantação de\nprocessos de ETL sobre dados a partir de fontes públicas e/ou internas no ITV-DS. \nDesenvolvimento, manutenção e implantação de softwares e pipelines de dados. \n \n \n \n RETIFICAÇÂO 03 do EDITAL nº 03/2025 – ITV DS \n \n \n Onde se lê: \n \nProjeto: Bioeconomia para territórios de Mineração e Reconversão Ambiental \nBOLSA 1 \nModalidade: Pós-Doutorado (PD-BR) \nValor: R$ 9.320,00 \nDuração: 12 meses \nRegime: Presencial \nVagas: 1 \nSupervisor: Rosa De Nazaré Paes Da Silva \nRequisitos Obrigatórios: Formação acadêmica em Direito, doutorado em Direito \nRequisitos Desejáveis: Experiência em Geotecnologias e desenvolvimento de SIG \n- Sistema de Informação Geográfica e habilidade para atividade em campo \nAtividades e responsabilidades: Coletar, processar, analisar grande volume de \ndados primários e secundários de maneira integrada entre espaço, território e normas \njurídicas, para a compreensão das particularidades geográficas e ambientais do \nterritório para fins de garantia jurídica. \nBOLSA 2 \nModalidade: Treinamento Técnico IV-A (TT-IV-A) \nValor: R$ 7.080,00 \nDuração: 12 meses \nRegime: Presencial \nVagas: 1 \nSupervisor: Rosa De Nazaré Paes Da Silva \nRequisitos Obrigatórios: Formação acadêmica em economia, administração com \nmestrado ou doutorado em desenvolvimento econômico \nRequisitos Desejáveis: Experiência com estudos sobre cadeias de produção da \nagrobiodiverside e habilidade para atividade em campo \nAtividades e responsabilidades: Realizar estudo sobre valoração econômica de \nativos da biodiversidade com o objetivo de atribuir valor monetário aos serviços \necossistêmicos e recursos naturais fornecidos pela biodiversidade e sistemas \ntradicionais de produção agrícola. Com vistas a integração e conservação da \nnatureza nas decisões econômicas e políticas públicas \n \n Leia-se: \n \nSolicitação de exclusão das 2 vagas acima referente ao projeto: Bioeconomia \npara territórios de Mineração e Reconversão Ambiental.\n\n[Página 3]\nRETIFICAÇÂO 04 do EDITAL nº 03/2025 – ITV DS \n \nOnde se lê: \n \nProjeto: Riscos Hidrológicos e Climáticos \nBOLSA 1 \nModalidade: Pós-Doutorado (PD-BR) \nValor: R$ 9,320.00 \nDuração: 12 \nRegime: Híbrido \nVagas: 1 \nSupervisor: Paulo Rogenes Monteiro Pontes \nRequisitos Obrigatórios: (1) Doutorado completo em ciências ambientais ou áreas afins; \n(2) Graduação em engenharia ou meteorologia; (3) Leitura de inglês avançado; (4) \nExperiência avançada ou intermediária em programação (preferencialmente Matlab, \nPython ou R) e geoprocessamento; (5) Experiência avançada ou intermediária com uso \nde bases de dados de sensoriamento remoto e dados de modelos de circulação global \npara avaliar processos climáticos (precipitação, temperatura, índices climáticos); (6) \nExperiência em modelagem hidrológica (preferencial modelo MGB); (7) Artigo científico \npublicado (IF igual ou superior a 1) relacionado ao tema. \nRequisitos Desejáveis: (1) Experiência avançada ou intermediária em estatística e \nanálise de dados; (2) Experiência no uso do Google Earth Engine. (3) Experiência com \ndados de usos múltiplos de água (demanda, consumo, retirada); (4) Experiência com \nindicadores topográficos (HAND e TWI). \nAtividades e responsabilidades: Adquirir e avaliar produtos de previsão de \nprecipitação de curto prazo (até 15 dias); preparar as bases de dados de previsão para \nuso na modelagem hidrológica \nBOLSA 4 \nModalidade: Treinamento Técnico IV (TT-IV) \nValor: R$ 4,320.00 \nDuração: 12 \nRegime: Presencial \nVagas: 1 \nSupervisor: Paulo Rogenes Monteiro Pontes \nRequisitos Obrigatórios: (1) Mestre em Ciências Ambientais ou áreas afins; (2) \nGraduação em Engenharia Ambiental; (3) Conhecimento em estatística; (4) \nConhecimento em Geoprocessamento e Sensoriamento Remoto usando GEE; (5) \nConhecimento em hidrologia e índices ambientais (NDVI, SPI, SPEI). \nRequisitos Desejáveis: (1) Experiência em programação; (2) Experiência com aquisição \nde dados hidrológicos a partir de sensoriamento remoto; (3) Experiência \ncorrelacionando dados de índices de seca com saúde da vegetação em bacias \nhidrográficas no Pará \nAtividades e responsabilidades: Realizar análises de dados. Apoiar/participar das \npublicações técnico-científicas. \n \n \n \nLeia-se:\n\n[Página 4]\nProjeto: Riscos Hidrológicos e Climáticos \nBOLSA 1 \nModalidade: Pós-Doutorado (PD-BR) \nValor: R$ 9,320.00 \nDuração: 12 \nRegime: Híbrido \nVagas: 1 \nSupervisor: Paulo Rogenes Monteiro Pontes \nRequisitos Obrigatórios: (1) Doutorado completo em ciências ambientais ou áreas afins; \n(2) Graduação em engenharia ou meteorologia; (3) Leitura de inglês avançado; (4) \nExperiência avançada ou intermediária em programação (preferencialmente Matlab, \nPython ou R) e geoprocessamento; (5) Experiência avançada ou intermediária com uso \nde bases de dados de sensoriamento remoto e dados de modelos de circulação global \npara avaliar processos climáticos (precipitação, temperatura, índices climáticos); (6) \nExperiência em modelagem hidrológica (preferencial modelo MGB); (7) Artigo científico \npublicado (IF igual ou superior a 1) relacionado ao tema. \nRequisitos Desejáveis: (1) Experiência avançada ou intermediária em estatística e \nanálise de dados; (2) Experiência no uso do Google Earth Engine. (3) Experiência com \ndados de precipitação obtidos por sensoriamento remoto; (4) Experiência com previsão \nde chuva e vazão. \nAtividades e responsabilidades: Adquirir e avaliar produtos de previsão de \nprecipitação de curto prazo (até 15 dias); preparar as bases de dados de previsão para \nuso na modelagem hidrológica \nBOLSA 4 \nModalidade: Treinamento Técnico IV (TT-IV) \nValor: R$ 4,320.00 \nDuração: 12 \nRegime: Presencial \nVagas: 1 \nSupervisor: Paulo Rogenes Monteiro Pontes \nRequisitos \nObrigatórios: \n(1) \nGraduação \nem \nEngenharia \nAmbiental; \n(2) \nConhecimento em estatística; (3) Conhecimento \nem \nGeoprocessamento \ne \nSensoriamento Remoto usando GEE; (4) \nConhecimento em hidrologia e índices ambientais (NDVI, SPI, SPEI). \nRequisitos Desejáveis: (1) Mestre em Ciências Ambientais ou áreas afins; (2) \nExperiência em programação; (3) Experiência com aquisição de dados hidrológicos a \npartir de sensoriamento remoto; (4) Experiência correlacionando dados de índices \nde seca com saúde da vegetação em bacias \nhidrográficas no Pará \nAtividades e responsabilidades: Realizar análises de dados. Apoiar/participar das \npublicações técnico-científicas.\n\n[Página 5]\nRETIFICAÇÂO 05 do EDITAL nº 03/2025 – ITV DS \n \nOnde se lê: \n \nProjeto: Plantomics: Ferramentas ômicas aplicadas à conservação e manejo \nde plantas endêmicas e ameaçadas \n \nBOLSA 3 \nModalidade: Treinamento Técnico V (TT-V) \nValor: R$ 9.320,00 \nDuração: 12 meses \nRegime: Remoto \nVagas: 1 \nSupervisor: Sibelle Torres Vilaca \nRequisitos Obrigatórios: Doutorado em Biologia, Genética, Ciências da \nComputação, ou áreas afins, com experiência na área de Bioinformática; \nFamiliaridade com análise de dados genômicos; Experiência em ambientes \nGNU/Linux e uso de servidores HPC; Familiaridade com linguagens de programação \n(R, Python, etc); Capacidade de trabalhar em um ambiente interdisciplinar e \ncolaborativo, bem como a capacidade de discutir questões e fornecer soluções para \ncientistas com diferentes formações; Excelente habilidade de comunicação verbal e \nescrita científica em português e inglês. \nRequisitos Desejáveis: Experiência com dados genômicos long-reads (PacBio e \nNanopore) e short reads (Illumina); Experiência com montagem e curadoria de \ngenomas de plantas com dados Illumina, Hi-C, PacBio e Nanopore; Experiência na \nconstrução e/ou manutenção de workflows de análises bioinformáticas; Experiência \ncom análises de genômica comparativa. Residir em Belém com idas esporádicas ao \nITV é um diferencial. \nAtividades e responsabilidades: Montagem de genomas a nível cromossômico. \nConduzir análises e interpretar dados de genoma de referência, transcriptomas e \ngenomas populacionais. Realizar inferências de genética de populações e genômica \ncomparativa. Escrever relatórios e artigos científicos referentes às análises \nrealizadas. \n \n \nLeia-se: \n \nProjeto: Plantomics: Ferramentas ômicas aplicadas à conservação e manejo \nde plantas endêmicas e ameaçadas \n \nBOLSA 3 \nModalidade: Treinamento Técnico V (TT-V) \nValor: R$ 9.320,00 \nDuração: 12 meses \nRegime: Remoto \nVagas: 1 \nSupervisor: Sibelle Torres Vilaca\n\n[Página 6]\nRequisitos Obrigatórios: Experiência na área de Bioinformática; Familiaridade com \nanálise \nde \ndados \ngenômicos; \nExperiência \nem \nambientes \nGNU/Linux e uso de servidores HPC; Familiaridade com linguagens de programaçã\no (R, Python, etc); Capacidade de trabalhar em um ambiente interdisciplinar e \ncolaborativo, bem como a capacidade de discutir questões e fornecer soluções para \ncientistas com diferentes formações; Excelente habilidade de comunicação verbal e \nescrita científica em português e inglês. \n \nRequisitos Desejáveis: Experiência com dados genômicos long-reads (PacBio e \nNanopore) e short reads (Illumina); Experiência com montagem e curadoria de \ngenomas de plantas com dados Illumina, Hi-C, PacBio e Nanopore; Experiência na \nconstrução e/ou manutenção de workflows de análises bioinformáticas; Experiência \ncom análises de genômica comparativa. Residir em Belém com idas esporádicas ao \nITV é um diferencial. \nAtividades e responsabilidades: Montagem de genomas a nível cromossômico. \nConduzir análises e interpretar dados de genoma de referência, transcriptomas e \ngenomas populacionais. Realizar inferências de genética de populações e genômica \ncomparativa. Escrever relatórios e artigos científicos referentes às análises \nrealizadas.\n\n[Página 7]\nRETIFICAÇÂO 06 do EDITAL nº 03/2025 – ITV DS \n \nOnde se lê: \n \n \nProjeto: Biodiversidade 4.0 \n BOLSA 9 \nModalidade: Treinamento Técnico IV-A (TT-IV-A) \nValor: R$ 7.080,00 \nDuração: 12 meses \nRegime: Presencial \nVagas: 1 \nSupervisor: Juliana Galaschi Teixeira \nRequisitos Obrigatórios: Mestrado ou doutorado em biologia, ecologia ou áreas afins, com \nexperiência em estudos entomológicos e coleta e triagem de invertebrados; disponibilidade \npara viajar para áreas remotas na Amazônia pelo menos três vezes por ano. \nRequisitos Desejáveis: Experiência com uso de armadilha Malaise para coleta de \ninvertebrados, triagem e classificação de material em laboratório; experiência da redação de \nrelatórios técnicos. \nAtividades e responsabilidades: Coleta e análise de dados de invertebrados principalmente \nprovenientes do módulo RAPELD da Serra do Tarzan e das cavidades da FLONA de Carajás;\ncolaboração em relatórios técnicos, artigos científicos e outros produtos de divulgação \ncientífica, principalmente provenientes da Serra do Tarzan e das cavidades da FLONA de \nCarajás; eventuais participações em expedições de coleta de dados em campo. \n \nLeia-se: \n \nProjeto: Biodiversidade 4.0 \nBOLSA 9 \nModalidade: Treinamento Técnico IV-A (TT-IV-A) \nValor: R$ 7.080,00 \nDuração: 12 meses \nRegime: Presencial \nVagas: 1 \nSupervisor: Juliana Galaschi Teixeira \nRequisitos Obrigatórios: Mestrado em biologia, ecologia ou áreas afins, com experiência \nem estudos entomológicos e coleta e triagem de invertebrados aquáticos e polinizadores;\ndisponibilidade para viajar para áreas remotas na Amazônia pelo menos três vezes por ano. \nRequisitos Desejáveis: Experiência com uso de armadilha Malaise para coleta de \ninvertebrados, triagem e classificação de material em laboratório; experiência da redação de \nrelatórios técnicos. Atividades e responsabilidades: Coleta e análise de dados de \ninvertebrados principalmente provenientes do módulo RAPELD da Serra do Tarzan e das \ncavidades da FLONA de Carajás; colaboração em relatórios técnicos, artigos científicos e \noutros produtos de divulgação científica, principalmente provenientes da Serra do Tarzan e \ndas cavidades da FLONA de Carajás; eventuais participações em expedições de coleta de \ndados em campo.\n\n[Página 8]\nRequisitos Desejáveis: Experiência com uso de armadilha Malaise para coleta de \ninvertebrados, triagem e classificação de material em laboratório; experiência da redação de \nrelatórios técnicos. \nAtividades e responsabilidades: da Serra do Tarzan e das cavidades da FLONA de Carajás; \ncolaboração em relatórios técnicos, artigos científicos e outros produtos de divulgação \ncientífica, principalmente provenientes da Serra do Tarzan e das cavidades da FLONA de \nCarajás; eventuais participações em expedições de coleta de dados em campo."
+}

@@ -1,0 +1,1173 @@
+{
+  "id": 3430,
+  "entity": "FEST",
+  "year": "2025",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "INDEFINIDO",
+  "status_window": "HISTORICO_2025",
+  "score": 39.8,
+  "title": "ANEXO-I_-Disponibilidade-das-Bolsas_JBRJ.pdf",
+  "filename": "ANEXO-I_-Disponibilidade-das-Bolsas_JBRJ.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FEST/2025/ANEXO-I_-Disponibilidade-das-Bolsas_JBRJ.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:20",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 6500.0,
+    "max_value_formatted": "R$ 6.500,00",
+    "all_values_mentioned": [
+      "R$ 6.500,00",
+      "R$ 5.250,00"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "2025",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "[Página 1]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.gefterrestre@funbio.org.br \n \n \n \nANEXO I \nDISPONIBILIDADE DAS BOLSAS \n \nVAGA \nQUANT. \nVIGÊNCIA \nESTIMADA \nLOCAL DE \nATUAÇÃO \nCARGA \nHORÁRIA* \nREQUISITO E ATIVIDADES PREVISTAS \nBolsa - Desenvolvimento Científico aplicado à Conservação da Flora e Funga Nacional – DC-B – Valor R$ 6.500,00 \nCoordenação de Projetos de Estratégias para a Conservação de Espécies Ameaçadas de Extinção (COESC) \n \n \n \n \n \n \n \n \n \n \nDC-B \nCNCFlora/COESC- A \n \n \n \n \n \n \n \n \n \n \n1 \n \n \n \n \n \n \n \n \n \n \n14 meses \n \n \n \n \n \n \n \n \n \nRio de \nJaneiro/RJ \n \n \n \n \n \n \n \n \n \n \n40 horas \nsemanais \n(presencial) \nObjetivo relacionado ao Projeto de Pesquisa: Apoiar todo o processo de comunicação e divulgação científica relacionado às \nestratégias voltadas à conservação e recuperação de espécies da flora e funga brasileira ameaçadas de extinção (Plano de Ação \nNacional, Plano de Redução de Impactos sobre a Biodiversidade, Áreas Prioritárias) nos biomas Caatinga, Pampa e Pantanal, \njunto à Coordenação de Projetos de Estratégias para a Conservação de Espécies Ameaçadas de Extinção (COESC), através do \nCentro Nacional de Cons",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "",
+          "",
+          "VIGÊNCIA",
+          "LOCAL DE",
+          "CARGA",
+          ""
+        ],
+        [
+          "VAGA",
+          "QUANT.",
+          "",
+          "",
+          "",
+          "REQUISITO E ATIVIDADES PREVISTAS"
+        ],
+        [
+          "",
+          "",
+          "ESTIMADA",
+          "ATUAÇÃO",
+          "HORÁRIA*",
+          ""
+        ],
+        [
+          "Bolsa - Desenvolvimento Científico aplicado à Conservação da Flora e Funga Nacional – DC-B – Valor R$ 6.500,00",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Coordenação de Projetos de Estratégias para a Conservação de Espécies Ameaçadas de Extinção (COESC)",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Objetivo relacionado ao Projeto de Pesquisa: Apoiar todo o processo de comunicação e divulgação científica relacionado às"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "estratégias voltadas à conservação e recuperação de espécies da flora e funga brasileira ameaçadas de extinção (Plano de Ação"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Nacional, Plano de Redução de Impactos sobre a Biodiversidade, Áreas Prioritárias) nos biomas Caatinga, Pampa e Pantanal,"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "junto à Coordenação de Projetos de Estratégias para a Conservação de Espécies Ameaçadas de Extinção (COESC), através do"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Centro Nacional de Conservação da Flora do Instituto de Pesquisas Jardim Botânico do Rio de Janeiro (CNCFlora/JBRJ), na sede"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "do JBRJ no Rio de Janeiro/RJ."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Qualificação mínima exigida e requisitos da vaga: Formação superior completa em Comunicação Social, Jornalismo ou"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "área afim, e a experiência comprovada em jornalismo científico, divulgação científica e ambiental, design e gerenciamento de"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "mídias sociais será considerada um diferencial. Conhecimento em inglês: comunicação oral, leitura e escrita. Disponibilidade"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "para viagens relativas ao trabalho."
+        ],
+        [
+          "DC-B",
+          "1",
+          "14 meses",
+          "Rio de",
+          "40 horas",
+          "Atividades previstas:"
+        ],
+        [
+          "CNCFlora/COESC- A",
+          "",
+          "",
+          "Janeiro/RJ",
+          "semanais",
+          "1) Realizar pesquisas para identificar públicos estratégicos, coletar informações, produzir conteúdo e embasar as"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "(presencial)",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "campanhas e estratégias de comunicação."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "2) Produzir materiais para divulgação (boletins informativos, releases, relatórios, vídeos, entre outros), educomunicação"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "e sensibilização sobre as estratégias voltadas à conservação e recuperação de espécies da flora e funga brasileira"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "ameaçadas de extinção."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "3) Produzir materiais visuais personalizados, templates e elementos gráficos com a aplicação da identidade visual dos PANs"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "e CNCFlora/JBRJ, que facilitem a produção de conteúdos consistentes e atrativos."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "4) Produzir conteúdo multimídia, textos, artes visuais, vídeos e materiais digitais para redes sociais, site e boletins"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "informativos relacionados aos PANs e CNCFlora/JBRJ, seguindo as diretrizes institucionais."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "5) Planejar e desenvolver campanhas de divulgação e comunicação, apoiar o gerenciamento de conteúdo e"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "canais/plataformas institucionais."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "6) Monitorar indicadores de desempenho e engajamento nas mídias e redes sociais, implementar ajustes de rota quando"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "necessários, produzir relatórios detalhados sobre o desempenho das campanhas e alcance das ações."
+        ],
+        [
+          "Bolsa - Desenvolvimento Científico aplicado à Conservação da Flora e Funga Nacional – DC-C – Valor R$ 5.250,00",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Coordenação de Projetos de Estratégias para a Conservação de Espécies Ameaçadas de Extinção (COESC)",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Objetivo relacionado ao Projeto de Pesquisa: Apoiar todo o processo de elaboração, implementação e monitoramento de"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "estratégias voltadas à conservação e recuperação de espécies da flora e funga brasileira ameaçadas de extinção (Plano de Ação"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Nacional, Plano de Redução de Impactos sobre a Biodiversidade, Áreas Prioritárias) nos biomas Caatinga, Pampa e Pantanal,"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "junto à Coordenação de Projetos de Estratégias para a Conservação de Espécies Ameaçadas de Extinção (COESC), através do"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Centro Nacional de Conservação da Flora do Instituto de Pesquisas Jardim Botânico do Rio de Janeiro (CNCFlora/JBRJ), na sede"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "do JBRJ no Rio de Janeiro/RJ."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Qualificação mínima exigida e requisitos da vaga: Formação superior completa em Ciências Biológicas, Geografia ou área"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "afim, com Mestrado e/ou Doutorado concluído na área de Ecologia, Biodiversidade, Bioinformática ou compatível com a"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "experiência pretendida para a vaga. Experiência (tempo e relevância) e conhecimento: em planejamento sistemático para a"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "conservação, linguagem e ambiente R, sistemas de informação geográfica (SIG), gerenciamento de banco de dados e/ou"
+        ],
+        [
+          "DC-C",
+          "1",
+          "14 meses",
+          "Rio de",
+          "40 horas",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "análises estatísticas/ecológicas será considerada um diferencial. Conhecimento em inglês: comunicação oral, leitura e escrita."
+        ],
+        [
+          "CNCFlora/COESC- B",
+          "",
+          "",
+          "Janeiro/RJ",
+          "semanais",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Disponibilidade para viagens relativas ao trabalho."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "(presencial)",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Atividades previstas:"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "1) Levantar, sistematizar e analisar dados e informações sobre as espécies da flora e funga brasileira ameaçadas de"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "extinção para o desenvolvimento de estratégias voltadas à conservação e recuperação (Plano de Ação Nacional, Plano"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "de Redução de Impactos sobre a Biodiversidade, Áreas Prioritárias)."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "2) Organizar e estruturar para disponibilizar dados científicos produzidos no Portal de Dados do JBRJ."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "3) Levantar, preparar, organizar e analisar dados espacializados e informações para análise de priorização espacial no"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "software Zonation."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "4) Planejar, elaborar e definir critérios, pesos e métodos para análise de priorização espacial aplicada à conservação e"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "recuperação de espécies e ambientes."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "5) Executar análise de priorização, identificação e mapeamento de áreas chaves/prioritárias para o planejamento"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "espacial e de conservação/recuperação de espécies e ambientes."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "6) Gerar e espacializar dados e informações de biodiversidade."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "7) Produzir materiais para divulgação (livros, capítulos, sumários executivos, manuscritos, boletins informativos,"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "releases, relatórios, vídeos, entre outros) de estratégias voltadas à conservação e recuperação (Planos de Ação"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Nacional e Áreas Prioritárias) de espécies da flora e funga brasileira ameaçadas de extinção."
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "9) Auxiliar na organização, logística, mobilização, facilitação e relatoria de oficinas e reuniões."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "10) Promover e implementar ações de conservação e recuperação para espécies da flora e funga brasileira ameaçadas de"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "extinção."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "11) Auxiliar na identificação e elaboração de projetos/propostas para solicitação de subsídio e recursos financeiros para"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "a execução das ações de conservação e recuperação para as espécies da flora e funga brasileira ameaçada de extinção."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "12) Participar de congressos nacionais, simpósios, palestras, reuniões e demais eventos técnico-científicos, representando"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "o JBRJ."
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "",
+          "",
+          "VIGÊNCIA",
+          "LOCAL DE",
+          "CARGA",
+          ""
+        ],
+        [
+          "VAGA",
+          "QUANT.",
+          "",
+          "",
+          "",
+          "REQUISITO E ATIVIDADES PREVISTAS"
+        ],
+        [
+          "",
+          "",
+          "ESTIMADA",
+          "ATUAÇÃO",
+          "HORÁRIA*",
+          ""
+        ],
+        [
+          "Bolsa - Desenvolvimento Científico aplicado à Conservação da Flora e Funga Nacional – DC-B – Valor R$ 6.500,00",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Coordenação de Projetos de Avaliação do Estado de Conservação de Espécies da Flora e Funga (COAC)",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Objetivo relacionado ao Projeto de Pesquisa: Atuar na gestão técnica de dados e na produção de conteúdos técnico-científicos"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "de alta qualidade voltados à conservação da flora e funga brasileira, com foco nos biomas Caatinga, Pampa e Pantanal. As"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "atividades incluem a elaboração e coordenação de artigos científicos, capítulos de livros, listas florísticas de Unidades de"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Conservação visitadas no âmbito do projeto, relatórios e publicações como Livros Vermelhos e data papers. O trabalho será"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "realizado em estreita colaboração com a Coordenação de Projetos de Avaliação do Estado de Conservação de Espécies da Flora"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "e Funga (COAC), no âmbito do Centro Nacional de Conservação da Flora do Instituto de Pesquisas Jardim Botânico do Rio de"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Janeiro (CNCFlora/JBRJ), com base no Rio de Janeiro/RJ."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Qualificação mínima exigida e requisitos da vaga:"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Doutorado concluído em Ciências Biológicas, Botânica, Ecologia, com foco em Taxonomia, Sistemática, Ecologia Vegetal,"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Conservação da Biodiversidade, Biogeografia ou áreas correlatas. Experiência comprovada na publicação de mais de 10"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "artigos científicos nos últimos 3 (três) anos em periódicos indexados (preferencialmente com fator de impacto), além de"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "capítulos de livros técnico-científicos na área de conservação vegetal. Liderança ou participação em listas florísticas de"
+        ],
+        [
+          "DC-B",
+          "1",
+          "14 meses",
+          "Rio de",
+          "40 horas",
+          "Unidades de Conservação publicadas em catálogos ou revistas especializadas. Domínio na gestão de bases de dados"
+        ],
+        [
+          "CNCFlora/COAC- A",
+          "",
+          "",
+          "Janeiro/RJ",
+          "semanais",
+          "biológicos, SIGs (Sistemas de Informação Geográfica), georreferenciamento e curadoria taxonômica. Conhecimento"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "(presencial)",
+          "comprovado das metodologias de avaliação de risco de extinção da IUCN. Proficiência comprovada em inglês (leitura, escrita"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "e comunicação oral). Disponibilidade para viagens técnicas e participação em expedições científicas."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Atividades previstas:"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "1) Liderar a sistematização e análise crítica de dados sobre a flora brasileira, especialmente em relação à sua conservação,"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "em conjunto com as equipes de especialistas e analistas."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "2) Elaborar e revisar artigos científicos em periódicos indexados, capítulos de livros técnicos e publicações institucionais"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "(Livros Vermelhos, listas florísticas, sumários executivos, data papers)."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "3) Garantir a curadoria e integridade dos dados publicados em sistemas institucionais como o PROFLORA e o Portal de"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Dados do JBRJ."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "4) Articular-se com taxonomistas, ecólogos e demais especialistas para validar cientificamente os conteúdos produzidos."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "5) Participar ativamente da elaboração de relatórios técnico-científicos, com ênfase em análises de resultados e impactos."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "6) Planejar, orientar e revisar produtos de comunicação científica e técnica voltados a públicos especializados e gestores"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "ambientais."
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "9) Analisar e orientar a obtenção, sistematização e interpretação de dados e informações biológicas, ecológicas,"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "biogeográficas, genéticas, vetores de pressão, usos e ações de conservação voltadas às espécies da flora brasileira, com"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "foco em subsidiar tomadas de decisão no processo de avaliação de risco de extinção."
+        ],
+        [
+          "Bolsa - Desenvolvimento Científico aplicado à Conservação da Flora e Funga Nacional – DC-C – Valor R$ 5.250,00",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Coordenação de Projetos de Avaliação do Estado de Conservação de Espécies da Flora e Funga (COAC)",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Objetivo relacionado ao Projeto de Pesquisa: Apoiar todo o processo de avaliação do estado de conservação e detecção de"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "risco de extinção de espécies da flora e funga brasileira nos biomas Caatinga, Pampa e Pantanal, junto à Coordenação de"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Projeto de Avaliação do Estado de Conservação de Espécies da Flora e Funga (COAC), através do Centro Nacional de"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Conservação da Flora do Instituto de Pesquisas Jardim Botânico do Rio de Janeiro (CNCFlora/JBRJ), na sede do JBRJ no Rio de"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Janeiro/RJ."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Qualificação mínima exigida e requisitos da vaga: Formação superior completa em Ciências Biológicas, Ecologia, Engenharia"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Florestal ou áreas afins, com Mestrado (concluído ou em andamento) e/ou Doutorado (concluído ou em andamento) na área"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "de Botânica (Taxonomia, Sistemática) e/ou Ecologia (Ecologia Vegetal, Conservação, Evolução, Recursos Naturais),"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Biodiversidade, Bioinformática e/ou de Engenharia Florestal (Conservação da Natureza) ou expriência comprovada compatível"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "com a vaga. Experiência (tempo e relevância) e conhecimento: em conservação de plantas, métodos de avaliação de risco de"
+        ],
+        [
+          "DC-C",
+          "2",
+          "14 meses",
+          "Rio de",
+          "40 horas",
+          "extinção de espécies, biologia vegetal, ecologia vegetal, biogeografia, georreferenciamento e sistemas de informação"
+        ],
+        [
+          "CNCFlora/COAC- A",
+          "",
+          "",
+          "Janeiro/RJ",
+          "semanais",
+          "geográfica (SIG). Conhecimento em inglês: comunicação oral, leitura e escrita. Disponibilidade para viagens e expedições de"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "(presencial)",
+          "campo relativas ao trabalho."
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Atividades previstas:"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "1) Levantar, sistematizar e analisar dados e informações biológicas, ecológicas, biogeográficas, genéticas, vetores de"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "pressão, usos e ações de conservação para as espécies da flora e funga brasileira, para subsidiar avaliações de risco"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "de extinção;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "2) Georreferenciar espécimes de Coleções Científicas para Avaliação de Risco de Extinção;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "3) Cadastrar dados e informações científicas sobre os táxons da flora e funga brasileira, informações biológicas e"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "vetores de pressão no sistema PROFLORA;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "4) Organizar, estruturar e disponibilizar dados científicos produzidos no Portal de Dados do Instituto de Pesquisas"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Jardim Botânico do Rio de Janeiro;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "5) Articular junto aos especialistas (taxonomistas) e atores-chave, a validação de dados e informações utilizadas no"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "processo de avaliação do risco de extinção da flora e funga brasileira;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "6) Produzir documentos, relatórios técnico-científicos e sínteses sobre o processo de avaliação e estado de"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "conservação das espécies ameaçadas de extinção e seus ambientes;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "7) Produzir materiais para divulgação (livros, capítulos, artigos científicos, sumários executivos, boletins informativos,"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "releases, relatórios, infográficos, vídeos) sobre a conservação da flora e funga brasileira, através de uma rede de"
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "brasileira;"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "9) Planejar, produzir materiais e conteúdo e realizar comunicação/capacitação relacionadas ao processo de avaliação"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "do estado de conservação, para os diferentes públicos, incluindo o monitoramento, análise e comunicação dos"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "resultados."
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.gefterrestre@funbio.org.br \n \n \n \nANEXO I \nDISPONIBILIDADE DAS BOLSAS \n \nVAGA \nQUANT. \nVIGÊNCIA \nESTIMADA \nLOCAL DE \nATUAÇÃO \nCARGA \nHORÁRIA* \nREQUISITO E ATIVIDADES PREVISTAS \nBolsa - Desenvolvimento Científico aplicado à Conservação da Flora e Funga Nacional – DC-B – Valor R$ 6.500,00 \nCoordenação de Projetos de Estratégias para a Conservação de Espécies Ameaçadas de Extinção (COESC) \n \n \n \n \n \n \n \n \n \n \nDC-B \nCNCFlora/COESC- A \n \n \n \n \n \n \n \n \n \n \n1 \n \n \n \n \n \n \n \n \n \n \n14 meses \n \n \n \n \n \n \n \n \n \nRio de \nJaneiro/RJ \n \n \n \n \n \n \n \n \n \n \n40 horas \nsemanais \n(presencial) \nObjetivo relacionado ao Projeto de Pesquisa: Apoiar todo o processo de comunicação e divulgação científica relacionado às \nestratégias voltadas à conservação e recuperação de espécies da flora e funga brasileira ameaçadas de extinção (Plano de Ação \nNacional, Plano de Redução de Impactos sobre a Biodiversidade, Áreas Prioritárias) nos biomas Caatinga, Pampa e Pantanal, \njunto à Coordenação de Projetos de Estratégias para a Conservação de Espécies Ameaçadas de Extinção (COESC), através do \nCentro Nacional de Conservação da Flora do Instituto de Pesquisas Jardim Botânico do Rio de Janeiro (CNCFlora/JBRJ), na sede \ndo JBRJ no Rio de Janeiro/RJ. \nQualificação mínima exigida e requisitos da vaga: Formação superior completa em Comunicação Social, Jornalismo ou \nárea afim, e a experiência comprovada em jornalismo científico, divulgação científica e ambiental, design e gerenciamento de \nmídias sociais será considerada um diferencial. Conhecimento em inglês: comunicação oral, leitura e escrita. Disponibilidade \npara viagens relativas ao trabalho. \nAtividades previstas: \n1) Realizar pesquisas para identificar públicos estratégicos, coletar informações, produzir conteúdo e embasar as \ncampanhas e estratégias de comunicação. \n2) Produzir materiais para divulgação (boletins informativos, releases, relatórios, vídeos, entre outros), educomunicação \ne sensibilização sobre as estratégias voltadas à conservação e recuperação de espécies da flora e funga brasileira \nameaçadas de extinção. \n3) Produzir materiais visuais personalizados, templates e elementos gráficos com a aplicação da identidade visual dos PANs \ne CNCFlora/JBRJ, que facilitem a produção de conteúdos consistentes e atrativos. \n4) Produzir conteúdo multimídia, textos, artes visuais, vídeos e materiais digitais para redes sociais, site e boletins \ninformativos relacionados aos PANs e CNCFlora/JBRJ, seguindo as diretrizes institucionais. \n5) Planejar e desenvolver campanhas de divulgação e comunicação, apoiar o gerenciamento de conteúdo e \ncanais/plataformas institucionais. \n6) Monitorar indicadores de desempenho e engajamento nas mídias e redes sociais, implementar ajustes de rota quando\n\n[Página 2]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.gefterrestre@funbio.org.br \n \n \nnecessários, produzir relatórios detalhados sobre o desempenho das campanhas e alcance das ações. \nBolsa - Desenvolvimento Científico aplicado à Conservação da Flora e Funga Nacional – DC-C – Valor R$ 5.250,00 \nCoordenação de Projetos de Estratégias para a Conservação de Espécies Ameaçadas de Extinção (COESC) \n \n \n \n \n \n \n \n \n \n \nDC-C \nCNCFlora/COESC- B \n \n \n \n \n \n \n \n \n \n \n1 \n \n \n \n \n \n \n \n \n \n \n14 meses \n \n \n \n \n \n \n \n \n \nRio de \nJaneiro/RJ \n \n \n \n \n \n \n \n \n \n \n40 horas \nsemanais \n(presencial) \nObjetivo relacionado ao Projeto de Pesquisa: Apoiar todo o processo de elaboração, implementação e monitoramento de \nestratégias voltadas à conservação e recuperação de espécies da flora e funga brasileira ameaçadas de extinção (Plano de Ação \nNacional, Plano de Redução de Impactos sobre a Biodiversidade, Áreas Prioritárias) nos biomas Caatinga, Pampa e Pantanal, \njunto à Coordenação de Projetos de Estratégias para a Conservação de Espécies Ameaçadas de Extinção (COESC), através do \nCentro Nacional de Conservação da Flora do Instituto de Pesquisas Jardim Botânico do Rio de Janeiro (CNCFlora/JBRJ), na sede \ndo JBRJ no Rio de Janeiro/RJ. \nQualificação mínima exigida e requisitos da vaga: Formação superior completa em Ciências Biológicas, Geografia ou área \nafim, com Mestrado e/ou Doutorado concluído na área de Ecologia, Biodiversidade, Bioinformática ou compatível com a \nexperiência pretendida para a vaga. Experiência (tempo e relevância) e conhecimento: em planejamento sistemático para a \nconservação, linguagem e ambiente R, sistemas de informação geográfica (SIG), gerenciamento de banco de dados e/ou \nanálises estatísticas/ecológicas será considerada um diferencial. Conhecimento em inglês: comunicação oral, leitura e escrita. \nDisponibilidade para viagens relativas ao trabalho. \nAtividades previstas: \n1) Levantar, sistematizar e analisar dados e informações sobre as espécies da flora e funga brasileira ameaçadas de \nextinção para o desenvolvimento de estratégias voltadas à conservação e recuperação (Plano de Ação Nacional, Plano \nde Redução de Impactos sobre a Biodiversidade, Áreas Prioritárias). \n2) Organizar e estruturar para disponibilizar dados científicos produzidos no Portal de Dados do JBRJ. \n3) Levantar, preparar, organizar e analisar dados espacializados e informações para análise de priorização espacial no \nsoftware Zonation. \n4) Planejar, elaborar e definir critérios, pesos e métodos para análise de priorização espacial aplicada à conservação e \nrecuperação de espécies e ambientes. \n5) Executar análise de priorização, identificação e mapeamento de áreas chaves/prioritárias para o planejamento \nespacial e de conservação/recuperação de espécies e ambientes. \n6) Gerar e espacializar dados e informações de biodiversidade. \n7) Produzir materiais para divulgação (livros, capítulos, sumários executivos, manuscritos, boletins informativos, \nreleases, relatórios, vídeos, entre outros) de estratégias voltadas à conservação e recuperação (Planos de Ação \nNacional e Áreas Prioritárias) de espécies da flora e funga brasileira ameaçadas de extinção. \n8) Articular junto aos órgãos de governo, universidades, empresas, entidades da sociedade civil, nas esferas federal, \nestadual e municipal, a implementação de estratégias voltadas à conservação e recuperação de espécies da flora e \nfunga brasileira ameaçadas de extinção.\n\n[Página 3]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.gefterrestre@funbio.org.br \n \n \n9) Auxiliar na organização, logística, mobilização, facilitação e relatoria de oficinas e reuniões. \n10) Promover e implementar ações de conservação e recuperação para espécies da flora e funga brasileira ameaçadas de \nextinção. \n11) Auxiliar na identificação e elaboração de projetos/propostas para solicitação de subsídio e recursos financeiros para \na execução das ações de conservação e recuperação para as espécies da flora e funga brasileira ameaçada de extinção. \n12) Participar de congressos nacionais, simpósios, palestras, reuniões e demais eventos técnico-científicos, representando \no JBRJ.\n\n[Página 4]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.gefterrestre@funbio.org.br \n \n \n \nVAGA \nQUANT. \nVIGÊNCIA \nESTIMADA \nLOCAL DE \nATUAÇÃO \nCARGA \nHORÁRIA* \nREQUISITO E ATIVIDADES PREVISTAS \nBolsa - Desenvolvimento Científico aplicado à Conservação da Flora e Funga Nacional – DC-B – Valor R$ 6.500,00 \nCoordenação de Projetos de Avaliação do Estado de Conservação de Espécies da Flora e Funga (COAC) \n \n \n \n \n \n \n \n \n \n \n \n \nDC-B \nCNCFlora/COAC- A \n \n \n \n \n \n \n \n \n \n \n \n \n1 \n \n \n \n \n \n \n \n \n \n \n \n \n14 meses \n \n \n \n \n \n \n \n \n \n \n \n \nRio de \nJaneiro/RJ \n \n \n \n \n \n \n \n \n \n \n \n \n40 horas \nsemanais \n(presencial) \nObjetivo relacionado ao Projeto de Pesquisa: Atuar na gestão técnica de dados e na produção de conteúdos técnico-científicos \nde alta qualidade voltados à conservação da flora e funga brasileira, com foco nos biomas Caatinga, Pampa e Pantanal. As \natividades incluem a elaboração e coordenação de artigos científicos, capítulos de livros, listas florísticas de Unidades de \nConservação visitadas no âmbito do projeto, relatórios e publicações como Livros Vermelhos e data papers. O trabalho será \nrealizado em estreita colaboração com a Coordenação de Projetos de Avaliação do Estado de Conservação de Espécies da Flora \ne Funga (COAC), no âmbito do Centro Nacional de Conservação da Flora do Instituto de Pesquisas Jardim Botânico do Rio de \nJaneiro (CNCFlora/JBRJ), com base no Rio de Janeiro/RJ. \nQualificação mínima exigida e requisitos da vaga: \nDoutorado concluído em Ciências Biológicas, Botânica, Ecologia, com foco em Taxonomia, Sistemática, Ecologia Vegetal, \nConservação da Biodiversidade, Biogeografia ou áreas correlatas. Experiência comprovada na publicação de mais de 10 \nartigos científicos nos últimos 3 (três) anos em periódicos indexados (preferencialmente com fator de impacto), além de \ncapítulos de livros técnico-científicos na área de conservação vegetal. Liderança ou participação em listas florísticas de \nUnidades de Conservação publicadas em catálogos ou revistas especializadas. Domínio na gestão de bases de dados \nbiológicos, SIGs (Sistemas de Informação Geográfica), georreferenciamento e curadoria taxonômica. Conhecimento \ncomprovado das metodologias de avaliação de risco de extinção da IUCN. Proficiência comprovada em inglês (leitura, escrita \ne comunicação oral). Disponibilidade para viagens técnicas e participação em expedições científicas. \n \nAtividades previstas: \n \n1) Liderar a sistematização e análise crítica de dados sobre a flora brasileira, especialmente em relação à sua conservação, \nem conjunto com as equipes de especialistas e analistas. \n2) Elaborar e revisar artigos científicos em periódicos indexados, capítulos de livros técnicos e publicações institucionais \n(Livros Vermelhos, listas florísticas, sumários executivos, data papers). \n3) Garantir a curadoria e integridade dos dados publicados em sistemas institucionais como o PROFLORA e o Portal de \nDados do JBRJ. \n4) Articular-se com taxonomistas, ecólogos e demais especialistas para validar cientificamente os conteúdos produzidos. \n5) Participar ativamente da elaboração de relatórios técnico-científicos, com ênfase em análises de resultados e impactos. \n6) Planejar, orientar e revisar produtos de comunicação científica e técnica voltados a públicos especializados e gestores \nambientais. \n7) Apoiar a formulação de projetos de pesquisa, editais e propostas de financiamento para ampliação das ações de \nconservação da flora brasileira. \n8) Representar a equipe técnica em seminários, eventos acadêmicos e reuniões com instituições parceiras.\n\n[Página 5]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.gefterrestre@funbio.org.br \n \n \n9) Analisar e orientar a obtenção, sistematização e interpretação de dados e informações biológicas, ecológicas, \nbiogeográficas, genéticas, vetores de pressão, usos e ações de conservação voltadas às espécies da flora brasileira, com \nfoco em subsidiar tomadas de decisão no processo de avaliação de risco de extinção. \nBolsa - Desenvolvimento Científico aplicado à Conservação da Flora e Funga Nacional – DC-C – Valor R$ 5.250,00 \nCoordenação de Projetos de Avaliação do Estado de Conservação de Espécies da Flora e Funga (COAC) \n \n \n \n \n \n \n \n \n \n \nDC-C \nCNCFlora/COAC- A \n \n \n \n \n \n \n \n \n \n \n2 \n \n \n \n \n \n \n \n \n \n \n14 meses \n \n \n \n \n \n \n \n \n \n \nRio de \nJaneiro/RJ \n \n \n \n \n \n \n \n \n \n \n40 horas \nsemanais \n(presencial) \nObjetivo relacionado ao Projeto de Pesquisa: Apoiar todo o processo de avaliação do estado de conservação e detecção de \nrisco de extinção de espécies da flora e funga brasileira nos biomas Caatinga, Pampa e Pantanal, junto à Coordenação de \nProjeto de Avaliação do Estado de Conservação de Espécies da Flora e Funga (COAC), através do Centro Nacional de \nConservação da Flora do Instituto de Pesquisas Jardim Botânico do Rio de Janeiro (CNCFlora/JBRJ), na sede do JBRJ no Rio de \nJaneiro/RJ. \nQualificação mínima exigida e requisitos da vaga: Formação superior completa em Ciências Biológicas, Ecologia, Engenharia \nFlorestal ou áreas afins, com Mestrado (concluído ou em andamento) e/ou Doutorado (concluído ou em andamento) na área \nde Botânica (Taxonomia, Sistemática) e/ou Ecologia (Ecologia Vegetal, Conservação, Evolução, Recursos Naturais), \nBiodiversidade, Bioinformática e/ou de Engenharia Florestal (Conservação da Natureza) ou expriência comprovada compatível \ncom a vaga. Experiência (tempo e relevância) e conhecimento: em conservação de plantas, métodos de avaliação de risco de \nextinção de espécies, biologia vegetal, ecologia vegetal, biogeografia, georreferenciamento e sistemas de informação \ngeográfica (SIG). Conhecimento em inglês: comunicação oral, leitura e escrita. Disponibilidade para viagens e expedições de \ncampo relativas ao trabalho. \n \nAtividades previstas: \n \n1) Levantar, sistematizar e analisar dados e informações biológicas, ecológicas, biogeográficas, genéticas, vetores de \npressão, usos e ações de conservação para as espécies da flora e funga brasileira, para subsidiar avaliações de risco \nde extinção; \n2) Georreferenciar espécimes de Coleções Científicas para Avaliação de Risco de Extinção; \n3) Cadastrar dados e informações científicas sobre os táxons da flora e funga brasileira, informações biológicas e \nvetores de pressão no sistema PROFLORA; \n4) Organizar, estruturar e disponibilizar dados científicos produzidos no Portal de Dados do Instituto de Pesquisas \nJardim Botânico do Rio de Janeiro; \n5) Articular junto aos especialistas (taxonomistas) e atores-chave, a validação de dados e informações utilizadas no \nprocesso de avaliação do risco de extinção da flora e funga brasileira; \n6) Produzir documentos, relatórios técnico-científicos e sínteses sobre o processo de avaliação e estado de \nconservação das espécies ameaçadas de extinção e seus ambientes; \n7) Produzir materiais para divulgação (livros, capítulos, artigos científicos, sumários executivos, boletins informativos, \nreleases, relatórios, infográficos, vídeos) sobre a conservação da flora e funga brasileira, através de uma rede de \ncolaboradores; \n8) Auxiliar na identificação e elaboração de projetos e propostas para pedido de subsídio e recursos financeiros para a \nampliação e ganho de escala necessárias ao processo de detecção de risco de extinção de espécies da flora e funga\n\n[Página 6]\nDúvidas e perguntas relacionadas à esta Chamada podem ser encaminhadas para o e-mail bolsas.gefterrestre@funbio.org.br \n \n \nbrasileira; \n9) Planejar, produzir materiais e conteúdo e realizar comunicação/capacitação relacionadas ao processo de avaliação \ndo estado de conservação, para os diferentes públicos, incluindo o monitoramento, análise e comunicação dos \nresultados."
+}

@@ -1,0 +1,442 @@
+{
+  "id": 8081,
+  "entity": "IPE",
+  "year": "2024",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "INDEFINIDO",
+  "status_window": "HISTORICO_2024",
+  "score": 42.9,
+  "title": "IPÊ está com vaga para Analista Administrativo no LIS – Laboratório de Inteligência Socioambiental - Vaga LIS – Analista Administrativo",
+  "filename": "vaga_lis.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/IPE/2024/vaga_lis.pdf",
+  "source_url": "https://ipe.org.br/downloads/vaga_lis.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:31",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "2024",
+    "all_dates_mentioned": [
+      "01/04/2024",
+      "25/03/2024",
+      "29/03/2024"
+    ]
+  },
+  "sections": {
+    "objeto": "[Página 1]\nTERMO DE REFERÊNCIA Nº 03/2024 \nCONTRATAÇÃO DE ANALISTA ADMINISTRATIVO \n \nContratação de um analista administrativo para contribuir com atividades relativas \nà prestação de contas no IPÊ – Instituto de Pesquisas Ecológicas. \n \nResponsável: Alexandre Uezu \nCoordenador do Projeto \nNazaré Paulista - SP, 15 de março de 2024 \n \nO IPÊ – Instituto de Pesquisas Ecológicas vem divulgar o presente edital \npara seleção e contratação de Analista Administrativo, no âmbito do LIS - \nLaboratório de Inteligência Socioambiental. \n \n1. IPÊ - INSTITUTO DE PESQUISAS ECOLÓGICAS \n \nO IPÊ - Instituto de Pesquisas Ecológicas é uma organização brasileira sem \nfins lucrativos que trabalha pela conservação da biodiversidade do país, por \nmeio de ciência, educação e negócios sustentáveis. Fundado em 1992, tem \nsede em Nazaré Paulista (São Paulo), onde também fica o seu centro de \neducação, a ESCAS - Escola Superior de Conservação Ambiental e \nSustentabilidade.   \n   \nPara o IPÊ, a conservação da biodiversidade é central para a transformação \nsocioeconômica e o enfrentamento dos desafios climáticos. Nos biomas Mata \nAtlântica, Amazônia, Pantanal e Cerrado, realiza cerca de 30 projetos ao ano, \nalém",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "",
+          "TERMO DE REFERÊNCIA Nº 03/2024",
+          ""
+        ],
+        [
+          "",
+          "CONTRATAÇÃO DE ANALISTA ADMINISTRATIVO",
+          ""
+        ],
+        [
+          "",
+          "Contratação de um analista administrativo para contribuir com atividades relativas",
+          ""
+        ],
+        [
+          "",
+          "à prestação de contas no IPÊ – Instituto de Pesquisas Ecológicas.",
+          ""
+        ],
+        [
+          "",
+          "Responsável: Alexandre Uezu",
+          ""
+        ],
+        [
+          "",
+          "Coordenador do Projeto",
+          ""
+        ],
+        [
+          "Nazaré Paulista - SP, 15 de março de 2024",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "O IPÊ – Instituto de Pesquisas Ecológicas vem divulgar o presente edital"
+        ],
+        [
+          "",
+          "",
+          "para seleção e contratação de Analista Administrativo, no âmbito do LIS -"
+        ],
+        [
+          "",
+          "",
+          "Laboratório de Inteligência Socioambiental."
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "O IPÊ - Instituto de Pesquisas Ecológicas é uma organização brasileira sem"
+        ],
+        [
+          "fins lucrativos que trabalha pela conservação da biodiversidade do país, por"
+        ],
+        [
+          "meio de ciência, educação e negócios sustentáveis. Fundado em 1992, tem"
+        ],
+        [
+          "sede em Nazaré Paulista (São Paulo), onde também fica o seu centro de"
+        ],
+        [
+          "educação, a ESCAS - Escola Superior de Conservação Ambiental e"
+        ],
+        [
+          "Sustentabilidade."
+        ],
+        [
+          "Para o IPÊ, a conservação da biodiversidade é central para a transformação"
+        ],
+        [
+          "socioeconômica e o enfrentamento dos desafios climáticos. Nos biomas Mata"
+        ],
+        [
+          "Atlântica, Amazônia, Pantanal e Cerrado, realiza cerca de 30 projetos ao ano,"
+        ],
+        [
+          "além de trabalhos relacionados a Áreas Protegidas, Voluntariado para a"
+        ],
+        [
+          "Conservação e Pesquisa & Desenvolvimento. As ações do Instituto já foram"
+        ],
+        [
+          "reconhecidas por meio de 50 premiações nacionais e internacionais, entre elas"
+        ],
+        [
+          "o Whitley Awards, considerado o Oscar da conservação ambiental."
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "O IPÊ é responsável pelo plantio de mais de 7 milhões de árvores na Mata"
+        ],
+        [
+          "Atlântica, contribui diretamente para a conservação de seis espécies de fauna,"
+        ],
+        [
+          "realiza educação ambiental e capacitação para 15 mil pessoas por ano. Os"
+        ],
+        [
+          "projetos beneficiam mais de 200 famílias com ações sustentáveis,"
+        ],
+        [
+          "conhecimento sobre conservação socioambiental e geração de renda. A"
+        ],
+        [
+          "organização conta com parceiros de todos os setores e trabalha como"
+        ],
+        [
+          "articuladora em frentes que promovem o engajamento e o fortalecimento"
+        ],
+        [
+          "mútuo entre organizações socioambientais, iniciativa privada e instituições"
+        ],
+        [
+          "governamentais."
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Estamos buscando profissional que atue na área administrativa e que queira usar",
+          ""
+        ],
+        [
+          "suas habilidades para contribuir para o meio ambiente mais equilibrado, biodiverso",
+          ""
+        ],
+        [
+          "e sustentável, garantindo um planeta mais justo e saudável para as futuras",
+          ""
+        ],
+        [
+          "gerações. Os desafios administrativos no terceiro setor abrangem o contato com",
+          ""
+        ],
+        [
+          "diferentes financiadores (como, por exemplo, empresas, governos e doadores",
+          ""
+        ],
+        [
+          "internacionais) e envolve o aprendizado de diferentes processos de prestação de",
+          ""
+        ],
+        [
+          "contas, auxílio na aquisição de bens (de consumo e permanentes) e a",
+          ""
+        ],
+        [
+          "comunicação contínua com as equipes dos projetos. Dessa forma, buscamos",
+          ""
+        ],
+        [
+          "pessoas que se sintam motivadas a se desenvolver continuamente, num ambiente",
+          ""
+        ],
+        [
+          "cooperativo e participativo. Buscamos um profissional que se sinta bem em",
+          ""
+        ],
+        [
+          "trabalhar em equipe, tenha uma boa adaptação às oscilações das demandas do",
+          ""
+        ],
+        [
+          "trabalho, que seja firme com o planejamento e organização e que goste de propor",
+          ""
+        ],
+        [
+          "novas soluções aos desafios que aparecerem.",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Atividades previstas:"
+        ],
+        [
+          "O profissional deverá apoiar e/ou ser responsável pelas atividades de"
+        ],
+        [
+          "prestação de contas junto aos nossos financiadores, que exige atividades em"
+        ],
+        [
+          "paralelo, como:"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "a. Análise da documentação para reembolso de despesas"
+        ],
+        [
+          "de equipe de campo;"
+        ],
+        [
+          "b. Acompanhamento do andamento financeiro do projeto"
+        ],
+        [
+          "orçado x realizado;"
+        ],
+        [
+          "c. Elaboração de apresentações para o financiador do"
+        ],
+        [
+          "projeto com os principais indicadores de resultados"
+        ],
+        [
+          "financeiros;"
+        ],
+        [
+          "d. Conferência de notas fiscais;"
+        ],
+        [
+          "e. Organização das despesas;"
+        ],
+        [
+          "f. Contato direto com financiador para demais demandas"
+        ],
+        [
+          "que se fizerem necessárias;"
+        ],
+        [
+          "g. Contribuição na elaboração de dashboard e implantação"
+        ],
+        [
+          "de ferramenta de gestão de projetos para a equipe;"
+        ],
+        [
+          "h. Contribuição na formulação de material institucional;"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Contratação em regime CLT de profissional para atuar no administrativo no IPÊ –"
+        ],
+        [
+          "Instituto de Pesquisas Ecológicas em atividades de prestação de contas junto aos"
+        ],
+        [
+          "nossos financiadores e demais atividades relacionadas. Regime de trabalho híbrido"
+        ],
+        [
+          "(ao menos 1 vez por semana em Nazaré Paulista);"
+        ],
+        [
+          "Período da contratação: 16 meses"
+        ],
+        [
+          "A contratação se dará através de contrato de trabalho por tempo determinado pelo"
+        ],
+        [
+          "período de maio/2024 a agosto/2025 com possibilidade de prorrogação."
+        ],
+        [
+          "Local previsto para realização das atividades: modelo híbrido, com atividade"
+        ],
+        [
+          "presencial ao menos uma vez por semana na sede do IPÊ, em Nazaré Paulista"
+        ],
+        [
+          "(SP). Eventualmente esse profissional realizará viagens pelo Projeto."
+        ],
+        [
+          "Remuneração: a combinar"
+        ],
+        [
+          "Carga horária: 40 horas semanais, 8 horas diárias no horário de trabalho"
+        ],
+        [
+          "comercial."
+        ],
+        [
+          "4. INSUMOS NECESSÁRIOS"
+        ],
+        [
+          "O(a) profissional contratado(a) terá como insumo básico para o trabalho o acesso"
+        ],
+        [
+          "a documentos internos do IPÊ, aos sistemas (software) em operação,"
+        ],
+        [
+          "equipamentos e materiais necessários para o desenvolvimento de suas atividades."
+        ],
+        [
+          "5. COMO SE CANDIDATAR"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "Encaminhar currículo do profissional para rafaela.santana@ipe.org.br até às"
+        ],
+        [
+          "18:00 horas do dia 25 de março de 2024."
+        ],
+        [
+          "Assunto do email: Seleção Analista Administrativo"
+        ],
+        [
+          "Obs 1: Só deverão preencher o modelo de autodeclaração aqueles que se"
+        ],
+        [
+          "enquadrarem na listagem disposta no item 12 do presente edital."
+        ],
+        [
+          "Obs 2: Não será considerado o corpo do e-mail. Toda e qualquer informação"
+        ],
+        [
+          "requerida à seleção deve estar contida no anexo."
+        ],
+        [
+          "Cronograma de Contratação"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "Visando à ampliação da diversidade na instituição, o IPÊ estimula a"
+        ],
+        [
+          "candidatura de mulheres, mulheres e homens negros, indígenas e membros"
+        ],
+        [
+          "da comunidade LGBTQIA+. O(A) candidato(a) que tiver a intenção de"
+        ],
+        [
+          "concorrer através da política de ações afirmativas deverá, no momento da sua"
+        ],
+        [
+          "inscrição, declarar-se pertencente a apenas um dos grupos sociais conforme"
+        ],
+        [
+          "modelo de autodeclaração, a saber: autodeclarados negro(a)s (pretos ou"
+        ],
+        [
+          "pardos); mulheres e membros da comunidade LGBTQIA+; indígenas; ou"
+        ],
+        [
+          "egresso(a)s de ensino médio público (ou particular com bolsa)."
+        ],
+        [
+          "Serão acrescidas notas bônus sobre as médias finais:"
+        ],
+        [
+          "1,0 (um ponto) para mulheres negras;"
+        ],
+        [
+          "1,0 (um ponto) para membros da comunidade LGBTQIA+ negros;"
+        ],
+        [
+          "1,0 (um ponto) para mulheres indígenas;"
+        ],
+        [
+          "1,0 (um ponto) para membros da comunidade LGBTQIA+ indígenas;"
+        ],
+        [
+          "0,6 (seis décimos) para membros da comunidade LGBTQIA+;"
+        ],
+        [
+          "0,6 (seis décimos) para homens negros;"
+        ],
+        [
+          "0,6 (seis décimos) para homens indígenas;"
+        ],
+        [
+          "0,3 (três décimos) para egressos do Ensino Médio público ou privado com"
+        ],
+        [
+          "bolsa."
+        ],
+        [
+          "Modelo de autodeclaração (a seguir)"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nTERMO DE REFERÊNCIA Nº 03/2024 \nCONTRATAÇÃO DE ANALISTA ADMINISTRATIVO \n \nContratação de um analista administrativo para contribuir com atividades relativas \nà prestação de contas no IPÊ – Instituto de Pesquisas Ecológicas. \n \nResponsável: Alexandre Uezu \nCoordenador do Projeto \nNazaré Paulista - SP, 15 de março de 2024 \n \nO IPÊ – Instituto de Pesquisas Ecológicas vem divulgar o presente edital \npara seleção e contratação de Analista Administrativo, no âmbito do LIS - \nLaboratório de Inteligência Socioambiental. \n \n1. IPÊ - INSTITUTO DE PESQUISAS ECOLÓGICAS \n \nO IPÊ - Instituto de Pesquisas Ecológicas é uma organização brasileira sem \nfins lucrativos que trabalha pela conservação da biodiversidade do país, por \nmeio de ciência, educação e negócios sustentáveis. Fundado em 1992, tem \nsede em Nazaré Paulista (São Paulo), onde também fica o seu centro de \neducação, a ESCAS - Escola Superior de Conservação Ambiental e \nSustentabilidade.   \n   \nPara o IPÊ, a conservação da biodiversidade é central para a transformação \nsocioeconômica e o enfrentamento dos desafios climáticos. Nos biomas Mata \nAtlântica, Amazônia, Pantanal e Cerrado, realiza cerca de 30 projetos ao ano, \nalém de trabalhos relacionados a Áreas Protegidas, Voluntariado para a \nConservação e Pesquisa & Desenvolvimento. As ações do Instituto já foram \nreconhecidas por meio de 50 premiações nacionais e internacionais, entre elas \no Whitley Awards, considerado o Oscar da conservação ambiental.   \n  \nO IPÊ é responsável pelo plantio de mais de 7 milhões de árvores na Mata \nAtlântica, contribui diretamente para a conservação de seis espécies de fauna, \nrealiza educação ambiental e capacitação para 15 mil pessoas por ano. Os \nprojetos beneficiam mais de 200 famílias com ações sustentáveis, \nconhecimento sobre conservação socioambiental e geração de renda. A \norganização conta com parceiros de todos os setores e trabalha como \narticuladora em frentes que promovem o engajamento e o fortalecimento \nmútuo entre organizações socioambientais, iniciativa privada e instituições \ngovernamentais.   \n \n2. INFORMAÇÕES GERAIS \n \nQuantidade de vagas disponíveis: 1 \n \nPerfil\n\n[Página 2]\nEstamos buscando profissional que atue na área administrativa e que queira usar \nsuas habilidades para contribuir para o meio ambiente mais equilibrado, biodiverso \ne sustentável, garantindo um planeta mais justo e saudável para as futuras \ngerações. Os desafios administrativos no terceiro setor abrangem o contato com \ndiferentes financiadores (como, por exemplo, empresas, governos e doadores \ninternacionais) e envolve o aprendizado de diferentes processos de prestação de \ncontas, auxílio na aquisição de bens (de consumo e permanentes) e a \ncomunicação contínua com as equipes dos projetos. Dessa forma, buscamos \npessoas que se sintam motivadas a se desenvolver continuamente, num ambiente \ncooperativo e participativo. Buscamos um profissional que se sinta bem em \ntrabalhar em equipe, tenha uma boa adaptação às oscilações das demandas do \ntrabalho, que seja firme com o planejamento e organização e que goste de propor \nnovas soluções aos desafios que aparecerem. \n \n \nO candidato proponente deverá ter: \na. \nFormação na área administrativa ou correlatas; \nb. \nExperiência profissional de no mínimo um ano; \nc. \nConhecimento nas ferramentas do pacote Office, com o \nnível de Excel intermediário (uso de fórmulas, tabela dinâmica, \nProcv); \nd. \nInglês intermediário; \n \nSerá um diferencial: \ne. \nNível intermediário em PowerBi; \nf. \nExperiência com gerenciador de projetos Monday. \n \nAtividades previstas: \nO profissional deverá apoiar e/ou ser responsável pelas atividades de \nprestação de contas junto aos nossos financiadores, que exige atividades em \nparalelo, como: \na. Análise da documentação para reembolso de despesas \nde equipe de campo; \nb. Acompanhamento do andamento financeiro do projeto \norçado x realizado; \nc. Elaboração de apresentações para o financiador do \nprojeto com os principais indicadores de resultados \nfinanceiros; \nd. Conferência de notas fiscais; \ne. Organização das despesas; \nf. Contato direto com financiador para demais demandas \nque se fizerem necessárias; \ng. Contribuição na elaboração de dashboard e implantação \nde ferramenta de gestão de projetos para a equipe; \nh. Contribuição na formulação de material institucional;\n\n[Página 3]\nAlém das atividades listadas acima, o(a) administrador(a) deverá também: \n \na. Participar das atividades de capacitação e integração oferecidas \npelo IPÊ; \nb. Apoiar a produção de relatórios administrativos financeiros \nparciais e final; \nc. Participar de reuniões semanais de acompanhamento com \nequipe do IPÊ; \nd. Participar de reuniões periódicas com a equipe do projeto, \nparceiros e trimestralmente da reunião geral do IPÊ; \ne. Interagir e atuar de forma colaborativa com os demais membros \nda equipe; \nf. Realizar viagens pelo Projeto e, eventualmente, desenvolver \natividades na sede do IPÊ, em Nazaré Paulista; \ng. Residir em um município próximo à sede do IPÊ, em Nazaré \nPaulista (SP) ou ter meio de locomoção para estar presente ao \nmenos 1 vez por semana; \n \n3. CONTRATAÇÃO: CLT \n \nContratação em regime CLT de profissional para atuar no administrativo no IPÊ – \nInstituto de Pesquisas Ecológicas em atividades de prestação de contas junto aos \nnossos financiadores e demais atividades relacionadas. Regime de trabalho híbrido \n(ao menos 1 vez por semana em Nazaré Paulista); \n \nPeríodo da contratação: 16 meses \n \nA contratação se dará através de contrato de trabalho por tempo determinado pelo \nperíodo de maio/2024 a agosto/2025 com possibilidade de prorrogação. \n \nLocal previsto para realização das atividades: modelo híbrido, com atividade \npresencial ao menos uma vez por semana na sede do IPÊ, em Nazaré Paulista \n(SP). Eventualmente esse profissional realizará viagens pelo Projeto. \n \nRemuneração: a combinar \n \nCarga horária: 40 horas semanais, 8 horas diárias no horário de trabalho \ncomercial. \n \n4. INSUMOS NECESSÁRIOS \n \nO(a) profissional contratado(a) terá como insumo básico para o trabalho o acesso \na documentos internos do IPÊ, aos sistemas (software) em operação, \nequipamentos e materiais necessários para o desenvolvimento de suas atividades. \n \n5. COMO SE CANDIDATAR\n\n[Página 4]\nEncaminhar currículo do profissional para rafaela.santana@ipe.org.br até às \n18:00 horas do dia 25 de março de 2024. \nAssunto do email: Seleção Analista Administrativo \nObs 1: Só deverão preencher o modelo de autodeclaração aqueles que se \nenquadrarem na listagem disposta no item 12 do presente edital. \nObs 2: Não será considerado o corpo do e-mail. Toda e qualquer informação \nrequerida à seleção deve estar contida no anexo. \n \nCronograma de Contratação \n \n1. \nEncaminhamento de Currículos até às 18h00 do dia \n25/03/2024; \n2. \nHabilitação, entrevista e análise dos candidatos entre os \ndias 25/03/2024 a 29/03/2024; \n3. \nComunicação dos resultados até o dia 01/04/2024 via e-\nmail; \n4. \nEnvio dos contratos e início da execução dos serviços \nimediato, previsto para início de maio de 2024. \n \n6. POLÍTICAS AFIRMATIVAS \n \nVisando à ampliação da diversidade na instituição, o IPÊ estimula a \ncandidatura de mulheres, mulheres e homens negros, indígenas e membros \nda comunidade LGBTQIA+. O(A) candidato(a) que tiver a intenção de \nconcorrer através da política de ações afirmativas deverá, no momento da sua \ninscrição, declarar-se pertencente a apenas um dos grupos sociais conforme \nmodelo de autodeclaração, a saber: autodeclarados negro(a)s (pretos ou \npardos); mulheres e membros da comunidade LGBTQIA+; indígenas; ou \negresso(a)s de ensino médio público (ou particular com bolsa). \n \nSerão acrescidas notas bônus sobre as médias finais: \n \n1,0 (um ponto) para mulheres negras; \n1,0 (um ponto) para membros da comunidade LGBTQIA+ negros; \n1,0 (um ponto) para mulheres indígenas; \n1,0 (um ponto) para membros da comunidade LGBTQIA+ indígenas; \n0,6 (seis décimos) para membros da comunidade LGBTQIA+; \n0,6 (seis décimos) para homens negros; \n0,6 (seis décimos) para homens indígenas; \n0,3 (três décimos) para egressos do Ensino Médio público ou privado com \nbolsa. \n \nModelo de autodeclaração (a seguir)\n\n[Página 5]\nAUTODECLARAÇÃO \n \n \n Eu, _________________________________________________________, abaixo \nassinado, \nde \nnacionalidade \n___________________________, \nnascido(a) \nem \n____/____/______, no município de ______________________________________, \nestado \nde \n____________________________________________, \nfilho(a) \nde \n_______________________________________________________ \ne \nde \n______________________________________________________, \nestado \ncivil \n_______________________, residente e domiciliado(a) à _____________________ \n_____________________________________________ CEP _________________, \nportador(a) da cédula de identidade __________________________, expedida em \n_____/______/________, \nórgão \nexpedidor \n_________________, \nCPF \n___________________________ declaro, que sou __________________________ \n___________________________________________________________________. \n____________________, ____ de ___________ de 2024. \n \n \n \n__________________________________________ \n \nAssinatura do(a) declarante"
+}

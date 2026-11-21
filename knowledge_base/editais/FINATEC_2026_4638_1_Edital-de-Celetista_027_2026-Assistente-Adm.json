@@ -1,0 +1,185 @@
+{
+  "id": 4638,
+  "entity": "FINATEC",
+  "year": "2026",
+  "axis": "TI_DADOS",
+  "modality": "PJ",
+  "status_window": "RECENTE_2026",
+  "score": 13.0,
+  "title": "1.Edital de Celetista_027.2026 – Assistente Administrativo",
+  "filename": "1.Edital-de-Celetista_027.2026-Assistente-Administrativo.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FINATEC/2026/1.Edital-de-Celetista_027.2026-Assistente-Administrativo.pdf",
+  "source_url": "https://www.finatec.org.br/wp-content/uploads/2026/06/1.Edital-de-Celetista_027.2026-Assistente-Administrativo.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:40",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 2827.25,
+    "max_value_formatted": "R$ 2.827,25",
+    "all_values_mentioned": [
+      "R$ 2.827,25"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "01/07/2026",
+    "all_dates_mentioned": [
+      "01/07/2026",
+      "02/06/2026",
+      "10/06/2026",
+      "12/06/2026",
+      "15/06/2026",
+      "19/06/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "[Página 1]\nEDITAL DE CELETISTA Nº 027/2026 \n \nA Fundação de Empreendimentos Científicos e Tecnológicos - Finatec, pessoa \njurídica de direito privado, sem fins lucrativos, por meio da Comissão de Seleção, \ntorna público o Processo Seletivo destinado ao suprimento de vagas de Assistente \nAdministrativo para atuação no âmbito do Projeto “UnB/LET/UnBIdiomas - Apoio \nà gestão administrativa e financeira do Programa Permanente de Extensão UnB \nIdiomas” conforme condições e especificações previstas no presente Edital. \n \n1. \nDAS DISPOSIÇÕES PRELIMINARES \n1.1. \nO presente Edital tem por objeto, objeto a contratação de 02 (dois) profissionais \nde nível superior completo, ou em andamento (a partir do 5º semestre) para atuar \ncomo Assistente Administrativo e formação de cadastro reserva. \n1.2. \nO Programa Permanente de Extensão UnB Idiomas tem como objetivo promover o \nensino e a aprendizagem de idiomas, incentivando a formação linguística e intercultural da \ncomunidade. Também visa apoiar a capacitação e o desenvolvimento profissional de docentes \ne profissionais da área de Letras, por meio de ações de formação continuada, atualização \nacadêmica e aperfeiçoamento de práticas de ensino, cont",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 5,
+      "rows": [
+        [
+          "",
+          "CRITÉRIOS DE AVALIAÇÃO PARA O CARGO",
+          "",
+          "",
+          "PONTUAÇÃO",
+          ""
+        ],
+        [
+          "",
+          "REQUISITOS DESEJÁVEIS",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "a) Possuir experiência em atividades de apoio acadêmico, secretaria escolar, gestão de cursos, atendimento ao público em instituições de ensino ou áreas correlatas, comprovada por ",
+          "",
+          "",
+          "0 a 50",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "rows": [
+        [
+          "• De 12 (doze) a 24 (vinte e quatro) meses de experiência: 20 pontos; • Superior a 24 (vinte e quatro) meses até 36 (trinta e seis) meses de experiência: 35 pontos; • Superior a 36",
+          ""
+        ],
+        [
+          "b) Possuir formação complementar relacionada às atividades do cargo, comprovada por certificado, declaração ou diploma, conforme os critérios abaixo: • Curso de idioma com carga ho",
+          "0 a 20"
+        ],
+        [
+          "c) Possuir experiência comprovada na utilização de ambientes virtuais de aprendizagem, sistemas acadêmicos, plataformas educacionais ou ferramentas de videoconferência aplicadas à ",
+          "0 a 30"
+        ],
+        [
+          "TOTAL DE PONTOS",
+          "100"
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "rows": [
+        [
+          "ENTREVISTA PESSOAL",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "CRITÉRIOS DE AVALIAÇÃO",
+          "",
+          "",
+          "PONTUAÇÃO",
+          "",
+          ""
+        ],
+        [
+          "a) Conhecimento sobre rotinas administrativas, acadêmicas e organização de cursos;",
+          "",
+          "",
+          "0 a 30",
+          "",
+          ""
+        ],
+        [
+          "b) Conhecimento e familiaridade com sistemas, plataformas educacionais e ferramentas digitais utilizadas em atividades acadêmicas e administrativas;",
+          "",
+          "",
+          "0 a 20",
+          "",
+          ""
+        ],
+        [
+          "c) Comunicação, clareza na exposição de ideias e relacionamento interpessoal;",
+          "",
+          "",
+          "0 a 20",
+          "",
+          ""
+        ],
+        [
+          "d) Capacidade de análise, resolução de problemas, organização e proatividade diante de situações relacionadas às atribuições da função.",
+          "",
+          "",
+          "0 a 30",
+          "",
+          ""
+        ],
+        [
+          "",
+          "TOTAL DE PONTOS",
+          "",
+          "",
+          "100",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 8,
+      "rows": [
+        [
+          "ETAPA",
+          "DATA"
+        ],
+        [
+          "Periodo de Inscrições",
+          "02/06/2026 a 10/06/2026"
+        ],
+        [
+          "Avaliação Curricular",
+          "Até o dia 12/06/2026"
+        ],
+        [
+          "Convocação para Realização da Entrevista",
+          "Até o dia 15/06/2026"
+        ],
+        [
+          "Resultado Preliminar do Processo Seletivo",
+          "Até o dia 19/06/2026"
+        ],
+        [
+          "Resultado Final do Processo Seletivo e Convocação",
+          "Até o dia 01/07/2026"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nEDITAL DE CELETISTA Nº 027/2026 \n \nA Fundação de Empreendimentos Científicos e Tecnológicos - Finatec, pessoa \njurídica de direito privado, sem fins lucrativos, por meio da Comissão de Seleção, \ntorna público o Processo Seletivo destinado ao suprimento de vagas de Assistente \nAdministrativo para atuação no âmbito do Projeto “UnB/LET/UnBIdiomas - Apoio \nà gestão administrativa e financeira do Programa Permanente de Extensão UnB \nIdiomas” conforme condições e especificações previstas no presente Edital. \n \n1. \nDAS DISPOSIÇÕES PRELIMINARES \n1.1. \nO presente Edital tem por objeto, objeto a contratação de 02 (dois) profissionais \nde nível superior completo, ou em andamento (a partir do 5º semestre) para atuar \ncomo Assistente Administrativo e formação de cadastro reserva. \n1.2. \nO Programa Permanente de Extensão UnB Idiomas tem como objetivo promover o \nensino e a aprendizagem de idiomas, incentivando a formação linguística e intercultural da \ncomunidade. Também visa apoiar a capacitação e o desenvolvimento profissional de docentes \ne profissionais da área de Letras, por meio de ações de formação continuada, atualização \nacadêmica e aperfeiçoamento de práticas de ensino, contribuindo para o fortalecimento das \natividades de ensino, pesquisa e extensão da Universidade de Brasília. \n1.3. \nO presente Processo Seletivo será regido pelo Decreto nº 8.241, de 21 de maio de 2014 \njunto a legislação correlata/complementar, observando-se os princípios da impessoalidade, \nda moralidade, da probidade, da publicidade, da transparência, da eficiência, da \ncompetitividade, e da vinculação ao instrumento convocatório. \n1.4. \nA presente seleção será realizada pela Comissão de Seleção da Finatec em conjunto \ncom a Coordenação Geral do Projeto. \n1.5. \nA inscrição do candidato no Processo Seletivo implica no conhecimento e na aceitação \ntácita das condições estabelecidas no presente Edital, das quais o candidato não poderá alegar \ndesconhecimento. \n1.6. \nO profissional que for selecionado será contratado pelo regime da CLT – Consolidação \ndas Leis do Trabalho, com carga horária de 40 (quarenta) horas semanais, 08 (oito) horas \ndiárias de segunda-feira à sexta, nos turnos: Matutino, Vespertino ou Noturno, conforme \ndispobibilidade e demanda doprojeto e previsão de 45 (quarenta e cinco) dias de experiência, \npodendo ser prorrogado por mais 45 (quarenta e cinco) dias, e ao final com possibilidade de \ntornar-se um contrato com prazo indeterminado. \n1.7. \nFica vedada a inscrição de pessoas que possuam vínculo de parentesco, até o terceiro \ngrau, com dirigentes que ocupam cargos de Direção na Fundação de Empreendimentos \nCientíficos e Tecnológicos – Finatec e/ou da Universidade de Brasília – (UnB). \n1.8. \nA efetivação da contratação do candidato aprovado e classificado estará condicionada \nà inexistência de vínculo empregatício ativo com a Fundação de Empreendimentos Científicos \ne Tecnológicos – Finatec no momento da convocação para contratação. Da mesma forma, não\n\n[Página 2]\npoderá ser contratado o candidato que tenha sido desligado da Finatec em prazo inferior a 90 \n(noventa) dias contados da data da convocação para contratação. \n1.9. \nO candidato convocado que não assumir a vaga ou não apresentar resposta dentro do \nprazo estabelecido será desclassificado, cabendo a convocação do próximo candidato apto \npara o cargo. \n1.10. O presente Processo Seletivo possui o prazo de validade de 02 (dois) anos, contados da \npublicação do resultado final, com possibilidade de prorrogação, limitado à vigência do Projeto \ne desde que seja de interesse da Coordenação do Projeto e da Finatec. \n \n2. \nDA DESCRIÇÃO DAS ATIVIDADES DO CARGO: \n2.1. \nApoiar a elaboração, execução e acompanhamento de projetos e ações voltados à \ncaptação de recursos e ao desenvolvimento das atividades do PPE UnB Idiomas; \n2.2. \nExecutar e acompanhar as rotinas acadêmicas e administrativas dos cursos ofertados \npelo PPE UnB Idiomas em ambientes presenciais e virtuais de aprendizagem, incluindo \nmatrículas, abertura e encerramento de turmas e módulos, inscrições, testes de \nnivelamento, lançamentos acadêmicos e emissão de certificados; \n2.3. \nAuxiliar na organização, planejamento e acompanhamento das ofertas de cursos, \nincluindo formação e alocação de turmas, gestão de vagas, controle de frequência, \navaliações e demais procedimentos didático-administrativos; \n2.4. \nAtender \ne \norientar \nalunos, \ninstrutores, \nsupervisores \ne \npúblico \nexterno, \npresencialmente e por meio dos canais institucionais de comunicação, prestando \ninformações relacionadas às atividades acadêmicas e administrativas do Programa; \n2.5. \nReceber, conferir, registrar, organizar e encaminhar processos, documentos, \navaliações, materiais e demais expedientes administrativos, observando prazos, \nprioridades e normas institucionais; \n2.6. \nOrganizar, controlar e manter atualizados os arquivos físicos e eletrônicos, bancos de \ndados, registros acadêmicos, protocolos de recebimento e expedição e demais \ndocumentos vinculados ao PPE UnB Idiomas; \n2.7. \nPrestar suporte administrativo e operacional às coordenações, supervisões e \ninstrutores, promovendo a comunicação e o fluxo adequado de informações entre os \nenvolvidos nas atividades do Programa; \n2.8. \nAgendar, organizar e prestar apoio às reuniões, eventos, ações de capacitação e demais \natividades institucionais vinculadas ao PPE UnB Idiomas; \n2.9. \nOperar \nsistemas \ninformatizados \ne \nequipamentos \nutilizados \nnas \natividades \nadministrativas e acadêmicas do Programa; \n2.10. Coletar, consolidar e acompanhar dados referentes às atividades acadêmicas e \nadministrativas, elaborando controles, relatórios e indicadores de acompanhamento \nquando solicitado;\n\n[Página 3]\n2.11. Executar outras atividades compatíveis com o cargo e com sua área de formação. Para \ncandidatos com graduação em andamento em Sistemas de Informação, Ciência da \nComputação, Engenharia de Software, Análise e Desenvolvimento de Sistemas ou \náreas correlatas, incluem-se entre as atribuições: \n2.12. \nAdministrar e prestar suporte aos ambientes virtuais de aprendizagem utilizados \npelo PPE UnB Idiomas, realizando cadastros, configuração de turmas, \ngerenciamento de usuários, acompanhamento de acessos e suporte técnico a \nalunos e instrutores; \n2.13. \nApoiar a utilização de plataformas digitais, sistemas acadêmicos e ferramentas de \nvideoconferência adotadas pelo Programa, orientando usuários e contribuindo para \na resolução de demandas operacionais; \n2.14. \nMonitorar o funcionamento dos recursos tecnológicos empregados nas atividades \nacadêmicas e administrativas do PPE UnB Idiomas, registrando ocorrências e \npropondo melhorias nos processos e nas ferramentas digitais; \n2.15. \nElaborar, atualizar e disponibilizar materiais de orientação, tutoriais e \nprocedimentos relacionados ao uso de sistemas, plataformas educacionais e \nrecursos tecnológicos utilizados pelo Programa; \n2.16. \nAuxiliar na coleta, organização, tratamento e análise de dados acadêmicos e \nadministrativos, utilizando sistemas informatizados e ferramentas digitais para a \nelaboração de relatórios, indicadores e acompanhamento das atividades. \n \n3. \nDO LOCAL E HORÁRIO DE TRABALHO: O profissional selecionado exercerá suas \natividades presencialmente no Campus Universitário Darcy Ribeiro da Universidade \nde Brasília (UnB), localizado na Asa Norte, Brasília/DF, com carga horária de 40 \n(quarenta) horas semanais, distribuídas em 8 (oito) horas diárias, de segunda a sexta-\nfeira. O horário de trabalho será definido pela coordenação do projeto, de acordo com \nas necessidades do PPE UnB Idiomas e o horário de funcionamento da unidade, \npodendo ocorrer nos turnos matutino, vespertino ou noturno. \n \n4. \nDA REMUNERAÇÃO: O valor do salário base bruto mensal é R$ 2.827,25 (Dois mil \noitocentos e vinte sete reais e vinte e cinco centavos). \nOs benefícios ofertados são: Plano de Saúde, Vale Alimentação e Vale Transporte. \n \n5. \nDOS REQUISITOS A SEREM PREENCHIDOS PELO INTERESSADO \n5.1. \nRequisito Obrigatórios a serem preenchidos pelo interessado: \n5.1.1. Apresentar o Anexo I – Modelo de Declaração de Não Vinculação, devidamente \npreenchido e assinado, com a devida comprovação documental; \n5.1.2. Possuir Ensino Superior completo ou em andamento, a partir do 5º semestre, nos \ncursos de Administração, Secretariado Executivo, Gestão Pública, Pedagogia, Letras, \nSistemas de Informação, Análise e Desenvolvimento de Sistemas, Gestão da Tecnologia\n\n[Página 4]\nda Informação ou áreas correlatas, em instituição reconhecida pelo Ministério da \nEducação (MEC), comprovado por meio de declaração, histórico escolar, certificado ou \ndiploma; \n5.1.3. Possuir experiência mínima de 06 (seis) meses em rotinas administrativas, \ncomprovada por meio da Carteira de Trabalho e Previdência Social (CTPS) e/ou \ndeclaração original devidamente assinada pela instituição competente; \n5.1.4. Possuir conhecimentos intermediário em informática, especialmente no Pacote Office \ne utilização de plataformas virtuais de aprendizagem, comprovados por meio de \ncertificados, declarações ou experiência profissional. \n5.2. \nO candidato que não preencher os Requisitos Obrigatórios, listados no subitem 5.1, \nserá eliminando \n5.3. \nOs Requisitos Desejáveis, listados no subitem 9.2, serão objeto de pontuação na \nETAPA 2 - Análise Documental. \n \n6. \nDA INSCRIÇÃO \n6.1. \nAs inscrições serão admitidas somente via internet, no endereço eletrônico: \nwww.finatec.org.br, no período entre 17 horas do dia 02 de junho de 2026 às 17 \nhoras do dia 08 de junho de 2026, observado o horário oficial de Brasília/DF. Após \no horário estipulado não será possível concluir a inscrição. \n6.2. \nO candidato deverá se cadastrar no Sistema de Processo Seletivo, preencher e anexar \ntodas as informações solicitadas. Durante o preenchimento online do formulário de \ninscrição do Edital em questão, o candidato deverá anexar: \n6.2.1. Todos e quaisquer documentos que comprovem o atendimento aos requisitos listados \nnos itens deste Edital. \n6.3. \nNão será admitida inscrição condicionada à complementação posterior de \ndocumentos. \n6.4. \nA falsidade nas declarações prestadas ou qualquer irregularidade nos documentos \napresentados, inclusive no Curriculum Vitae, acarretarão, a qualquer tempo, a \nanulação da inscrição, da seleção e a revogação da contratação do candidato. \n6.5. \nAs inscrições serão realizadas única e exclusivamente pela internet. Não serão \nrecebidas inscrições via correio ou de forma presencial. \n6.5.1. A Finatec não se responsabilizará por solicitação de inscrição não recebida por \nmotivos de ordem técnica dos computadores, de falhas de comunicação, de \ncongestionamento das linhas de comunicação, bem como por outros fatores que \nimpossibilitem a transferência de dados e documentos. \n6.6. \nSomente as inscrições que preencherem todos os requisitos constantes deste Edital \nserão homologadas e submetidas a julgamento. \n6.7. \nTodos os anexos enviados durante o ato da inscrição deverão estar no formato “pdf”. \n6.8. \nAntes de efetuar a inscrição, o candidato deverá conhecer o Edital e certificar-se de \nque preenche todos os requisitos obrigatórios.\n\n[Página 5]\n6.9. \nUma vez finalizado o período de inscrição, não será permitida sua alteração. \n6.10. Não serão aceitos outros documentos ou modelos de declarações que não sejam \naqueles especificados no Edital, sendo de total responsabilidade do candidato revisar \ne confirmar a documentação enviada durante o período de inscrição. \n6.11. No ato da inscrição, o candidato deverá anexar todos os documentos comprobatórios \ndos requisitos obrigatórios e desejáveis em seus respectivos itens no local indicado \npelo Sistema de Acompanhamento de Processos Seletivos da Finatec – SPS. O \ncandidato que anexar a documentação em outro campo que não seja aquele destinado \npara a avaliação do requisito em questão, não terá sua documentação avaliada. \n \n7. \nDO PROCESSO SELETIVO \n7.1. \nA seleção do profissional ocorrerá em 03 (três) etapas: \n7.1.1. ETAPA 1 – Análise Curricular, onde serão avaliados o preenchimento dos \ndocumentos de inscrição e requisitos obrigatórios. \n7.1.2. ETAPA 2 - Análise Documental, onde serão pontuados os requisitos desejáveis. \n7.1.3. ETAPA 3 – Entrevista Pessoal, onde \nserão \navaliados \ncomunicação, \nconhecimento e habilidades técnicas em atendimento ao público. \n \n8. \nETAPA 1 - ANÁLISE CURRICULAR (Requisitos Obrigatórios) \n8.1. \nA análise curricular tem por objetivo verificar o preenchimento dos requisitos listados \nno item 5.1 (Requisitos Obrigatórios) e da documentação listada no item 6.2 \n(Documentação de Inscrição) deste Edital. \n8.2. \nA ETAPA 1 tem caráter ELIMINATÓRIO, o candidato que não preencher os requisitos \nobrigatórios e encaminhar a documentação solicitada estará desclassificado. \n8.3. \nO candidato habilitado na ETAPA 1 será avaliado conforme critérios da ETAPA 2 – \nAnálise Documental (Requisitos Desejáveis). \n \n9. \nETAPA 2 – ANÁLISE DOCUMENTAL (Avaliação e Pontuação dos Requisitos \nDesejáveis) \n9.1. \nTodos os itens utilizados na pontuação dos Requisitos Desejáveis demandam de \ncomprovação anexada no ato de inscrição. \n9.2. \nNesta Etapa o candidato será avaliado e classificado quanto aos Requisitos \nDesejáveis, conforme critérios de avaliação e pontuação definidos no quadro abaixo: \nCRITÉRIOS DE AVALIAÇÃO PARA O CARGO \nPONTUAÇÃO \nREQUISITOS DESEJÁVEIS \na) Possuir experiência em atividades de apoio acadêmico, secretaria \nescolar, gestão de cursos, atendimento ao público em instituições de \nensino ou áreas correlatas, comprovada por meio de anotação em \nCarteira de Trabalho e Previdência Social (CTPS) e/ou declaração \nemitida pela instituição competente, conforme os critérios abaixo: \n0 a 50\n\n[Página 6]\n• De 12 (doze) a 24 (vinte e quatro) meses de experiência: 20 pontos; \n• Superior a 24 (vinte e quatro) meses até 36 (trinta e seis) meses de \nexperiência: 35 pontos; \n• Superior a 36 (trinta e seis) meses de experiência: 50 pontos; \nb) Possuir formação complementar relacionada às atividades do cargo, \ncomprovada por certificado, declaração ou diploma, conforme os \ncritérios abaixo: \n• Curso de idioma com carga horária de 46 (quarenta e seis) horas ou \nsuperior: 05 pontos; \n• Curso de aperfeiçoamento ou capacitação nas áreas de gestão \neducacional, secretaria escolar, administração, atendimento ao \npúblico, tecnologia educacional ou áreas correlatas, com carga horária \nmínima de 40 (quarenta) horas: 05 pontos; \n• Curso de pós-graduação lato sensu concluído em áreas correlatas às \natribuições da função: 10 pontos. \n0 a 20 \nc) Possuir experiência comprovada na utilização de ambientes virtuais de \naprendizagem, sistemas acadêmicos, plataformas educacionais ou \nferramentas de videoconferência aplicadas à educação, comprovada \npor declaração institucional, experiência profissional ou certificado de \ncapacitação; \n• Até 12 (doze) meses de experiência: 10 pontos; \n• Superior a 12 (doze) meses até 24 (vinte e quatro) meses de \nexperiência: 20 pontos; \n• Superior a 24 (vinte e quatro) meses de experiência: 30 pontos. \n \n0 a 30 \nTOTAL DE PONTOS \n100 \n \n9.3. \nA ETAPA 2 tem caráter CLASSIFICATÓRIO. \n9.4. \nSerão classificados, e posteriormente convocados, para a ETAPA 3 – Entrevista \nPessoal, os 30 (trinta) candidatos que obtiverem a melhor classificação na ETAPA 2, \na partir da soma da pontuação atribuída aos Requisitos Desejáveis desta Etapa. \n9.5. \nEm caso de empate, terá preferência o candidato que apresentar, na seguinte ordem: \n9.5.1. Maior pontuação na alínea “a” do item 9.2, da Etapa 2 – Análise Documental; \n9.5.2. Maior pontuação na alínea “b” do item 9.2, da Etapa 2 – Análise Documental; \n9.5.3. Maior pontuação na alínea “c” do item 9.2, da Etapa 2 – Análise Documental. \n \n10. \nETAPA 3 - ENTREVISTA PESSOAL \n10.1. A entrevista pessoal terá caráter ELIMINATÓRIO E CLASSIFICATÓRIO, observando-\nse os seguintes critérios:\n\n[Página 7]\nENTREVISTA PESSOAL \nCRITÉRIOS DE AVALIAÇÃO \nPONTUAÇÃO \na) Conhecimento sobre rotinas administrativas, acadêmicas e \norganização de cursos; \n0 a 30 \nb) Conhecimento e familiaridade com sistemas, plataformas \neducacionais e ferramentas digitais utilizadas em atividades \nacadêmicas e administrativas; \n0 a 20 \nc) Comunicação, \nclareza \nna \nexposição \nde \nideias \ne \nrelacionamento interpessoal; \n0 a 20 \nd) Capacidade de análise, resolução de problemas, organização \ne \nproatividade \ndiante \nde \nsituações \nrelacionadas \nàs \natribuições da função. \n0 a 30 \nTOTAL DE PONTOS \n100 \n \n10.2. Para não ser eliminado e obter classificação nesta etapa do Processo Seletivo, o \nCandidato deverá obter o mínimo de 70 (setenta) PONTOS, conforme quadro acima. \n10.3. A Entrevista Pessoal será realizada via web em plataforma a ser definida pela Comissão \nde Seleção da Finatec juntamente com a coordenação do Projeto ou presencialmente \nem local a ser definido pela Comissão de Seleção da Finatec juntamente com a \ncoordenação do Projeto. \n10.4. Os nomes dos candidatos classificados para a ETAPA 3 - Entrevista Pessoal, os dias, \nhorários e local de realização das entrevistas, serão divulgados em comunicado oficial \npublicado no site da Finatec (http://www.finatec.org.br/trabalhe-conosco/). \n10.5. O candidato que não comparecer na data e horário previamente agendado para a \nETAPA 3 – Entrevista Pessoal será eliminado do Processo Seletivo. As intercorrências \nocasionadas por falta de conexão no dia da entrevista não serão justificadas, devendo \no candidato se preparar e se responsabilizar pelos seus meios para a devida \nparticipação. \n10.6. O candidato deverá possuir disponibilidade e os insumos necessários para o \ncumprimento das atividades online, se for o caso, e presenciais, conforme orientação \ndo Coordenador do Projeto. \n \n11. \nRESULTADO DO PROCESSO SELETIVO \n11.1. Será aprovado o candidato que obtiver a maior pontuação de nota Final, a partir da \nsoma total de pontos obtidos na ETAPA 2 e ETAPA 3. \n11.2. Em caso de empate, terá preferência o candidato que apresentar, na seguinte ordem: \n11.2.1. Maior pontuação na alínea “a” do item 10.1 da ETAPA 3 – Entrevista. \n11.2.2. Maior idade.\n\n[Página 8]\n12. CRONOGRAMA DO PROCESSO SELETIVO \nETAPA \nDATA \nPeriodo de Inscrições \n02/06/2026 a 10/06/2026 \nAvaliação Curricular \nAté o dia 12/06/2026 \nConvocação para Realização da Entrevista \nAté o dia 15/06/2026 \nResultado Preliminar do Processo Seletivo \nAté o dia 19/06/2026 \nResultado Final do Processo Seletivo e Convocação \nAté o dia 01/07/2026 \n \n12.1. As demais datas do cronograma serão publicadas oportunamente no site da FINATEC, \nno endereço http://www.finatec.org.br/trabalhe-conosco/. \n \n13. DOS RECURSOS \n13.1. Das decisões da Comissão de Seleção, caberá recurso fundamentado, no prazo de 03 \n(três) dias úteis, contados da data de divulgação do resultado preliminar, que será \ndirigido aos membros da Comissão de Seleção da Finatec. \n13.2. Interposto o recurso, a Comissão de Seleção terá o prazo de até 08 (dias) dias úteis \npara proferir sua decisão, conforme estabelece o §5º do art. 30 do Decreto nº \n8.241/2014. \n13.3. Os recursos deverão ser encaminhados por meio eletrônico para o e-mail: \ncurriculos@finatec.org.br, com o título “RECURSO – Edital de Celetista nº XXX/XXXX \n(inserir o número do edital) – Nome (inserir o nome do candidato)”. \n \n14. \n DOS ESCLARECIMENTOS \n14.1. A solicitação de esclarecimento a respeito de condições deste Edital, e de outros \nassuntos relacionados a presente Seleção, deverá ser efetuada até o 2º (segundo) dia \nútil que anteceder a data final estabelecida para o envio dos documentos e formulário \neletrônico e exclusivamente por meio eletrônico no e-mail: curriculos@finatec.org.br. \n14.2. As respostas às solicitações de esclarecimentos serão respondidas diretamente para o \ncandidato ou divulgadas no sítio da FINATEC, http://www.finatec.org.br/trabalhe-\nconosco/, cabendo aos interessados acessar o endereço eletrônico para obtenção das \ninformações prestadas pela Comissão de Seleção. \n \n15. \nDAS DISPOSIÇÕES FINAIS \n15.1. Os \nresultados \ndo \nProcesso \nSeletivo \nserão \ndivulgados \nno \nsítio \nhttp://www.finatec.org.br/trabalhe-conosco/. \n15.2. O candidato aprovado será convocado por telefone ou e-mail cadastrado no ato da \ninscrição, bem como por publicação no sítio eletrônico oficial. Após a convocação, \ndeverá finalizar seu cadastro no Sistema de Processo Seletivo (SPS) e apresentar a\n\n[Página 9]\ndocumentação solicitada dentro do prazo informado no e-mail de convocação. O não \ncumprimento do prazo estabelecido implicará na eliminação automática do candidato. \n15.3. O candidato aprovado será convocado para realização de Exame Médico Admissional \na ser realizado em data agendada pelo Setor de Gestão de Pessoas da FINATEC. O \ncandidato que não for aprovado no Exame Médico Admissional será eliminado e não \nserá contratado. \n15.4. Se ocorrer a eliminação ou a desistência do candidato aprovado, será convocado o \npróximo da lista de aprovados. \n15.5. Outras informações a respeito deste Processo Seletivo poderão ser obtidas no endereço \neletrônico: curriculos@finatec.org.br. \n15.6. Incorporar-se-ão \na \neste \nEdital, \npara \ntodos \nos \nefeitos, \nquaisquer \nEditais \nComplementares, Comunicados e Convocações relativos ao Processo Seletivo. \n15.7. Os casos omissos neste Edital serão resolvidos pela Comissão de Seleção da FINATEC. \n15.8. A FINATEC poderá revogar esta Seleção a qualquer tempo, total ou parcialmente, por \nrazões de interesse da Fundação, sem que caiba candidatos qualquer direito à \nconvocação ou indenização. \n15.9. Constitui parte integrante deste instrumento convocatório: \n \nANEXO I – DECLARAÇÃO DE NÃO VINCULAÇÃO. \n \n \nBrasília, 02 de junho de 2026 \nComissão de Seleção \nFINATEC\n\n[Página 10]\nANEXO I \nEDITAL DE CELETISTA Nº 027/2026 \nDECLARAÇÃO DE NÃO VINCULAÇÃO \n \n \nEu, _____________________________________________________________ (nome do candidato), \ninscrito (a) no CPF nº ______.______.______-____, portador (a) da Carteira de Identidade nº \n___________________, órgão emissor: __________, em cumprimento ao item 1.7 do Edital de \nCeletista nº 027/2026, DECLARO que não possuo vínculo de parentesco, até o terceiro grau, \ncom dirigentes que ocupam cargos de Direção na Fundação de Empreendimentos Científicos \ne Tecnológicos – Finatec e/ou da Universidade de Brasília – (UnB). \n \n__________________, ____ de ________________ de 2026. \n \n \n________________________________________________ \n(Assinatura do Candidato)"
+}

@@ -1,0 +1,234 @@
+{
+  "id": 4471,
+  "entity": "FINATEC",
+  "year": "2025",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PF_BOLSA_DTI",
+  "status_window": "HISTORICO_2025",
+  "score": 31.9,
+  "title": "2. EB_056.2025 – Minuta de Edital",
+  "filename": "2.-EB_056.2025-Minuta-de-Edital-1.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FINATEC/2025/2.-EB_056.2025-Minuta-de-Edital-1.pdf",
+  "source_url": "https://www.finatec.org.br/wp-content/uploads/2025/09/2.-EB_056.2025-Minuta-de-Edital-1.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:21",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 2500.0,
+    "max_value_formatted": "R$ 2.500,00",
+    "all_values_mentioned": [
+      "R$ 2.500,00"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "2025",
+    "all_dates_mentioned": [
+      "05/09/2025",
+      "07/10/2025",
+      "15/09/2025",
+      "22/09/2025",
+      "24/09/2025"
+    ]
+  },
+  "sections": {
+    "objeto": "[Página 1]\nEDITAL DE BOLSISTA N° 056/2025 \n \nA Fundação de Empreendimentos Científicos e Tecnológicos - FINATEC, pessoa \njurídica de direito privado, sem fins lucrativos, torna público que se encontram abertas \nas inscrições para o processo seletivo de BOLSISTA para compor a equipe do PROJETO \nintitulado “Implantação da Escola de Negócios do IFB Campus Brasília” conforme \ncondições e especificações previstas no presente Edital. \n \n1. \nDAS DISPOSIÇÕES PRELIMINARES \n1.1. \nO presente Edital visa selecionar graduados em Direito, Contabilidade \nMarketing, Comunicação, Administração, Economia, Gestão Ambiental, \nPsicologia, Gestão de RH, Letras, Informática, Produção Visual, Design ou áreas \nafins, para compor a equipe de conteudista para o Eixo Comunicação e \nMarketing, Gestão Empresarial e Gestão de Pessoas do PROJETO supracitado. \nConforme a seguir: \n \nEIXO \nÁREA TEMÁTICA \nGESTÃO \nEMPRESARIAL \nMARKETPLACE E E-COMMERCE PARA PEQUENOS \nNEGÓCIOS \nGESTÃO \nEMPRESARIAL \nINTRODUÇÃO À INTELIGÊNCIA ARTIFICIAL \nPARA MICROEMPREENDEDORES \nGESTÃO DE \nPESSOAS \nDESENVOLVIMENTO DE PRODUTOS E SERVIÇOS COM \nINTELIGÊNCIA ARTIFICIAL \nMARKETING E \nCOMUNICAÇÃO \nPLANEJANDO SUAS CAMPANHAS UTILIZANDO O ESTÚDIO",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "Pontuação: \n \nTer experiência, conhecimento e habilidades sobre as \ntemáticas de 0 a 10 pontos; \n \nExpor com clareza, boa didática e objetividade as ideias, de \n0 a 20 pontos; \n \nConseguir argumentar de forma estruturada e coerente das \ntemáticas, de 0 a 20 pontos. \n0 a 50 \nTOTAL DE PONTOS \n100 \n \n11.3. A ETAPA 2 tem caráter CLASSIFICATÓRIO. \n11.4. Em caso de empate, terá preferência o candidato que apresentar, na seguinte \nordem: \n11.4.1. Idade igual ou superior a 60 (sessenta) anos, sendo escolhido, entre \nesses, o de maior idade, conforme prevê a Lei nº 10.741, de 1º de \noutubro de 2003 (Estatuto do Idoso); \n11.4.2. Maior pontuação na alínea “d” do item 11.2, da Etapa 2 – Análise \nDocumental; e \n11.4.3. Maior pontuação na alínea “f” do item 11.2, da Etapa 2 – Análise \nDocumental; \n11.4.4. Maior pontuação na videoaula; \n11.4.5. Maior grau de titulação acadêmica; \n11.4.6. Caso o empate persista após a aplicação dos critérios descritos nos itens \n11.5.2 e 11.5.3, será realizado um sorteio em audiência pública, para \nqual os candidatos envolvidos serão previamente convocados \n11.4.7. O processo de classificação seguirá a ordem decrescente do total de \npontos obtidos nas 2 (duas) etapas de análise. \n \n12. \nRESULTADO DO PROCESSO SELETIVO \n12.1. Será aprovado o candidato que obtiver a maior pontuação de nota Final, a partir \nda soma total de pontos obtidos na ETAPA 2.\n\n[Página 8]\n13. CRONOGRAMA DO PROCESSO SELETIVO \n \nETAPA \nDATA \nPeriodo de Inscrições \n05/09/2025 a 15/09/2025 \nAvaliação Curricular e Documental: Etapas 1 e 2 \nAté 22/09/2025 \nResultado Preliminar do Processo Seletivo \nAté 24/09/2025 \nResultado Final do Processo Seletivo \nAté 07/10/2025 \n \n13.1. Quaisquer alterações de datas do cronograma serão publicadas oportunamente \nno site da FINATEC, no endereço http://www.finatec.org.br/trabalhe-conosco/",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": "Inscrições \n05/09/2025 a 15/09/2025 \nAvaliação Curricular e Documental: Etapas 1 e 2 \nAté 22/09/2025 \nResultado Preliminar do Processo Seletivo \nAté 24/09/2025 \nResultado Final do Processo Seletivo \nAté 07/10/2025 \n \n13.1. Quaisquer alterações de datas do cronograma serão publicadas oportunamente \nno site da FINATEC, no endereço http://www.finatec.org.br/trabalhe-conosco/ \n \n14. \nRECURSOS – FASE ÚNICA \n14.1. Das decisões da Comissão de Seleção, caberá recurso fundamentado, no prazo \nde 03 (três) dias úteis, contados da data de divulgação do resultado preliminar, \nque será dirigido aos membros da Comissão de Seleção da Finatec. \n14.2. Interposto o recurso, a FINATEC terá o prazo total (3 dias para reconsideração \nda Comissão de Seleção e 5 dias para ratificação pela autoridade superior) de até \n08 (dias) dias úteis para proferir sua decisão, conforme estabelece o §5º do art. \n30 do Decreto nº 8.241/2014. \n14.3. Os recursos deverão ser encaminhados por meio eletrônico para o e-mail: \ncurriculos@finatec.org.br, com o título “RECURSO – Edital de Bolsista nº \nXXX/XXXX (inserir o número do edital) – Nome (inserir o nome do candidato)”. \n \n15. \nDOS ESCLARECIMENTOS \n15.1. A solicitação de esclarecimento a respeito de condições deste Edital, e de outros \nassuntos relacionados a presente Seleção, deverá ser efetuada até o 2º (segundo) \ndia útil que anteceder a data final estabelecida para o envio dos documentos e \nformulário \neletrônico \ne \nexclusivamente \npor \nmeio \neletrônico \nno \ne-\nmail: curriculos@finatec.org.br. \n15.2. As respostas às solicitações de esclarecimentos serão divulgadas no sítio da \nFINATEC, http://www.finatec.org.br/trabalhe-conosco/, \ncabendo \naos \ninteressados acessar o endereço eletrônico para obtenção das informações \nprestadas pela Comissão de Seleção."
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "EIXO",
+          "ÁREA TEMÁTICA"
+        ],
+        [
+          "GESTÃO EMPRESARIAL",
+          "MARKETPLACE E E-COMMERCE PARA PEQUENOS NEGÓCIOS"
+        ],
+        [
+          "GESTÃO EMPRESARIAL",
+          "INTRODUÇÃO À INTELIGÊNCIA ARTIFICIAL PARA MICROEMPREENDEDORES"
+        ],
+        [
+          "GESTÃO DE PESSOAS",
+          "DESENVOLVIMENTO DE PRODUTOS E SERVIÇOS COM INTELIGÊNCIA ARTIFICIAL"
+        ],
+        [
+          "MARKETING E COMUNICAÇÃO",
+          "PLANEJANDO SUAS CAMPANHAS UTILIZANDO O ESTÚDIO DE CRIAÇÃO DO META E INTEGRAÇÃO COM O CANVA"
+        ],
+        [
+          "MARKETING E COMUNICAÇÃO",
+          "TRANSFORMANDO O WHATSAPP EM UM MÁQUINA DE VENDA"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "ÁREA TEMÁTICA",
+          "VAGAS"
+        ],
+        [
+          "MARKETPLACE E E-COMMERCE PARA PEQUENOS NEGÓCIOS",
+          "1 + CR"
+        ],
+        [
+          "INTRODUÇÃO À INTELIGÊNCIA ARTIFICIAL PARA MICROEMPREENDEDORES",
+          "1 + CR"
+        ],
+        [
+          "DESENVOLVIMENTO DE PRODUTOS E SERVIÇOS COM INTELIGÊNCIA ARTIFICIAL",
+          "1 + CR"
+        ],
+        [
+          "PLANEJANDO SUAS CAMPANHAS UTILIZANDO O ESTÚDIO DE CRIAÇÃO DO META E INTEGRAÇÃO COM O CANVA",
+          "1 + CR"
+        ],
+        [
+          "TRANSFORMANDO O WHATSAPP EM UM MÁQUINA DE VENDA",
+          "1 + CR"
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "rows": [
+        [
+          "",
+          "CRITÉRIOS DE AVALIAÇÃO PARA O CARGO",
+          "",
+          "",
+          "PONTUAÇÃO",
+          ""
+        ],
+        [
+          "",
+          "REQUISITOS DESEJÁVEIS",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "a) Possuir diploma de Pós-Graduação Lato Sensu em áreas afins, comprovado por meio de declaração ou diploma emitido pela instituição de ensino;",
+          "",
+          "",
+          "0 a 5",
+          "",
+          ""
+        ],
+        [
+          "b) Possuir diploma de Pós-Graduação Stricto Sensu (Mestrado) em áreas afins, comprovado por meio de declaração ou diploma emitido pela instituição de ensino;",
+          "",
+          "",
+          "0 a 5",
+          "",
+          ""
+        ],
+        [
+          "c) Possuir diploma de Pós-Graduação Stricto Sensu (Doutorado) em áreas afins, comprovado por meio de declaração ou diploma emitido pela instituição de ensino;",
+          "",
+          "",
+          "0 a 10",
+          "",
+          ""
+        ],
+        [
+          "d) Possuir experiência comprovada na modalidade EaD como professor conteudista, comprovado por meio de declaração, contrato de trabalho ou outros documentos equivalentes.",
+          "",
+          "",
+          "0 a 5",
+          "",
+          ""
+        ],
+        [
+          "e) Possuir experiência comprovada na modalidade EaD como tutor (professor mediador), comprovado por meio de declaração, contrato de trabalho ou outros documentos equivalentes;",
+          "",
+          "",
+          "0 a 5",
+          "",
+          ""
+        ],
+        [
+          "f) Apresentar experiência mínima de 3 (três) anos como docente do magistério no ensino básico, técnico, profissional ou superior da Educação Profissional no Instituto Federal de Br",
+          "",
+          "",
+          "0 a 10",
+          "",
+          ""
+        ],
+        [
+          "g) Apresentar experiência profissional na área do curso. Para comprovação do tempo de serviço, as declarações deverão ser emitidas em papel timbrado da instituição declarante, cont",
+          "",
+          "",
+          "0 a 10",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "rows": [
+        [
+          "h) Elaborar uma videoaula, a ser publicada no canal YouTube, com duração máxima de 1 (um) minuto, abordando a área temática do curso escolhido. O link para a videoaula deverá ser d",
+          "0 a 50"
+        ],
+        [
+          "TOTAL DE PONTOS",
+          "100"
+        ]
+      ]
+    },
+    {
+      "page": 8,
+      "rows": [
+        [
+          "ETAPA",
+          "DATA"
+        ],
+        [
+          "Periodo de Inscrições",
+          "05/09/2025 a 15/09/2025"
+        ],
+        [
+          "Avaliação Curricular e Documental: Etapas 1 e 2",
+          "Até 22/09/2025"
+        ],
+        [
+          "Resultado Preliminar do Processo Seletivo",
+          "Até 24/09/2025"
+        ],
+        [
+          "Resultado Final do Processo Seletivo",
+          "Até 07/10/2025"
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "rows": [
+        [
+          "16.7. A FINATEC poderá revogar esta Seleção a qualquer tempo, total ou parcialmente,"
+        ],
+        [
+          "por razões de interesse da Fundação, sem que caiba candidatos qualquer direito"
+        ],
+        [
+          "à convocação ou indenização."
+        ],
+        [
+          "16.8. Constituem parte integrante deste instrumento convocatório."
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nEDITAL DE BOLSISTA N° 056/2025 \n \nA Fundação de Empreendimentos Científicos e Tecnológicos - FINATEC, pessoa \njurídica de direito privado, sem fins lucrativos, torna público que se encontram abertas \nas inscrições para o processo seletivo de BOLSISTA para compor a equipe do PROJETO \nintitulado “Implantação da Escola de Negócios do IFB Campus Brasília” conforme \ncondições e especificações previstas no presente Edital. \n \n1. \nDAS DISPOSIÇÕES PRELIMINARES \n1.1. \nO presente Edital visa selecionar graduados em Direito, Contabilidade \nMarketing, Comunicação, Administração, Economia, Gestão Ambiental, \nPsicologia, Gestão de RH, Letras, Informática, Produção Visual, Design ou áreas \nafins, para compor a equipe de conteudista para o Eixo Comunicação e \nMarketing, Gestão Empresarial e Gestão de Pessoas do PROJETO supracitado. \nConforme a seguir: \n \nEIXO \nÁREA TEMÁTICA \nGESTÃO \nEMPRESARIAL \nMARKETPLACE E E-COMMERCE PARA PEQUENOS \nNEGÓCIOS \nGESTÃO \nEMPRESARIAL \nINTRODUÇÃO À INTELIGÊNCIA ARTIFICIAL \nPARA MICROEMPREENDEDORES \nGESTÃO DE \nPESSOAS \nDESENVOLVIMENTO DE PRODUTOS E SERVIÇOS COM \nINTELIGÊNCIA ARTIFICIAL \nMARKETING E \nCOMUNICAÇÃO \nPLANEJANDO SUAS CAMPANHAS UTILIZANDO O ESTÚDIO \nDE CRIAÇÃO DO META E INTEGRAÇÃO COM O CANVA \nMARKETING E \nCOMUNICAÇÃO \nTRANSFORMANDO O WHATSAPP EM UM MÁQUINA DE \nVENDA \n \n1.2. \nO candidato somente poderá realizar inscrição em uma única área temática \nofertada neste edital, sendo vedada a inscrição em mais de uma área temática. \nAlém disso, não poderão se inscrever candidatos que já tenham sido aprovados \ne convocados em qualquer edital anterior vinculado a este projeto, \nindependentemente da área temática em que tenham sido aprovados. \n1.3. \nO Projeto tem por objetivo aprimorar as condições para o empreendedorismo no \nDistrito Federal, por meio da implementação de uma Escola de Negócios que \nfuncionará com um Hub de inovação e empreendedorismo digital no Distrito \nFederal (DF) promovendo a maturidade digital e a criação de novos modelos de \nnegócios. \n1.4. \nO presente Processo Seletivo observará os princípios da impessoalidade, da \nmoralidade, da publicidade e da transparência, em atenção às condições \nestabelecidas neste Edital. \n1.5. \nA inscrição do candidato neste Processo Seletivo implica no conhecimento e na \naceitação tácita das condições estabelecidas neste Edital, das quais o candidato \nnão poderá alegar desconhecimento.\n\n[Página 2]\n1.6. \nÉ vedada a participação de pessoas que tenham vínculo ativo e vínculo de \nparentesco, até o 3º grau, com ocupantes de cargos de Direção do Instituto \nFederal de Brasília – IFB – Fundação de Empreendimentos Científicos e \nTecnológicos – Finatec e/ou com o Agência Brasileira de Desenvolvimento \nIndustrial – ABDI. \n1.7. \nO presente Processo Seletivo possui o prazo de validade de 01 (um) ano, contados \nda publicação do resultado final, com possibilidade de prorrogação, limitado à \nvigência do Projeto e desde que seja de interesse da Coordenação do Projeto e da \nFinatec. \n1.8. \nO candidato deverá possuir disponibilidade e os insumos necessários para o \ncumprimento das atividades online e presenciais, conforme orientação do \nCoordenador do Projeto. \n1.9. \nPara ser selecionado, o candidato não poderá estar inadimplente junto à \nInstituto Federal de Brasília - IFB, à FINATEC e/ou ao Agência Brasileira de \nDesenvolvimento Industrial - ABDI \n \n2. \nDA DESCRIÇÃO DAS ATIVIDADES A SEREM DESENVOLVIDAS \n2.1. \nParticipar das reuniões e capacitações realizadas pelo IFB; \n2.2. \nElaborar o plano de aula; \n2.3. \nGravar 6 videoaulas no estúdio do IFB, com duração entre 7 e 10 minutos cada; \n2.4. \nDesenvolver uma lista de exercícios com 15 questões de múltipla escolha, \ncontendo no mínimo 4 alternativas por questão e gabarito; \n2.5. \nElaborar uma apostila inédita com até 25 páginas, as quais apresentem \nconteúdo aprofundado e exclusivo que aborde os principais tópicos do curso. \n \n3. \nNÚMERO DE VAGAS DISPONÍVEIS: 5 (cinco) vagas, mais formação de cadastro \nreserva, conforme o quadro abaixo: \n \nÁREA TEMÁTICA \nVAGAS \nMARKETPLACE E E-COMMERCE PARA PEQUENOS NEGÓCIOS \n1 + CR \nINTRODUÇÃO À INTELIGÊNCIA ARTIFICIAL \nPARA MICROEMPREENDEDORES \n1 + CR \nDESENVOLVIMENTO DE PRODUTOS E SERVIÇOS COM INTELIGÊNCIA \nARTIFICIAL \n1 + CR \nPLANEJANDO SUAS CAMPANHAS UTILIZANDO O ESTÚDIO DE CRIAÇÃO \nDO META E INTEGRAÇÃO COM O CANVA \n1 + CR \nTRANSFORMANDO O WHATSAPP EM UM MÁQUINA DE VENDA \n1 + CR \n \n4. \nDO LOCAL DAS ATIVIDADES: O bolsista selecionado desempenhará suas \natividades inerentes ao projeto em Brasília-DF, no modelo híbrido (presencial e \nremoto) conforme orientação e da necessidade do coordenador do projeto.\n\n[Página 3]\n5. \nPERÍODO DE EXECUÇÃO DAS ATIVIDADES DE PESQUISA: 1 (um) mês, a \ndepender da solicitação do projeto. \n5.1. \nO prazo de vigência da bolsa será determinado em conformidade com a Cláusula \nQuarta do termo de concessão de bolsa. \n \n6. \nDO AUXÍLIO FINANCEIRO AO BOLSISTA: Valor mensal bruto de R$ 2.500,00 \n(dois mil e quinhentos reais). O valor será depositado em conta corrente \nbancária de titularidade do BOLSISTA. Haverá desconto, conforme previsto na \nlegislação vigente (impostos ou contribuições, quando aplicável). \n \n7. \nDOS REQUISITOS A SEREM PREENCHIDOS PELO INTERESSADO \n7.1. \nRequisitos obrigatórios a serem preenchidos pelo interessado: \n7.1.1. Possuir graduação concluída em Direito, Contabilidade Marketing, \nComunicação, Administração, Economia, Gestão Ambiental, Psicologia, \nGestão de RH, Letras, Informática, Produção Visual, Design ou áreas \nafins, comprovado por diploma ou declaração da instituição; \n7.1.2. Ter disponibilidade de, no mínimo, 20 horas semanais para dedicação ao \nprojeto, comprovado por meio de confissão de próprio punho, conforme o \nmodelo Anexo II; \n7.1.3. Preencher a Declaração de cessão de direitos autorais, conforme o modelo \nAnexo III; \n7.2. \nRequisitos desejáveis a serem preenchidos pelo interessado: \n7.2.1. Possuir diploma de Pós-Graduação Lato Sensu em áreas afins, \ncomprovado por meio de declaração ou diploma emitido pela instituição \nde ensino; \n7.2.2. Possuir diploma de Pós-Graduação Stricto Sensu (Mestrado) em áreas \nafins, comprovado por meio de declaração ou diploma emitido pela \ninstituição de ensino; \n7.2.3. Possuir diploma de Pós-Graduação Stricto Sensu (Doutorado) em áreas \nafins, comprovado por meio de declaração ou diploma emitido pela \ninstituição de ensino; \n7.2.4. Possuir experiência comprovada na modalidade EaD como professor \nconteudista, comprovado por meio de declaração, contrato de trabalho \nou outros documentos equivalentes. \n7.2.5. Possuir experiência comprovada na modalidade EaD como tutor \n(professor mediador), comprovado por meio de declaração, contrato de \ntrabalho ou outros documentos equivalentes; \n7.2.6. Apresentar experiência mínima de 3 (três) anos como docente do \nmagistério no ensino básico, técnico, profissional ou superior da \nEducação Profissional no Instituto Federal de Brasília, comprovada por\n\n[Página 4]\nmeio de documentação de vínculo institucional ou certificado emitido \npela instituição. \n7.2.7. Apresentar experiência profissional na área do curso. Para comprovação \ndo tempo de serviço, as declarações deverão ser emitidas em papel \ntimbrado da instituição declarante, contendo o nome do(a) candidato(a) \ne as datas de início e término do período de experiência profissional, \nquando aplicável. Também serão aceitas cópias da Carteira de Trabalho \nou contratos de trabalho como comprovante. \n7.2.8. Elaborar uma videoaula, a ser publicada no canal YouTube, com duração \nmáxima de 1 (um) minuto, abordando a área temática do curso escolhido. \nO link para a videoaula deverá ser disponibilizado no local indicado, \ndurante o ato da inscrição, no momento do cadastro. \nÁreas temáticas disponíveis: \n Marketplace e E-commerce para Pequenos Negócios; \n Introdução à Inteligência Artificial para Microempreendedores; \n Desenvolvimento de Produtos e Serviços com Inteligência Artificial; \n Planejando suas Campanhas Utilizando o Estúdio de Criação do Meta e \nIntegração com o Canva; \n Transformando o WhatsApp em uma Máquina de Vendas. \n7.3. \nO candidato que não preencher os Requisitos Obrigatórios, listados no item \n7.1, será eliminando. \n7.4. \nOs Requisitos Desejáveis, listados no item 7.2, serão objeto de pontuação na \nETAPA 2 - Análise Documental, conforme item 11 deste Edital. \n \n8. \nDA INSCRIÇÃO \n8.1. \nAs inscrições serão admitidas somente via internet, no endereço eletrônico: \nwww.finatec.org.br, no período entre 17h do dia 05 de setembro de 2025 às \n17h do dia 15 de setembro de 2025 observado o horário oficial de Brasília-DF. \nApós o horário estipulado não será possível concluir a inscrição. \n8.2. \nO candidato deverá se cadastrar no Sistema de Processo Seletivo, preencher e \nanexar todas as informações solicitadas. Durante o preenchimento online do \nformulário de inscrição do Edital em questão, o candidato deverá anexar: \n8.2.1. Cópia legível, frente e verso, da Carteira de Identidade ou da Carteira \nNacional de Habilitação – CNH (nenhum outro documento oficial com foto será \naceito como comprovação de registro). \n8.2.2. \nConfissão de Não Vinculação, conforme o item 1.6 e ANEXO I; \n8.2.3. \nTodos e quaisquer documentos que comprovem o atendimento aos \nrequisitos listados nos itens 7.1 e 7.2 deste Edital. \n8.3. \nNão será admitida inscrição condicionada à complementação posterior de \ndocumentos.\n\n[Página 5]\n8.4. \nA falsidade nas declarações prestadas ou qualquer irregularidade nos \ndocumentos apresentados, inclusive no Curriculum Vitae, acarretarão, a \nqualquer tempo, a anulação da inscrição, da seleção e a revogação da \ncontratação do candidato. \n8.5. \nAs inscrições serão realizadas única e exclusivamente pela internet. Não serão \nrecebidas inscrições via correio ou de forma presencial. \n8.5.1. \nA Finatec não se responsabilizará por solicitação de inscrição não \nrecebida por motivos de ordem técnica dos computadores, de falhas \nde comunicação, de congestionamento das linhas de comunicação, \nbem como por outros fatores que impossibilitem a transferência de \ndados e documentos. \n8.6. \nSomente as inscrições que preencherem todos os requisitos constantes deste \nEdital serão homologadas e submetidas a julgamento. \n8.7. \nTodos os anexos enviados durante o ato da inscrição deverão estar no formato \n“pdf”. \n8.8. \nAntes de efetuar a inscrição, o candidato deverá conhecer o Edital e certificar-se \nde que preenche todos os requisitos obrigatórios. \n8.9. \nUma vez finalizado o período de inscrição, não será permitida sua alteração. \n8.10. Não serão aceitos outros documentos ou modelos de declarações que não sejam \naqueles especificados no Edital, sendo de total responsabilidade do candidato \nrevisar e confirmar a documentação enviada durante o período de inscrição. \n8.11. No ato da inscrição, o candidato deverá anexar todos os documentos \ncomprobatórios dos requisitos obrigatórios e desejáveis em seus respectivos itens \nno local indicado pelo Sistema de Acompanhamento de Processos Seletivos \nda Finatec – SPS. O candidato que anexar a documentação em outro campo que \nnão seja aquele destinado para a avaliação do requisito em questão, não terá sua \ndocumentação avaliada. \n \n9. \nDO PROCESSO SELETIVO \n9.1. \nA seleção do profissional ocorrerá em 02 (duas) etapas: \n9.1.1. \nETAPA 1 – Análise Curricular, onde serão avaliados o preenchimento \ndos documentos de inscrição e requisitos obrigatórios. \n9.1.2. \nETAPA 2 - Análise Documental, onde serão pontuados os requisitos \ndesejáveis. \n \n10. \nETAPA 1 - ANÁLISE CURRICULAR (Requisitos Obrigatórios) \n10.1. A análise curricular tem por objetivo verificar o preenchimento dos requisitos \nlistados no item 7.1 (Requisitos Obrigatórios) e da documentação listada no \nitem 8.2 (Documentação de Inscrição) deste Edital.\n\n[Página 6]\n10.2. A ETAPA 1 tem caráter ELIMINATÓRIO, o candidato que não preencher os \nrequisitos obrigatórios e encaminhar a documentação solicitada estará \ndesclassificado. \n10.3. O candidato habilitado na ETAPA 1 será avaliado conforme critérios da ETAPA \n2 – Análise Documental (Requisitos Desejáveis). \n \n11. \nETAPA 2 – ANÁLISE DOCUMENTAL (Avaliação e Pontuação dos Requisitos \nDesejáveis) \n11.1. Todos os itens utilizados na pontuação dos Requisitos Desejáveis demandam de \ncomprovação anexada no ato de inscrição. \n11.2. Nesta Etapa o candidato será avaliado e classificado quanto aos Requisitos \nDesejáveis, conforme critérios de avaliação e pontuação definidos no quadro \nabaixo: \n \nCRITÉRIOS DE AVALIAÇÃO PARA O CARGO \nPONTUAÇÃO \nREQUISITOS DESEJÁVEIS \na) Possuir diploma de Pós-Graduação Lato Sensu em áreas afins, \ncomprovado por meio de declaração ou diploma emitido pela \ninstituição de ensino; \n0 a 5 \nb) Possuir diploma de Pós-Graduação Stricto Sensu (Mestrado) em \náreas afins, comprovado por meio de declaração ou diploma emitido \npela instituição de ensino; \n0 a 5 \nc) Possuir diploma de Pós-Graduação Stricto Sensu (Doutorado) em \náreas afins, comprovado por meio de declaração ou diploma emitido \npela instituição de ensino; \n0 a 10 \nd) Possuir experiência comprovada na modalidade EaD como \nprofessor conteudista, comprovado por meio de declaração, \ncontrato de trabalho ou outros documentos equivalentes. \n0 a 5 \ne) Possuir experiência comprovada na modalidade EaD como tutor \n(professor mediador), comprovado por meio de declaração, contrato \nde trabalho ou outros documentos equivalentes; \n0 a 5 \nf) \nApresentar experiência mínima de 3 (três) anos como docente do \nmagistério no ensino básico, técnico, profissional ou superior da \nEducação Profissional no Instituto Federal de Brasília, comprovada \npor meio de documentação de vínculo institucional ou certificado \nemitido pela instituição. \n0 a 10 \ng) Apresentar experiência profissional na área do curso. Para \ncomprovação do tempo de serviço, as declarações deverão ser \nemitidas em papel timbrado da instituição declarante, contendo o \nnome do(a) candidato(a) e as datas de início e término do período de \nexperiência profissional, quando aplicável. Também serão aceitas \ncópias da Carteira de Trabalho ou contratos de trabalho como \ncomprovante. \n0 a 10\n\n[Página 7]\nh) Elaborar uma videoaula, a ser publicada no canal YouTube, com \nduração máxima de 1 (um) minuto, abordando a área temática do \ncurso escolhido. O link para a videoaula deverá ser disponibilizado \nno local indicado, durante o ato da inscrição, no momento do \ncadastro. \nÁreas temáticas disponíveis: \n \nMarketplace e E-commerce para Pequenos Negócios; \n \nIntrodução \nà \nInteligência \nArtificial \npara \nMicroempreendedores; \n \nDesenvolvimento de Produtos e Serviços com Inteligência \nArtificial; \n \nPlanejando suas Campanhas Utilizando o Estúdio de \nCriação do Meta e Integração com o Canva; \n \nTransformando o WhatsApp em uma Máquina de Vendas. \nPontuação: \n \nTer experiência, conhecimento e habilidades sobre as \ntemáticas de 0 a 10 pontos; \n \nExpor com clareza, boa didática e objetividade as ideias, de \n0 a 20 pontos; \n \nConseguir argumentar de forma estruturada e coerente das \ntemáticas, de 0 a 20 pontos. \n0 a 50 \nTOTAL DE PONTOS \n100 \n \n11.3. A ETAPA 2 tem caráter CLASSIFICATÓRIO. \n11.4. Em caso de empate, terá preferência o candidato que apresentar, na seguinte \nordem: \n11.4.1. Idade igual ou superior a 60 (sessenta) anos, sendo escolhido, entre \nesses, o de maior idade, conforme prevê a Lei nº 10.741, de 1º de \noutubro de 2003 (Estatuto do Idoso); \n11.4.2. Maior pontuação na alínea “d” do item 11.2, da Etapa 2 – Análise \nDocumental; e \n11.4.3. Maior pontuação na alínea “f” do item 11.2, da Etapa 2 – Análise \nDocumental; \n11.4.4. Maior pontuação na videoaula; \n11.4.5. Maior grau de titulação acadêmica; \n11.4.6. Caso o empate persista após a aplicação dos critérios descritos nos itens \n11.5.2 e 11.5.3, será realizado um sorteio em audiência pública, para \nqual os candidatos envolvidos serão previamente convocados \n11.4.7. O processo de classificação seguirá a ordem decrescente do total de \npontos obtidos nas 2 (duas) etapas de análise. \n \n12. \nRESULTADO DO PROCESSO SELETIVO \n12.1. Será aprovado o candidato que obtiver a maior pontuação de nota Final, a partir \nda soma total de pontos obtidos na ETAPA 2.\n\n[Página 8]\n13. CRONOGRAMA DO PROCESSO SELETIVO \n \nETAPA \nDATA \nPeriodo de Inscrições \n05/09/2025 a 15/09/2025 \nAvaliação Curricular e Documental: Etapas 1 e 2 \nAté 22/09/2025 \nResultado Preliminar do Processo Seletivo \nAté 24/09/2025 \nResultado Final do Processo Seletivo \nAté 07/10/2025 \n \n13.1. Quaisquer alterações de datas do cronograma serão publicadas oportunamente \nno site da FINATEC, no endereço http://www.finatec.org.br/trabalhe-conosco/ \n \n14. \nRECURSOS – FASE ÚNICA \n14.1. Das decisões da Comissão de Seleção, caberá recurso fundamentado, no prazo \nde 03 (três) dias úteis, contados da data de divulgação do resultado preliminar, \nque será dirigido aos membros da Comissão de Seleção da Finatec. \n14.2. Interposto o recurso, a FINATEC terá o prazo total (3 dias para reconsideração \nda Comissão de Seleção e 5 dias para ratificação pela autoridade superior) de até \n08 (dias) dias úteis para proferir sua decisão, conforme estabelece o §5º do art. \n30 do Decreto nº 8.241/2014. \n14.3. Os recursos deverão ser encaminhados por meio eletrônico para o e-mail: \ncurriculos@finatec.org.br, com o título “RECURSO – Edital de Bolsista nº \nXXX/XXXX (inserir o número do edital) – Nome (inserir o nome do candidato)”. \n \n15. \nDOS ESCLARECIMENTOS \n15.1. A solicitação de esclarecimento a respeito de condições deste Edital, e de outros \nassuntos relacionados a presente Seleção, deverá ser efetuada até o 2º (segundo) \ndia útil que anteceder a data final estabelecida para o envio dos documentos e \nformulário \neletrônico \ne \nexclusivamente \npor \nmeio \neletrônico \nno \ne-\nmail: curriculos@finatec.org.br. \n15.2. As respostas às solicitações de esclarecimentos serão divulgadas no sítio da \nFINATEC, http://www.finatec.org.br/trabalhe-conosco/, \ncabendo \naos \ninteressados acessar o endereço eletrônico para obtenção das informações \nprestadas pela Comissão de Seleção. \n \n16. \nDISPOSIÇÕES GERAIS: \n16.1. Os \nresultados \ndo \nProcesso \nSeletivo \nserão \ndivulgados \nno \nsítio \nhttp://www.finatec.org.br/trabalhe-conosco/.\n\n[Página 9]\n16.2. O candidato aprovado será convocado, por meio do e-mail cadastrado no ato de \ninscrição. Ele deverá finalizar seu cadastro no Sistema de Processo Seletivo e \napresentar a documentação solicitada. O não cumprimento do prazo imbuído no \ne-mail de convocação implicará na eliminação automática do candidato. \n16.3. Se ocorrer a eliminação ou a desistência do candidato aprovado, será convocado \no próximo da lista de aprovados. \n16.4. Outras informações a respeito deste Processo Seletivo poderão ser obtidas no \nendereço eletrônico: curriculos@finatec.org.br. \n16.5. Incorporar-se-ão a este Edital, para todos os efeitos, quaisquer Editais \nComplementares, Avisos e Convocações relativos ao Processo Seletivo. \n16.6. Os casos omissos neste Edital serão resolvidos pela Comissão de Seleção da \nFINATEC. \n16.7. A FINATEC poderá revogar esta Seleção a qualquer tempo, total ou parcialmente, \npor razões de interesse da Fundação, sem que caiba candidatos qualquer direito \nà convocação ou indenização. \n16.8. Constituem parte integrante deste instrumento convocatório. \n \nANEXO I – MODELO DE CONFISSÃO DE NÃO VINCULAÇÃO; \nANEXO II - MODELO DE CONFISSÃO DE DISPONIBILIDADE DE HORÁRIO; \nANEXO III - DECLARAÇÃO DE CESSÃO DE DIREITOS AUTORAIS. \n \n \n \nBrasília, 05 de setembro de 2025 \nComissão de Seleção \nFINATEC\n\n[Página 10]\nANEXO I \n \nEDITAL DE BOLSISTA Nº 056/2025 \n \nCONFISSÃO DE NÃO VINCULAÇÃO \n \n \nEu, \n_____________________________________________________________ \n(nome \ndo \ncandidato), inscrito (a) no CPF nº ______.______.______-____, portador (a) da Carteira de \nIdentidade nº ___________________, órgão emissor: __________, em cumprimento ao item \n1.6 do Edital de Bolsista nº 056/2025, DECLARO para os fins que se fizerem \nnecessários que não possuo vínculo direto ou de parentesco com funcionários da \nFundação de Empreendimentos Científicos e Tecnológicos – Finatec ou vinculados a \nAgência Brasileira de Desenvolvimento Industrial - ABDI \n \n__________________, ____ de ________________ de 2025. \n \n \n________________________________________________ \n(Assinatura do Candidato)\n\n[Página 11]\nANEXO II \n \nEDITAL DE BOLSISTA N° 056/2025 \nDECLARAÇÃO DE DISPONIBILIDADE DE HORÁRIO \n \nEu, \n____________________________________________________(nome \ndo \ncandidato), \ninscrito(a) sob o CPF nº _____._____._____-_____, portador(a) da Carteira de Identidade \nnº _____________________, órgão emissor:_____________, em cumprimento ao Edital de \nBolsista nº 056/2025, DECLARO que possuo disponibilidade de, no mínimo, 20 \nhoras semanais para dedicação ao projeto, conforme Edital. \n \n \n \n \n__________________, ____ de ________________ de 2025. \n \n \n________________________________________________ \n (Assinatura do Candidato)\n\n[Página 12]\nANEXO III \n \nEDITAL DE BOLSISTA N° 056/2025 \nDECLARAÇÃO DE CESSÃO DE DIREITOS AUTORAIS \n \n \nEu, ____________________________________________________ (nome do candidato), \ninscrito(a) sob o CPF nº _____._____._____-_____, portador(a) da Carteira de Identidade \nnº _____________________, órgão emissor:_____________, em cumprimento ao Edital de \nBolsista nº 056/2025, DECLARO e CONCORDO expressamente que: \n1. Os direitos autorais patrimoniais sobre o material didático, técnico, acadêmico \nou qualquer outro conteúdo produzido no âmbito das atividades previstas neste \nedital serão integralmente cedidos, de forma definitiva, gratuita, irrevogável e \nirretratável, ao Instituto Federal de Brasília (IFB). \n2. O material produzido incluirá, mas não se limitará, a textos, imagens, gráficos, \nvídeos, áudios, apresentações, roteiros e qualquer outro conteúdo criado no \ncumprimento de minhas atribuições. \n3. A cessão de direitos autorais patrimoniais permite ao IFB: a) Utilizar, reproduzir, \nadaptar, distribuir, publicar, traduzir, licenciar, expor, armazenar, transmitir \nou qualquer outro tipo de exploração do material, de forma total ou parcial, em \nqualquer formato, suporte ou mídia, inclusive digital; b) Disponibilizar o \nmaterial para fins educacionais, institucionais, científicos ou administrativos, \nbem como para distribuição gratuita ou comercial; c) Modificar ou adaptar o \nmaterial para atender às necessidades institucionais, sem a necessidade de \nminha autorização prévia. \n4. Estou ciente de que a cessão não abrange os direitos morais de autoria, os quais \npermanecerão inalienáveis e assegurados conforme a Lei nº 9.610/1998 (Lei de \nDireitos Autorais). \n5. Assumo total responsabilidade por qualquer violação de direitos autorais de \nterceiros eventualmente contida no material produzido, garantindo que todo o \nconteúdo seja original ou utilizado com as devidas autorizações. \n6. Esta declaração entra em vigor na data da assinatura do Termo de \nCompromisso, sendo válida durante o período de vigência do projeto e por tempo \nindeterminado quanto à utilização dos materiais pelo IFB. \n \n \n \n__________________, ____ de ________________ de 2025. \n \n \n________________________________________________ \n (Assinatura do Candidato)"
+}

@@ -1,0 +1,817 @@
+{
+  "id": 4622,
+  "entity": "FINATEC",
+  "year": "2026",
+  "axis": "TI_DADOS",
+  "modality": "PJ",
+  "status_window": "RECENTE_2026",
+  "score": 14.4,
+  "title": "3. Errata 01",
+  "filename": "3.-Errata-01.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FINATEC/2026/3.-Errata-01.pdf",
+  "source_url": "https://www.finatec.org.br/wp-content/uploads/2026/07/3.-Errata-01.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:37",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "2026",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "[Página 1]\nBrasília, 02 de julho de 2026. \n \n \nERRATA 01 \n \nA Fundação de Empreendimentos Científicos e Tecnológicos – Finatec, inscrita \nno CNPJ sob o nº 37.116.704/0001-34, a presente ERRATA é ora levada a efeito, \npara retificar O COMUNICADO DO RESULTADO PRELIMINAR do Edital de \nBolsista nº 029/2026, para atuação no âmbito do Projeto “CONAB/UnB/FACE \n- Soluções Logísticas para a Companhia Nacional de Abastecimento baseadas em \nOtimização, Ciência de Dados e Inteligência Artificial.” cabendo as seguintes \ncorreções: \n \nAPROVADOS, CADASTRO RESERVA E DESCLASSIFICADOS \n \nCLASSIFICAÇÃO \nNOME \nCANDIDATO \nREQUISITOS \nOBRIGATÓR\nIOS \nREQUISITO\nS \nDESEJÁVEI\nS (0-100) \nENTREVIST\nA (0-100) \nPONTUAÇÃ\nO FINAL \n1º \nCLASSIFICADO \n(A) \nDANILO \nGONÇALVES DA \nFONSECA \nHABILITADO \n65 \n90 \n155 \n1º - CADASTRO \nRESERVA \nGEORGE \nFBRICIO \nSANTOS \nRODRIGUES \nINABILITADO \n35 \n85 \n120 \n2º - CADASTRO \nRESERVA \nLUCAS FERMI \nPEREIRA DE \nOLIVEIRA \nHABILITADO \n25 \n80 \n105 \nDESCLASSIFICA\nDO (A) \nANA PAULA \nSANTOS \nHABILITADO \n65 \n55 \n120 \nDESCLASSIFICA\nDO (A) \nLEONARDO DE \nPAIVA SOUZA \nINABILITADO \n55 \n- \n55 \nDESCLASSIFICA\nDO (A) \nALICE GOMES \nLOPES \nHABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nALINE ALVES \nMARTIN",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "CLASSIFICAÇÃO",
+          "NOME CANDIDATO",
+          "REQUISITOS OBRIGATÓR IOS",
+          "REQUISITO S DESEJÁVEI S (0-100)",
+          "ENTREVIST A (0-100)",
+          "PONTUAÇÃ O FINAL"
+        ],
+        [
+          "1º CLASSIFICADO (A)",
+          "DANILO GONÇALVES DA FONSECA",
+          "HABILITADO",
+          "65",
+          "90",
+          "155"
+        ],
+        [
+          "1º - CADASTRO RESERVA",
+          "GEORGE FBRICIO SANTOS RODRIGUES",
+          "INABILITADO",
+          "35",
+          "85",
+          "120"
+        ],
+        [
+          "2º - CADASTRO RESERVA",
+          "LUCAS FERMI PEREIRA DE OLIVEIRA",
+          "HABILITADO",
+          "25",
+          "80",
+          "105"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "ANA PAULA SANTOS",
+          "HABILITADO",
+          "65",
+          "55",
+          "120"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "LEONARDO DE PAIVA SOUZA",
+          "INABILITADO",
+          "55",
+          "-",
+          "55"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "ALICE GOMES LOPES",
+          "HABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "ALINE ALVES MARTINS",
+          "HABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "ALINE CRISTINA RIBEIRO CAVALCANTE",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "ALINE LINDE LIMA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "AMANDA VIVIAN NASCIMENTO DE SOUSA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "ANA CLARA QUAGLIA SILVA BARTHOLOMEU FERNANDES",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "ANA LÚCIA DA CONCEIÇÃO MOURA OLIVEIRA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "REQUISITOS"
+        ],
+        [
+          "OBRIGATÓR"
+        ],
+        [
+          "IOS"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "NOME"
+        ],
+        [
+          "CANDIDATO"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "ENTREVIST"
+        ],
+        [
+          "A (0-100)"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "DESCLASSIFICA DO (A)",
+          "ANDERSON DA MOTA BARBOSA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "ANNA YASMIM ALVES FERREIRA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "ARTHUR DE FIGUEIREDO SANTIAGO",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "BARBOSA IURI",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "BRENDA RODRIGUES",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "BRENO GALVÃO",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "BRUNA ALARCAO ALVES",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "BRUNNA PEREIRA DA ROCHA SANTOS",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "CRISTIANE BARBOSA MARINHO VIEIRA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "CRISTIANE DE JESUS SANTOS DA LUZ SIMATAA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "CRISTIANO PEREIRA CAVALCANTE",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "DANIEL FERNANDES SILVA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "DAVID KELVY SERAFIM DOS SANTOS",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "DIEGO MARCELO DE SOUSA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "ELISANGELA FATIMA PORTO DOS SANTOS",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "EMILLY GABRIELLE TOMÉ SANTOS",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "ESTER CRISTINY CAR SOUSA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "FELIPE CARLOS GOMES PORTO",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "FELIPE CARVALHO SILVEIRA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "FERNANDA ARAUJO SANTANA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "GABRIEL GOMES NARDUCCI",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "GUSTAVO PINTO DA SILVA LINHARES BEZERRA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "DESCLASSIFICA DO (A)",
+          "IARA GUIM BORGES",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "IGOR MATTOS STEPANSKI",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "ISADORA DA SILVA MACIEL",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "JAQUELINE DA SILVA COUTINHO",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "JOAO DE ALMEIDA CARDOSO VIDIGAL",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "JOÃO PEDRO SILVA DOS SANTOS",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "JOÃO VICTOR PIRES SAPIÊNCIA SANTOS",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "JOSIMAR ANTÔNIO DE ALCÂNTARA MENDES",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "JOSSUEILA DA SILVA SANTOS TAVARES",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "JULYA PEREIRA DE SOUSA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "KELLY CHRISTINE BARBOSA SAMPAIO",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "LEONARDO AUGUSTO SOARES MENDES",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "LUIZ CARLOS SANTOS DE SOUZA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "LUIZ ORYONE MORAES LIRA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "LUIZ RHAVELL SILVA DE OLIVEIRA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "LUIZA CLEIVÂNIA MARTINS PASSOS",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "LUKA AURORA BUZATO MARINI",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "MARIAH TEREZA ROHAMANN AGUIAR",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "MATHEUS SALLES BLANCO",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "MATHEUS SOUZA SILVA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "MÉDSON SANTOS DE JESUS",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "DESCLASSIFICA DO (A)",
+          "MILTON GOMES DA SILVA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "NICOLAS GONÇALVES RODRIGUES FERREIRA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "PAOLA CRISTINA CAJAS DAZA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "PAULO EVELTON LEMOS DE SOUSA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "PAULO RODRIGUES PACHE JUNIOR",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "POLIANA MARIA TRINDADE ALVES MORAIS",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "RAILANE LIMA DE ALMEIDA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "REGENILDE SANTOS COSTA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "RENATA FRANÇA DE OLIVEIRA SILVA DE SOUSA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "RODRIGO GONÇALVES PINTO",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "SABRINA DIONIS",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "TACILA NUNES DA CONCEIÇÃO",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "THAIZ VIEIRA SOARES",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "THAUANY TENÓRIO FREITAS",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "WANESSA MIRANDA DE ALMEIDA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "WESLEN DA SILVA MARQUES",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "ASTROGILDO CRUZ DE SOUSA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "BARBARA DE MORAES MEIRELES SANTANA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "BEATRIZ SILVA PEREIRA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "CARLOS HENRIQUE CAMPANHA DE MELLO",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "DANIELLE CRISTINA ARAÚJO FERREIRA DIAS QUEIROZ",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "DESCLASSIFICA DO (A)",
+          "DÉBORA PEREIRA BARBOSA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "EDVALDO DIAS CARVALHO NETO",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "EVANDRO ROBERTO GUIMARÃES DOS SANTOS FILHO",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "GUSTAVO DA SILVA CAMARA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "ISAÍAS LOPES MIRANDA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "ISRAEL VITOR DA SILVA GARAJAU",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "MARIA CLARA PEDROSA MNEDES AUGUSTO",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "MARIA DA GUIA DE SOUZA SALES DE SOUSA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "MARIA EDUARDA DA SILVA GONTIJO",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "MATHEUS BRAGA SOARES DA SILVA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "MATHEUS HENRIQUE DE MORAIS SOUSA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "VINÍCIUS FORTES DA SILVA SANTOS",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "DESCLASSIFICA DO (A)",
+          "WENDEL SOUSA DE ANCHIETA",
+          "INABILITADO",
+          "-",
+          "-",
+          "-"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nBrasília, 02 de julho de 2026. \n \n \nERRATA 01 \n \nA Fundação de Empreendimentos Científicos e Tecnológicos – Finatec, inscrita \nno CNPJ sob o nº 37.116.704/0001-34, a presente ERRATA é ora levada a efeito, \npara retificar O COMUNICADO DO RESULTADO PRELIMINAR do Edital de \nBolsista nº 029/2026, para atuação no âmbito do Projeto “CONAB/UnB/FACE \n- Soluções Logísticas para a Companhia Nacional de Abastecimento baseadas em \nOtimização, Ciência de Dados e Inteligência Artificial.” cabendo as seguintes \ncorreções: \n \nAPROVADOS, CADASTRO RESERVA E DESCLASSIFICADOS \n \nCLASSIFICAÇÃO \nNOME \nCANDIDATO \nREQUISITOS \nOBRIGATÓR\nIOS \nREQUISITO\nS \nDESEJÁVEI\nS (0-100) \nENTREVIST\nA (0-100) \nPONTUAÇÃ\nO FINAL \n1º \nCLASSIFICADO \n(A) \nDANILO \nGONÇALVES DA \nFONSECA \nHABILITADO \n65 \n90 \n155 \n1º - CADASTRO \nRESERVA \nGEORGE \nFBRICIO \nSANTOS \nRODRIGUES \nINABILITADO \n35 \n85 \n120 \n2º - CADASTRO \nRESERVA \nLUCAS FERMI \nPEREIRA DE \nOLIVEIRA \nHABILITADO \n25 \n80 \n105 \nDESCLASSIFICA\nDO (A) \nANA PAULA \nSANTOS \nHABILITADO \n65 \n55 \n120 \nDESCLASSIFICA\nDO (A) \nLEONARDO DE \nPAIVA SOUZA \nINABILITADO \n55 \n- \n55 \nDESCLASSIFICA\nDO (A) \nALICE GOMES \nLOPES \nHABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nALINE ALVES \nMARTINS \nHABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nALINE CRISTINA \nRIBEIRO \nCAVALCANTE \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nALINE LINDE \nLIMA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nAMANDA VIVIAN \nNASCIMENTO \nDE SOUSA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nANA CLARA \nQUAGLIA SILVA \nBARTHOLOMEU \nFERNANDES \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nANA LÚCIA DA \nCONCEIÇÃO \nMOURA \nOLIVEIRA \nINABILITADO \n- \n- \n-\n\n[Página 2]\nDESCLASSIFICA\nDO (A) \nANDERSON DA \nMOTA \nBARBOSA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nANNA YASMIM \nALVES \nFERREIRA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nARTHUR DE \nFIGUEIREDO \nSANTIAGO \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nBARBOSA IURI \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nBRENDA \nRODRIGUES \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nBRENO GALVÃO \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nBRUNA \nALARCAO \nALVES \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nBRUNNA \nPEREIRA DA \nROCHA SANTOS \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nCRISTIANE \nBARBOSA \nMARINHO \nVIEIRA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nCRISTIANE DE \nJESUS SANTOS \nDA LUZ \nSIMATAA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nCRISTIANO \nPEREIRA \nCAVALCANTE \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nDANIEL \nFERNANDES \nSILVA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nDAVID KELVY \nSERAFIM DOS \nSANTOS \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nDIEGO \nMARCELO DE \nSOUSA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nELISANGELA \nFATIMA PORTO \nDOS SANTOS \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nEMILLY \nGABRIELLE \nTOMÉ SANTOS \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nESTER \nCRISTINY CAR \nSOUSA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nFELIPE CARLOS \nGOMES PORTO \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nFELIPE \nCARVALHO \nSILVEIRA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nFERNANDA \nARAUJO \nSANTANA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nGABRIEL \nGOMES \nNARDUCCI \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nGUSTAVO \nPINTO DA SILVA \nLINHARES \nBEZERRA \nINABILITADO \n- \n- \n-\n\n[Página 3]\nDESCLASSIFICA\nDO (A) \nIARA GUIM \nBORGES \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nIGOR MATTOS \nSTEPANSKI \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nISADORA DA \nSILVA MACIEL \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nJAQUELINE DA \nSILVA \nCOUTINHO \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nJOAO DE \nALMEIDA \nCARDOSO \nVIDIGAL \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nJOÃO PEDRO \nSILVA DOS \nSANTOS \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nJOÃO VICTOR \nPIRES \nSAPIÊNCIA \nSANTOS \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nJOSIMAR \nANTÔNIO DE \nALCÂNTARA \nMENDES \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nJOSSUEILA DA \nSILVA SANTOS \nTAVARES \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nJULYA PEREIRA \nDE SOUSA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nKELLY \nCHRISTINE \nBARBOSA \nSAMPAIO \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nLEONARDO \nAUGUSTO \nSOARES \nMENDES \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nLUIZ CARLOS \nSANTOS DE \nSOUZA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nLUIZ ORYONE \nMORAES LIRA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nLUIZ RHAVELL \nSILVA DE \nOLIVEIRA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nLUIZA \nCLEIVÂNIA \nMARTINS \nPASSOS \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nLUKA AURORA \nBUZATO MARINI \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nMARIAH \nTEREZA \nROHAMANN \nAGUIAR \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nMATHEUS \nSALLES \nBLANCO \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nMATHEUS \nSOUZA SILVA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nMÉDSON \nSANTOS DE \nJESUS \nINABILITADO \n- \n- \n-\n\n[Página 4]\nDESCLASSIFICA\nDO (A) \nMILTON GOMES \nDA SILVA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nNICOLAS \nGONÇALVES \nRODRIGUES \nFERREIRA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nPAOLA \nCRISTINA \nCAJAS DAZA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nPAULO \nEVELTON \nLEMOS DE \nSOUSA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nPAULO \nRODRIGUES \nPACHE JUNIOR \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nPOLIANA MARIA \nTRINDADE \nALVES MORAIS \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nRAILANE LIMA \nDE ALMEIDA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nREGENILDE \nSANTOS COSTA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nRENATA \nFRANÇA DE \nOLIVEIRA SILVA \nDE SOUSA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nRODRIGO \nGONÇALVES \nPINTO \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nSABRINA \nDIONIS \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nTACILA NUNES \nDA CONCEIÇÃO \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nTHAIZ VIEIRA \nSOARES \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nTHAUANY \nTENÓRIO \nFREITAS \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nWANESSA \nMIRANDA DE \nALMEIDA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nWESLEN DA \nSILVA \nMARQUES \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nASTROGILDO \nCRUZ DE \nSOUSA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nBARBARA DE \nMORAES \nMEIRELES \nSANTANA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nBEATRIZ SILVA \nPEREIRA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nCARLOS \nHENRIQUE \nCAMPANHA DE \nMELLO \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nDANIELLE \nCRISTINA \nARAÚJO \nFERREIRA DIAS \nQUEIROZ \nINABILITADO \n- \n- \n-\n\n[Página 5]\nDESCLASSIFICA\nDO (A) \nDÉBORA \nPEREIRA \nBARBOSA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nEDVALDO DIAS \nCARVALHO \nNETO \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nEVANDRO \nROBERTO \nGUIMARÃES \nDOS SANTOS \nFILHO \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nGUSTAVO DA \nSILVA CAMARA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nISAÍAS LOPES \nMIRANDA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nISRAEL VITOR \nDA SILVA \nGARAJAU \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nMARIA CLARA \nPEDROSA \nMNEDES \nAUGUSTO \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nMARIA DA GUIA \nDE SOUZA \nSALES DE \nSOUSA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nMARIA \nEDUARDA DA \nSILVA GONTIJO \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nMATHEUS \nBRAGA SOARES \nDA SILVA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nMATHEUS \nHENRIQUE DE \nMORAIS SOUSA \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nVINÍCIUS \nFORTES DA \nSILVA SANTOS \nINABILITADO \n- \n- \n- \nDESCLASSIFICA\nDO (A) \nWENDEL \nSOUSA DE \nANCHIETA \nINABILITADO \n- \n- \n- \n \n \nComissão de Seleção \nFINATEC"
+}

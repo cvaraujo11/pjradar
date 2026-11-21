@@ -1,0 +1,231 @@
+{
+  "id": 7950,
+  "entity": "IEB",
+  "year": "2024",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PJ",
+  "status_window": "HISTORICO_2024",
+  "score": 26.6,
+  "title": "TDR EMPRESA DE TI-atualizado",
+  "filename": "TDR-EMPRESA-DE-TI-atualizado.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/IEB/2024/TDR-EMPRESA-DE-TI-atualizado.pdf",
+  "source_url": "https://iieb.org.br/wp-content/uploads/2024/09/TDR-EMPRESA-DE-TI-atualizado.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:30",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "2024",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "OBJETO: Descrever o Objeto da Contratação conforme previsto no TdR \n1. IDENTIFICAÇÃO DA CANDIDATURA \nDados a constar na \nproposta \nPreenchimento pelo proponente \nRazão Social \nCNPJ \nInscrição Estadual \nEndereço \nTelefone/fax \nNome do representante \nlegal \nEndereço residencial do \nrepresentante Legal \nRG \ndo \nRepresentante \nLegal \nCPF \ndo \nRepresentante Legal",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 5,
+      "rows": [
+        [
+          "ETAPAS",
+          "PRAZO"
+        ],
+        [
+          "Publicação do Edital 022/2024",
+          "Dia 02 de setembro de 2024"
+        ],
+        [
+          "Recebimento das candidaturas",
+          "Até 09 de Setembro de 2024"
+        ],
+        [
+          "Análise das candidaturas",
+          "De 10 a 12 de Setembro de 2024"
+        ],
+        [
+          "Resultado",
+          "Dia 13 de Setembro de 2024"
+        ],
+        [
+          "Contratação",
+          "A partir do dia 13 de Setembro de 2024"
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "rows": [
+        [
+          "PROPOSTA DE PRESTAÇÃO DE SERVIÇO TÉCNICO E REMUNERAÇÃO",
+          "",
+          "",
+          ""
+        ],
+        [
+          "OBJETO: Descrever o Objeto da Contratação conforme previsto no TdR",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1. IDENTIFICAÇÃO DA CANDIDATURA",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Dados a constar na proposta",
+          "Preenchimento pelo proponente",
+          "",
+          ""
+        ],
+        [
+          "Razão Social",
+          "",
+          "",
+          ""
+        ],
+        [
+          "CNPJ",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Inscrição Estadual",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Endereço",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Telefone/fax",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Nome do representante legal",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Endereço residencial do representante Legal",
+          "",
+          "",
+          ""
+        ],
+        [
+          "RG do Representante Legal",
+          "",
+          "CPF do Representante Legal",
+          ""
+        ],
+        [
+          "2. EXPERIÊNCIA NO OBJETO DA CONSULTORIA",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Liste em ordem cronológica até ao máximo de cinco, atividades desenvolvidas pelo proponente que tenham relação com o objeto do Edital. Especificar as ações desenvolvidas, de forma ",
+          "",
+          "",
+          ""
+        ],
+        [
+          "TÍTULO DA ATIVIDADE 1: PERÍODO: ORGANIZAÇÃO RESPONSÁVEL PELA ATIVIDADE:",
+          "",
+          "",
+          ""
+        ],
+        [
+          "DESCRIÇÃO DAS ATRIBUIÇÕES E EXPERIÊNCIA ADQUIRIDA:",
+          "",
+          "",
+          ""
+        ],
+        [
+          "TÍTULO DA ATIVIDADE 2: PERÍODO: ORGANIZAÇÃO RESPONSÁVEL PELA ATIVIDADE:",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "rows": [
+        [
+          "DESCRIÇÃO DAS ATRIBUIÇÕES E EXPERIÊNCIA ADQUIRIDA:",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3. PROPOSTA DE REMUNERAÇÃO: (A proposta de remuneração deve contemplar todas as despesas inerentes à consultoria realizada)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Descrição",
+          "Qt Total",
+          "Vl Unit.",
+          "Vl Total"
+        ],
+        [
+          "Produto 1:",
+          "1",
+          "",
+          ""
+        ],
+        [
+          "Produto 2:",
+          "1",
+          "",
+          ""
+        ],
+        [
+          "Produto 3:",
+          "1",
+          "",
+          ""
+        ],
+        [
+          "Produto 4:",
+          "1",
+          "",
+          ""
+        ],
+        [
+          "Valor Global da Proposta (Em R$)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "4. ANEXAR O CURRÍCULO DO RESPONSÁVEL TÉCNICO PRINCIPAL PELA EXECUÇÃO DAS AÇÕES NO ÂMBITO DA PROPOSTA E DA EQUIPE COMPLEMENTAR, CASO PERTINENTE",
+          "",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nAGÊNCIA DA ONU PARA REFUGIADOS - ACNUR \nINSTITUTO INTERNACIONAL DE EDUCAÇÃO DO BRASIL – IEB \nPOVOS DAS ÁGUAS: WARAOTUMA KOKOTUKA SABA 2024 \n \n \nTERMO DE REFERÊNCIA 022/2024 \nCONSULTORIA DE TECNOLOGIA DA INFORMAÇÃO \n \n \n1. APRESENTAÇÃO DA INSTITUIÇÃO \nO Instituto Internacional de Educação do Brasil (IEB) é uma instituição brasileira do terceiro \nsetor dedicada a formar e capacitar pessoas, bem como fortalecer organizações nas áreas de \nmanejo dos recursos naturais, gestão ambiental e territorial e outros temas relacionados à \nsustentabilidade. O IEB atua em rede, busca parcerias e promove a interação e intercâmbio \nentre organizações da sociedade civil, associações comunitárias, instâncias de governo e do \nsetor privado, incorporando os saberes de parceiros, as diferentes culturas e o conhecimento \ntradicional e popular. \nHá 25 anos o IEB investe nas pessoas e no apoio ao fortalecimento de instituições organizadas, \nestabelecendo relações entre a conservação dos recursos naturais e as dimensões econômicas, \nsociais e culturais da sustentabilidade. Com experiência reconhecida na criação de parcerias, \né referência na liderança de consórcios e na articulação de entidades da sociedade civil, como \norganizações socioambientais, associações, cooperativas, empresas e governos. Os resultados \ndessas ações contribuem para a criação de espaços públicos de diálogo, a aproximação entre \natores sociais e a efetivação de políticas públicas. Com sede em Brasília (DF), o IEB possui \nescritórios regionais instalados em Belém (PA) e Humaitá (AM), com atuação permanente nos \nestados do Pará, Amazonas e Amapá. \nA missão do IEB é fortalecer os povos e comunidades e o seu protagonismo na construção de \numa sociedade justa e sustentável. Para saber mais acesse: www.iieb.org.br. \n \n \n2. APRESENTAÇÃO DO PROJETO \nO projeto “Povo das Águas – Waraotuma Kokotuka Saba”, implementado pelo IEB em \nestreita parceria com a Agência da ONU para Refugiados – ACNUR. Para a ação, o IEB busca \ncontratar uma Consultoria que visa realizar o aperfeiçoamento da interface e das \nfuncionalidades de um aplicativo móvel, já criado, voltado para a interpretação linguística. O \naplicativo será utilizado para oferecer apoio remoto a servidores públicos da área da saúde, \nem Belém (PA), no atendimento a indígenas Warao que não falam português. \nA consultoria deverá aprimorar o sistema de comunicação interna do App, desenvolvendo um \nsistema de chat/vídeo nativo, realizar uma redefinição das estruturas de UX/UI Design do \naplicativo e redesenhar a estrutura de UX Writing do App. \nAs comunidades indígenas refugiadas possuem especificidades linguísticas e culturais que, \nmuitas vezes, constituem barreiras ao acesso à informação e aos mecanismos de proteção \nsocial que lhes são disponibilizados no país do asilo. No caso dos indígenas refugiados Warao\n\n[Página 2]\nno Brasil, promover o acesso seguro e efetivo aos serviços de proteção social depende da \nadaptação de políticas públicas e do desenho de soluções inovadoras capazes de mitigar ou \nsuperar barreiras de comunicação em todos os níveis - linguísticas, cultural, física e \nsocioeconômica. Atualmente os indígenas refugiados estão presentes em todos os estados do \nBrasil, em cidades e municípios de diferentes portes e capacidades e recursos desiguais. \n \nUm desafio comum enfrentado por todos eles é a ausência de intérpretes especializados dentro \ndos departamentos públicos que possam ajudar os funcionários públicos em seu engajamento \ncom as famílias e indivíduos Warao, que, por vezes, dificulta a prestação dos serviços ou \nconduz a disposições improvisadas que põem em risco a segurança e a confidencialidade dos \nserviços prestados. \n \nDiante desses desafios, em 2021, a Unidade de Campo do ACNUR em Belém (FUBEL) iniciou \na implantação de um projeto piloto em parceria com a Universidade de Brasília (UnB) e a \nUniversidade Federal da Paraíba (UFPB) para facilitar o acesso de refugiados e migrantes \nindígenas aos serviços de assistência social usando um aplicativo móvel de interpretação \nChamado LUA, que foi inicialmente desenvolvido por um grupo de pesquisadores da UnB para \nfacilitar a comunicação entre os indígenas refugiados e migrantes e os servidores públicos \ndurante a pandemia Covid-19. A pilotagem deste projeto com a comunidade Warao em Belém \ne Ananindeua exigiu uma abordagem multifacetada e muito estruturada com o objetivo de \nformar intérpretes Warao que ofereceriam apoio remoto aos assistentes sociais que prestam \nserviços dentro de suas instalações para os indígenas Warao que não falam português. \n \n3. OBJETO \nO IEB busca contratar uma consultoria para realizar o aperfeiçoamento da interface e das \nfuncionalidades de um aplicativo móvel, já criado (App LUA), funcional e que dispõe de manual \nde construção do app (código-fonte), este voltado para a interpretação linguística a partir de \nchamada e/ou vídeo-chamada de acordo com a demanda de servidores públicos sob \nintérpretes cadastrados na plataforma. \nO aplicativo atualmente se encontra disponível em link privado, ou seja, ainda não está \ndisponível nas plataformas Google Play e Apple Store. Até o momento, foi utilizado o \nframework de desenvolvimento de software Ionic para construção e melhorias do aplicativo. \nOs processos, bem como informações sobre desafios e recomendações foram documentados \ne serão compartilhados com a consultoria. \nDe maneira específica, o escopo desta consultoria técnica inclui: \n \n \nPRODUTO 1 – Desenvolvimento de sistema de chat/vídeo nativo \n- Aprimoramento do sistema de comunicação interna do App. Atualmente o App LUA possui \num sistema Semi-Nativo, porém por entender que o aplicativo pode vir a receber uma alta \ndemanda de chamadas de vídeo durante os atendimentos realizados na plataforma, se faz \nnecessário desenvolver um sistema de chat/vídeo nativo. \n- Garantir a estabilidade e a segurança do sistema de comunicação, incluindo criptografia \nde ponta a ponta de vídeo chamada, mensagem de texto e arquivos anexados.\n\n[Página 3]\n- Realizar testes de carga e desempenho para assegurar que o sistema suporta picos de \nutilização sem perda de qualidade. \nPRODUTO 2 – Redefinição das estruturas de UX e UI Design do App. \n- As estruturas de UX Design do App, ou seja, os pontos de contato e de interatividade \nexistentes entre os usuários e o aplicativo devem ser redefinidos, UX e UI Design. A \nestrutura visual do aplicativo, as estruturas textuais indicativas e as jornadas de usabilidade \ndevem ser acessíveis, fáceis de navegar e ter uma identidade própria. \n- Realizar uma análise completa da experiência do usuário atual e identificar pontos críticos \nde melhoria. \nPRODUTO 3 – Redefinição da estrutura de UX Writing do app \n- A estrutura de UX Writing, ou seja, o conjunto de textos e estruturas linguísticas \nprojetadas com o propósito de facilitar a navegação dentro de um App e maximizar a \nexperiência de usabilidade dos usuários dentro destes cenários devem ser redefinidas a \nfim de potencializar a experiência dos usuários e tornar o aplicativo mais navegável e \nintuitivo. \n- Revisar e reescrever todos os textos do aplicativo para garantir clareza, concisão e \nconsistência. \n- Implementar uma voz e tom apropriados para o público-alvo. \n- Interface gestora de dados extraídos a partir do uso dos usuários que possibilite a \ngeração de dados referente ao uso dos perfis cadastrados. Interface de Painéis de dados \ncruzados com gráficos e dados importantes. \nPRODUTO 4 – Treinamento sobre inclusão digital para utilização do aplicativo \n- Realizar um treinamento remoto com carga horária de 10 horas sobre inclusão digital e \nuso de aplicativo móvel voltado para os intérpretes e servidores públicos. Os treinamentos \nserão gravados, como uma video-aula, para acesso posterior dos usuários do aplicativo. \n- O treinamento está dividido em dois momentos: o primeiro referente à inclusão digital e \no segundo especificamente no funcionamento do App: \n1- Inclusão digital para indígenas (05 horas). \n2- Treinamento do funcionamento do App para servidores públicos e indígenas (05 horas) \n \nPRODUTO 5 – Preparar o aplicativo para disponibilizar em plataformas \ncomerciais \n- Garantir a estruturação do aplicativo para a sua disponibilização em plataformas \ncomerciais como Google Play e Apple Store. \n \nPRODUTO 6 - Documentação do projeto \n- Apresentar relatório final documentando os avanços, desafios e recomendações para \ncontinuidade do uso do aplicativo. Também deve ser documentado o processo de \nprogramação utilizado no desenvolvimento do aplicativo para atualizações e melhorias \nfuturas, ou seja, um manual das implementações (código-fonte).\n\n[Página 4]\n4. QUALIFICAÇÕES MÍNIMAS DA EQUIPE E DO LÍDER DO PROJETO: \n \nOs seguintes requisitos se aplicam à pessoa líder do projeto e aos membros centrais da equipe \ndo projeto. O proponente deve indicar a composição e incluir o currículo dos membros centrais \nda equipe proposta: \n \n● A pessoa líder do projeto e os membros centrais da equipe devem ter um diploma \nuniversitário e/ou formação comprovada em ciências da computação, programação ou \ndesenvolvedor, com experiência prévia e/ou especialização técnica na área de escopo \nda consultoria. \n● A pessoa líder do projeto deve ter pelo menos 05 anos de experiência na área e em \nprogramas específicos. \n● O conhecimento e a experiência laboral anterior no desenvolvimento e aprimoramento \nde aplicativos são essenciais, incluindo experiência com Content Design e UX/UI \nDesign. \n● Experiência prévia com o desenvolvimento de aplicativos voltados para a prestação de \nserviços para grupos vulnerabilizados é uma vantagem. \n● Apresentar alguma experiência prévia com produção audiovisual, é desejável, de algum \nmembro da equipe da consultoria; \n● Excelente capacidade de comunicação analítica e efetiva; capacidade de se comunicar \ncom diferentes públicos e de expressar ideias e conceitos de forma concisa e clara, por \nescrito e oral. \n● Excelentes habilidades de escrita e apresentação em português. \n● Experiência no trabalho em equipe em contextos culturalmente diversos. \n● Empenho e vontade de trabalhar em um ambiente desafiador e capacidade de produzir \ntrabalho de qualidade sob orientação e supervisão limitadas. \n \n \n5. APOIO QUE SERÁ FACILITADO POR PARTE DO IEB: \nProporcionalmente às necessidades colocadas para a realização da consultoria e entrega dos \nprodutos especificados acima, o IEB facilitará o acesso da consultoria aos relatórios elaborados \npela organização ou entidades parceiras relevantes para o escopo da consultoria, bem como \no acesso a organizações parceiras, governos locais e comunidades de indígenas Warao, caso \nnecessário em alguma fase do projeto. \n \n6. CONDIÇÕES PARA A CONTRATAÇÃO: \nO IEB considera 04 meses como duração ideal para uma potencial consultoria; devendo ser \niniciada impreterivelmente em 2024. Não obstante, espera-se do licitante que confirme a \nduração do projeto mediante o envio de cronograma de atividades, detalhando as etapas e \nprazos correspondentes. \n \n7. DOCUMENTAÇÃO E GESTÃO DE DADOS: \nDeve-se estruturar os dados gerados ou utilizados durante a consultoria de acordo com um \nformato previamente acordado com o IEB. Por fim, recomenda-se identificar e registrar as \nlimitações e as lacunas de informações durante o processo.\n\n[Página 5]\n8. ENTREGAS DO PRODUTO E PAGAMENTOS: \nOs produtos devem ser entregues em 03 (três) etapas, sendo que a apresentação da 1ª versão \ndos produtos 1, 2 e 3 e a implementação do produto 4 devem ser realizadas até outubro de \n2024. A versão final dos produtos 1, 2 e 3 devem ser entregues em novembro e os produtos \n05 e 06 em dezembro de 2024. Os pagamentos serão realizados igualmente em três etapas \napós aprovação dos produtos. \n \n9. GERENCIAMENTO DO PROJETO: IEB \n10. LOCAL DA CONSULTORIA: trabalho remoto \n \n11. IDIOMAS: o idioma principal é o português. \n12. ENVIO DAS CANDIDATURAS: \nPara participar do processo de seleção, as interessadas devem enviar os seguintes documentos \nem formato PDF: \n● Modelo de proposta técnica com curriculum da equipe (conforme modelo do Anexo 01) \n \nA candidatura deve ser enviada para o e-mail: oportunidade.iebel@iieb.org.br até o dia 09 de \nsetembro de 2024, com o assunto EDITAL 022/2024 – CONSULTORIA DE TECNOLOGIA \nDA INFORMAÇÃO. Não serão aceitas propostas que não respeitarem as condições aqui \nexpressas. \n \nEventuais dúvidas ou questionamentos podem ser sanados com Clémentine Maréchal , por \nmeio dos seguintes contatos: Fone: (51) 98575-2283 E-mail: clementine@iieb.org.br \n \n14. FASES DO PROCESSO: \n \nETAPAS \nPRAZO \nPublicação do Edital 022/2024 \nDia 02 de setembro de 2024 \nRecebimento das candidaturas \nAté 09 de Setembro de 2024 \nAnálise das candidaturas \nDe 10 a 12 de Setembro de 2024 \nResultado \nDia 13 de Setembro de 2024 \nContratação \nA partir do dia 13 de Setembro de 2024 \n \n \n \nBelém, 02 de Setembro de 2024.\n\n[Página 6]\nPROPOSTA DE PRESTAÇÃO DE SERVIÇO TÉCNICO E REMUNERAÇÃO \nOBJETO: Descrever o Objeto da Contratação conforme previsto no TdR \n1. IDENTIFICAÇÃO DA CANDIDATURA \nDados a constar na \nproposta \nPreenchimento pelo proponente \nRazão Social \nCNPJ \nInscrição Estadual \nEndereço \nTelefone/fax \nNome do representante \nlegal \nEndereço residencial do \nrepresentante Legal \nRG \ndo \nRepresentante \nLegal \nCPF \ndo \nRepresentante Legal \n2. EXPERIÊNCIA NO OBJETO DA CONSULTORIA \nListe em ordem cronológica até ao máximo de cinco, atividades desenvolvidas pelo \nproponente que tenham relação com o objeto do Edital. Especificar as ações \ndesenvolvidas, de forma objetiva, deixando evidente a experiência adquirida, em \nespecial aquelas diretamente relacionadas ao foco da presente seleção. \nUsar quadros separados para cada atividade. \nTÍTULO DA ATIVIDADE 1: \nPERÍODO: \nORGANIZAÇÃO RESPONSÁVEL PELA ATIVIDADE: \nDESCRIÇÃO DAS ATRIBUIÇÕES E EXPERIÊNCIA ADQUIRIDA: \nTÍTULO DA ATIVIDADE 2: \nPERÍODO: \nORGANIZAÇÃO RESPONSÁVEL PELA ATIVIDADE: \nAnexo 01 – Modelo de Proposta Técnica\n\n[Página 7]\nDESCRIÇÃO DAS ATRIBUIÇÕES E EXPERIÊNCIA ADQUIRIDA: \n3. PROPOSTA DE REMUNERAÇÃO: \n(A proposta de remuneração deve contemplar todas as despesas inerentes à \nconsultoria realizada) \nDescrição \nQt Total \nVl Unit. \nVl Total \nProduto 1: \n1 \nProduto 2: \n1 \nProduto 3: \n1 \nProduto 4: \n1 \nValor Global da Proposta (Em R$) \n4. ANEXAR O CURRÍCULO DO RESPONSÁVEL TÉCNICO PRINCIPAL PELA \nEXECUÇÃO DAS AÇÕES NO ÂMBITO DA PROPOSTA E DA EQUIPE \nCOMPLEMENTAR, CASO PERTINENTE"
+}

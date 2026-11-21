@@ -1,0 +1,108 @@
+{
+  "id": 8143,
+  "entity": "IPE",
+  "year": "2025",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PJ",
+  "status_window": "HISTORICO_2025",
+  "score": 26.0,
+  "title": "Edital_02-2025_MIF-Pantanal_assistente",
+  "filename": "Edital_02-2025_MIF-Pantanal_assistente.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/IPE/2025/Edital_02-2025_MIF-Pantanal_assistente.pdf",
+  "source_url": "https://ipe.org.br/images/Edital_02-2025_MIF-Pantanal_assistente.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:10",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "2025",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "[Página 1]\nIPÊ – Instituto de Pesquisas Ecológicas | Rod. Dom Pedro I Km 47, Cx Postal 47 | Bairro do Moinho – Nazaré \nPaulista – SP | CEP 12960-000 | www.ipe.org.br \nEdital nº 02/2025 \n \nProjeto Juntos pelo Pantanal: fortalecendo a participação voluntária e comunitária \nna gestão do fogo no Pantanal \n \n \nO IPÊ - Instituto de Pesquisas Ecológicas vem divulgar o presente edital para seleção e \ncontratação de assistente de projetos para o projeto Juntos pelo Pantanal: fortalecendo a \nparticipação voluntária e comunitária na gestão do fogo no Pantanal. \n \nProjeto \n \nO projeto Juntos pelo Pantanal visa fortalecer a participação voluntária e comunitária no \nManejo Integrado do Fogo (MIF), e tem como objetivo geral ampliar a disponibilidade de \ninformações sobre a atuação voluntária e comunitária no MIF no Pantanal Sul-\nMatogrossense, contribuindo para a integração destas iniciativas com o poder público, \norientando e qualificando a participação social nas ações de prevenção e combate aos \nincêndios florestais e gestão do fogo no território. \n \nO projeto tem como objetivos específicos: levantar e sistematizar informações sobre as \nbrigadas voluntárias e comunitárias e os voluntários rela",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 3,
+      "rows": [
+        [
+          "",
+          "Detalhamento",
+          "Critério habilitação",
+          "Pontos do critério classificatório"
+        ],
+        [
+          "1",
+          "Carta de apresentação e experiência",
+          "",
+          "até 10"
+        ],
+        [
+          "2",
+          "Currículo do profissional",
+          "",
+          "até 30"
+        ],
+        [
+          "3",
+          "Valor da proposta comercial",
+          "",
+          "até 20"
+        ],
+        [
+          "4",
+          "Entrevista - conhecimento, habilidades e atitudes",
+          "",
+          "até 30"
+        ],
+        [
+          "5",
+          "Experiência nas temáticas do voluntariado para conservação e/ou MIF",
+          "",
+          "5"
+        ],
+        [
+          "6",
+          "Ter prestado outros serviços ao IPÊ com entregas satisfatórias",
+          "",
+          "5"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "Data abertura da empresa",
+          ""
+        ],
+        [
+          "CNAE compatível com os serviços a serem executados",
+          ""
+        ],
+        [
+          "Currículo do profissional indicado",
+          "Anexar currículo ou link"
+        ],
+        [
+          "Lista de serviços prestado ao IPÊ",
+          "Descrever ou pdf anexo"
+        ],
+        [
+          "Valor da proposta comercial",
+          "R$ x,00 referente à realização das atividades e entrega dos produtos descritos no TdR"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nIPÊ – Instituto de Pesquisas Ecológicas | Rod. Dom Pedro I Km 47, Cx Postal 47 | Bairro do Moinho – Nazaré \nPaulista – SP | CEP 12960-000 | www.ipe.org.br \nEdital nº 02/2025 \n \nProjeto Juntos pelo Pantanal: fortalecendo a participação voluntária e comunitária \nna gestão do fogo no Pantanal \n \n \nO IPÊ - Instituto de Pesquisas Ecológicas vem divulgar o presente edital para seleção e \ncontratação de assistente de projetos para o projeto Juntos pelo Pantanal: fortalecendo a \nparticipação voluntária e comunitária na gestão do fogo no Pantanal. \n \nProjeto \n \nO projeto Juntos pelo Pantanal visa fortalecer a participação voluntária e comunitária no \nManejo Integrado do Fogo (MIF), e tem como objetivo geral ampliar a disponibilidade de \ninformações sobre a atuação voluntária e comunitária no MIF no Pantanal Sul-\nMatogrossense, contribuindo para a integração destas iniciativas com o poder público, \norientando e qualificando a participação social nas ações de prevenção e combate aos \nincêndios florestais e gestão do fogo no território. \n \nO projeto tem como objetivos específicos: levantar e sistematizar informações sobre as \nbrigadas voluntárias e comunitárias e os voluntários relacionados ao MIF no Pantanal Sul-\nMatogrossense, e sua interface de atuação com o poder público local, identificando \ndesafios e oportunidades; fomentar a troca de saberes relacionados ao MIF no território e \na construção de entendimentos comuns e diretrizes que contribuam para a maior integração \nentre brigadas voluntárias e comunitárias, poder público local e outras organizações que \natuam com MIF no território e apoiem na implementação da Estratégia Federal do \nVoluntariado no MIF no território e do Plano de Ação do Manejo Integrado do Fogo no \nBioma Pantanal; capacitar representantes de brigadas voluntárias e comunitárias e outros \natores chave do Pantanal Sul-Matogrossense em temas estratégicos, considerando a \nabordagem do manejo integrado do fogo e visando contribuir para uma atuação mais \nsegura, efetiva e integrada ao poder público; e apoiar a estruturação de brigadas voluntárias \nou comunitárias consideradas estratégicas dentro do processo. \n \nO projeto é financiado pelo Fundo Global para o Meio Ambiente (GEF) no âmbito do Projeto \nEstratégias de Conservação, Restauração e Manejo para a biodiversidade da Caatinga, \nPampa e Pantanal (GEF Terrestre), que é coordenado pelo Ministério do Meio Ambiente \n(MMA) e tem o Banco Interamericano de Desenvolvimento (BID) como agência \nimplementadora e o Fundo Brasileiro para a Biodiversidade - FUNBIO como agência \nexecutora. \n \n \nInformações gerais - objeto \n \nContratação de pessoa jurídica para apoio ao Projeto na aplicação e análise de pesquisa e \ntratamento de dados sobre manejo integrado do fogo no Pantanal Sul-Matogrossense.\n\n[Página 2]\nIPÊ – Instituto de Pesquisas Ecológicas | Rod. Dom Pedro I Km 47, Cx Postal 47 | Bairro do Moinho – Nazaré \nPaulista – SP | CEP 12960-000 | www.ipe.org.br \nPerfil do profissional \n \nA proposta comercial de prestação de serviço poderá ser encaminhada por pessoa jurídica \nem processo de constituição. Contudo, a empresa proponente deverá estar formalizada \njuridicamente e ativa no ato da assinatura do contrato. \n \nOs serviços descritos serão desempenhados por pessoa jurídica que tenha em seus \nquadros um profissional (o qual deverá ser alocado para os serviços) que apresente as \nqualificações a seguir: \n \n Ser recém-formado(a) em curso superior, preferencialmente nas áreas de geografia, \nbiologia, demais áreas ambientais e correlatas; \n Ter experiência mínima de 01 (um) ano em projeto na área ambiental, com levantamento \nde informações socioambientais; \n Possuir facilidade de comunicação (oral e escrita), interação social com grupos e \ntrabalho em equipe; \n Ter boa redação e facilidade em sistematização e análise de dados, e produção de \nrelatórios; \n Ter espírito de trabalho em equipe, dinamismo, pró-atividade, planejamento, \norganização na execução de suas atividades, bem como desenvoltura no encaminhamento \ne soluções de problemas; \n Ter disponibilidade para viagens; \n Residir, preferencialmente, na região Centro-Oeste; \n Apresentar disponibilidade para início imediato; \n Possuir conhecimentos em Sistemas de Informação Geográfica (SIG) e/ou Manejo \nIntegrado do Fogo (MIF) será considerado um diferencial. \n \n \nServiços contratados \n \n Apoiar na elaboração e aplicação de questionários relacionados ao mapeamento e \ndiagnóstico de brigadas florestais; \n Sistematizar e analisar dados disponíveis em relatórios e bases abertas acerca da \nocorrência de incêndios, planos operativos anuais, demandas gerais de brigadas e demais \ninformações que apoiem a condução do Projeto; \n Apoio na organização de eventos; \n Apoiar na análise dos resultados das oficinas e dos levantamentos realizados a partir da \nsistematização de banco de dados; \n Garantir a qualidade e integridade das informações coletadas e tratadas; \n Apoiar o diagnóstico e construção de cenários e estratégias para a implementação da \nEstratégia Federal do Voluntariado no MIF na região e do Plano de Ação do Manejo \nIntegrado do Fogo no Bioma Pantanal Sul-Matogrossense; \n Participar de reuniões, oficinas e capacitações do Projeto; \n Estabelecer diálogo e bom relacionamento com a equipe técnica e administrativa do IPÊ. \n \nDedicação e Tempo de Contrato: estima-se a dedicação de 360 (trezentas e sessenta) \nhoras totais, sendo 40 (quarenta) horas mensais por 09 (nove) meses.\n\n[Página 3]\nIPÊ – Instituto de Pesquisas Ecológicas | Rod. Dom Pedro I Km 47, Cx Postal 47 | Bairro do Moinho – Nazaré \nPaulista – SP | CEP 12960-000 | www.ipe.org.br \n \nInsumos necessários \n \n A pessoa deverá possuir computador próprio e internet para trabalho remoto. \n Todas as despesas durante as viagens com transporte, hospedagem e alimentação \nserão de responsabilidade do contratante. \n \nProcedimentos e calendário \n \nOs interessados deverão encaminhar uma proposta comercial de prestação de serviço \n(conforme modelo anexo), currículo do profissional alocado para os serviços (até 2 páginas) \ne uma carta de apresentação e motivação para participar do processo seletivo (1 página) \npara o e-mail voluntariado@ipe.org.br entre 31 de janeiro e 07 de fevereiro de 2025. O título \nda mensagem deve ser “Vaga assistente – MIF Pantanal”. \n \nO e-mail também pode ser usado para esclarecer dúvidas sobre este edital. \n \nMétodo de avaliação \n \nA seleção irá considerar a qualificação (analisada via experiência e currículo do \nprofissional), o valor da proposta comercial, a entrevista e a carta. A entrevista acontecerá \nsomente com os pré-selecionados. A avaliação seguirá as seguintes pontuações: \n \n \nDetalhamento \nCritério \nhabilitação \nPontos do \ncritério \nclassificatório \n1 \nCarta de apresentação e experiência \n \naté 10 \n2 \nCurrículo do profissional \n \naté 30 \n3 \nValor da proposta comercial \n \naté 20 \n4 \nEntrevista - conhecimento, habilidades e \natitudes \n \naté 30 \n5 \nExperiência nas temáticas do voluntariado \npara conservação e/ou MIF \n \n5 \n6 \nTer prestado outros serviços ao IPÊ com \nentregas satisfatórias \n \n5 \n \nA proposta que obtiver a maior nota será́ convidada para as negociações subsequentes. \n \nPropriedade do serviço \n \nTodos os documentos, relatórios ou outros materiais elaborados pela Contratada para o \nContratante, no âmbito do contrato de prestação de serviços, pertencerão ao Contratante.\n\n[Página 4]\nIPÊ – Instituto de Pesquisas Ecológicas | Rod. Dom Pedro I Km 47, Cx Postal 47 | Bairro do Moinho – Nazaré \nPaulista – SP | CEP 12960-000 | www.ipe.org.br \n \nPolíticas Afirmativas \n \n \nVisando à ampliação da diversidade na instituição, o IPÊ estimula a candidatura de \nmulheres, mulheres e homens negros, indígenas e membros da comunidade LGBTQIA+. \nO(A) candidato(a) que tiver a intenção de concorrer através da política de ações afirmativas \ndeverá, no momento da sua inscrição, declarar-se pertencente a apenas um dos grupos \nsociais conforme modelo de autodeclaração Anexo II, a saber: autodeclarados negro(a)s \n(pretos ou pardos); mulheres e membros da comunidade LGBTQIA+; indígenas; ou \negresso(a)s de ensino médio público (ou particular com bolsa). \n \nSerão acrescidas notas bônus sobre as médias finais: \n1,0 (um ponto) para mulheres negras; \n1,0 (um ponto) para membros da comunidade LGBTQIA+ negros; \n1,0 (um ponto) para mulheres indígenas; \n1,0 (um ponto) para membros da comunidade LGBTQIA+ indígenas; \n0,6 (seis décimos) para membros da comunidade LGBTQIA+; \n0,6 (seis décimos) para homens negros; \n0,6 (seis décimos) para homens indígenas; \n0,3 (três décimos) para egressos do Ensino Médio público ou privado com bolsa. \n \nConfira o Modelo de autodeclaração na última página.\n\n[Página 5]\nIPÊ – Instituto de Pesquisas Ecológicas | Rod. Dom Pedro I Km 47, Cx Postal 47 | Bairro do Moinho – Nazaré \nPaulista – SP | CEP 12960-000 | www.ipe.org.br \nANEXO I \n \n \nMODELO DE PROPOSTA COMERCIAL DE CONSULTORIA \n \n \n \nRazão Social: \nCNPJ: \nEndereço sede: \nE-mail: \nTelefone: \n \nSegue abaixo os dados da Proposta Comercial para execução dos serviços relacionados \nao Edital nº 02/2025 do Projeto ‘Juntos pelo Pantanal: fortalecendo a participação voluntária \ne comunitária na gestão do fogo no Pantanal’: \n \nData abertura da empresa \n \nCNAE compatível com os \nserviços a serem executados \n \nCurrículo do profissional\nindicado \nAnexar currículo ou link \nLista de serviços prestado ao \nIPÊ \nDescrever ou pdf anexo \nValor da proposta comercial \nR$ x,00 referente à realização das atividades e \nentrega dos produtos descritos no TdR \n \n \n \n \n \n \n_____________________________________ \nNome \nCargo \nNome da empresa\n\n[Página 6]\nIPÊ – Instituto de Pesquisas Ecológicas | Rod. Dom Pedro I Km 47, Cx Postal 47 | Bairro do Moinho – Nazaré \nPaulista – SP | CEP 12960-000 | www.ipe.org.br \n \nANEXO II \n \n \n \nAUTODECLARAÇÃO Eu, ___________________________, abaixo assinado, de \nnacionalidade ____________________, nascido(a) em __/__/____, no município de \n_____________, estado de ______________, filho(a) de _____________________ \n e de ______________________, estado civil _________, residente e domiciliado(a) à \n__________________________________, CEP _______________, portador(a) da \ncédula de identidade ________________, expedida em __/__/____, órgão expedidor \n__________, CPF ______________ declaro, que sou ________________. \n \n \n \n \n \n \n \n \n \n_____________, __ de ____________ de 20254. \n \n \nAssinatura do(a) declarante"
+}

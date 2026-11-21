@@ -1,0 +1,700 @@
+{
+  "id": 5448,
+  "entity": "FUNBIO",
+  "year": "2026",
+  "axis": "AMBIENTAL_CAATINGA",
+  "modality": "PJ",
+  "status_window": "RECENTE_2026",
+  "score": 54.9,
+  "title": "Carta-Convite-132_2026.zip",
+  "filename": "Carta-Convite-132_2026.zip",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNBIO/2026/Carta-Convite-132_2026.zip",
+  "source_url": "",
+  "parser_engine": "zip+pymupdf+docx+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:54",
+  "contained_files": [
+    "Anexo III - Modelo Experiência da Proponente.docx",
+    "Anexo IV - Modelo Proposta Técnica.docx",
+    "Anexo V - Modelo qualificação equipe.docx",
+    "Anexo VI - Modelo para composição de preços.docx",
+    "Anexo VII - Preço por produto.docx",
+    "Carta Convite nº 132_2026.pdf",
+    "Anexo I_Especificação 2026.0326.00100-5.pdf",
+    "Anexo II - Ficha de Cadastro.doc"
+  ],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "22/07/2026",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "1. OBJETIVO \nContratar agência de comunicação para planejar, executar e gerir estratégia integrada de comunicação institucional, \npública e territorial para os processos de criação e ampliação de Unidades de Conservação (UCs) conduzidos pelo \nICMBio, garantindo transparência, combate à desinformação, mobilização social qualificada, participação informada \nda sociedade nas consultas públicas e coerência entre comunicação técnica, política e social. \nA contratação terá alcance nacional e contemplará comunicação voltada ao público geral e a públicos estratégicos \ndos territórios, com capacidade de atuação em até 8 propostas de criação ou ampliação de UCs, conforme \npriorização e definição do ICMBio ao longo da execução contratual. \nToda a atuação da contratada deverá observar os objetivos estratégicos e as orientações institucionais de \ncomunicação do ICMBio, cabendo à Coordenação-Geral de Comunicação Social (CGCS) a orientação e a validação \ndas ações e estratégias de comunicação relacionadas à criação ou ampliação de unidades federais de conservação. \nOs conteúdos, insumos e informações de natureza técnica deverão ser submetidos à validação das áreas técnicas \ncompetentes, especialmente da Coordenação-Geral de Criação e Planejamento de Unidades de Conservação \n(CGCAP) e da Coordenação de Criação de Unidades de Conservação (COCUC), de forma a assegurar consistência \ntécnica e conformidade institucional das ações desenvolvidas.",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 4,
+      "rows": [
+        [
+          "A relação indicativa das propostas, localidades de referência e meses estimados de consulta pública e deslocamento"
+        ],
+        [
+          "deverá constar do Anexo I desta especificação ou ser formalizada pela contratante em cada ordem de serviço,"
+        ],
+        [
+          "quando a definição prévia não for possível."
+        ]
+      ],
+      "inner_file": "Anexo I_Especificação 2026.0326.00100-5.pdf"
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "As despesas de deslocamento, hospedagem, alimentação, transporte local, seguros, equipamentos, diárias de"
+        ],
+        [
+          "equipe, captação de imagens, autorizações operacionais e demais custos necessários à execução das atividades"
+        ],
+        [
+          "presenciais deverão ser previstas na proposta da contratada e correrão sob sua responsabilidade, observadas as"
+        ],
+        [
+          "localidades indicadas pela contratante e as autorizações formais de deslocamento."
+        ]
+      ],
+      "inner_file": "Anexo I_Especificação 2026.0326.00100-5.pdf"
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "Item",
+          "Proposta / etapa",
+          "Produtos e entregáveis",
+          "",
+          "Quantitativo",
+          "",
+          "",
+          "Prazo de",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "estimado",
+          "",
+          "",
+          "referência",
+          "",
+          ""
+        ],
+        [
+          "1",
+          "Início do contrato",
+          "Reunião inicial, definição de fluxo de trabalho, canais de interlocução, pontos focais de validação e cronograma preliminar.",
+          "1 entrega",
+          "",
+          "",
+          "Até D+5",
+          "",
+          "",
+          "1%"
+        ]
+      ],
+      "inner_file": "Anexo I_Especificação 2026.0326.00100-5.pdf"
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "Item",
+          "Proposta / etapa",
+          "Produtos e entregáveis",
+          "",
+          "",
+          "",
+          "Quantitativo",
+          "",
+          "",
+          "Prazo de"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "estimado",
+          "",
+          "",
+          "referência"
+        ],
+        [
+          "2",
+          "Planejamento macro",
+          "Plano Estratégico Macro de Comunicação e Manual Inicial de Boas Práticas Comunicacionais, incluindo diretrizes gerais, matriz de públicos, mensagens-chave, fluxos de aprovação, can",
+          "",
+          "",
+          "1 plano + 1 manual inicial",
+          "",
+          "",
+          "Até D+20",
+          ""
+        ],
+        [
+          "3",
+          "Proposta 1 - plano de ação",
+          "",
+          "Plano de ação específico da proposta,",
+          "",
+          "1 plano + 2 apresentações",
+          "",
+          "",
+          "Até D+30",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "contendo públicos prioritários,",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "mensagens-chave, riscos",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "comunicacionais, estratégia territorial,",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "cronograma de entregas, fluxo de",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "aprovação e 2 apresentações",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "institucionais para reuniões, consultas",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "e articulações.",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "4",
+          "Proposta 1 - pré- consulta",
+          "Kit pré-consulta: 4 cards para redes sociais e/ou WhatsApp, 2 peças de convocação, 1 FAQ resumido, texto, arte e diagramação de 1 folder digital, texto, arte e diagramação de 1 car",
+          "",
+          "",
+          "1 kit pré-consulta",
+          "",
+          "",
+          "Até D+40",
+          ""
+        ],
+        [
+          "5",
+          "Proposta 1 - consulta pública",
+          "Kit durante consulta: 4 cards informativos, 1 vídeo curto de até 60 segundos, 3 peças para WhatsApp, 1 Q&A, 1 release ou aviso de pauta, cobertura fotográfica, atendimento à impren",
+          "",
+          "",
+          "1 kit consulta",
+          "",
+          "",
+          "Até D+50",
+          ""
+        ],
+        [
+          "6",
+          "Proposta 1 - pós- consulta",
+          "Kit pós-consulta: 3 cards ou peças informativas sobre resultados e próximos passos, 2 peças para WhatsApp, 1 informe sintético \"o que acontece depois\", 1 conteúdo de encaminhamento",
+          "",
+          "",
+          "1 kit pós-consulta + 1 relatório da proposta",
+          "",
+          "",
+          "Até D+60",
+          ""
+        ],
+        [
+          "7",
+          "Proposta 1 - conteúdos digitais complementares",
+          "Cards/artefatos digitais explicativos, vídeos curtos para redes e WhatsApp, peças de mensageria e conteúdo em áudio, incluindo roteiro, gravação/locução, edição, legendas e finaliz",
+          "",
+          "",
+          "8 cards + 2 vídeos + 10 peças WhatsApp + 1 áudio/podcast",
+          "",
+          "",
+          "Até D+65",
+          ""
+        ],
+        [
+          "8",
+          "Proposta 1 - desinformação e apoio jurídico",
+          "Conteúdos de combate à desinformação e peças de apoio jurídico: 3 cards de mitos e verdades, 2 respostas rápidas, 1 peça de correção ou esclarecimento, notas explicativas, Q&A jurí",
+          "",
+          "",
+          "6 conteúdos de desinformação + 6 peças de apoio jurídico",
+          "",
+          "",
+          "Até D+65",
+          ""
+        ]
+      ],
+      "inner_file": "Anexo I_Especificação 2026.0326.00100-5.pdf"
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "Proposta 1 - plano"
+        ],
+        [
+          "de ação"
+        ]
+      ],
+      "inner_file": "Anexo I_Especificação 2026.0326.00100-5.pdf"
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "1 plano + 2"
+        ],
+        [
+          "apresentações"
+        ]
+      ],
+      "inner_file": "Anexo I_Especificação 2026.0326.00100-5.pdf"
+    },
+    {
+      "page": 6,
+      "rows": [
+        [
+          "Item",
+          "Proposta / etapa",
+          "Produtos e entregáveis",
+          "",
+          "",
+          "",
+          "Quantitativo",
+          "",
+          "",
+          "Prazo de"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "estimado",
+          "",
+          "",
+          "referência"
+        ],
+        [
+          "9",
+          "Proposta 1 - campanha/mídia",
+          "Kit de peças para campanha de mídia paga e/ou orgânica, incluindo planejamento, criação, adaptação, desdobramento de peças, indicação de canais, públicos, cronograma e estimativa s",
+          "",
+          "",
+          "1 kit de campanha",
+          "",
+          "",
+          "Até D+70",
+          ""
+        ],
+        [
+          "10",
+          "Proposta 2 - plano de ação",
+          "",
+          "Plano de ação específico da proposta,",
+          "",
+          "1 plano + 2 apresentações",
+          "",
+          "",
+          "Até D+55",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "contendo públicos prioritários,",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "mensagens-chave, riscos",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "comunicacionais, estratégia territorial,",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "cronograma de entregas, fluxo de",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "aprovação e 2 apresentações",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "institucionais para reuniões, consultas",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "e articulações.",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "11",
+          "Proposta 2 - pré- consulta",
+          "Kit pré-consulta: 4 cards para redes sociais e/ou WhatsApp, 2 peças de convocação, 1 FAQ resumido, texto, arte e diagramação de 1 folder digital, texto, arte e diagramação de 1 car",
+          "",
+          "",
+          "1 kit pré-consulta",
+          "",
+          "",
+          "Até D+65",
+          ""
+        ],
+        [
+          "12",
+          "Proposta 2 - consulta pública",
+          "Kit durante consulta: 4 cards informativos, 1 vídeo curto de até 60 segundos, 3 peças para WhatsApp, 1 Q&A, 1 release ou aviso de pauta, cobertura fotográfica, atendimento à impren",
+          "",
+          "",
+          "1 kit consulta",
+          "",
+          "",
+          "Até D+75",
+          ""
+        ],
+        [
+          "13",
+          "Proposta 2 - pós- consulta",
+          "Kit pós-consulta: 3 cards ou peças informativas sobre resultados e próximos passos, 2 peças para WhatsApp, 1 informe sintético \"o que acontece depois\", 1 conteúdo de encaminhamento",
+          "",
+          "",
+          "1 kit pós-consulta + 1 relatório da proposta",
+          "",
+          "",
+          "Até D+85",
+          ""
+        ],
+        [
+          "14",
+          "Proposta 2 - conteúdos digitais complementares",
+          "Cards/artefatos digitais explicativos, vídeos curtos para redes e WhatsApp, peças de mensageria e conteúdo em áudio, incluindo roteiro, gravação/locução, edição, legendas e finaliz",
+          "",
+          "",
+          "8 cards + 2 vídeos + 10 peças WhatsApp + 1 áudio/podcast",
+          "",
+          "",
+          "Até D+90",
+          ""
+        ],
+        [
+          "15",
+          "Proposta 2 - desinformação e apoio jurídico",
+          "Conteúdos de combate à desinformação e peças de apoio jurídico: 3 cards de mitos e verdades, 2 respostas rápidas, 1 peça de correção ou esclarecimento, notas explicativas, Q&A jurí",
+          "",
+          "",
+          "6 conteúdos de desinformação + 6 peças de apoio jurídico",
+          "",
+          "",
+          "Até D+90",
+          ""
+        ]
+      ],
+      "inner_file": "Anexo I_Especificação 2026.0326.00100-5.pdf"
+    },
+    {
+      "page": 6,
+      "rows": [
+        [
+          "Proposta 2 - plano"
+        ],
+        [
+          "de ação"
+        ]
+      ],
+      "inner_file": "Anexo I_Especificação 2026.0326.00100-5.pdf"
+    },
+    {
+      "page": 6,
+      "rows": [
+        [
+          "1 plano + 2"
+        ],
+        [
+          "apresentações"
+        ]
+      ],
+      "inner_file": "Anexo I_Especificação 2026.0326.00100-5.pdf"
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Descrição",
+          "Anexo"
+        ],
+        [
+          "Especificação Técnica n° 2026.0326.00100-5",
+          "Anexo I"
+        ],
+        [
+          "Ficha de cadastro",
+          "Anexo II"
+        ],
+        [
+          "Modelo para Experiência Específica da proponente",
+          "Anexo III"
+        ],
+        [
+          "Modelo para “Proposta Técnica” (apresentação da abordagem técnica e metodológica e Plano de Trabalho detalhado)",
+          "Anexo IV"
+        ],
+        [
+          "Modelo para detalhamento da qualificação e experiência da equipe chave",
+          "Anexo V"
+        ],
+        [
+          "Modelo para composição dos preços",
+          "Anexo VI"
+        ],
+        [
+          "Planilha de preço por produto",
+          "Anexo VII"
+        ]
+      ],
+      "inner_file": "Carta Convite nº 132_2026.pdf"
+    },
+    {
+      "inner_file": "Anexo III - Modelo Experiência da Proponente.docx",
+      "rows": [
+        [
+          "Período do Serviço/Contrato (data de início – mês e ano - e data final – mês e ano)",
+          "Nome do serviço/contrato/Projeto e breve descrição",
+          "Nome e telefone do contato para verificação da informação",
+          "Nome do contratante",
+          "Região de atuação",
+          "Principais Produtos Entregues"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo V - Modelo qualificação equipe.docx",
+      "rows": [
+        [
+          "Cargo",
+          ""
+        ],
+        [
+          "Nome",
+          ""
+        ],
+        [
+          "Data de Nascimento",
+          ""
+        ],
+        [
+          "Endereço residencial",
+          ""
+        ],
+        [
+          "Telefone fixo com DDD",
+          ""
+        ],
+        [
+          "Celular com DDD",
+          ""
+        ],
+        [
+          "E-mails",
+          ""
+        ],
+        [
+          "nº cédula identidade, órgão expedidor e data de expedição",
+          ""
+        ],
+        [
+          "CPF",
+          ""
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo V - Modelo qualificação equipe.docx",
+      "rows": [
+        [
+          "Instituição",
+          ""
+        ],
+        [
+          "Nome do curso",
+          ""
+        ],
+        [
+          "Título (informando a linha de atuação de monografia, especialização, mestrado ou doutorado)",
+          ""
+        ],
+        [
+          "Data de graduação",
+          ""
+        ],
+        [
+          "(acrescente linhas em acordo à sua formação)",
+          ""
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo V - Modelo qualificação equipe.docx",
+      "rows": [
+        [
+          "Nome do Projeto / Contrato / Serviço: Período: início (mês/ano) / fim (mês /ano) Cliente: Breve descrição objetiva do projeto / contrato / serviço: Atividades realizadas: Produtos entregues: Contato com telefone para verificação:"
+        ],
+        [
+          "(acrescente linhas em acordo à sua experiência)"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo V - Modelo qualificação equipe.docx",
+      "rows": [
+        [
+          "(acrescente linhas se necessário)"
+        ]
+      ]
+    }
+  ],
+  "full_text": "=== ARQUIVO INTERNO: Anexo I_Especificação 2026.0326.00100-5.pdf ===\n[Página 1]\nESPECIFICAÇÃO TÉCNICA \nContratação de empresa para serviços de comunicação estratégica \nCriação de Unidades de Conservação - ICMBio \n1. OBJETIVO \nContratar agência de comunicação para planejar, executar e gerir estratégia integrada de comunicação institucional, \npública e territorial para os processos de criação e ampliação de Unidades de Conservação (UCs) conduzidos pelo \nICMBio, garantindo transparência, combate à desinformação, mobilização social qualificada, participação informada \nda sociedade nas consultas públicas e coerência entre comunicação técnica, política e social. \nA contratação terá alcance nacional e contemplará comunicação voltada ao público geral e a públicos estratégicos \ndos territórios, com capacidade de atuação em até 8 propostas de criação ou ampliação de UCs, conforme \npriorização e definição do ICMBio ao longo da execução contratual. \nToda a atuação da contratada deverá observar os objetivos estratégicos e as orientações institucionais de \ncomunicação do ICMBio, cabendo à Coordenação-Geral de Comunicação Social (CGCS) a orientação e a validação \ndas ações e estratégias de comunicação relacionadas à criação ou ampliação de unidades federais de conservação. \nOs conteúdos, insumos e informações de natureza técnica deverão ser submetidos à validação das áreas técnicas \ncompetentes, especialmente da Coordenação-Geral de Criação e Planejamento de Unidades de Conservação \n(CGCAP) e da Coordenação de Criação de Unidades de Conservação (COCUC), de forma a assegurar consistência \ntécnica e conformidade institucional das ações desenvolvidas. \n2. ANTECEDENTES E CONTEXTO \nO ICMBio conduz simultaneamente diversos processos de criação ou ampliação de Unidades de Conservação, \nenvolvendo elaboração de estudos técnicos, articulação política e diálogo com a sociedade, consultas públicas em \ndiferentes territórios e interação com prefeituras, lideranças locais, setores produtivos e comunidades. Esse \nprocesso enfrenta desafios críticos de comunicação, tais como: \n• \nCirculação de informações falaciosas, distorcidas e falsas, gerando desinformação; \n• \nLinguagem técnica pouco acessível ao público geral; \n• \nNecessidade de celeridade, clareza e coordenação; \n• \nNecessidade de maior organização, continuidade e integração dos fluxos de comunicação relacionados aos \nprocessos de criação e ampliação de Unidades de Conservação; \n• \nComunicação fragmentada entre etapas pré e pós-consulta pública e no período posterior até a criação ou \nampliação efetiva das unidades; \n• \nDivulgação ampla, após a criação ou ampliação das unidades, valorizando características únicas e impactos \npositivos no território; \n• \nInformação sobre a necessidade da criação ou ampliação de unidades de conservação como estratégia \nfundamental no enfrentamento às mudanças climáticas. \n3. OBJETIVOS ESPECÍFICOS \n• \nTraduzir conteúdos técnicos para linguagem clara, acessível e confiável; \n• \nEstruturar estratégia contínua de combate à desinformação; \n• \nOrganizar e agilizar fluxos de comunicação antes, durante e após as consultas públicas, abrangendo também o \nperíodo posterior até a criação ou ampliação efetiva da unidade e sua valorização pública após a criação ou \nampliação; \n• \nIntegrar comunicação digital e offline, respeitando as realidades locais; \n• \nSubsidiar tecnicamente a CGCS, em articulação com a CGCAP e a COCUC, na organização de fluxos, produtos \ne estratégias de comunicação relacionados aos processos de criação e ampliação de UCs, sem substituição \ndas atribuições institucionais das áreas competentes;\n\n[Página 2]\n• \nCriar padrões replicáveis para múltiplos processos de criação e ampliação de UCs em andamento, com \nnarrativas articuladas em âmbito local e nacional. \n4. ESCOPO DE ATUAÇÃO \n4.1 Planejamento estratégico de comunicação \n• \nDiagnóstico comunicacional do processo de criação e ampliação de UCs; \n• \nMapeamento de públicos estratégicos, incluindo comunidades locais, prefeituras, gestores públicos, \nparlamentares, setores econômicos impactados, sociedade civil organizada, imprensa local e regional; \n• \nDefinição de mensagens-chave por etapa do processo: pré-consulta pública, consulta pública e pós-consulta \npública, incluindo o período posterior até a criação ou ampliação efetiva da UC e após a criação ou ampliação \nser publicada; \n• \nCriação de plano estratégico macro de comunicação para a criação ou ampliação de UCs, com diretrizes, fluxos, \npadrões visuais e narrativos, adaptável às diferentes realidades territoriais, incluindo definição preliminar dos \nprincipais formatos, canais e produtos a serem utilizados ao longo da execução. \n4.2 Comunicação técnica em linguagem acessível \n• \nTradução de estudos, decretos e fundamentos técnicos para textos explicativos, perguntas e respostas (FAQ), \nguias rápidos e infográficos; \n• \nCriação de narrativas orientadas à compreensão pública, sem perda de rigor técnico; \n• \nElaboração de peças de apoio para demandas jurídicas associadas às propostas, tais como sínteses de \nfundamentos legais, linha do tempo procedimental, Q&A jurídico, notas explicativas e modelos de resposta \ninstitucional, para uso e validação pelas áreas responsáveis do ICMBio; \n• \nProdução de apresentações institucionais para reuniões, encontros, mesas redondas e discussões com \nautoridades sobre o processo de criação e ampliação de UCs. \n4.3 Combate à desinformação \n• \nMapeamento recorrente de narrativas falaciosas; \n• \nCriação de conteúdos de \"mitos e verdades\", respostas rápidas a boatos e materiais explicativos para circulação \nlocal, em formatos compatíveis com os canais institucionais e territoriais definidos para cada caso, podendo \nincluir cards digitais, mensagens para WhatsApp, áudios curtos, vídeos breves, textos explicativos, notas de \nesclarecimento e subsídios para atendimento à imprensa; \n• \nDefinição de protocolos de gerenciamento de crises, com estratégia de resposta em redes sociais, imprensa, \ncomunicação local e canais institucionais; \n• \nApoio técnico à equipe do ICMBio na distinção entre crítica legítima e desinformação. \n4.4 Comunicação para consulta pública \n• \nApoio à definição de estratégias de mobilização social para ampliar a participação qualificada, sem substituir a \natuação das equipes locais e das instâncias responsáveis pela mobilização territorial; \n• \nCriação e gestão de informes, cards para WhatsApp, boletins, materiais de convocação e conteúdos educativos \nsobre o papel da consulta pública em linguagem simples, acessível e mobilizadora, destinados prioritariamente \naos públicos dos territórios envolvidos no processo de criação ou ampliação da UC; \n• \nElaboração de arquivos digitais, editáveis e finais de folder, cartilha, peças gráficas e demais materiais que \npossam subsidiar eventual impressão, quando necessária, sem incluir impressão, produção gráfica física, \ninstalação ou distribuição pela contratada; \n• \nCobertura jornalística das consultas públicas, com produção de texto, vídeo, fotos e apoio ao atendimento à \nimprensa, conforme estratégia validada para cada proposta; \n• \nApoio à finalização gráfica, diagramação e qualificação visual de apresentações institucionais das propostas de \ncriação ampliação de UC, com base em conteúdo técnico previamente elaborado e validado pela equipe do \nICMBio. \n4.5 Gestão de redes sociais e conteúdos para canais digitais \n• \nPlanejamento e execução de conteúdo para redes institucionais do ICMBio e demais canais digitais definidos \npela contratante, tais como Instagram, YouTube, WhatsApp e outros;\n\n[Página 3]\n• \nProdução, adaptação e desdobramento de conteúdos em diferentes formatos para ambientes digitais, incluindo \ncards, carrosséis, stories, vídeos curtos, peças para mensageria, conteúdos em áudio e textos de apoio; \n• \nGestão de processos simultâneos com calendário editorial integrado, padronização visual e narrativa e \nadaptação territorial dos conteúdos; \n• \nMonitoramento de interações, percepções públicas e desempenho dos conteúdos digitais, com produção de \nclipping digital, análise de riscos e recomendações; \n• \nInclusão de entregáveis para canais de mensageria e conteúdos em áudio como formatos complementares, \nobservando diretrizes institucionais e respeito à Lei Geral de Proteção de Dados (LGPD). \n4.6 Assessoria de imprensa e relacionamento com a mídia \n• \nAssessoria proativa e reativa de imprensa, em nível local, regional e nacional, incluindo produção de releases, \nsugestões de pauta, atendimento à imprensa e articulação para divulgação qualificada; \n• \nElaboração de avisos de pauta, notas à imprensa, subsídios informativos, perguntas e respostas para porta-\nvozes e materiais de apoio ao relacionamento com veículos de comunicação; \n• \nMonitoramento de repercussão na mídia, com produção de clipping, análise de riscos e recomendações; \n• \nApoio à divulgação institucional em veículos de comunicação locais, regionais e nacionais, observadas as \ndiretrizes e validações da área de comunicação do ICMBio. \n4.7 Comunicação offline e territorial \n• \nApoio à concepção, redação, adaptação de linguagem e finalização de arquivos para materiais físicos e/ou \nterritorializados, quando necessários, tais como faixas, cartazes, folders, panfletos, spots de rádio, anúncios em \nveículos regionais, peças para carros de som e outros formatos pertinentes; \n• \nA contratação não inclui impressão, produção gráfica física, instalação, locação de estruturas, distribuição de \nmateriais ou veiculação de mídia, salvo se houver previsão específica, autorização formal e orçamento \nsegregado para tais despesas; \n• \nAdequação da linguagem e formato às realidades locais; \n• \nIntegração entre comunicação offline e digital. \n4.8 Comunicação institucional estratégica sobre a importância da criação e ampliação de \nUnidades de Conservação \n• \nApoio ao desenvolvimento de campanhas institucionais específicas voltadas à divulgação da importância \nestratégica da criação e ampliação de UCs no Brasil, considerando sua contribuição para a conservação da \nbiodiversidade, a proteção dos recursos naturais, a conectividade de paisagens, a mitigação dos efeitos das \nmudanças climáticas, a valorização de populações e territórios tradicionais e o fortalecimento das políticas \npúblicas ambientais; \n• \nObservância às diretrizes institucionais do ICMBio e alinhamento prévio com a equipe técnica responsável e \ncom a área de comunicação competente; \n• \nProposição de conceito criativo, linha de comunicação institucional, peças, roteiros, textos de apoio, infográficos, \nvídeos curtos, animações, spots, estratégias de distribuição e impulsionamento, relatórios de desempenho e \nrecomendações de aperfeiçoamento; \n• \nExecução em caráter de apoio técnico e operacional, sem substituição das atribuições institucionais da área de \ncomunicação do ICMBio. \n4.9 Apoio técnico-operacional, interlocução e deslocamentos técnicos \nA contratada deverá garantir capacidade de interlocução técnica e operacional com as equipes indicadas pela \ncontratante, por meio de ponto focal designado pela própria empresa, sem alocação exclusiva de profissional, sem \nsubordinação direta à contratante, sem controle de jornada pelo ICMBio e sem caracterização de posto de trabalho \nnas dependências da Administração. \nA interlocução terá por finalidade organizar demandas, qualificar briefings, consolidar insumos, acompanhar prazos, \nregistrar encaminhamentos e apoiar a tramitação dos produtos de comunicação até sua submissão à validação \ninstitucional pela CGCS, CGCAP, COCUC e demais áreas técnicas competentes, conforme o caso. \nQuando necessário à execução dos produtos, a contratada deverá realizar deslocamentos técnicos aos territórios \nrelacionados às propostas de criação ou ampliação de UCs priorizadas pelo ICMBio. Para fins de elaboração da \nproposta comercial, estima-se a possibilidade de até 8 deslocamentos técnicos, vinculados às propostas de criação \nou ampliação de UCs contempladas no contrato, com duração estimada de 3 a 5 dias corridos por deslocamento,\n\n[Página 4]\nconforme agenda de consultas públicas, reuniões preparatórias, ações territoriais ou demais atividades autorizadas \npela contratante. \nA relação indicativa das propostas, localidades de referência e meses estimados de consulta pública e deslocamento \ndeverá constar do Anexo I desta especificação ou ser formalizada pela contratante em cada ordem de serviço, \nquando a definição prévia não for possível. \nAs despesas de deslocamento, hospedagem, alimentação, transporte local, seguros, equipamentos, diárias de \nequipe, captação de imagens, autorizações operacionais e demais custos necessários à execução das atividades \npresenciais deverão ser previstas na proposta da contratada e correrão sob sua responsabilidade, observadas as \nlocalidades indicadas pela contratante e as autorizações formais de deslocamento. \n5. PRODUTOS, ENTREGÁVEIS, PRAZOS E CONDIÇÕES DE PAGAMENTO \n5.1 Critérios gerais de quantificação e aceite \nA quantificação dos produtos e entregáveis considera até 8 propostas de criação ou ampliação de UCs. Para fins \nde dimensionamento, cada proposta deverá contemplar, no mínimo, os produtos indicados na tabela única do item \n5.3, observada a priorização do ICMBio, a disponibilidade dos insumos técnicos, a complexidade territorial de cada \nproposta e a validação prévia da CGCS, CGCAP, COCUC e demais áreas competentes. \nOs produtos deverão ser entregues em versões editáveis e finais, conforme aplicável. Quando houver referência a \nfolder, cartilha, cartaz, faixa, peça para veículo regional ou material semelhante, a obrigação da contratada limita-se \nà concepção, redação, design, diagramação, adaptação e finalização dos arquivos digitais, não abrangendo \nimpressão, produção gráfica física, instalação, distribuição ou logística local. \nOs percentuais de pagamento incidirão exclusivamente sobre produtos efetivamente entregues, aprovados e aceitos \npela contratante. O pagamento de cada linha da tabela fica condicionado ao aceite formal da entrega \ncorrespondente. O somatório dos percentuais da tabela única corresponde a 100% do valor contratual. \n5.2 Mídia paga \nA contratada será responsável pelo planejamento, criação, adaptação, gestão técnica, otimização e relatório das \ncampanhas de mídia paga, quando demandadas. A verba de veiculação, impulsionamento, compra de mídia, \ninserção em rádio, TV, mídia impressa, veículos regionais, carros de som, outdoors ou outros meios não compõe a \nremuneração ordinária da contratada e não deverá ser arcada pela empresa com recursos próprios. \nQuando houver necessidade de veiculação, a contratada deverá apresentar plano de mídia com indicação de canais, \nformatos, públicos prioritários, praças de veiculação, período, estimativa de investimento e justificativa técnica, de \nforma segregada do custo de planejamento, criação, gestão e monitoramento. A execução da veiculação dependerá \nde autorização formal da contratante e de disponibilidade orçamentária específica. \n5.3 Produtos, entregas, prazos e desembolso \nPara fins desta tabela, D corresponde à data de assinatura do contrato. Os prazos são referenciais máximos \ncontados em dias corridos a partir da assinatura, podendo ser ajustados por ordem de serviço quando houver \nalteração justificada da agenda de consulta pública, desde que mantidos os produtos, os percentuais totais e o prazo \nmáximo de vigência do contrato. \nItem \nProposta / etapa \nProdutos e entregáveis \nQuantitativo \nestimado \nPrazo \nde \nreferência \n% \nde \npagamento \n1 \nInício do contrato \nReunião inicial, definição de fluxo de \ntrabalho, \ncanais \nde \ninterlocução, \npontos \nfocais \nde \nvalidação \ne \ncronograma preliminar. \n1 entrega \nAté D+5 \n1%\n\n[Página 5]\nItem \nProposta / etapa \nProdutos e entregáveis \nQuantitativo \nestimado \nPrazo \nde \nreferência \n% \nde \npagamento \n2 \nPlanejamento \nmacro \nPlano \nEstratégico \nMacro \nde \nComunicação e Manual Inicial de Boas \nPráticas Comunicacionais, incluindo \ndiretrizes gerais, matriz de públicos, \nmensagens-chave, \nfluxos \nde \naprovação, \ncanais \nprioritários, \nformatos de produtos e padrão de \nacompanhamento. \n1 \nplano \n+ \n1 \nmanual inicial \nAté D+20 \n7% \n3 \nProposta 1 - plano \nde ação \nPlano de ação específico da proposta, \ncontendo \npúblicos \nprioritários, \nmensagens-chave, \nriscos \ncomunicacionais, estratégia territorial, \ncronograma de entregas, fluxo de \naprovação \ne \n2 \napresentações \ninstitucionais para reuniões, consultas \ne articulações. \n1 \nplano \n+ \n2 \napresentações \nAté D+30 \n1,2% \n4 \nProposta 1 - pré-\nconsulta \nKit pré-consulta: 4 cards para redes \nsociais e/ou WhatsApp, 2 peças de \nconvocação, 1 FAQ resumido, texto, \narte e diagramação de 1 folder digital, \ntexto, arte e diagramação de 1 cartilha \nexplicativa digital e 1 vídeo de \nanimação \nde \napresentação \nda \nproposta, com duração estimada de \n1min30s. \n1 kit pré-consulta \nAté D+40 \n2,3% \n5 \nProposta \n1 \n- \nconsulta pública \nKit \ndurante \nconsulta: \n4 \ncards \ninformativos, 1 vídeo curto de até 60 \nsegundos, 3 peças para WhatsApp, 1 \nQ&A, 1 release ou aviso de pauta, \ncobertura fotográfica, atendimento à \nimprensa e clipping do período. \n1 kit consulta \nAté D+50 \n1,7% \n6 \nProposta 1 - pós-\nconsulta \nKit pós-consulta: 3 cards ou peças \ninformativas \nsobre \nresultados \ne \npróximos \npassos, \n2 \npeças \npara \nWhatsApp, 1 informe sintético \"o que \nacontece depois\", 1 conteúdo de \nencaminhamento \npara \npúblicos \nestratégicos, quando necessário, e \nrelatório de aprendizados da proposta. \n1 kit pós-consulta \n+ 1 relatório da \nproposta \nAté D+60 \n1,7% \n7 \nProposta \n1 \n- \nconteúdos digitais \ncomplementares \nCards/artefatos digitais explicativos, \nvídeos curtos para redes e WhatsApp, \npeças de mensageria e conteúdo em \náudio, \nincluindo \nroteiro, \ngravação/locução, edição, legendas e \nfinalização, \nconforme \nestratégia \naprovada. \n8 cards + 2 vídeos \n+ \n10 \npeças \nWhatsApp \n+ \n1 \náudio/podcast \nAté D+65 \n1,7% \n8 \nProposta \n1 \n- \ndesinformação \ne \napoio jurídico \nConteúdos \nde \ncombate \nà \ndesinformação e peças de apoio \njurídico: 3 cards de mitos e verdades, 2 \nrespostas rápidas, 1 peça de correção \nou esclarecimento, notas explicativas, \nQ&A jurídico, cards de fundamento \nlegal, linha do tempo procedimental e \napresentações de apoio. \n6 conteúdos de \ndesinformação + \n6 peças de apoio \njurídico \nAté D+65 \n1,7%\n\n[Página 6]\nItem \nProposta / etapa \nProdutos e entregáveis \nQuantitativo \nestimado \nPrazo \nde \nreferência \n% \nde \npagamento \n9 \nProposta \n1 \n- \ncampanha/mídia \nKit de peças para campanha de mídia \npaga \ne/ou \norgânica, \nincluindo \nplanejamento, \ncriação, \nadaptação, \ndesdobramento de peças, indicação de \ncanais, \npúblicos, \ncronograma \ne \nestimativa segregada da verba de \nveiculação, quando aplicável. \n1 kit de campanha \nAté D+70 \n1,2% \n10 \nProposta 2 - plano \nde ação \nPlano de ação específico da proposta, \ncontendo \npúblicos \nprioritários, \nmensagens-chave, \nriscos \ncomunicacionais, estratégia territorial, \ncronograma de entregas, fluxo de \naprovação \ne \n2 \napresentações \ninstitucionais para reuniões, consultas \ne articulações. \n1 \nplano \n+ \n2 \napresentações \nAté D+55 \n1,2% \n11 \nProposta 2 - pré-\nconsulta \nKit pré-consulta: 4 cards para redes \nsociais e/ou WhatsApp, 2 peças de \nconvocação, 1 FAQ resumido, texto, \narte e diagramação de 1 folder digital, \ntexto, arte e diagramação de 1 cartilha \nexplicativa digital e 1 vídeo de \nanimação \nde \napresentação \nda \nproposta, com duração estimada de \n1min30s. \n1 kit pré-consulta \nAté D+65 \n2,3% \n12 \nProposta \n2 \n- \nconsulta pública \nKit \ndurante \nconsulta: \n4 \ncards \ninformativos, 1 vídeo curto de até 60 \nsegundos, 3 peças para WhatsApp, 1 \nQ&A, 1 release ou aviso de pauta, \ncobertura fotográfica, atendimento à \nimprensa e clipping do período. \n1 kit consulta \nAté D+75 \n1,7% \n13 \nProposta 2 - pós-\nconsulta \nKit pós-consulta: 3 cards ou peças \ninformativas \nsobre \nresultados \ne \npróximos \npassos, \n2 \npeças \npara \nWhatsApp, 1 informe sintético \"o que \nacontece depois\", 1 conteúdo de \nencaminhamento \npara \npúblicos \nestratégicos, quando necessário, e \nrelatório de aprendizados da proposta. \n1 kit pós-consulta \n+ 1 relatório da \nproposta \nAté D+85 \n1,7% \n14 \nProposta \n2 \n- \nconteúdos digitais \ncomplementares \nCards/artefatos digitais explicativos, \nvídeos curtos para redes e WhatsApp, \npeças de mensageria e conteúdo em \náudio, \nincluindo \nroteiro, \ngravação/locução, edição, legendas e \nfinalização, \nconforme \nestratégia \naprovada. \n8 cards + 2 vídeos \n+ \n10 \npeças \nWhatsApp \n+ \n1 \náudio/podcast \nAté D+90 \n1,7% \n15 \nProposta \n2 \n- \ndesinformação \ne \napoio jurídico \nConteúdos \nde \ncombate \nà \ndesinformação e peças de apoio \njurídico: 3 cards de mitos e verdades, 2 \nrespostas rápidas, 1 peça de correção \nou esclarecimento, notas explicativas, \nQ&A jurídico, cards de fundamento \nlegal, linha do tempo procedimental e \napresentações de apoio. \n6 conteúdos de \ndesinformação + \n6 peças de apoio \njurídico \nAté D+90 \n1,7%\n\n[Página 7]\nItem \nProposta / etapa \nProdutos e entregáveis \nQuantitativo \nestimado \nPrazo \nde \nreferência \n% \nde \npagamento \n16 \nProposta \n2 \n- \ncampanha/mídia \nKit de peças para campanha de mídia \npaga \ne/ou \norgânica, \nincluindo \nplanejamento, \ncriação, \nadaptação, \ndesdobramento de peças, indicação de \ncanais, \npúblicos, \ncronograma \ne \nestimativa segregada da verba de \nveiculação, quando aplicável. \n1 kit de campanha \nAté D+95 \n1,2% \n17 \nProposta 3 - plano \nde ação \nPlano de ação específico da proposta, \ncontendo \npúblicos \nprioritários, \nmensagens-chave, \nriscos \ncomunicacionais, estratégia territorial, \ncronograma de entregas, fluxo de \naprovação \ne \n2 \napresentações \ninstitucionais para reuniões, consultas \ne articulações. \n1 \nplano \n+ \n2 \napresentações \nAté D+80 \n1,2% \n18 \nProposta 3 - pré-\nconsulta \nKit pré-consulta: 4 cards para redes \nsociais e/ou WhatsApp, 2 peças de \nconvocação, 1 FAQ resumido, texto, \narte e diagramação de 1 folder digital, \ntexto, arte e diagramação de 1 cartilha \nexplicativa digital e 1 vídeo de \nanimação \nde \napresentação \nda \nproposta, com duração estimada de \n1min30s. \n1 kit pré-consulta \nAté D+90 \n2,3% \n19 \nProposta \n3 \n- \nconsulta pública \nKit \ndurante \nconsulta: \n4 \ncards \ninformativos, 1 vídeo curto de até 60 \nsegundos, 3 peças para WhatsApp, 1 \nQ&A, 1 release ou aviso de pauta, \ncobertura fotográfica, atendimento à \nimprensa e clipping do período. \n1 kit consulta \nAté D+100 \n1,7% \n20 \nProposta 3 - pós-\nconsulta \nKit pós-consulta: 3 cards ou peças \ninformativas \nsobre \nresultados \ne \npróximos \npassos, \n2 \npeças \npara \nWhatsApp, 1 informe sintético \"o que \nacontece depois\", 1 conteúdo de \nencaminhamento \npara \npúblicos \nestratégicos, quando necessário, e \nrelatório de aprendizados da proposta. \n1 kit pós-consulta \n+ 1 relatório da \nproposta \nAté D+110 \n1,7% \n21 \nProposta \n3 \n- \nconteúdos digitais \ncomplementares \nCards/artefatos digitais explicativos, \nvídeos curtos para redes e WhatsApp, \npeças de mensageria e conteúdo em \náudio, \nincluindo \nroteiro, \ngravação/locução, edição, legendas e \nfinalização, \nconforme \nestratégia \naprovada. \n8 cards + 2 vídeos \n+ \n10 \npeças \nWhatsApp \n+ \n1 \náudio/podcast \nAté D+115 \n1,7% \n22 \nProposta \n3 \n- \ndesinformação \ne \napoio jurídico \nConteúdos \nde \ncombate \nà \ndesinformação e peças de apoio \njurídico: 3 cards de mitos e verdades, 2 \nrespostas rápidas, 1 peça de correção \nou esclarecimento, notas explicativas, \nQ&A jurídico, cards de fundamento \nlegal, linha do tempo procedimental e \napresentações de apoio. \n6 conteúdos de \ndesinformação + \n6 peças de apoio \njurídico \nAté D+115 \n1,7%\n\n[Página 8]\nItem \nProposta / etapa \nProdutos e entregáveis \nQuantitativo \nestimado \nPrazo \nde \nreferência \n% \nde \npagamento \n23 \nProposta \n3 \n- \ncampanha/mídia \nKit de peças para campanha de mídia \npaga \ne/ou \norgânica, \nincluindo \nplanejamento, \ncriação, \nadaptação, \ndesdobramento de peças, indicação de \ncanais, \npúblicos, \ncronograma \ne \nestimativa segregada da verba de \nveiculação, quando aplicável. \n1 kit de campanha \nAté D+120 \n1,2% \n24 \nProposta 4 - plano \nde ação \nPlano de ação específico da proposta, \ncontendo \npúblicos \nprioritários, \nmensagens-chave, \nriscos \ncomunicacionais, estratégia territorial, \ncronograma de entregas, fluxo de \naprovação \ne \n2 \napresentações \ninstitucionais para reuniões, consultas \ne articulações. \n1 \nplano \n+ \n2 \napresentações \nAté D+105 \n1,2% \n25 \nProposta 4 - pré-\nconsulta \nKit pré-consulta: 4 cards para redes \nsociais e/ou WhatsApp, 2 peças de \nconvocação, 1 FAQ resumido, texto, \narte e diagramação de 1 folder digital, \ntexto, arte e diagramação de 1 cartilha \nexplicativa digital e 1 vídeo de \nanimação \nde \napresentação \nda \nproposta, com duração estimada de \n1min30s. \n1 kit pré-consulta \nAté D+115 \n2,3% \n26 \nProposta \n4 \n- \nconsulta pública \nKit \ndurante \nconsulta: \n4 \ncards \ninformativos, 1 vídeo curto de até 60 \nsegundos, 3 peças para WhatsApp, 1 \nQ&A, 1 release ou aviso de pauta, \ncobertura fotográfica, atendimento à \nimprensa e clipping do período. \n1 kit consulta \nAté D+125 \n1,7% \n27 \nProposta 4 - pós-\nconsulta \nKit pós-consulta: 3 cards ou peças \ninformativas \nsobre \nresultados \ne \npróximos \npassos, \n2 \npeças \npara \nWhatsApp, 1 informe sintético \"o que \nacontece depois\", 1 conteúdo de \nencaminhamento \npara \npúblicos \nestratégicos, quando necessário, e \nrelatório de aprendizados da proposta. \n1 kit pós-consulta \n+ 1 relatório da \nproposta \nAté D+135 \n1,7% \n28 \nProposta \n4 \n- \nconteúdos digitais \ncomplementares \nCards/artefatos digitais explicativos, \nvídeos curtos para redes e WhatsApp, \npeças de mensageria e conteúdo em \náudio, \nincluindo \nroteiro, \ngravação/locução, edição, legendas e \nfinalização, \nconforme \nestratégia \naprovada. \n8 cards + 2 vídeos \n+ \n10 \npeças \nWhatsApp \n+ \n1 \náudio/podcast \nAté D+140 \n1,7% \n29 \nProposta \n4 \n- \ndesinformação \ne \napoio jurídico \nConteúdos \nde \ncombate \nà \ndesinformação e peças de apoio \njurídico: 3 cards de mitos e verdades, 2 \nrespostas rápidas, 1 peça de correção \nou esclarecimento, notas explicativas, \nQ&A jurídico, cards de fundamento \nlegal, linha do tempo procedimental e \napresentações de apoio. \n6 conteúdos de \ndesinformação + \n6 peças de apoio \njurídico \nAté D+140 \n1,7%\n\n[Página 9]\nItem \nProposta / etapa \nProdutos e entregáveis \nQuantitativo \nestimado \nPrazo \nde \nreferência \n% \nde \npagamento \n30 \nProposta \n4 \n- \ncampanha/mídia \nKit de peças para campanha de mídia \npaga \ne/ou \norgânica, \nincluindo \nplanejamento, \ncriação, \nadaptação, \ndesdobramento de peças, indicação de \ncanais, \npúblicos, \ncronograma \ne \nestimativa segregada da verba de \nveiculação, quando aplicável. \n1 kit de campanha \nAté D+145 \n1,2% \n31 \nProposta 5 - plano \nde ação \nPlano de ação específico da proposta, \ncontendo \npúblicos \nprioritários, \nmensagens-chave, \nriscos \ncomunicacionais, estratégia territorial, \ncronograma de entregas, fluxo de \naprovação \ne \n2 \napresentações \ninstitucionais para reuniões, consultas \ne articulações. \n1 \nplano \n+ \n2 \napresentações \nAté D+130 \n1,2% \n32 \nProposta 5 - pré-\nconsulta \nKit pré-consulta: 4 cards para redes \nsociais e/ou WhatsApp, 2 peças de \nconvocação, 1 FAQ resumido, texto, \narte e diagramação de 1 folder digital, \ntexto, arte e diagramação de 1 cartilha \nexplicativa digital e 1 vídeo de \nanimação \nde \napresentação \nda \nproposta, com duração estimada de \n1min30s. \n1 kit pré-consulta \nAté D+140 \n2,3% \n33 \nProposta \n5 \n- \nconsulta pública \nKit \ndurante \nconsulta: \n4 \ncards \ninformativos, 1 vídeo curto de até 60 \nsegundos, 3 peças para WhatsApp, 1 \nQ&A, 1 release ou aviso de pauta, \ncobertura fotográfica, atendimento à \nimprensa e clipping do período. \n1 kit consulta \nAté D+150 \n1,7% \n34 \nProposta 5 - pós-\nconsulta \nKit pós-consulta: 3 cards ou peças \ninformativas \nsobre \nresultados \ne \npróximos \npassos, \n2 \npeças \npara \nWhatsApp, 1 informe sintético \"o que \nacontece depois\", 1 conteúdo de \nencaminhamento \npara \npúblicos \nestratégicos, quando necessário, e \nrelatório de aprendizados da proposta. \n1 kit pós-consulta \n+ 1 relatório da \nproposta \nAté D+160 \n1,7% \n35 \nProposta \n5 \n- \nconteúdos digitais \ncomplementares \nCards/artefatos digitais explicativos, \nvídeos curtos para redes e WhatsApp, \npeças de mensageria e conteúdo em \náudio, \nincluindo \nroteiro, \ngravação/locução, edição, legendas e \nfinalização, \nconforme \nestratégia \naprovada. \n8 cards + 2 vídeos \n+ \n10 \npeças \nWhatsApp \n+ \n1 \náudio/podcast \nAté D+165 \n1,7% \n36 \nProposta \n5 \n- \ndesinformação \ne \napoio jurídico \nConteúdos \nde \ncombate \nà \ndesinformação e peças de apoio \njurídico: 3 cards de mitos e verdades, 2 \nrespostas rápidas, 1 peça de correção \nou esclarecimento, notas explicativas, \nQ&A jurídico, cards de fundamento \nlegal, linha do tempo procedimental e \napresentações de apoio. \n6 conteúdos de \ndesinformação + \n6 peças de apoio \njurídico \nAté D+165 \n1,7%\n\n[Página 10]\nItem \nProposta / etapa \nProdutos e entregáveis \nQuantitativo \nestimado \nPrazo \nde \nreferência \n% \nde \npagamento \n37 \nProposta \n5 \n- \ncampanha/mídia \nKit de peças para campanha de mídia \npaga \ne/ou \norgânica, \nincluindo \nplanejamento, \ncriação, \nadaptação, \ndesdobramento de peças, indicação de \ncanais, \npúblicos, \ncronograma \ne \nestimativa segregada da verba de \nveiculação, quando aplicável. \n1 kit de campanha \nAté D+170 \n1,2% \n38 \nProposta 6 - plano \nde ação \nPlano de ação específico da proposta, \ncontendo \npúblicos \nprioritários, \nmensagens-chave, \nriscos \ncomunicacionais, estratégia territorial, \ncronograma de entregas, fluxo de \naprovação \ne \n2 \napresentações \ninstitucionais para reuniões, consultas \ne articulações. \n1 \nplano \n+ \n2 \napresentações \nAté D+155 \n1,2% \n39 \nProposta 6 - pós-\nconsulta \nKit pós-consulta: 3 cards ou peças \ninformativas \nsobre \nresultados \ne \npróximos \npassos, \n2 \npeças \npara \nWhatsApp, 1 informe sintético \"o que \nacontece depois\", 1 conteúdo de \nencaminhamento \npara \npúblicos \nestratégicos, quando necessário, e \nrelatório de aprendizados da proposta. \n1 kit pós-consulta \n+ 1 relatório da \nproposta \nAté D+185 \n1,7% \n40 \nProposta \n6 \n- \nconteúdos digitais \ncomplementares \nCards/artefatos digitais explicativos, \nvídeos curtos para redes e WhatsApp, \npeças de mensageria e conteúdo em \náudio, \nincluindo \nroteiro, \ngravação/locução, edição, legendas e \nfinalização, \nconforme \nestratégia \naprovada. \n8 cards + 2 vídeos \n+ \n10 \npeças \nWhatsApp \n+ \n1 \náudio/podcast \nAté D+190 \n1,7% \n41 \nProposta \n6 \n- \ndesinformação \ne \napoio jurídico \nConteúdos \nde \ncombate \nà \ndesinformação e peças de apoio \njurídico: 3 cards de mitos e verdades, 2 \nrespostas rápidas, 1 peça de correção \nou esclarecimento, notas explicativas, \nQ&A jurídico, cards de fundamento \nlegal, linha do tempo procedimental e \napresentações de apoio. \n6 conteúdos de \ndesinformação + \n6 peças de apoio \njurídico \nAté D+190 \n1,7% \n42 \nProposta \n6 \n- \ncampanha/mídia \nKit de peças para campanha de mídia \npaga \ne/ou \norgânica, \nincluindo \nplanejamento, \ncriação, \nadaptação, \ndesdobramento de peças, indicação de \ncanais, \npúblicos, \ncronograma \ne \nestimativa segregada da verba de \nveiculação, quando aplicável. \n1 kit de campanha \nAté D+195 \n1,2% \n43 \nProposta 7 - plano \nde ação \nPlano de ação específico da proposta, \ncontendo \npúblicos \nprioritários, \nmensagens-chave, \nriscos \ncomunicacionais, estratégia territorial, \ncronograma de entregas, fluxo de \naprovação \ne \n2 \napresentações \ninstitucionais para reuniões, consultas \ne articulações. \n1 \nplano \n+ \n2 \napresentações \nAté D+180 \n1,2%\n\n[Página 11]\nItem \nProposta / etapa \nProdutos e entregáveis \nQuantitativo \nestimado \nPrazo \nde \nreferência \n% \nde \npagamento \n44 \nProposta 7 – pós-\nampliação \nKit pós-ampliação: 3 cards ou peças \ninformativas sobre a criação da UC, \nseus resultados e benefícios, 2 peças \npara WhatsApp, 1 informe sintético (“o \nque muda e o que acontece depois”), 1 \nconteúdo de encaminhamento para \npúblicos \nestratégicos, \nquando \nnecessário, \ne \n1 \nrelatório \nde \naprendizados da proposta. \n \n1 kit pós-consulta \n+ 1 relatório da \nproposta \nAté D+210 \n1,7% \n45 \nProposta \n7 \n- \nconteúdos digitais \ncomplementares \nCards/artefatos digitais explicativos, \nvídeos curtos para redes e WhatsApp, \npeças de mensageria e conteúdo em \náudio, \nincluindo \nroteiro, \ngravação/locução, edição, legendas e \nfinalização, \nconforme \nestratégia \naprovada. \n8 cards + 2 vídeos \n+ \n10 \npeças \nWhatsApp \n+ \n1 \náudio/podcast \nAté D+215 \n1,7% \n46 \nProposta \n7 \n- \ndesinformação \ne \napoio jurídico \nConteúdos \nde \ncombate \nà \ndesinformação e peças de apoio \njurídico: 3 cards de mitos e verdades, 2 \nrespostas rápidas, 1 peça de correção \nou esclarecimento, notas explicativas, \nQ&A jurídico, cards de fundamento \nlegal, linha do tempo procedimental e \napresentações de apoio. \n6 conteúdos de \ndesinformação + \n6 peças de apoio \njurídico \nAté D+215 \n1,7% \n47 \nProposta \n7 \n- \ncampanha/mídia \nKit de peças para campanha de mídia \npaga \ne/ou \norgânica, \nincluindo \nplanejamento, \ncriação, \nadaptação, \ndesdobramento de peças, indicação de \ncanais, \npúblicos, \ncronograma \ne \nestimativa segregada da verba de \nveiculação, quando aplicável. \n1 kit de campanha \nAté D+220 \n1,2% \n48 \nProposta 8 - plano \nde ação \nPlano de ação específico da proposta, \ncontendo \npúblicos \nprioritários, \nmensagens-chave, \nriscos \ncomunicacionais, estratégia territorial, \ncronograma de entregas, fluxo de \naprovação \ne \n2 \napresentações \ninstitucionais para reuniões, consultas \ne articulações. \n1 \nplano \n+ \n2 \napresentações \nAté D+205 \n1,2% \n49 \nProposta 8 - pós-\nampliação \nKit pós-ampliação: 3 cards ou peças \ninformativas sobre a criação da UC, \nseus resultados e benefícios, 2 peças \npara WhatsApp, 1 informe sintético (“o \nque muda e o que acontece depois”), 1 \nconteúdo de encaminhamento para \npúblicos \nestratégicos, \nquando \nnecessário, \ne \n1 \nrelatório \nde \naprendizados da proposta. \n1 kit pós-consulta \n+ 1 relatório da \nproposta \nAté D+235 \n1,7% \n50 \nProposta \n8 \n- \nconteúdos digitais \ncomplementares \nCards/artefatos digitais explicativos, \nvídeos curtos para redes e WhatsApp, \npeças de mensageria e conteúdo em \náudio, \nincluindo \nroteiro, \ngravação/locução, edição, legendas e \nfinalização, \nconforme \nestratégia \naprovada. \n8 cards + 2 vídeos \n+ \n10 \npeças \nWhatsApp \n+ \n1 \náudio/podcast \nAté D+240 \n1,7%\n\n[Página 12]\nItem \nProposta / etapa \nProdutos e entregáveis \nQuantitativo \nestimado \nPrazo \nde \nreferência \n% \nde \npagamento \n51 \nProposta \n8 \n- \ndesinformação \ne \napoio jurídico \nConteúdos \nde \ncombate \nà \ndesinformação e peças de apoio \njurídico: 3 cards de mitos e verdades, 2 \nrespostas rápidas, 1 peça de correção \nou esclarecimento, notas explicativas, \nQ&A jurídico, cards de fundamento \nlegal, linha do tempo procedimental e \napresentações de apoio. \n6 conteúdos de \ndesinformação + \n6 peças de apoio \njurídico \nAté D+240 \n1,7% \n52 \nProposta \n8 \n- \ncampanha/mídia \nKit de peças para campanha de mídia \npaga \ne/ou \norgânica, \nincluindo \nplanejamento, \ncriação, \nadaptação, \ndesdobramento de peças, indicação de \ncanais, \npúblicos, \ncronograma \ne \nestimativa segregada da verba de \nveiculação, quando aplicável. \n1 kit de campanha \nAté D+245 \n1,2% \n53 \nMonitoramen\n...[truncado para limite de contexto JSON]"
+}

@@ -1,0 +1,159 @@
+{
+  "id": 3561,
+  "entity": "FEST",
+  "year": "2026",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PF_BOLSA_DTI",
+  "status_window": "RECENTE_2026",
+  "score": 75.3,
+  "title": "Anexo-ll-Plano-de-Trabalho.pdf",
+  "filename": "Anexo-ll-Plano-de-Trabalho.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FEST/2026/Anexo-ll-Plano-de-Trabalho.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:00",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "2026",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "1. OBJETIVO \nApoiar a avaliação do estado de conservação da flora brasileira nos biomas Caatinga, Pampa e \nPantanal, aprimorando constantemente o sistema de informação ProFlora, desenvolvendo um \nmódulo de análise de sobreposição para o componente de avaliação de risco de extinção, \nvisando a ampliação da capacidade de avaliar e quantificar os vetores de pressão e ameaças \nque afetam a flora durante esse processo. Fortalecer ainda mais nossa capacidade de análise e \nentrega de relatórios, trabalhando na criação de um painel de informações integrada de dados \nsobre espécies ameaçadas de extinção nos três biomas, através do sistema ProFlora, a fim de \ngarantir uma visão abrangente e eficiente do estado de conservação da biodiversidade.",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "NÍVEL BOLSA:",
+          "VAGA:",
+          "VALOR MENSAL",
+          "VALOR TOTAL",
+          "PRAZO DA"
+        ],
+        [
+          "Desenvolvimento",
+          "DTI-",
+          "DA BOLSA:",
+          "DA BOLSA:",
+          "BOLSA:"
+        ],
+        [
+          "Tecnológico em TICS",
+          "",
+          "8.000,00",
+          "32.000,00",
+          "4 meses"
+        ],
+        [
+          "",
+          "CNCFlora-",
+          "",
+          "",
+          ""
+        ],
+        [
+          "aplicados à Conservação da",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "CoESC-A",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Flora e Funga Nacional – DTI",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "PROJETO DE PESQUISA ASSOCIADO: Projeto Conservação da Flora dos Biomas Caatinga,",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Pampa e Pantanal",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1. OBJETIVO",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Apoiar a avaliação do estado de conservação da flora brasileira nos biomas Caatinga, Pampa e Pantanal, aprimorando constantemente o sistema de informação ProFlora, desenvolvendo um",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2. JUSTIFICATIVA",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "A participação contínua de um profissional de Tecnologia da Informação (TI) nos sistemas de biodiversidade é crucial para reforçar e otimizar o processo de avaliação do estado de c",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3. ATIVIDADES",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "A(o) bolsista irá atuar no desenvolvimento do projeto GEF Terrestre, nas seguintes atividades de programação front-end: • Desenvolver componentes de tela para os módulos do sistema"
+        ],
+        [
+          "4. PRODUTOS"
+        ],
+        [
+          "• A cada semestre o bolsista enviará um relatório das atividades desenvolvidas neste período; • Artigos científicos; • Relatório final das atividades executadas."
+        ],
+        [
+          "5. QUALIFICAÇÃO REQUERIDA"
+        ],
+        [
+          "• Formação superior completa em Ciência da Computação, Ciência da Informação, Sistema de Informação, Análise e Desenvolvimento de Sistemas, Engenharia de Software, Design Gráfico o"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nSERVIÇO PÚBLICO FEDERAL\nMINISTÉRIO DO MEIO AMBIENTE E MUDANÇA DO \nInstituto de Pesquisas Jardim Botânico do Rio de \nJ\ni\nProjeto Estratégias de Conservação, Restauração e Manejo \npara a Biodiversidade da Caatinga, Pampa e Pantanal - GEF \nT\n \n \nPLANO DE TRABALHO – BOLSISTA COESC \n \nNÍVEL BOLSA: \nDesenvolvimento \nTecnológico em TICS \naplicados à Conservação da \nFlora e Funga Nacional – DTI\nVAGA: \nDTI- \nCNCFlora- \nCoESC-A \nVALOR MENSAL \nDA BOLSA: \n8.000,00 \nVALOR TOTAL \nDA BOLSA: \n32.000,00 \nPRAZO DA \nBOLSA: \n4 meses \nPROJETO DE PESQUISA ASSOCIADO: Projeto Conservação da Flora dos Biomas Caatinga, \nPampa e Pantanal \n1. OBJETIVO \nApoiar a avaliação do estado de conservação da flora brasileira nos biomas Caatinga, Pampa e \nPantanal, aprimorando constantemente o sistema de informação ProFlora, desenvolvendo um \nmódulo de análise de sobreposição para o componente de avaliação de risco de extinção, \nvisando a ampliação da capacidade de avaliar e quantificar os vetores de pressão e ameaças \nque afetam a flora durante esse processo. Fortalecer ainda mais nossa capacidade de análise e \nentrega de relatórios, trabalhando na criação de um painel de informações integrada de dados \nsobre espécies ameaçadas de extinção nos três biomas, através do sistema ProFlora, a fim de \ngarantir uma visão abrangente e eficiente do estado de conservação da biodiversidade. \n \n2. JUSTIFICATIVA \nA participação contínua de um profissional de Tecnologia da Informação (TI) nos sistemas de \nbiodiversidade é crucial para reforçar e otimizar o processo de avaliação do estado de \nconservação da flora brasileira nos biomas Caatinga, Pampa e Pantanal. Trabalhando em \nestreita colaboração com o ponto focal do Centro Nacional de Conservação da Flora do Instituto \nde Pesquisas Jardim Botânico do Rio de Janeiro (CNCFlora/JBRJ), localizado na sede do JBRJ no \nRio de Janeiro, o profissional de TI desempenha um papel estratégico na garantia da \nsustentabilidade do sistema. Isso inclui intervenções corretivas e a implementação de novas \nfuncionalidades necessárias para atender às demandas em evolução do projeto. \n3. ATIVIDADES\n\n[Página 2]\nSERVIÇO PÚBLICO FEDERAL\nMINISTÉRIO DO MEIO AMBIENTE E MUDANÇA DO \nInstituto de Pesquisas Jardim Botânico do Rio de \nJ\ni\nProjeto Estratégias de Conservação, Restauração e Manejo \npara a Biodiversidade da Caatinga, Pampa e Pantanal - GEF \nT\n \nA(o) bolsista irá atuar no desenvolvimento do projeto GEF Terrestre, nas seguintes atividades \nde programação front-end: \n• Desenvolver componentes de tela para os módulos do sistema conectando com o \nwebservice; \n• Participar e documentar reuniões; \n• Desenvolver relatórios gerenciais e painel de gestão; \n• Desenvolver testes unitários e testes de integração; \n• Criar e atualizar a documentação existente do sistema e dos novos módulos \ndesenvolvidos; \n• Desenvolver script’s de ETL (Extract Transform and Load) e limpeza de dados para \ninteroperabilidade entre sistemas. \n \n4. PRODUTOS\n• A cada semestre o bolsista enviará um relatório das atividades desenvolvidas neste \nperíodo; \n• Artigos científicos; \n• Relatório final das atividades executadas. \n \n5. QUALIFICAÇÃO REQUERIDA \n• Formação superior completa em Ciência da Computação, Ciência da Informação, Sistema \nde Informação, Análise e Desenvolvimento de Sistemas, Engenharia de Software, Design Gráfico ou \náreas correlatas. \nConhecimento em inglês: comunicação oral, leitura e escrita."
+}

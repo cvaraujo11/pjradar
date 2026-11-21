@@ -1,0 +1,374 @@
+{
+  "id": 3950,
+  "entity": "FGD",
+  "year": "2026",
+  "axis": "TI_DADOS",
+  "modality": "INDEFINIDO",
+  "status_window": "ABERTO_OU_PRAZO_NOV_DEZ_2026",
+  "score": 22.8,
+  "title": "ACESSAR - 📃 Clique aqui",
+  "filename": "editaln-29-2026-moblab-ciclo1-final-09-10-2026-pdf3bac6f4513613586be2630cbebe3d15621267c1ffba3b86c1c54794b68694c331098892a9e00bda068497b59a6.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FGD/2026/editaln-29-2026-moblab-ciclo1-final-09-10-2026-pdf3bac6f4513613586be2630cbebe3d15621267c1ffba3b86c1c54794b68694c331098892a9e00bda068497b59a6.pdf",
+  "source_url": "https://fgduque.org.br/komunixmnt/editais/editaln-29-2026-moblab-ciclo1-final-09-10-2026-pdf3bac6f4513613586be2630cbebe3d15621267c1ffba3b86c1c54794b68694c331098892a9e00bda068497b59a6b60b2daa411289138628b60ba6ec89e7413416.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:46:39",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 600.0,
+    "max_value_formatted": "R$ 600,00",
+    "all_values_mentioned": [
+      "R$ 600,00"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "18/12/2026",
+    "all_dates_mentioned": [
+      "01/02/2027",
+      "02/02/2027",
+      "04/11/2026",
+      "06/11/2026",
+      "07/11/2026",
+      "09/10/2026",
+      "11/11/2026",
+      "12/10/2026",
+      "14/11/2026",
+      "16/11/2026",
+      "17/01/2027",
+      "17/11/2026",
+      "18/01/2027",
+      "18/12/2026",
+      "31/10/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "1. \nDO OBJETO, DOS CURSOS E DAS VAGAS \n1.1 \nO presente Edital tem por objetivo selecionar estudantes e profissionais para os cursos de \nqualificação do projeto, com vistas à formação de mão de obra qualificada para a atuação em \nserviços, diagnóstico e manutenção preditiva veicular, contribuindo para a descarbonização da \nmobilidade, para a competitividade da cadeia automotiva nacional e para o alinhamento a uma \neconomia de baixo carbono. \n1.2 \nO projeto está organizado em 3 (três) ciclos de formação. Este Edital refere-se exclusivamente \nao Ciclo 1, no qual cada instituição parceira ofertará 1 (um) curso, conforme descrito a seguir: \n1.",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Cód.",
+          "Curso",
+          "Polo de oferta",
+          "Dias de aula",
+          "Período das aulas",
+          "",
+          "Com",
+          "",
+          "",
+          "Sem auxílio"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "auxílio",
+          "",
+          "",
+          "(público"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "(Grupo A)",
+          "",
+          "",
+          "externo)"
+        ],
+        [
+          "SC1",
+          "IoT e Aquisição de Dados para Diagnóstico Veicular",
+          "UFERSA – Mossoró/RN",
+          "Terças e quintas",
+          "17/11/2026 à 02/02/2027",
+          "20",
+          "",
+          "",
+          "20",
+          ""
+        ],
+        [
+          "SC2",
+          "Machine Learning para Diagnóstico e Manutenção Preditiva",
+          "IFPE – Paulista/PE",
+          "Terças e quintas",
+          "17/11/2026 à 02/02/2027",
+          "20",
+          "",
+          "",
+          "20",
+          ""
+        ],
+        [
+          "SC3",
+          "Embarcados, Redes Automotivas e Diagnóstico em Tempo Real",
+          "IFPB – Cajazeiras/ PB",
+          "Segundas e quintas",
+          "16/11/2026 à 01/02/2027",
+          "20",
+          "",
+          "",
+          "20",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "Total do Ciclo 1",
+          "",
+          "60",
+          "",
+          "",
+          "60",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Período"
+        ],
+        [
+          "das aulas"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Polo de"
+        ],
+        [
+          "oferta"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Dias de"
+        ],
+        [
+          "aula"
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "rows": [
+        [
+          "",
+          "Data",
+          "",
+          "",
+          "Etapa",
+          ""
+        ],
+        [
+          "09/10/2026",
+          "",
+          "",
+          "Publicação do Edital",
+          "",
+          ""
+        ],
+        [
+          "12/10 a 31/10/2026",
+          "",
+          "",
+          "Período de inscrições (até as 23h59 de 31/10/2026)",
+          "",
+          ""
+        ],
+        [
+          "03 e 04/11/2026",
+          "",
+          "",
+          "Análise curricular e documental (homologação das inscrições)",
+          "",
+          ""
+        ],
+        [
+          "04/11/2026",
+          "",
+          "",
+          "Divulgação do resultado preliminar",
+          "",
+          ""
+        ],
+        [
+          "05 a 06/11/2026",
+          "",
+          "",
+          "Interposição de recursos (até as 23h59 de 06/11/2026)",
+          "",
+          ""
+        ],
+        [
+          "07/11/2026",
+          "",
+          "",
+          "Divulgação do resultado final",
+          "",
+          ""
+        ],
+        [
+          "09 a 11/11/2026",
+          "",
+          "",
+          "Matrículas on-line, conforme instruções da equipe do projeto (item 9)",
+          "",
+          ""
+        ],
+        [
+          "12 a 14/11/2026",
+          "",
+          "",
+          "Convocação do cadastro de reserva e organização das turmas",
+          "",
+          ""
+        ],
+        [
+          "16/11/2026",
+          "",
+          "",
+          "Início das aulas – IFPB (SC3)",
+          "",
+          ""
+        ],
+        [
+          "17/11/2026",
+          "",
+          "",
+          "Início das aulas – UFERSA (SC1) e IFPE (SC2)",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "rows": [
+        [
+          "Grupo",
+          "",
+          "Critério",
+          "Pontuação",
+          "",
+          "",
+          "Pontuação",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "máxima",
+          ""
+        ],
+        [
+          "Experiência acadêmica",
+          "",
+          "Atividades de pesquisa ou extensão na área tecnológica (1)",
+          "5 pontos por semestre",
+          "",
+          "20",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Formação complementar na área tecnológica (1) (cursos, palestras e eventos)",
+          "3 pontos por certificado",
+          "",
+          "15",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Trabalhos científicos publicados na área tecnológica (1)",
+          "2 pontos por publicação",
+          "",
+          "10",
+          "",
+          ""
+        ],
+        [
+          "Rendimento acadêmico",
+          "",
+          "Índice de Rendimento Acadêmico (IRA) do candidato, na escala de 0 a 10 (2)",
+          "IRA × 3",
+          "",
+          "30,00",
+          "",
+          ""
+        ],
+        [
+          "Formação",
+          "",
+          "Curso técnico concluído na área tecnológica (1)",
+          "2,5 pontos por curso",
+          "",
+          "5",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Curso de graduação concluído na área tecnológica (1)",
+          "5 pontos por curso",
+          "",
+          "10",
+          "",
+          ""
+        ],
+        [
+          "Experiência profissional",
+          "",
+          "Atuação profissional comprovada na área tecnológica (1)",
+          "2 pontos por semestre",
+          "",
+          "10",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Pontuação máxima total",
+          "",
+          "",
+          "",
+          "",
+          "100,00",
+          ""
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nEDITAL FGD Nº29/2026 \n \nPROCESSO SELETIVO SIMPLIFICADO PARA INGRESSO DE ESTUDANTES \nNOS CURSOS DE QUALIFICAÇÃO DO PROJETO MOBLAB 2.0 – CICLO 1 \nProjeto Manutenção Preditiva Veicular: Análise de Vibrações, Machine Learning e Diagnóstico \nEmbarcado \n \nA Fundação Guimarães Duque (FGD), no uso de suas atribuições legais, torna público o presente \nEdital de Processo Seletivo Simplificado para o preenchimento de 120 (cento e vinte) vagas, \ndistribuídas entre os 3 (três) cursos de qualificação ofertados no Ciclo 1 do Projeto Manutenção \nPreditiva Veicular: Análise de Vibrações, Machine Learning e Diagnóstico Embarcado, \nexecutado pela Universidade Federal Rural do Semi-Árido (UFERSA), instituição proponente, em \nparceria com o Instituto Federal da Paraíba (IFPB) – Campus Cajazeiras e o Instituto Federal de \nPernambuco (IFPE) – Campus Paulista. \nA iniciativa integra o MobLab 2.0, promovido no âmbito da Linha VI – Conectividade Veicular do \nPrograma Mover, coordenada pela Fundep. O Programa Mobilidade Verde e Inovação (Mover) tem \ncomo objetivos apoiar e promover: \n• \nO desenvolvimento tecnológico e a competitividade global; \n• \nA integração às cadeias globais de valor; \n• \nA descarbonização e o alinhamento a uma economia de baixo carbono no ecossistema produtivo \ne inovador de automóveis, caminhões, implementos rodoviários, ônibus, chassis com motor, \nmáquinas autopropulsadas e autopeças. \nO processo seletivo será executado pela Fundação Guimarães Duque, no âmbito do convênio nº \n29271.01.01/2026.03-00, firmado com a Fundep (Fundação de Desenvolvimento da Pesquisa), sob a \nsupervisão da coordenação geral do projeto, e reger-se-á pelas condições estabelecidas neste Edital \ne em seus anexos. \n \n1. \nDO OBJETO, DOS CURSOS E DAS VAGAS \n1.1 \nO presente Edital tem por objetivo selecionar estudantes e profissionais para os cursos de \nqualificação do projeto, com vistas à formação de mão de obra qualificada para a atuação em \nserviços, diagnóstico e manutenção preditiva veicular, contribuindo para a descarbonização da \nmobilidade, para a competitividade da cadeia automotiva nacional e para o alinhamento a uma \neconomia de baixo carbono. \n1.2 \nO projeto está organizado em 3 (três) ciclos de formação. Este Edital refere-se exclusivamente \nao Ciclo 1, no qual cada instituição parceira ofertará 1 (um) curso, conforme descrito a seguir: \n1.2.1 IoT e Aquisição de Dados para Diagnóstico Veicular (SC1) – UFERSA, Campus \nMossoró/RN: capacitar os estudantes em programação para sistemas embarcados \n(Python e C para microcontroladores), arquitetura ESP32/Arduino, instrumentação com \nsensores de vibração, temperatura, corrente e pressão, redes automotivas CAN e \nmonitoramento IoT em tempo real (MQTT e dashboards) para a aquisição de dados de\n\n[Página 2]\ndiagnóstico veicular; \n1.2.2 Machine Learning para Diagnóstico e Manutenção Preditiva (SC2) – IFPE, Campus \nPaulista/PE: habilitar os participantes em Machine Learning aplicado ao diagnóstico \nveicular: análise de dados em Python, modelos supervisionados (Random Forest, \nGradient Boosting), redes neurais e LSTM para séries temporais, detecção de anomalias \n(Isolation Forest, One-Class SVM, Autoencoder LSTM) e práticas de Manutenção 4.0 \n(CBM, PdM e FMEA digital), com implantação (deploy) via MLOps e edge computing; \n1.2.3 Embarcados, Redes Automotivas e Diagnóstico em Tempo Real (SC3) – IFPB, \nCampus Cajazeiras/PB: desenvolver competências em arquitetura de redes automotivas \n(CAN, LIN, FlexRay), Ethernet automotiva (10BASE-T1S/PLCA, 100BASE-T1 e \nsuperiores), Time-Sensitive Networking (TSN), segurança em redes automotivas e \narquiteturas modernas de veículos (zonal, virtualização, microsserviços e Software-\nDefined Vehicle). \n1.3 \nCada curso terá carga horária de 60 (sessenta) horas, distribuídas em 15 (quinze) encontros \nde 4 (quatro) horas cada, iniciando as 18h e finalizando às 22h, com aulas online e ao vivo \n(síncronas), nos dias indicados na Tabela 1. Apenas as atividades práticas serão presenciais, \nconforme o item 1.7. \n1.4 \nPara acompanhar as aulas online, o estudante deverá dispor de computador ou outro dispositivo \ncom acesso à internet. O link de acesso às aulas e as orientações sobre a plataforma utilizada \nserão enviados ao e-mail do estudante após a confirmação da matrícula. \n1.5 \nAs 120 (cento e vinte) vagas ofertadas no Ciclo 1, estão distribuídas conforme a Tabela 1: \nTabela 1 – Distribuição das vagas por curso, polo e auxílio ao estudante (Ciclo 1) \nCód. \nCurso \nPolo de \noferta \nDias de \naula \nPeríodo \ndas aulas \nCom \nauxílio \n(Grupo A) \nSem auxílio \n(público \nexterno) \nTotal \nde \nvagas \nSC1 \nIoT e Aquisição de \nDados para \nDiagnóstico Veicular \nUFERSA – \nMossoró/RN \nTerças e \nquintas \n17/11/2026 \nà \n02/02/2027 \n20 \n20 \n40 \nSC2 \nMachine Learning \npara Diagnóstico e \nManutenção Preditiva \nIFPE – \nPaulista/PE \nTerças e \nquintas \n17/11/2026 \nà \n02/02/2027 \n20 \n20 \n40 \nSC3 \nEmbarcados, Redes \nAutomotivas e \nDiagnóstico em \nTempo Real \nIFPB – \nCajazeiras/\nPB \nSegundas e \nquintas \n16/11/2026 \nà \n01/02/2027 \n20 \n20 \n40 \n \n \n \nTotal do Ciclo 1 \n60 \n60 \n120 \n \n1.6 \nAs aulas serão interrompidas no período de 18/12/2026 a 17/01/2027 (recesso), sendo \nretomadas na semana de 18/01/2027. \n1.7 \nOs cursos incluem atividades práticas obrigatórias (provas de conceito – PoCs), de participação \nobrigatória e realizadas presencialmente no polo de oferta de cada curso (UFERSA – Campus \nMossoró/RN; IFPE – Campus Paulista/PE; IFPB – Campus Cajazeiras/PB). As datas das \natividades práticas serão informadas aos estudantes pela coordenação do curso, com \nantecedência, durante o período letivo. As despesas de deslocamento, alimentação e \nhospedagem para a participação nas atividades práticas são de inteira responsabilidade \ndo estudante.\n\n[Página 3]\n1.8 \nA inscrição e a participação nos cursos são gratuitas. \n \n2. \nDO PÚBLICO-ALVO E DA DISTRIBUIÇÃO DAS VAGAS \n2.1 \nPodem se inscrever nos cursos ofertados, desde que se enquadrem em um dos seguintes \ngrupos: \na) Grupo A: estudantes regularmente matriculados em cursos técnicos ou de graduação das \ninstituições parceiras do projeto (UFERSA, IFPB e IFPE); \nb) Grupo B: estudantes ou egressos de cursos técnicos ou de graduação de qualquer \ninstituição de ensino, pública ou privada, que não se enquadrem no Grupo A; \nc) Grupo C: profissionais com atuação na área do curso ou interessados. \n2.2 \nEm cada curso, as 40 (quarenta) vagas serão distribuídas da seguinte forma: 20 (vinte) vagas \ncom auxílio ao estudante, destinadas aos candidatos do Grupo A, nos termos do item 3; e 20 \n(vinte) vagas sem auxílio, destinadas ao público externo (Grupos B e C), conforme a Tabela 1. \n2.2.1 Os candidatos serão classificados, em cada curso, separadamente por tipo de vaga, em \nordem decrescente da nota final. Os candidatos dos Grupos B e C concorrem entre si, \nsem ordem de prioridade entre esses dois grupos. \n2.2.2 As vagas sem auxílio que não forem preenchidas pelo público externo serão ocupadas \npelos candidatos do Grupo A classificados além das vagas com auxílio, sem direito ao \nauxílio. As vagas com auxílio que não forem preenchidas seguirão o disposto no item 5.1. \n2.2.3 Candidatos que se inscreverem e não se classificarem, dentro das vagas, poderão \nparticipar das aulas, mediante aprovação da coordenação geral e dos docentes, \nresponsáveis pelos Cursos. \n2.3 \nCada candidato poderá se inscrever em apenas 1 (um) curso. Havendo mais de uma inscrição \ndo mesmo candidato, será considerada válida somente a última enviada. \n2.4 \nO candidato menor de 18 (dezoito) anos deverá ter a inscrição e a matrícula autorizadas por seu \nresponsável legal, que assinará o Termo de Compromisso (Anexo IV). \n \n3. \nDO AUXÍLIO AO ESTUDANTE \n3.1 \nOs 60 (sessenta) candidatos classificados nas vagas com auxílio, conforme a Tabela 1, farão \njus a auxílio ao estudante em parcela única no valor de R$ 600,00 (seiscentos reais), a ser \npago após a conclusão do curso, condicionado ao cumprimento dos requisitos do item 4.1. \n3.2 \nO auxílio é destinado exclusivamente a estudantes regularmente matriculados nas instituições \nparceiras (Grupo A), não se aplicando ao público externo (Grupos B e C). As vagas com auxílio \nde cada curso serão preenchidas, prioritariamente, pelos estudantes da instituição do polo de \noferta (UFERSA para o SC1, IFPE para o SC2 e IFPB para o SC3), observada a ordem de \nclassificação. \n3.3 \nNão poderá receber o auxílio o estudante que, durante a realização do curso, receba bolsa \nvinculada a outro projeto ou programa (ensino, pesquisa, extensão ou inovação). Essa condição \nserá comprovada por meio da Declaração de Não Recebimento de Bolsa (Anexo III), entregue \nno ato da matrícula. \n3.4 \nConstatado o recebimento de bolsa em acúmulo, ou a prestação de informação falsa, o\n\n[Página 4]\nestudante perderá o direito ao auxílio, sem prejuízo da devolução de valores eventualmente \nrecebidos e das demais sanções cabíveis. \n3.5 \nO auxílio ao estudante não gera vínculo empregatício de qualquer natureza com a FGD, com a \nFundep ou com as instituições parceiras. \n \n4. \nDA APROVAÇÃO E DA CERTIFICAÇÃO \n4.1 \nPara a conclusão do curso, o recebimento do auxílio (quando for o caso) e a obtenção do \ncertificado, o estudante deverá atender, cumulativamente, às seguintes condições: \na) obter nota final igual ou superior a 7,0 (sete), conforme as avaliações definidas pelos \ndocentes do curso; \nb) obter frequência igual ou superior a 75% (setenta e cinco por cento) da carga horária do \ncurso. \n4.2 \nO estudante aprovado receberá certificado de conclusão do curso, com carga horária de 60 \n(sessenta) horas. \n \n5. \nDO REMANEJAMENTO DE VAGAS E DO CADASTRO DE RESERVA \n5.1 \nCaso não haja estudantes da instituição do polo de oferta classificados em número suficiente \npara ocupar todas as vagas com auxílio de um curso, as vagas com auxílio restantes serão \ndestinadas aos próximos candidatos do Grupo A classificados em outro polo, isto é, estudantes \nregularmente matriculados nas outras instituições parceiras, observada a ordem de classificação \ne o disposto no item 3.3. \nExemplo: o curso SC3 (Embarcados, Redes Automotivas e Diagnóstico em Tempo Real), ofertado pelo \nIFPB, possui 20 (vinte) vagas com auxílio. Se apenas 7 (sete) estudantes do IFPB forem classificados no \nSC3, as 13 (treze) vagas com auxílios restantes passarão aos próximos candidatos do Grupo A \nclassificados nos polos UFERSA e IFPE (estudantes da UFERSA ou do IFPE do grupo A), na ordem de \nclassificação. \n5.2 \nEsgotada a lista de classificados de um curso, as vagas (com ou sem auxílio) não preenchidas \npoderão ser remanejadas para outro polo que apresente demanda excedente, conforme \navaliação da coordenação geral do projeto, respeitados os totais de 120 (cento e vinte) vagas e \nde 60 (sessenta) auxílios estabelecidos na Tabela 1. \n5.3 \nOs candidatos aprovados e não classificados dentro do número de vagas comporão o cadastro \nde reserva, de acordo com a ordem de classificação, e poderão ser convocados em caso de \nvacância (desistência, ausência de matrícula ou eliminação). \n5.4 \nAs convocações do cadastro de reserva poderão ocorrer até que tenham sido ministrados 25% \n(vinte e cinco por cento) da carga horária do curso (15 horas, alcançadas durante o 4º encontro). \nA convocação será feita pela equipe do projeto, por e-mail, nos mesmos termos do item 9.2, e o \ncandidato convocado deverá atender às instruções no prazo de 2 (dois) dias úteis contados do \nenvio da convocação. \n5.5 \nO estudante matriculado que desistir do curso deverá comunicar formalmente a desistência pelo \ne-mail projetomoblab2.0@gmail.com.\n\n[Página 5]\n6. \nDAS INSCRIÇÕES \n6.1 \nAs inscrições serão realizadas no período de 12/10/2026 a 31/10/2026, até as 23h59 (horário \nde \nBrasília), \nexclusivamente \npor \nmeio \ndo \nformulário \neletrônico \ndisponível \nem: \n[https://forms.gle/TSFwVLe1Er2QnrNC6]. \n6.2 \nNo formulário, o candidato deverá informar o curso/polo pretendido, a instituição de origem e o \ngrupo de prioridade (item 2.1), além de anexar, em arquivo único, formato PDF, os seguintes \ndocumentos: \na) documento oficial de identificação com foto; \nb) Cadastro de Pessoa Física (CPF), dispensado caso o número conste do documento de \nidentificação; \nc) comprovante de matrícula ou declaração de vínculo emitido em 2026 (Grupo A e \nestudantes do Grupo B); \nd) histórico escolar com o Índice de Rendimento Acadêmico (IRA) ou coeficiente equivalente \n(Grupos A e B); \ne) diploma ou certificado de conclusão de curso técnico ou de graduação (egressos do Grupo \nB e, se houver, demais candidatos); \nf) \ncomprovante de atuação profissional, como cópia da carteira de trabalho que contempla \ntal vínculo, contrato ou declaração do empregador (Grupo C e candidatos que pontuarem \nexperiência profissional no Anexo I); \ng) currículo Lattes (link) ou currículo em PDF; \nh) documentos comprobatórios das atividades pontuadas no Anexo I; \ni) \ncomprovante de quitação eleitoral (cópia ou certidão eletrônica), apenas para candidatos \nmaiores de 18 anos. \n6.3 \nRecomenda-se que o tamanho total do arquivo único anexado, não ultrapasse 20 MB. A FGD \nnão se responsabilizará por inscrições não recebidas em razão de falhas técnicas, \ncongestionamento de linhas de comunicação ou outros fatores que impossibilitem a \ntransferência de dados. \n6.4 \nSerá indeferida a inscrição com campos obrigatórios não preenchidos ou com documentação \nincompleta ou ilegível. Não serão aceitos documentos enviados após o prazo ou por meio diverso \ndo formulário eletrônico. \n6.5 \nSomente serão pontuadas as atividades declaradas no currículo e devidamente comprovadas \npor documento. \n6.6 \nAs informações prestadas são de inteira responsabilidade do candidato. Será eliminado do \nprocesso seletivo, a qualquer tempo, inclusive após a matrícula, o candidato que prestar \ninformações inverídicas ou apresentar documentos falsos ou irregulares, ainda que o fato seja \nconstatado posteriormente, sem prejuízo das sanções legais cabíveis. \n6.7 \nO candidato com deficiência que necessitar de atendimento especializado durante o curso \ndeverá informá-lo no formulário de inscrição. \n6.8 \nA inscrição implica o conhecimento e a aceitação tácita das normas e condições estabelecidas \nneste Edital e em suas eventuais retificações, das quais o candidato não poderá alegar \ndesconhecimento.\n\n[Página 6]\n7. \nDA SELEÇÃO E DA CLASSIFICAÇÃO \n7.1 \nA seleção será realizada em etapa única de análise curricular e documental, de caráter \neliminatório e classificatório, por comissão designada pela coordenação geral do projeto, com \nbase nos critérios do Anexo I. \n7.2 \nA nota final de cada candidato será o somatório dos pontos obtidos na análise curricular (Anexo \nI), expresso com duas casas decimais. \n7.3 \nOs candidatos serão classificados por curso, por tipo de vaga e pela nota final, nos termos do \nitem 2.2. \n7.4 \nEm caso de empate, terá preferência, sucessivamente, o candidato que: \na) tiver idade igual ou superior a 60 (sessenta) anos, conforme o art. 27, parágrafo único, da \nLei nº 10.741/2003 (Estatuto da Pessoa Idosa); \nb) obtiver maior pontuação no Índice de Rendimento Acadêmico (Anexo I); \nc) obtiver maior pontuação no grupo “Experiência Acadêmica” (Anexo I); \nd) tiver maior idade. \n \n8. \nDOS RECURSOS \n8.1 \nO candidato poderá interpor recurso contra o resultado preliminar no prazo previsto no \ncronograma (item 10.1), por meio do formulário do Anexo II, enviado para o e-mail \nprojetomoblab2.0@gmail.com, com o assunto “Recurso – Edital FGD nº 29/2026 – Nome do \ncandidato”. \n8.2 \nNão serão aceitos recursos enviados fora do prazo ou por outro meio, nem a juntada de \ndocumentos não apresentados no ato da inscrição. \n8.3 \nCompete à comissão de seleção, juntamente com a FGD, a decisão sobre os recursos \ninterpostos, cujo resultado será divulgado com o resultado final. Não caberá recurso contra o \nresultado final. \n \n9. \nDA MATRÍCULA \n9.1 \nA matrícula será realizada exclusivamente on-line, no período previsto no cronograma (09 a \n11/11/2026), conforme, orientação posterior, da Coordenação. \n9.2 \nApós a divulgação do resultado final, a Coordenação do projeto entrará em contato com cada \ncandidato classificado, pelo e-mail informado na inscrição, encaminhando as instruções para \na matrícula, os modelos dos documentos e o prazo de resposta. O candidato deverá seguir as \ninstruções recebidas e encaminhar, em PDF, os seguintes documentos: \na) Declaração de Matrícula (Anexo V), assinada eletronicamente via gov.br; \nb) Termo de Compromisso e de Ciência das Condições do Edital (Anexo IV); \nc) Declaração de Não Recebimento de Bolsa (Anexo III), exclusivamente para os \nclassificados nas vagas com auxílio; \nd) As informações exigidas pela Fundep para a identificação do participante: nome completo, \nCPF, grau de formação acadêmica, curso de graduação ou técnico, link do currículo Lattes \nou currículo em PDF, área ou setor de atuação profissional, empresa (quando houver),\n\n[Página 7]\ninstituição de ensino e curso/turma a ser realizado. \n9.3 \nApós o recebimento da documentação, a equipe do projeto enviará ao candidato, por e-mail, a \nconfirmação da matrícula ou a indicação de eventual pendência, que deverá ser sanada dentro \ndo período de matrícula. A matrícula somente será considerada efetivada após essa \nconfirmação. \n9.4 \nApós a confirmação da matrícula, todas as comunicações do curso (link das aulas online, avisos \ne datas das atividades práticas) serão feitas pelo e-mail informado na inscrição. É \nresponsabilidade do candidato manter esse e-mail ativo e verificar inclusive a caixa de spam/lixo \neletrônico. \n9.5 \nO candidato que não atender às instruções de matrícula no prazo, ou que não sanar as \npendências apontadas, perderá o direito à vaga, sendo convocado o próximo candidato do \ncadastro de reserva. \n \n10. \nDO CRONOGRAMA \n10.1 O processo seletivo obedecerá ao seguinte cronograma: \nData \nEtapa \n09/10/2026 \nPublicação do Edital \n12/10 a 31/10/2026 \nPeríodo de inscrições (até as 23h59 de 31/10/2026) \n03 e 04/11/2026 \nAnálise curricular e documental (homologação das inscrições) \n04/11/2026 \nDivulgação do resultado preliminar \n05 a 06/11/2026 \nInterposição de recursos (até as 23h59 de 06/11/2026) \n07/11/2026 \nDivulgação do resultado final \n09 a 11/11/2026 \nMatrículas on-line, conforme instruções da equipe do projeto (item 9) \n12 a 14/11/2026 \nConvocação do cadastro de reserva e organização das turmas \n16/11/2026 \nInício das aulas – IFPB (SC3) \n17/11/2026 \nInício das aulas – UFERSA (SC1) e IFPE (SC2) \n \n10.2 O cronograma poderá ser alterado por necessidade da administração, mediante retificação \npublicada no endereço eletrônico indicado no item 11.1. \n \n11. \nDA DIVULGAÇÃO DOS RESULTADOS \n11.1 O presente Edital, suas retificações, os resultados e todas as demais informações referentes a \neste processo seletivo serão publicados no sítio eletrônico da Fundação Guimarães Duque \n(www.fgduque.org.br) e divulgados pelas instituições parceiras, conforme o cronograma. \n11.2 É de inteira responsabilidade do candidato acompanhar as publicações referentes a este \nprocesso seletivo. \n12. \nDA VALIDADE \n12.1 Este processo seletivo terá validade restrita ao Ciclo 1 do projeto, encerrando-se com o término \ndas aulas previsto na Tabela 1, observado o limite de convocação estabelecido no item 5.4.\n\n[Página 8]\n13. \nDAS DISPOSIÇÕES FINAIS \n13.1 Qualquer interessado poderá impugnar este Edital no prazo previsto no cronograma, por meio \nde e-mail enviado para projetomoblab2.0@gmail.com, com a devida fundamentação. \n13.2 Os dados pessoais dos candidatos serão tratados em conformidade com a Lei nº 13.709/2018 \n(Lei Geral de Proteção de Dados Pessoais) e poderão ser compartilhados entre a FGD, as \ninstituições parceiras e a Fundep na medida necessária à execução, ao acompanhamento e à \navaliação do Programa Mover. \n13.3 Os pedidos de esclarecimento e as dúvidas sobre este Edital deverão ser encaminhados para o \ne-mail projetomoblab2.0@gmail.com. \n13.4 Os casos omissos serão resolvidos pela coordenação geral do projeto, em conjunto com a \nFundação Guimarães Duque. \nMossoró/RN, 09 de outubro de 2026. \n \n \n \nAline Lidiane Batista \nPresidente da FGD \nALINE LIDIANE \nBATISTA:05652424400\nAssinado de forma \ndigital por ALINE \nLIDIANE \nBATISTA:05652424400 \nDados: 2026.10.09 \n11:06:57 -03'00'\n\n[Página 9]\nANEXO I – PLANILHA DE PONTUAÇÃO \nCritérios para a análise curricular dos candidatos \nGrupo \nCritério \nPontuação \nPontuação \nmáxima \nExperiência \nacadêmica \nAtividades de pesquisa ou extensão na área \ntecnológica (1) \n5 pontos por \nsemestre \n20 \nFormação complementar na área tecnológica \n(1) (cursos, palestras e eventos) \n3 pontos por \ncertificado \n15 \nTrabalhos científicos publicados na área \ntecnológica (1) \n2 pontos por \npublicação \n10 \nRendimento \nacadêmico \nÍndice de Rendimento Acadêmico (IRA) do \ncandidato, na escala de 0 a 10 (2) \nIRA × 3 \n30,00 \nFormação \nCurso técnico concluído na área tecnológica (1) \n2,5 pontos por \ncurso \n5 \nCurso de graduação concluído na área \ntecnológica (1) \n5 pontos por curso \n10 \nExperiência \nprofissional \nAtuação profissional comprovada na área \ntecnológica (1) \n2 pontos por \nsemestre \n10 \nPontuação máxima total \n100,00 \n \n(1) Considera-se área tecnológica: Engenharias, Tecnologia da Informação e Comunicação, Análise e Desenvolvimento de \nSoftware e Comunicação. \n(2) O IRA expresso em outra escala será convertido proporcionalmente para a escala de 0 a 10, na ausência de histórico \nescolar com IRA, a pontuação deste critério será zero. \nSomente serão pontuadas as atividades comprovadas por documento. O semestre de atividade de pesquisa ou extensão \ncorresponde a, no mínimo, 4 (quatro) meses de participação, e o semestre de experiência profissional, a 6 (seis) meses de \natuação.\n\n[Página 10]\nANEXO II – FORMULÁRIO PARA INTERPOSIÇÃO DE RECURSO \nEDITAL FGD Nº 29/2026 \nIDENTIFICAÇÃO DO CANDIDATO \nNome completo: ____________________________________________________________ \nCPF: ______________________________ E-mail: ________________________________ \nCurso/polo: _______________________________________________________________ \nFUNDAMENTAÇÃO DO RECURSO \n__________________________________________________________________________ \n__________________________________________________________________________ \n__________________________________________________________________________ \n__________________________________________________________________________ \n__________________________________________________________________________ \n__________________________________________________________________________ \n__________________________________________________________________________ \n__________________________________________________________________________ \nLocal e data: ____________________________, _____ de ______________ de 2026. \n \n__________________________________________ \nAssinatura do candidato\n\n[Página 11]\nANEXO III – DECLARAÇÃO DE NÃO RECEBIMENTO DE BOLSA \n(exclusiva para os classificados nas vagas com auxílio ao estudante) \nEu, ________________________________________________, CPF nº ____________________, \nestudante regularmente matriculado(a) no curso ____________________________________ da \ninstituição ______________________, classificado(a) em vaga com auxílio ao estudante no curso \n____________________________________ do Edital FGD nº 01/2026 – MobLab 2.0, declaro, para \nos devidos fins, que não recebo e que não receberei, durante o período de realização do curso, \nbolsa vinculada a outro projeto ou programa de ensino, pesquisa, extensão ou inovação. \nDeclaro, ainda, estar ciente de que, constatado o acúmulo de bolsa ou a falsidade desta declaração, \nperderei o direito ao auxílio, sem prejuízo da devolução de valores eventualmente recebidos e das \ndemais sanções cabíveis. \n____________________________, _____ de ______________ de 2026. \n \n__________________________________________ \nAssinatura do(a) estudante\n\n[Página 12]\nANEXO IV – TERMO DE COMPROMISSO E DE CIÊNCIA DAS CONDIÇÕES DO EDITAL \nEu, ________________________________________________, CPF nº ____________________, \nclassificado(a) no curso ____________________________________, polo \n______________________, do Edital FGD nº 01/2026 – MobLab 2.0, declaro que li e estou ciente \nde todas as condições estabelecidas no referido Edital e comprometo-me a: \na) frequentar no mínimo 75% (setenta e cinco por cento) da carga horária do curso e participar das \navaliações; \nb) participar das aulas online e, presencialmente, das atividades práticas (PoCs) no polo de oferta \ndo curso, arcando com as despesas de deslocamento, alimentação e hospedagem; \nc) comunicar formalmente eventual desistência pelo e-mail projetomoblab2.0@gmail.com; \nd) manter atualizados os meus dados de contato durante o curso. \nDeclaro estar ciente de que a certificação e, quando for o caso, o recebimento do auxílio ao estudante \nestá condicionado, à obtenção de nota final igual ou superior a 7,0 (sete) e de frequência igual ou \nsuperior a 75% (setenta e cinco por cento). \n( ) Autorizo ( ) Não autorizo o uso da minha imagem e voz, captadas durante as atividades do \ncurso, para fins de divulgação institucional do MobLab 2.0, sem finalidade comercial. \n____________________________, _____ de ______________ de 2026. \n \n__________________________________________ \nAssinatura do(a) candidato(a) \n \n__________________________________________ \nAssinatura do(a) responsável legal (somente para menores de 18 anos)\n\n[Página 13]\nANEXO V – DECLARAÇÃO DE MATRÍCULA \n(modelo exigido pela Fundep – Programa Mover) \nDeclaro, para fins de comprovação no âmbito do Programa Mover, que realizei minha matrícula no \ncurso ____________________________________________, ofertado pela \n______________________________ (instituição de ensino), referente à turma do Ciclo 1 – período \nde ____/____/________ a ____/____/________. \nNome: ________________________________________________ CPF: ____________________ \n \nAssinatura via gov.br"
+}

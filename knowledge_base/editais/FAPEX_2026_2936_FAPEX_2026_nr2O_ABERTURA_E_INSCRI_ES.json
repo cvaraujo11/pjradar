@@ -1,0 +1,273 @@
+{
+  "id": 2936,
+  "entity": "FAPEX",
+  "year": "2026",
+  "axis": "TI_DADOS",
+  "modality": "PJ",
+  "status_window": "RECENTE_2026",
+  "score": 19.5,
+  "title": "FAPEX_2026_nr2O_ABERTURA_E_INSCRIÇÕES_.pdf",
+  "filename": "FAPEX_2026_nr2O_ABERTURA_E_INSCRIÇÕES_.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FAPEX/2026/FAPEX_2026_nr2O_ABERTURA_E_INSCRIÇÕES_.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:35",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 1150.0,
+    "max_value_formatted": "R$ 1.150,00",
+    "all_values_mentioned": [
+      "R$ 1.150,00",
+      "R$ 160,00"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "13/07/2026",
+    "all_dates_mentioned": [
+      "01/07/2026",
+      "06/07/2026",
+      "07/07/2026",
+      "08/07/2026",
+      "09/07/2026",
+      "11/07/2026",
+      "13/07/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "[Página 1]\n​\n \n \nUNIVERSIDADE FEDERAL DA BAHIA \nEM PARCERIA COM A FUNDAÇÃO DE APOIO À PESQUISA E À EXTENSÃO \nEDITAL Nº 05/2026 \n \n \nEscola de Administração da Universidade Federal da Bahia (EAUFBA), por intermédio da Fundação de \nApoio à Pesquisa e à Extensão, em apoio ao Projeto nº 220066, mediado pelo instrumento \nFAPEX/UFBA/IFBA nº 364/2022 torna público o Edital referente à seleção de estagiários(as) para o \nprojeto \"Programa Nubank de Parceria com a UFBA e o IFBA”, nos termos da Lei 11.788, de 25 de \nsetembro de 2008, que dispõe sobre os direitos e deveres dos estagiários(as), das instituições de ensino \ne da parte concedente para exercer as atividades profissionais de cunho pedagógico, bem como da \nOrientação Normativa Nº 4 de 04 de julho de 2014/SGP/MPOG, Orientação Normativa n° 04/2014, Nota \nTécnica n° 111/2014, Orientação Normativa n° 7/2008, Portaria n° 364, de 14 de maio de 2009 que \nestabelece orientação sobre a aceitação de pessoas estagiárias no âmbito da Administração Pública \nFederal direta, autárquica e fundacional e da Portaria da Fundação de Apoio à Pesquisa e Extensão \n(FAPEX) nº 002/2018 contendo orientações no âmbito da Fundação de Apoio à Pesquisa e à Extens",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Escola de Administração da Universidade Federal da Bahia (EAUFBA), por intermédio da Fundação de"
+        ],
+        [
+          "Apoio à Pesquisa e à Extensão, em apoio ao Projeto nº 220066, mediado pelo instrumento"
+        ],
+        [
+          "FAPEX/UFBA/IFBA nº 364/2022 torna público o Edital referente"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "",
+          "nos termos da Lei 11.788, de 25 de",
+          ""
+        ],
+        [
+          "setembro de 2008, que dispõe sobre os direitos e deveres dos",
+          "",
+          ", das instituições de ensino"
+        ],
+        [
+          "e da parte concedente para exercer as atividades profissionais de cunho pedagógico, bem como da",
+          "",
+          ""
+        ],
+        [
+          "Orientação Normativa Nº 4 de 04 de julho de 2014/SGP/MPOG, Orientação Normativa n° 04/2014, Nota",
+          "",
+          ""
+        ],
+        [
+          "Técnica n° 111/2014, Orientação Normativa n° 7/2008, Portaria n° 364, de 14 de maio de 2009 que",
+          "",
+          ""
+        ],
+        [
+          "estabelece orientação sobre a aceitação de pessoas estagiárias no âmbito da Administração Pública",
+          "",
+          ""
+        ],
+        [
+          "Federal direta, autárquica e fundacional e da Portaria da Fundação de Apoio à Pesquisa e Extensão",
+          "",
+          ""
+        ],
+        [
+          "(FAPEX) nº 002/2018 contendo orientações no âmbito da Fundação de Apoio à Pesquisa e à Extensão.",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "A FAPEX, que figura como gestora administrativa e financeira do Projeto Programa Nubank de parceria"
+        ],
+        [
+          "com a UFBA e o IFBA, com fundamento no contrato nº 364/2022, firmado com a Universidade Federal da"
+        ],
+        [
+          "Bahia (UFBA), figurará como Concedente no Termo de Concessão de Estágio ficando a supervisão técnica"
+        ],
+        [
+          "das atividades à cargo da EAUFBA."
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "O estágio objetiva proporcionar a preparação de estudantes para o trabalho produtivo e para o"
+        ],
+        [
+          "desenvolvimento da vida cidadã, por meio do exercício de atividades correlatas à sua pretendida"
+        ],
+        [
+          "formação profissional por meio da inter-relação entre conhecimentos teóricos e práticas inerentes à"
+        ],
+        [
+          "formação do(a) estudante."
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Conforme citada legislação, a concessão de estágio não gera vínculo empregatício de qualquer natureza e"
+        ],
+        [
+          "dar-se-á mediante a celebração de Termo de Compromisso entre o estudante, a UFBA e a FAPEX."
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Para a realização do Estágio não obrigatório, as atividades desenvolvidas pelo(a) estagiário(a) devem ter"
+        ],
+        [
+          "correlação com as áreas de estudos do curso superior no qual o(a) estagiário(a) estiver regularmente"
+        ],
+        [
+          "matriculado(a)."
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "1.2. O(A) estagiário(a) aprovado(a) fará jus aos seguintes recebimentos e benefícios:"
+        ],
+        [
+          "1.2.1. Bolsa auxílio;"
+        ],
+        [
+          "1.2.2. Auxílio-transporte;"
+        ],
+        [
+          "1.2.3."
+        ],
+        [
+          "1.2.4. Recesso;"
+        ],
+        [
+          "1.2.5. Termo de Realização do Estágio, ao final do estágio."
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "",
+          ", em parceria com a Fundação de Apoio à Pesquisa e à Extensão – FAPEX, para início",
+          "",
+          ""
+        ],
+        [
+          "imediato para o seguinte perfil: 2 (",
+          "",
+          "duas",
+          ") vagas para estudantes de graduação do curso de Análise"
+        ],
+        [
+          "em Desenvolvimento de Sistemas, a partir do quarto semestre ou Bacharelado em Sistemas de",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Informação, a partir do sexto semestre. A Tabela 1 ilustra a distribuição das vagas.",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Formação requerida",
+          "Vagas Imediatas"
+        ],
+        [
+          "Cursando Análise e Desenvolvimento de Sistemas, a partir do 4 semestre ou Bacharelado em Sistemas de Informação, a partir do 6 semestre.",
+          "2"
+        ],
+        [
+          "Total",
+          "2"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "As vagas que serão preenchidas através deste edital têm como fonte pagadora o contrato nº"
+        ],
+        [
+          "364/2022, com execução orçamentária lotada junto à FAPEX."
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "As atividades do estágio a serem desenvolvidas serão supervisionadas pelo professor Dr. Cleber"
+        ],
+        [
+          "Jorge Lira de Santana e orientados pelos pesquisadores Dr. Leandro José Silva Andrade, Dr. Arlindino"
+        ],
+        [
+          "Nogueira Silva Neto, Dr. Thiago Souto Mendes."
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "O Termo de Compromisso de Estágio terá vigência de 6 (meses), podendo ser prorrogado até o"
+        ],
+        [
+          "limite máximo de 02 (dois) anos, condicionada à comprovação de manutenção do vínculo"
+        ],
+        [
+          "acadêmico."
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\n​\n \n \nUNIVERSIDADE FEDERAL DA BAHIA \nEM PARCERIA COM A FUNDAÇÃO DE APOIO À PESQUISA E À EXTENSÃO \nEDITAL Nº 05/2026 \n \n \nEscola de Administração da Universidade Federal da Bahia (EAUFBA), por intermédio da Fundação de \nApoio à Pesquisa e à Extensão, em apoio ao Projeto nº 220066, mediado pelo instrumento \nFAPEX/UFBA/IFBA nº 364/2022 torna público o Edital referente à seleção de estagiários(as) para o \nprojeto \"Programa Nubank de Parceria com a UFBA e o IFBA”, nos termos da Lei 11.788, de 25 de \nsetembro de 2008, que dispõe sobre os direitos e deveres dos estagiários(as), das instituições de ensino \ne da parte concedente para exercer as atividades profissionais de cunho pedagógico, bem como da \nOrientação Normativa Nº 4 de 04 de julho de 2014/SGP/MPOG, Orientação Normativa n° 04/2014, Nota \nTécnica n° 111/2014, Orientação Normativa n° 7/2008, Portaria n° 364, de 14 de maio de 2009 que \nestabelece orientação sobre a aceitação de pessoas estagiárias no âmbito da Administração Pública \nFederal direta, autárquica e fundacional e da Portaria da Fundação de Apoio à Pesquisa e Extensão \n(FAPEX) nº 002/2018 contendo orientações no âmbito da Fundação de Apoio à Pesquisa e à Extensão. \n \nA FAPEX, que figura como gestora administrativa e financeira do Projeto Programa Nubank de parceria \ncom a UFBA e o IFBA, com fundamento no contrato nº 364/2022, firmado com a Universidade Federal da \nBahia (UFBA), figurará como Concedente no Termo de Concessão de Estágio ficando a supervisão técnica \ndas atividades à cargo da EAUFBA. \n \n \n1.​\nDO OBJETIVO \n \n1.1.​O estágio objetiva proporcionar a preparação de estudantes para o trabalho produtivo e para o \ndesenvolvimento da vida cidadã, por meio do exercício de atividades correlatas à sua pretendida \nformação profissional por meio da inter-relação entre conhecimentos teóricos e práticas inerentes à \nformação do(a) estudante. \n \nConforme citada legislação, a concessão de estágio não gera vínculo empregatício de qualquer natureza e \ndar-se-á mediante a celebração de Termo de Compromisso entre o estudante, a UFBA e a FAPEX. \n \nPara a realização do Estágio não obrigatório, as atividades desenvolvidas pelo(a) estagiário(a) devem ter \ncorrelação com as áreas de estudos do curso superior no qual o(a) estagiário(a) estiver regularmente \nmatriculado(a). \n \n1.2. O(A) estagiário(a) aprovado(a) fará jus aos seguintes recebimentos e benefícios: \n1.2.1. Bolsa auxílio; \n1.2.2. Auxílio-transporte; \n1.2.3. Seguro contra acidentes pessoais; \n1.2.4. Recesso; \n1.2.5. Termo de Realização do Estágio, ao final do estágio. \n \n2.​\nDA NATUREZA, VIGÊNCIA E DA REMUNERAÇÃO \n \n2.1. DA NATUREZA \n2.1.1.​O presente Edital torna pública a oferta de 2 (duas) bolsas de estágio não obrigatório, para atuação \npresencial, para atendimento às atividades do Projeto “Programa Nubank de Parceria com a UFBA e\n\n[Página 2]\no IFBA”, em parceria com a Fundação de Apoio à Pesquisa e à Extensão – FAPEX, para início \nimediato para o seguinte perfil: 2 (duas) vagas para estudantes de graduação do curso de Análise \nem Desenvolvimento de Sistemas, a partir do quarto semestre ou Bacharelado em Sistemas de \nInformação, a partir do sexto semestre. A Tabela 1 ilustra a distribuição das vagas. \n \nFormação requerida \nVagas \nImediatas \nCursando Análise e Desenvolvimento \nde Sistemas, a partir do 4 semestre \nou Bacharelado em Sistemas de \nInformação, a partir do 6 semestre. \n2 \nTotal \n2 \nTabela 1: Distribuição de vagas \n \n \n \n \n2.1.2.​As vagas que serão preenchidas através deste edital têm como fonte pagadora o contrato nº \n364/2022, com execução orçamentária lotada junto à FAPEX. \n \n2.1.3.​As atividades do estágio a serem desenvolvidas serão supervisionadas pelo professor Dr. Cleber \nJorge Lira de Santana e orientados pelos pesquisadores Dr. Leandro José Silva Andrade, Dr. Arlindino \nNogueira Silva Neto, Dr. Thiago Souto Mendes. \n \n \n2.2.​\nDA VIGÊNCIA \n2.2.1.​O Termo de Compromisso de Estágio terá vigência de 6 (meses), podendo ser prorrogado até o \nlimite máximo de 02 (dois) anos, condicionada à comprovação de manutenção do vínculo \nacadêmico. \n \n \n2.3.​\nDA REMUNERAÇÃO \n2.3.1.​O(A) estagiário(a) de graduação receberá bolsa de estágio no valor de R$1.150,00 (mil cento e \ncinquenta reais) equivalente à carga horária de 20 (vinte) horas semanais; \n \n2.3.2.​O(A) estagiário(a) fará jus ao valor de R$160,00 (cento e sessenta reais) a título de auxílio transporte \nmensal. \n \n \n3. DOS REQUISITOS PARA SELEÇÃO DOS ESTAGIÁRIOS(AS) \n \n3.1. São requisitos para a participação na presente Seleção Pública: \n \n3.1.1. Estar matriculado(a) e frequentando regularmente no curso de Tecnologia em Análise e \nDesenvolvimento de Sistemas ou Bacharelado em Sistemas de Informação, e apresentar, semestralmente, \ncomprovação de matrícula a coordenação acadêmica do programa nubank de parceria com a UFBA e o \nIFBA;\n\n[Página 3]\n3.1.2. O candidato deve estar cursando a partir do segundo semestre do curso Tecnologia em Análise e \nDesenvolvimento de Sistemas ou Bacharelado em Sistemas de Informação;​\n​\n3.1.3 Cumprir a carga horária exigida de 20 (vinte) horas semanais, de acordo com a modalidade do estágio \nofertada;​\n \n3.1.4. Serão considerados como diferenciais as seguintes características: \n(i) capacidade de comunicação; \n(ii) facilidade de trabalhar em equipe; \n(iii) inglês intermediário; \n \n3.2. Por força do que dispõe a Lei Federal nº 8.958/94 e a Portaria FAPEX nº 0001/2019, é vedada a \nparticipação neste certame de: \n \n3.2.1 Cônjuge, companheiro(a) ou parente, em linha reta ou colateral, por consanguinidade ou afinidade, \naté o terceiro grau, de servidor da UFBA que atue na direção desta Fundação de Apoio e ocupantes de \ncargo de direção superior daquela instituição apoiada; \n3.2.2 Cônjuge, companheiro(a) ou parente em linha reta ou colateral, por consanguinidade ou afinidade, \naté o terceiro grau do dirigente desta Fundação de Apoio ou de seus empregados; \n3.2.3 Prestadores - pessoas físicas- com contrato ainda vigente ou que se encontrem no período de \nquarentena, de que trata o Item 4.4, beneficiários de bolsa ou funcionário celetista desta Fundação de \nApoio. \n \n3.3. O(A) candidato(a) que possuir vínculo com órgão da Administração Pública de qualquer ente \nfederativo, estará sujeito à análise da possibilidade jurídica de contratação com a FAPEX, em razão da \nfonte do recurso ser de origem pública. \n \n \n \n4. DAS FASES DO PROCESSO SELETIVO \n \n4.1 A seleção constará de duas etapas: \n \na)​\nanálise curricular (etapa eliminatória: critérios estabelecidos em barema – ver Anexo I ). Serão \nclassificados(as) para a próxima etapa de entrevista individual os(as) candidatos (as) que obtiverem no \nmínimo 50 pontos; \n \nb)​\nentrevista individual (critérios estabelecidos em barema – ver Anexo II), a ser realizada \npresencialmente ou on-line (será enviado por e-mail informado no formulário de inscrição o link da \nplataforma Google Meet com indicação da data e horário marcada); \n \nc)​\no não comparecimento na data e horário determinado para a entrevista implicará na eliminação \ndo(a) candidato(a); \n \n \n4.2. Em caso de empate em qualquer das hipóteses, a avaliação de curriculum será utilizada como método \nde desempate. \n \n5 PROCEDIMENTOS PARA INSCRIÇÃO \n \n5.1 Período de inscrição: das 00h00min do dia 01 de julho de 2026 até às 23h59min do dia 06 de julho de\n\n[Página 4]\n2026. \n \n5.2 As inscrições deverão ser feitas através do formulário on-line disponível no link: \nhttps://forms.gle/pJ4YnftxcV2fxswk7​\n \n5.3 Documentos necessários para inscrição, a serem digitalizados (sem necessidade de autenticação) e \nanexado em arquivo \".pdf\" único no campo específico do formulário na seguinte ordem:: \n1.​ RG; \n2.​ CPF; \n3.​ Autodeclaração étnico-racial (para pessoas negras de cor preta, negras de cor parda e indígenas) - \nmodelo disponível no Anexo III; \n4.​ Histórico escolar da graduação (atual); \n5.​ Comprovante de matrícula atual; \n6.​ Currículo vitae (será necessário incluir as informações solicitadas no Anexo I caso o (a) candidato (a) \npossua , e em seguida anexar a documentação comprobatória). \n \n6. DA HOMOLOGAÇÃO DAS INSCRIÇÕES \n \n6.1 O resultado da homologação das inscrições será divulgado pela FAPEX, conforme cronograma \ndisponível no item 10, constando a relação nominal dos candidatos, data, local e horário das entrevistas \nno endereço eletrônico: www.fapex.org.br. \n \n6.2. As inscrições com documentação incompleta ou que não atendam aos requisitos mínimos para \nocupação das vagas serão indeferidas ainda no ato de homologação. \n \n \n7. DOS RECURSOS \n \n7.1 Caberá recurso contra o resultado da seleção, em até (01) dia útil, após a divulgação dos resultados \nparciais, conforme cronograma do Edital, disposto no Item 10, somente no caso de irregularidades legais e \nde inobservância das normas pertinentes ao processo de seleção constantes deste Edital. \n7.2 Os recursos ao resultado parcial serão apreciados pela Comissão de Seleção e pela FAPEX, que decidirá, \nsoberanamente, pelo seu deferimento ou indeferimento. \n7.3 O recurso deverá ser encaminhado para o e-mail inovarpessoasnegras@ufba.br conforme orientação \ndisposta no item 10 deste edital. \n7.4 Em hipótese alguma, será aceito pedido de revisão de recurso e/ou recurso de recurso. \n \n8. DAS ATRIBUIÇÕES DO (A) ESTAGIÁRIO(A) \n \n8.1 Desempenhar as atividades previstas neste edital, tais como: \n \n8.1.1 Apoiar na análise de requisitos de negócio; \n8.1.2 Colaborar na produção da documentação do projeto; \n8.1.3 Realizar treinamentos para a comunidade interna e externa. \n8.1.4 Desenvolver, testar, implantar, manter e melhorar o software e/ou solução de ciência de \ndados/inteligência artificial; \n \n8.2 Não divulgar quaisquer informações, dados ou trabalhos reservados ou confidenciais de que tiver \nconhecimento em decorrência do estágio. \n8.3 Apresentar à instituição de ensino relatório semestral de suas atividades de estágio, bem como se \ncomprometer a divulgar os resultados em eventos científicos da área.\n\n[Página 5]\n8.4 Manter assiduidade nas atividades de estágio. \n8.5 O não cumprimento dos deveres do(a) estagiário(a) implica na rescisão automática do contrato de \nestágio. \n8.6 Respeitar o Código de Conduta da Fundação, mantendo conduta irrepreensível no ambiente de \nestágio, seguir criteriosamente os procedimentos de segurança no trabalho, bem como utilizar os \nEquipamentos de Proteção Individual (EPI) e os Equipamentos de Proteção Coletiva, quando for \nnecessário, constituindo-se em falta grave a inobservância do quanto aqui estabelecido, bem como nas \nlegislações aplicáveis. \nParágrafo único. No ato da assinatura do Termo de Concessão de Estágio, o(a) ESTAGIÁRIO(A) receberá o \nCódigo de Conduta, cujo conteúdo integrará a relação jurídica com a Fundação, e a sua violação implicará \nem sanção, cuja graduação dependerá da gravidade, culminando com a rescisão do contrato. \n \n10. DO CRONOGRAMA \n \nEtapa \nData \nPublicação do edital \n01/07/2026 \nPeríodo de inscrições dos candidatos \n01/07/2026 à 06/07/2026 \nDivulgação da lista de candidatos inscritos no \nprocesso seletivo com horários para entrevistas \nAté 07/07/2026 \nAnálise curricular e entrevista individual \n08/07/2026 \nResultado preliminar \n \naté 09/07/2026 \nRecurso \nAté o dia 10/07/26, exclusivamente \natravés do e-mail \ninovarpessoasnegras@ufba.br \nJulgamento do Recurso \nAté 11/07/2026 \nResultado final \nAté 13/07/2026 \n \n11. DAS DISPOSIÇÕES GERAIS \nAs atividades de estágio poderão ser suspensas a qualquer tempo, bem como poderá ser rescindido o \nTermo de Concessão de Estágio, mediante comprovação do não cumprimento das normas previstas neste \nEdital e/ou legislação vigente, além de: \n \n11.1. Automaticamente, ao término do estágio; \n11.2. A qualquer tempo no interesse e conveniência do setor; \n11.3. A pedido do(a) estagiário(a); \n11.4. Em decorrência do descumprimento de compromisso assumido com a UFBA; \n11.5. Pelo não comparecimento, sem motivo justificado, por mais de cinco dias, consecutivos ou não, no \nperíodo de um mês, ou por trinta dias durante todo o período do estágio; \n11.6. Pela interrupção do curso na instituição de ensino a que pertença o(a) estagiário(a); \n11.7. Por conduta incompatível com a exigida pela UFBA e FAPEX. \n \nEsclarecimentos sobre este Edital e informações adicionais sobre o Projeto, poderão ser obtidas através \ndo e-mail inovarpessoasnegras@ufba.br. \nOs casos omissos neste edital serão resolvidos pela Comissão de Seleção. \nSalvador – BA, 26 de junho de 2026.\n\n[Página 6]\nANEXO I – BAREMA ANÁLISE CURRICULAR \n \n \nPONTUAÇÃO PARA VAGA DE ESTAGIÁRIO/A \n \n \nCRITÉRIO \n \n \nVALOR \n \nNº MÁXIMO DE \nCOMPROVANTES \n \nTOTAL \nCoeficiente de rendimento \nacadêmico da graduação \nDe 5,1 a 7,0: 5 pontos \nDe 7,1 a 9,0: 12 pontos \nDe 9,1 a 10,0: 20 pontos \n \n1 \n \n20 \nFormação \ncomplementar \n(cursos, oficinas, minicursos) \nna área do estágio \n10 por formação. A \nformação deverá ter no \nmínimo 20 horas. \n4 \n40 \nVivências de atividades e \nprofissionais e de pesquisa \nsimilares às atividades do \nestágio \n \n35 \n \n- \n \n35 \nTer \nparticipado \nde \nbootcamp em programação \n5 \n1 \n5 \n \nTOTAL \n100\n\n[Página 7]\nANEXO II – ENTREVISTA \n \n \nPONTUAÇÃO PARA VAGA DE ESTAGIÁRIO/A \n \n \nCRITÉRIO \n \n \nVALOR \n \nNº MÁXIMO DE \nCOMPROVANTES \n \nTOTAL \nCapacidade de comunicação \ne argumentação \n50 \n- \n50 \nApresentação \npessoal/postura \n50 \n- \n50 \n \nTOTAL \n100\n\n[Página 8]\nANEXO III \nAUTODECLARAÇÃO ÉTNICO-RACIAL \n \n \n \n(para candidatos inscritos para as vagas de ação afirmativa – pessoas autodeclaradas negras de \ncor preta, negras de cor parda e indígenas) \n \nEu, abaixo-assinado, ___________________________________________________________, CPF \nnº_______________________, portador(a) do documento de identificação nº ___________________, \nDECLARO para o fim específico de atender ao Edital 2/2023, que sou \n______________________________________(Informar a etnia: preto, pardo, indígena). \nA autodeclaração deve coincidir com a opção de ação afirmativa escolhida no momento da inscrição para \neste processo seletivo, sob o risco de indeferimento durante a análise da documentação de ação afirmativa \ncaso seja identificada alguma divergência. \nPor ser expressão da verdade, firmo e assino a presente para que a mesma produza seus efeitos legais e de \ndireito, e estou ciente de que responderei legalmente pela informação prestada. \n \n \n \n______________________, ______ de ______________ de 20___. \n \n \n___________________________________________"
+}

@@ -1,0 +1,1149 @@
+{
+  "id": 3428,
+  "entity": "FEST",
+  "year": "2025",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "INDEFINIDO",
+  "status_window": "HISTORICO_2025",
+  "score": 64.8,
+  "title": "Anexo-I-26a-Chamada-GEF-Mar.pdf",
+  "filename": "Anexo-I-26a-Chamada-GEF-Mar.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FEST/2025/Anexo-I-26a-Chamada-GEF-Mar.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:17",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 5200.0,
+    "max_value_formatted": "R$ 5.200,00",
+    "all_values_mentioned": [
+      "R$ 5.200,00",
+      "R$ 3.900,00",
+      "R$ 3.250,00"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "2025",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "[Página 1]\nANEXO I \nPLANILHA DE DISPONIBILIDADE DAS BOLSAS \n \n \nVAGA \nQUANT. VIGÊNCIA \nESTIMADA \nLOCAL DE \nATUAÇÃO \nCARGA \nHORÁRIA* \nREQUISITO E ATIVIDADES PREVISTAS \nApoio Científico B – Nível Mestrado – Valor R$ 5.200,00 \n2601 - B - APA \nCananéia Iguape \nPeruíbe \n01 \n12 \nIguape/SP \nCananéia/SP \n40h \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégia 7: Fortalecimento da gestão pesqueira e das cadeias produtivas em UC’s de uso sustentável. \nProjeto de Pesquisa: Programa Nacional de Monitoramento da Biodiversidade – PROGRAMA MONITORA \n– Pesca e Biodiversidade Marinha Associada. \nRequisitos da Vaga: Mestrado em Ciências biológicas, Ecologia, Oceanografia, Engenharia ambiental, \nEngenharia de pesca ou áreas afins, com desejável experiência em organização e análises de dados de \nprogramas de pesquisa, conservação e monitoramento de biodiversidade; Possuir facilidade de \ncomunicação e habilidade para a elaboração de documentos técnicos com o objetivo no levantamento, \norganização e sistematização de dados; É desejável que o(a) candidato(a) tenha conhecimento sobre \nferramentas de trabalho institucionais, como programas de georreferenci",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "VAGA",
+          "",
+          "QUANT.",
+          "",
+          "VIGÊNCIA",
+          "",
+          "",
+          "LOCAL DE",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "ESTIMADA",
+          "",
+          "",
+          "ATUAÇÃO",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Apoio Científico B – Nível Mestrado – Valor R$ 5.200,00",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2601 - B - APA Cananéia Iguape Peruíbe",
+          "",
+          "01",
+          "12",
+          "",
+          "",
+          "Iguape/SP Cananéia/SP",
+          "",
+          "",
+          "40h"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "2601 - B - APA"
+        ],
+        [
+          "Cananéia Iguape"
+        ],
+        [
+          "Peruíbe"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Iguape/SP"
+        ],
+        [
+          "Cananéia/SP"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "5) Analisar os dados obtidos no monitoramento para subsidiar a tomada de decisão para manejo e gestão",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "da APACIP, propondo medidas para facilitar a análise de dados e apresentação dos resultados de",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "monitoramento para a sociedade;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "6) Elaborar ou revisar materiais de apoio para o monitoramento;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "7) Apoiar a elaboração participativa de instrumentos de gestão como acordos de pesca, planos de uso",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "específicos e implementação dos planos de recuperação de espécies ameaçadas e outros instrumentos",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "semelhantes subsidiados pelos dados de monitoramento;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "8) Apoiar e participar de oficinas e capacitações ligadas ao monitoramento participativo.",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "9) Participar e apoiar o planejamento e organização de reuniões, oficinas, conferências, workshops e",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "capacitações relacionadas ao Programa Monitora na APACIP, interna ou externamente.",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "10) Análise de relatórios, literatura científica, relatórios técnicos para subsídio a pareceres técnicos da UC.",
+          ""
+        ],
+        [
+          "2602 - B - NGI ICMBio Noronha",
+          "01",
+          "24",
+          "NGI ICMBio Noronha",
+          "40h",
+          "",
+          "Objetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio:",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Estratégia 1: Valorização da biodiversidade, dos serviços ecossistêmicos e do patrimônio espeleológico;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Estratégia 4: Aprimoramento do planejamento e implementação de unidades de conservação;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Estratégia 7: Fortalecimento da gestão pesqueira e das cadeias produtivas em UCs de uso sustentável;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Estratégia 8: Promoção de boas práticas e regulação do uso da fauna em UCs de uso sustentável;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Estratégia 10: Fortalecimento da participação no monitoramento e na gestão.",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Projeto de Pesquisa: Programa Nacional de Monitoramento da Biodiversidade – PROGRAMA MONITORA",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "– Pesca e Biodiversidade Marinha Associada.",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Requisitos da Vaga: Mestrado e graduação em ciências biológicas, ciências do mar, oceanografia ou",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "engenharia de pesca; Desejável a experiência em execução de projetos relacionados à atividade pesqueira",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "em unidades de conservação, preferencialmente em Fernando de Noronha; É desejável o conhecimento",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "sobre ferramentas institucionais, programas de georreferenciamento e estatística pesqueira, sistemas",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "operacionais, planilhas eletrônicas, programas de banco de dados e ferramentas de internet; É desejável a",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "experiência comprovada em ecologia humana e desenvolvimento social de comunidades pesqueiras em",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "unidades de conservação, preferencialmente em Fernando de Noronha; Facilidade de comunicação com",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "diferentes públicos das UC, como pescadores, pesquisadores e gestores; É desejável a experiência e",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "conhecimento prévio sobre a área abordada em questão (Fernando de Noronha), bem como a experiência",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "com embarques em barcos de pesca (observação de bordo); Facilidade para elaboração e redação de",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "documentos técnicos e científicos; Preferencialmente com perfil de liderança e organização de equipe; e",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Disponibilidade para trabalho presencial, remoto, viagens, reuniões e atividades no geral.",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Atividades Previstas:",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "2602 - B - NGI ICMBio"
+        ],
+        [
+          "Noronha"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "NGI ICMBio"
+        ],
+        [
+          "Noronha"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "2) Coordenar a equipe de campo do monitoramento pesqueiro;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "3) Apoiar a organização, logística e mobilização de expedições de coleta, de oficinas e de reuniões da UC;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "4) Participar de capacitações e reuniões de tomadas de decisão;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "5) Sistematizar e armazenar dados e informações coletados em campo, em banco de dados apropriado,",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "com integração de informações entre os CNPC’s e Unidades de Conservação envolvidas;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "6) Elaborar materiais (relatórios, informativos, infográficos, vídeos) com linguagem adequada ao público-",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "alvo, a fim de suprir as carências informativas;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "7) Elaborar relatórios e documentos técnicos;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "8) Apoiar e participar de oficinas e capacitações ligadas ao monitoramento participativo;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "9) Planejar e executar atividades ligadas ao monitoramento participativo nas etapas pré amostragem,",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "amostragem e pós amostragem;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "10) Elaborar ou revisar materiais de apoio para o monitoramento;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "11) Elaborar relatórios semestrais e anuais consolidados das atividades;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "12) Divulgar os resultados para os públicos envolvidos (congressos, reuniões, oficinas, encontros, artigos",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "científicos etc.) com possibilidade de eventos de capacitação quando pertinentes.",
+          ""
+        ],
+        [
+          "2603 - B - NGI ICMBio Noronha",
+          "01",
+          "24",
+          "NGI ICMBio Noronha",
+          "40h",
+          "",
+          "Objetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio:",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Estratégia 1: Valorização da biodiversidade, dos serviços ecossistêmicos e do patrimônio espeleológico;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Estratégia 4: Aprimoramento do planejamento e implementação de unidades de conservação;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Projeto de Pesquisa: Estratégias para a gestão de unidades de conservação marinhas e costeiras no Brasil.",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Requisitos da vaga: Mestrado e graduação em biologia, biologia marinha, oceanografia ou ciências do mar;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "É desejável a experiência em execução de projetos relacionados a monitoramento de tubarões com drone,",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "preferencialmente nas UC’s de Fernando de Noronha; Facilidade para elaboração e redação de",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "documentos técnicos e científicos; Facilidade com organização e processamento de banco de dados; É",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "desejável a experiencia com processamento estatístico e coleta de dados, bem como a experiencia com",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "softwares como Matlab, Excel e de Geoprocessamento (como QGis); Facilidade de comunicação com",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "diferentes públicos das UC, como pescadores, pesquisadores e gestores; É desejável a experiência",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "comprovada e conhecimento prévio sobre a área abordada em questão (Fernando de Noronha); perfil de",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "liderança e organização de equipe; disponibilidade para trabalho presencial e remoto.",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Atividades previstas:",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "1) Sistematizar e organizar dados, apoiando na construção e atualização de banco de dados de pesquisas",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "relacionadas à tubarões;",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "2603 - B - NGI ICMBio"
+        ],
+        [
+          "Noronha"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "NGI ICMBio"
+        ],
+        [
+          "Noronha"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "4) Analisar dados e informações coletadas em campo, por meio de processamento estatístico,",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "desenvolvendo relatórios, mapas e documentos técnicos;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "5) Construir projetos e propostas relacionados à ecologia e megafauna marinha em foco, de acordo com",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "as necessidades da UC, para aquisição de recursos e parcerias;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "6) Participar de reuniões do conselho e administrativas, bem como comunicar-se com pessoas chaves",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "para gestão das UC’s de Noronha;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "7) Produzir vídeos e fotos para educação ambiental e fortalecimento das UC’s;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "8) Elaborar materiais (relatórios, informativos, infográficos, vídeos) com linguagem adequada ao público-",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "alvo, a fim de suprir as carências informativas;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "9) Elaborar relatórios e documentos técnicos;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "10) Elaborar relatórios semestrais e anuais consolidados das atividades;",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "11) Divulgar os resultados para os públicos envolvidos (congressos, reuniões, oficinas, encontros, artigos",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "científicos etc.) com possibilidade de eventos de capacitação quando pertinentes.",
+          ""
+        ],
+        [
+          "2604 - B - PNM Abrolhos",
+          "1",
+          "12",
+          "Caravelas/BA",
+          "40 horas semanais",
+          "",
+          "Objetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio:",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Estratégia 04 – Aprimoramento do planejamento e implementação de unidades de conservação.",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Projeto de Pesquisa: Programa Nacional de Monitoramento da Biodiversidade – PROGRAMA MONITORA",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "– Pesca e Biodiversidade Marinha Associada.",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Qualificação mínima exigida e requisitos da vaga: Mestrado em Ciências biológicas, Ecologia,",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Oceanografia, Engenharia ambiental, Engenharia de pesca ou áreas afins, com desejável experiência em",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "organização e análises de dados de programas de pesquisa, conservação e monitoramento de",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "biodiversidade. Possuir facilidade de comunicação e habilidade para a elaboração de documentos técnicos",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "com o objetivo no levantamento, organização e sistematização de dados. É desejável que o(a) candidato(a)",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "tenha conhecimento sobre ferramentas de trabalho institucionais e de internet, programas de",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "bioestatística, legislação ambiental pertinente, conhecimento avançado para uso de planilhas Excel,",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "capacidade de redação clara e concisa em português, além de iniciativa, motivação, capacidade de",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "inovação e facilidade para trabalhar em equipe. É recomendado ter disponibilidade para viagens, inclusive",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "de campo, bem como conhecimento básico em inglês e espanhol. É desejável que o(a) candidato(a) tenha",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "experiência em trabalhos de monitoramento com comunidades tradicionais pesqueiras e embarques em",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "frotas pesqueiras.",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Atividades previstas:",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "1) Apoiar a implementação dos planos de recuperação de espécies ameaçadas e outros instrumentos",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "semelhantes, incluindo realização de reuniões com comunidades locais;",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "2604 - B - PNM"
+        ],
+        [
+          "Abrolhos"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "40 horas"
+        ],
+        [
+          "semanais"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nANEXO I \nPLANILHA DE DISPONIBILIDADE DAS BOLSAS \n \n \nVAGA \nQUANT. VIGÊNCIA \nESTIMADA \nLOCAL DE \nATUAÇÃO \nCARGA \nHORÁRIA* \nREQUISITO E ATIVIDADES PREVISTAS \nApoio Científico B – Nível Mestrado – Valor R$ 5.200,00 \n2601 - B - APA \nCananéia Iguape \nPeruíbe \n01 \n12 \nIguape/SP \nCananéia/SP \n40h \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégia 7: Fortalecimento da gestão pesqueira e das cadeias produtivas em UC’s de uso sustentável. \nProjeto de Pesquisa: Programa Nacional de Monitoramento da Biodiversidade – PROGRAMA MONITORA \n– Pesca e Biodiversidade Marinha Associada. \nRequisitos da Vaga: Mestrado em Ciências biológicas, Ecologia, Oceanografia, Engenharia ambiental, \nEngenharia de pesca ou áreas afins, com desejável experiência em organização e análises de dados de \nprogramas de pesquisa, conservação e monitoramento de biodiversidade; Possuir facilidade de \ncomunicação e habilidade para a elaboração de documentos técnicos com o objetivo no levantamento, \norganização e sistematização de dados; É desejável que o(a) candidato(a) tenha conhecimento sobre \nferramentas de trabalho institucionais, como programas de georreferenciamento e de bioestatística, \nsistemas operacionais, planilhas eletrônicas, programas de banco de dados, ferramentas de internet, \ndisponibilidade para viagens, inclusive de campo, e capacidade de redação clara e concisa em português, \nalém de iniciativa, motivação, capacidade de inovação e facilidade para trabalhar em equipe; É desejável \nque o(a) candidato(a) tenha experiência em trabalhos de monitoramento com comunidades tradicionais. \n Atividades Previstas: \n1) Planejar e executar as atividades de monitoramento participativo da biodiversidade no âmbito do \nPrograma Monitora nas etapas pré amostragem, amostragem e pós amostragem, incluindo \nparticipação em atividades de campo para obtenção de dados, elaboração de planilha, análise de \ndados e elaboração de relatórios técnicos; \n2) Participar de saídas de campo na APACIP, para coleta de dados ambientais, socioeconômicos e/ou \nbiológicos, de acordo com planejamentos prévios com as UCs envolvidas, considerando a inserção do \nconhecimento ecológico local (CEL); \n3) Aprimorar metodologias, sistemas e critérios relacionados ao monitoramento das populações e \ncomunidades nas áreas selecionadas para o monitoramento da biodiversidade; \n4) Atualizar as bases de dados do sistema de informações técnico-científicas do programa de \nMonitoramento;\n\n[Página 2]\n5) Analisar os dados obtidos no monitoramento para subsidiar a tomada de decisão para manejo e gestão \nda APACIP, propondo medidas para facilitar a análise de dados e apresentação dos resultados de \nmonitoramento para a sociedade; \n6) Elaborar ou revisar materiais de apoio para o monitoramento; \n7) Apoiar a elaboração participativa de instrumentos de gestão como acordos de pesca, planos de uso \nespecíficos e implementação dos planos de recuperação de espécies ameaçadas e outros instrumentos \nsemelhantes subsidiados pelos dados de monitoramento; \n8) Apoiar e participar de oficinas e capacitações ligadas ao monitoramento participativo. \n9) Participar e apoiar o planejamento e organização de reuniões, oficinas, conferências, workshops e \ncapacitações relacionadas ao Programa Monitora na APACIP, interna ou externamente. \n10) Análise de relatórios, literatura científica, relatórios técnicos para subsídio a pareceres técnicos da UC. \n2602 - B - NGI ICMBio \nNoronha \n01 \n24 \nNGI ICMBio \nNoronha \n40h \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégia 1: Valorização da biodiversidade, dos serviços ecossistêmicos e do patrimônio espeleológico; \nEstratégia 4: Aprimoramento do planejamento e implementação de unidades de conservação; \nEstratégia 7: Fortalecimento da gestão pesqueira e das cadeias produtivas em UCs de uso sustentável; \nEstratégia 8: Promoção de boas práticas e regulação do uso da fauna em UCs de uso sustentável; \nEstratégia 10: Fortalecimento da participação no monitoramento e na gestão. \n \nProjeto de Pesquisa: Programa Nacional de Monitoramento da Biodiversidade – PROGRAMA MONITORA \n– Pesca e Biodiversidade Marinha Associada. \n \nRequisitos da Vaga: Mestrado e graduação em ciências biológicas, ciências do mar, oceanografia ou \nengenharia de pesca; Desejável a experiência em execução de projetos relacionados à atividade pesqueira \nem unidades de conservação, preferencialmente em Fernando de Noronha; É desejável o conhecimento \nsobre ferramentas institucionais, programas de georreferenciamento e estatística pesqueira, sistemas \noperacionais, planilhas eletrônicas, programas de banco de dados e ferramentas de internet; É desejável a \nexperiência comprovada em ecologia humana e desenvolvimento social de comunidades pesqueiras em \nunidades de conservação, preferencialmente em Fernando de Noronha; Facilidade de comunicação com \ndiferentes públicos das UC, como pescadores, pesquisadores e gestores; É desejável a experiência e \nconhecimento prévio sobre a área abordada em questão (Fernando de Noronha), bem como a experiência \ncom embarques em barcos de pesca (observação de bordo); Facilidade para elaboração e redação de \ndocumentos técnicos e científicos; Preferencialmente com perfil de liderança e organização de equipe; e \nDisponibilidade para trabalho presencial, remoto, viagens, reuniões e atividades no geral. \n \nAtividades Previstas: \n1) Levantar informações científicas e de outros meios relacionados à biodiversidade marinha de \nFernando de Noronha;\n\n[Página 3]\n2) Coordenar a equipe de campo do monitoramento pesqueiro; \n3) Apoiar a organização, logística e mobilização de expedições de coleta, de oficinas e de reuniões da UC;  \n4) Participar de capacitações e reuniões de tomadas de decisão; \n5) Sistematizar e armazenar dados e informações coletados em campo, em banco de dados apropriado, \ncom integração de informações entre os CNPC’s e Unidades de Conservação envolvidas; \n6) Elaborar materiais (relatórios, informativos, infográficos, vídeos) com linguagem adequada ao público-\nalvo, a fim de suprir as carências informativas;  \n7) Elaborar relatórios e documentos técnicos; \n8) Apoiar e participar de oficinas e capacitações ligadas ao monitoramento participativo; \n9) Planejar e executar atividades ligadas ao monitoramento participativo nas etapas pré amostragem, \namostragem e pós amostragem; \n10) Elaborar ou revisar materiais de apoio para o monitoramento; \n11) Elaborar relatórios semestrais e anuais consolidados das atividades;  \n12) Divulgar os resultados para os públicos envolvidos (congressos, reuniões, oficinas, encontros, artigos \ncientíficos etc.) com possibilidade de eventos de capacitação quando pertinentes. \n \n \n2603 - B - NGI ICMBio \nNoronha \n \n01 \n \n24 \n \nNGI ICMBio \nNoronha \n \n40h \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégia 1: Valorização da biodiversidade, dos serviços ecossistêmicos e do patrimônio espeleológico; \nEstratégia 4: Aprimoramento do planejamento e implementação de unidades de conservação; \n \nProjeto de Pesquisa: Estratégias para a gestão de unidades de conservação marinhas e costeiras no Brasil. \n \nRequisitos da vaga: Mestrado e graduação em biologia, biologia marinha, oceanografia ou ciências do mar; \nÉ desejável a experiência em execução de projetos relacionados a monitoramento de tubarões com drone, \npreferencialmente nas UC’s de Fernando de Noronha; Facilidade para elaboração e redação de \ndocumentos técnicos e científicos; Facilidade com organização e processamento de banco de dados; É \ndesejável a experiencia com processamento estatístico e coleta de dados, bem como a experiencia com \nsoftwares como Matlab, Excel e de Geoprocessamento (como QGis); Facilidade de comunicação com \ndiferentes públicos das UC, como pescadores, pesquisadores e gestores; É desejável a experiência \ncomprovada e conhecimento prévio sobre a área abordada em questão (Fernando de Noronha); perfil de \nliderança e organização de equipe; disponibilidade para trabalho presencial e remoto. \n \nAtividades previstas: \n1) Sistematizar e organizar dados, apoiando na construção e atualização de banco de dados de pesquisas \nrelacionadas à tubarões; \n2) Coletar dados e intermediar grupos de pesquisa para fortalecimento de pesquisas da megafauna \nmarinha em foco em Fernando de Noronha; \n3) Monitorar os tubarões em áreas prioritárias às UC’s;\n\n[Página 4]\n4) Analisar dados e informações coletadas em campo, por meio de processamento estatístico, \ndesenvolvendo relatórios, mapas e documentos técnicos; \n5) Construir projetos e propostas relacionados à ecologia e megafauna marinha em foco, de acordo com \nas necessidades da UC, para aquisição de recursos e parcerias; \n6) Participar de reuniões do conselho e administrativas, bem como comunicar-se com pessoas chaves \npara gestão das UC’s de Noronha; \n7) Produzir vídeos e fotos para educação ambiental e fortalecimento das UC’s; \n8) Elaborar materiais (relatórios, informativos, infográficos, vídeos) com linguagem adequada ao público-\nalvo, a fim de suprir as carências informativas;  \n9) Elaborar relatórios e documentos técnicos; \n10) Elaborar relatórios semestrais e anuais consolidados das atividades;  \n11) Divulgar os resultados para os públicos envolvidos (congressos, reuniões, oficinas, encontros, artigos \ncientíficos etc.) com possibilidade de eventos de capacitação quando pertinentes. \n2604 - B - PNM \nAbrolhos \n1 \n12 \nCaravelas/BA \n40 horas \nsemanais \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégia 04 – Aprimoramento do planejamento e implementação de unidades de conservação. \n \nProjeto de Pesquisa: Programa Nacional de Monitoramento da Biodiversidade – PROGRAMA MONITORA \n– Pesca e Biodiversidade Marinha Associada. \n \nQualificação mínima exigida e requisitos da vaga: Mestrado em Ciências biológicas, Ecologia, \nOceanografia, Engenharia ambiental, Engenharia de pesca ou áreas afins, com desejável experiência em \norganização e análises de dados de programas de pesquisa, conservação e monitoramento de \nbiodiversidade. Possuir facilidade de comunicação e habilidade para a elaboração de documentos técnicos \ncom o objetivo no levantamento, organização e sistematização de dados. É desejável que o(a) candidato(a) \ntenha conhecimento sobre ferramentas de trabalho institucionais e de internet, programas de \nbioestatística, legislação ambiental pertinente, conhecimento avançado para uso de planilhas Excel, \ncapacidade de redação clara e concisa em português, além de iniciativa, motivação, capacidade de \ninovação e facilidade para trabalhar em equipe. É recomendado ter disponibilidade para viagens, inclusive \nde campo, bem como conhecimento básico em inglês e espanhol. É desejável que o(a) candidato(a) tenha \nexperiência em trabalhos de monitoramento com comunidades tradicionais pesqueiras e embarques em \nfrotas pesqueiras. \n \nAtividades previstas: \n1) Apoiar a implementação dos planos de recuperação de espécies ameaçadas e outros instrumentos \nsemelhantes, incluindo realização de reuniões com comunidades locais; \n2) Apoiar as atividades de monitoramento da biodiversidade no âmbito do Programa Monitora e outros \nmonitoramentos executados pelas unidades de conservação do NGI ICMBio Abrolhos, incluindo\n\n[Página 5]\nparticipação em atividades de campo para obtenção de dados, elaboração de planilha, análise de \ndados e elaboração de relatórios técnicos; \n3) Aprimorar metodologias, sistemas e critérios relacionados ao monitoramento das populações e \ncomunidades nas áreas selecionadas para o monitoramento da biodiversidade; \n4) Atualizar as bases de dados do sistema de informações técnico-científicas do programa de \nMonitoramento; \n5) Analisar os dados obtidos no monitoramento para subsidiar a tomada de decisão para manejo e gestão \nda Resex de Cassurubá e do Parque Nacional Marinho dos Abrolhos; \n6) Propor medidas para facilitar a análise de dados e apresentação dos resultados de monitoramento \npara a sociedade, como, por exemplo, a automação de planilhas; \n7) Participar de reuniões, workshops e atividades externas; \n8) Participar da elaboração de produtos científicos e técnicos; \n9) Participar das atividades referentes ao levantamento de materiais, equipamentos e manutenções \nnecessárias para o apoio a pesquisa e o monitoramento na UC; Planejamento de manutenção e \naquisição de equipamentos correlatos ao monitoramento e pesquisa; \n10) Elaboração de relatórios, material de divulgação (relatórios, releases, apresentações), artigos \ncientíficos e outros documentos técnicos; \n11) Análise de relatórios, literatura científica, relatórios técnicos para subsídio a pareceres técnicos da UC; \ne \n12) Participação e organização de eventos para a mobilização, capacitação e divulgação dos programas. \nApoio Científico C – Nível Especialização (Pós-Graduação) – Valor R$ 3.900,00 \n2605 - C - RVS Ilha dos \nLobos \n01 \n18 \nTorres/RS \n40h \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégia 4: Aprimoramento do planejamento e implementação de unidades de conservação; \nEstratégia 7: Fortalecimento da gestão pesqueira e das cadeias produtivas em UCs de uso sustentável; \nEstratégia 10: Fortalecimento da participação no monitoramento e na gestão; \n \nProjeto de Pesquisa: Estratégias para a Gestão de Unidades de Conservação Marinhas e Costeiras no Brasil: \nEducação ambiental e valorização da cultura da pesca artesanal. \n \nQualificação mínima exigida e requisitos da vaga: \nPara realização das atividades é necessário que o (a) candidato (a) tenha nível superior completo em \nciências naturais (tais como Biologia, Ecologia, Oceanografia, Engenharia ambiental ou áreas afins) e \nespecialização em áreas correlatas à Educação Ambiental. É desejável o domínio de processadores de texto, \nferramentas da internet, levantamento, organização e sistematização de dados, bem como capacidade de \nredação clara e concisa em português. O (a) candidato (a) deverá ter iniciativa, capacidade de inovação e \ncomunicação, facilidade de trabalho em equipe e disponibilidade para viagens. É desejável a experiência \nprofissional em unidades de conservação costeiras/marinhas; em processos participativos de mobilização \nsocial; em atividades, projetos, levantamentos ou diagnósticos ligados à conservação da biodiversidade;\n\n[Página 6]\nem atividades de comunicação e educação ambiental. É desejável a experiência na área geográfica do REVIS \nIlha dos Lobos com conhecimento das condições locais. \n \nAtividades previstas: \n1) Planejar, executar, fomentar e avaliar atividades de educação ambiental no território do REVIS Ilha dos \nLobos através de cartilhas e jogos pedagógicos elaborados pela UC com foco na conservação da \nbiodiversidade, áreas protegidas e pesca sustentável; \n2) Elaborar indicadores para ações de educação ambiental (estrutura roteiro de perguntas para avaliar \nimpacto das atividades de educação ambiental) para diferentes públicos; \n3) Sistematizar os resultados das intervenções das atividades de educação ambiental em resultados para \nanálise e produção de conhecimento; \n4) Elaborar materiais para divulgação das atividades (relatórios, releases, informativos, infográficos, \nvídeos), bem como comunicar periodicamente ao conselho da UC e pelas redes sociais e meios de \ncomunicação local as atividades relacionadas à educação ambiental; divulgar essas informações nas \nreuniões do conselho consultivo da unidade \n5) Desenvolver e analisar estratégias de educomunicação no âmbito da UC com os diferentes públicos; \n6) Apoiar a elaboração de conteúdo e material informativo para divulgação e comunicação nas redes \nsociais da UC com foco na educação ambiental e na valorização da pesca artesanal local; \n7) Produzir conhecimento, buscando a interação entre os saberes tradicionais e populares com os \nconhecimentos técnico-científicos sobre estoques pesqueiros na região do entorno da UC; \n8) Subsidiar o fortalecimento de atividades produtivas e a promoção do manejo sustentável de recursos \nnaturais, como parte de uma estratégia mais ampla de conservação da biodiversidade; \n9) Apoiar as atividades do Programa de Voluntariado do REVIS Ilha dos Lobos, com relação aos seus \naspectos pedagógicos; \n10) Participar, como membro da equipe do REVIS Ilha dos Lobos, de atividades externas tais como \nseminários, cursos, feiras, congressos e outros relacionados à sua área de atuação, inclusive em outros \nmunicípios, para troca de saberes e experiências. \n11) Apoiar a revisão do Programa de Educação Ambiental do REVIS Ilha dos Lobos. \n2606 - C - RVS Ilha dos \nLobos \n01 \n18 \nTorres/RS \n40h \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégia 4: Aprimoramento do planejamento e implementação de unidades de conservação; \nEstratégia 10 - Fortalecimento da participação no monitoramento e na gestão \n \nProjeto de Pesquisa: Estratégias para a Gestão de Unidades de Conservação Marinhas e Costeiras no Brasil: \nEstruturação do Uso Público no REVIS Ilha dos Lobos. \n \nQualificação mínima exigida e requisitos da vaga:\n\n[Página 7]\nGraduação em Turismo ou ciências naturais (tais como Biologia, Ecologia, Oceanografia, Engenharia \nambiental ou áreas afins) e especialização em áreas correlatas. É desejável a experiência na área ambiental \ne turismo, com domínio de processadores de texto, ferramentas da internet, levantamento, organização e \nsistematização de dados, bem como capacidade de redação clara e concisa em português. O (a) candidato \n(a) deverá ter iniciativa, capacidade de inovação e comunicação, facilidade de trabalho em equipe e \ndisponibilidade para viagens. \nÉ desejável a experiência profissional relacionada ao uso público em unidades de conservação; em \nprocessos participativos de mobilização social; em trabalhos desenvolvidos no ambiente marinho costeiro \ne em unidades de conservação; bem como experiência na área geográfica do REVIS Ilha dos Lobos com \nconhecimento das condições locais. \n \nAtividades previstas: \n1) Apoiar na redação e diagramação final do Plano de Uso Público (PUP) do REVIS Ilha dos Lobos; \n2) Integrar-se ao Grupo de Trabalho do Conselho de elaboração do PUP e fomentar as discussões do \ngrupo por mensagens e reuniões periódicas; \n3) Planejar reuniões de nivelamento e esclarecimento com os diferentes setores do PUP (metodologia, \nmobilização, convite, divulgação); \n4) Elaborar materiais para divulgação das atividades previstas no PUP (relatórios, releases, informativos, \ninfográficos, vídeos), bem como comunicar periodicamente pelas redes sociais e meios de \ncomunicação local como anda a elaboração do PUP; divulgar essas informações nas reuniões do \nconselho consultivo da unidade; \n5) Promover reuniões internas e externas e elaborar materiais de divulgação (redes sociais, jornais, rádio) \ndirecionada aos diferentes públicos previstos no PUP para orientar corretamente como as atividades \nirão ocorrer na UC; \n6) Mapear possíveis novas demandas de uso público no REVIS Ilha dos Lobos e formas de estruturá-las; \n7) Apoiar a elaboração do programa de monitoramento de visitação conforme o Roteiro Metodológico \npara Manejo de Impactos da Visitação (ICMBio, 2011) e a IN nº 05/2018; \n8) Acompanhar e subsidiar os projetos de pesquisas relacionadas ao turismo que estejam sendo \ndesenvolvidos na UC; \n9) Capacitar o trade turístico e parceiros com informações sobre o REVIS Ilha dos Lobos como subsídio \npara interpretação ambiental do público; \n10) Apoiar as atividades do Programa de Voluntariado da unidade, quando voltadas ao setor turístico; \n11) Participar, como membro da equipe do REVIS Ilha dos Lobos, de atividades externas tais como \nseminários, cursos, feiras, congressos e outros relacionados à sua área de atuação, inclusive em outros \nmunicípios, para troca de saberes e experiências. \n2607 - C - CNPT \n01 \n12 \nZona Costeiro \nMarinha da Região \nSul – Base CNPT Sul \n40h \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégia 4: Aprimoramento do planejamento e implementação de unidades de conservação;\n\n[Página 8]\nFlorianópolis/SC – \nHíbrido \nProjeto de Pesquisa: Programa Nacional de Monitoramento da Biodiversidade – Programa Monitora – \nPesca e Biodiversidade Marinha Associada. \n \nQualificação mínima exigida e requisitos da vaga: \nGraduação em Ciências Biológicas ou áreas afins (Ex. Engenharia de Pesca, Oceanografia etc.), \npreferencialmente com experiência na atuação em iniciativas de Integração e fortalecimento da pesca \nartesanal tradicional e diálogo de saberes e especialização em Ciências Biológicas, Ciências Humanas, \nGestão Socioambiental ou áreas afins (Etnobiologia, gestão pesqueira com envolvimento social, etc.). \nÉ desejável que o(a) candidato(a) esteja atualizado(a) com a literatura na área de atuação, possua \nenvolvimento em trabalhos com populações tradicionais em áreas costeiras, tenha interesse e \ndisponibilidade para redigir documentos técnicos e trabalhos científicos a serem publicados com os \nresultados das análises, tenha iniciativa, motivação, capacidade de inovação, solução de problemas, \nresolução de conflitos, facilidade para trabalhar em equipe e capacidade de execução do trabalho com \nmínimo de supervisão. \nÉ necessária a disponibilidade para viagens. \nÉ desejável a experiência profissional, domínio de redator de textos, programas de banco de dados, \nferramentas de internet, conhecimento básico de geoprocessamento e de ferramentas de modelagem de \nbiodiversidade. \n \nAtividades previstas: \n1) Levantamento bibliográfico sobre as experiências de monitoramento em andamento na área de \nestudo, sistematização das informações levantadas em banco de dados; \n2) Participar da organização, gerenciamento e elaboração de relatórios referentes às atividades \ndesenvolvidas no programa de Pesquisa e Monitoramento; \n3) Sistematizar, analisar e elaborar relatórios referentes aos aspectos do conhecimento tradicional \nassociado, da participação social, e estratégias de gestão e manejo da sociobiodiversidade nas UCs \npesquisadas; \n4) Elaborar relatório circunstanciado dos eventos e/ou oficinas relacionados à troca e propagação de \nsaberes tradicionais no âmbito do projeto (encontros, capacitações, intercâmbios temáticos etc.); \n5) Elaborar cronogramas e avaliações sobre as atividades desenvolvidas no projeto; \n6) Participar de reuniões, workshops e atividades externas relacionadas ao seu objeto de pesquisa; \n7) Participar da elaboração de produtos científicos (artigos) e técnicos. \n8) Rede de conhecimentos catalogação, busca de material que já existe e possa integrar a rede, \nelaboração de instrumentos que facilitem a busca. \nApoio Científico D – Nível Superior Completo – Valor R$ 3.250,00\n\n[Página 9]\n2608 - D - APA \nCananéia Iguape \nPeruíbe \n01 \n12 \nIguape/SP \nCananéia/SP \n40h \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégias 7: Fortalecimento da gestão pesqueira e das cadeias produtivas em UCs de uso sustentável. \nEstratégia 10: Fortalecimento da participação no monitoramento e na gestão. \nProjeto de Pesquisa: Programa Nacional de Monitoramento da Biodiversidade – PROGRAMA MONITORA \n– Pesca e Biodiversidade Marinha Associada. \nRequisitos da Vaga: 1. Graduação em área relacionada à comunicação (Jornalismo, Publicidade e \nPropaganda, Marketing, entre outras); ou graduação em ciências naturais ou humanas (como Turismo, \nCiências Sociais, Comunicação Social, história, Pedagogia, Biologia, Oceanografia, Ecologia). É desejável a \nexperiência de atuação nas áreas de comunicação, comunicação ambiental ou educação ambiental; 2. \nDesejável experiência profissional em áreas temáticas correlatas a unidades de conservação, \ndesenvolvimento sustentável, comunidades tradicionais ou pesca artesanal; 3. Desejável experiência em \nprodução e edição de conteúdos escritos e audiovisuais (fotos e vídeos) e áudio (podcasts) para os suportes \nimpresso e digital; 4. Facilidade de comunicação e expressão oral; 5. Desejável ter conhecimentos de \ninformática (softwares e publicadores), como pacote Office, InDesign, Photoshop, Adobe Première, \nIllustrator, AfterEffects, Canva, entre outros; 5. Desejável ter experiência na publicação de conteúdos em \ncanais digitais (sites e redes sociais); 6. É recomendado ter disponibilidade para viagens, inclusive de campo \nnos municípios de Cananéia/SP, Iguape/SP, Peruíbe/SP, Ilha Comprida/SP; 7. Habilidade em comunicação, \nrelacionamento interpessoal e sensibilidade cultural para atuar em ambientes diversos, considerando \naspectos relacionados à regionalidade, etnia, idade e gênero. \nAtividades Previstas: \n1) Planejar estratégias de comunicação com ações de divulgação e de engajamento focadas no \nmonitoramento participativo da pesca nas unidades de conservação do NGI Iguape e centradas nos \npúblicos prioritários; \n2) Participar e apoiar o planejamento e organização de reuniões, oficinas, conferências, workshops e \ncapacitações relacionados ao Programa Monitora nas UCs do NGI Iguape, com foco nas ações de \ndivulgação e elaboração de relatórios; \n3) Participar de reuniões periódicas junto à equipe do NGI ICMBio Iguape e organizações parceiras para \nalinhamento de estratégias de comunicação e acompanhamento das atividades no âmbito do \nmonitoramento pesqueiro; \n4) Acompanhar a equipe do NGI ICMBio Iguape em saídas de campo para registro de imagens das ações \nrelacionadas ao monitoramento participativo e outras atividades visando elaboração de conteúdo; \n5) Acompanhar as reuniões periódicas do conselho gestor das UCS do NGI Iguape, suas câmaras temáticas \ne reuniões com as comunidades para registro de imagens visando produção de conteúdo;\n\n[Página 10]\n6) Fazer a interface com outras áreas da instituição, unidades de conservação do território, \nrepresentações da pesca artesanal e comunidades tradicionais para criação de conteúdo, e distribuição \nde informação; \n7) Levantar informações, redigir, editar, produzir e disparar conteúdo relacionados ao monitoramento \nparticipativo da pesca e outras ações do NGI Iguape para canais institucionais internos e externos, \ncomo apresentações, publicações, fotos, filmes e textos; \n8) Apoio na revisão de textos, material gráfico e documentos elaborados no âmbito do monitoramento \nparticipativo da pesca nas unidades do NGI Iguape; \n9) Organizar e manter atualizadas banco de dados e listas de mailing internos e externos, de parceiros, \nconselheiros, lideranças e público envolvido no monitoramento participativo da pesca no NGI ICMBio \nIguape; \n10) Elaborar relatórios semestrais consolidados das atividades e documentos técnicos. \n2609 - D - APA da \nBaleia Franca \n01 \n12 \nImbituba/SC \n40h \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégia 7: Fortalecimento da gestão pesqueira e das cadeias produtivas em UCs de uso sustentável. \nEstratégia 10: Fortalecimento da participação no monitoramento e na gestão. \n \nProjeto De Pesquisa Associado: Projeto Estratégias para Gestão de Unidades de Conservação Marinhas e \nCosteiras no Brasil. \n \nRequisitos da vaga: Para realização das atividades é necessário que o(a) candidato(a) tenha nível superior \ncompleto em Ciências biológicas, Ecologia, Oceanografia, Engenharia ambiental, Engenharia de pesca ou \náreas afins. É desejável a experiência em organização e análises de dados de programas de pesquisa, \nconservação e monitoramento de biodiversidade. É desejável o domínio de processadores de texto, \nplanilhas eletrônicas e ferramentas da internet. O (a) candidato (a) deverá ter iniciativa, capacidade de \ninovação e facilidade de trabalho em equipe. É desejável a experiência profissional em trabalhos \nequivalentes ao objeto da vaga, bem como na área de recursos pesqueiros atuação específica da vaga, \nentre outros. \nÉ desejável a organização e análises de dados de programas de pesquisa, conservação e monitoramento \nde biodiversidade. É desejável o domínio de processadores de texto, planilhas eletrônicas e ferramentas \nda internet. O(a) candidato(a) deverá ter iniciativa, capacidade de inovação e facilidade de trabalho em \nequipe. É recomendada a utilização de programas de georreferenciamento (e.g. ArcGIS). É desejável a \nexperiência profissional e os trabalhos desenvolvidos no ambiente marinho e estuarino, com especial \nreferência à ictiofauna e pesca. \n \nAtividades previstas:\n\n[Página 11]\n1) Avaliar os efeitos da pesca artesanal sobre os recursos biológicos da APA da Baleia Franca e a \nsocioeconomia da pesca); \n2) Mapear e caracterizar as áreas de pesca no território da APABF; \n3) Sistematizar de dados da frota pesqueira e das artes de pesca; \n4) Caracterizar o esforço de pesca, captura por unidade de esforço e avaliação de estoques pesqueiros; \n5) Avaliar os aspectos socioeconômicos da pesca artesanal na APA da Baleia Franca; \n6) Realizar a revisão da legislação pesqueira; \n7) Elaborar o Plano de Gestão Pesqueira da APA da Baleia Franca estabelecendo ações de gestão visando \na elaboração normativas especificas, construção de acordos de pesca e proposição de ações para o \nfortalecimento da cadeia produtiva sustentável da pesca artesanal. \n8) Elaborar relatório técnico semestral de atividades. \n2610 - D - APA da \nBaleia Franca \n01 \n12 \nImbituba/SC \n40h \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégia 10: Fortalecimento da participação no monitoramento e na gestão. \n \nProjeto De Pesquisa Associado: Projeto Estratégias para Gestão de Unidades de Conservação. \n \nRequisitos da vaga: Para realização das atividades é necessário que o(a) candidato(a) tenha nível superior \ncompleto em curso da área de Ciências Sociais e/ou Gestão Ambiental e áreas relacionadas. É desejável o \ndomínio de ferramentas de texto, planilhas eletrônicas e ferramentas da internet. O(a) candidato(a) deverá \nter iniciativa, capacidade de inovação e facilidade de trabalho em equipe. É recomendada a utilização da \nferramenta do Google Drive e Microsoft Teams. É desejável a experiência profissional e os trabalhos \ndesenvolvidos na área da Gestão de Pessoas, Administrativa e de Equipes, com especial referência à \nMediação de Conflitos. \n \nAtividades previstas: \n1) Auxiliar na organização das Plenárias, oficinas e treinamentos; \n2) Participar ativamente das Plenárias, oficinas e treinamentos; \n3) Apoiar a logística das plenárias, eventos, oficinas e encontros; \n4) Apoiar o desenvolvimento de materiais educativos, como folhetos e cartazes. \n5) Implementar campanhas internas e externas sobre o papel do Conselho e dos Conselheiros. \n6) Sugerir ferramentas de avaliação. \n7) Realizar pesquisas sobre as atividades e impactos das políticas adotadas, utilizando metodologias \ncientíficas e participativas. \n8) Propor e conduzir pesquisas relacionadas ao funcionamento do Conselho, processando e \ninterpretando os dados coletados para produzir relatórios e recomendações baseadas em evidências \ncientíficas. \n9) Fortalecer a comunicação interna e externa ao Conselho.\n\n[Página 12]\n10) Facilitar a interlocução entre os diferentes atores envolvidos, usando metodologias de mediação de \nconflitos. \n11) Identificar parcerias potenciais para o melhor desenvolvimento das atividades do Conselho. \n12) Auxiliar na organização das reuniões plenárias, das câmaras técnicas, grupos de trabalho e outras \natividades ligadas à gestão do Conselho. \n13) Preencher e/ou revisar formulários. \n14) Elaborar, auxiliar e revisar documentos (pré e pós-plenárias), conforme necessário. \n15) Elaborar relatórios periódicos, documentando o progresso das atividades do Conselho em relatórios \ndetalhados. \n16) Oferecer uma análise crítica das práticas de gestão. \n17) Promover a sensibilização e educação ambiental crítica. \n18) Participar das oficinas como apoio técnico para as avaliações. \n2611 - D - Área de \nProteção Ambiental \nDelta do Parnaíba \n01 \n18 \nAPA DELTA DO \nPARNAIBA \n40h \nObjetivo relacionado ao Plano Estratégico de Pesquisa e Gestão de Conhecimento do ICMBio: \nEstratégia 10: Fortalecimento da participação no monitoramento e na gestão. \n \nProjeto de Pesquisa: Programa Nacional de Monitoramento da Biodiversidade – PROGRAMA MONITORA \n– Pesca e Biodiversidade Marinha Associada. \n \nRequisitos da Vaga: \nGraduação em Ciências biológicas, Ecologia, Oceanografia, Engenharia ambiental, Engenharia de pesca ou \náreas afins, com desejável experiência em organização e análises de dados de programas de pesquisa, \nconservação e monitoramento de biodiversidade. Possuir facilidade de comunicação e habilidade para a \nelaboração de documentos técnicos com o objetivo no levantamento, organização e sistematização de \ndados. É desejável que o(a) candidato(a) tenha conhecimento sobre ferramentas de trabalho institucionais \ne de internet, programas de bioestatística, legislação ambiental pertinente, conhecimento avançado para \nuso de planilhas Excel, capacidade de redação clara e concisa em português, além de iniciativa, motivação, \ncapacidade de inovação e facilidade para trabalhar em equipe. É recomendado ter disponibilidade para \nviagens, inclusive de campo, bem como conhecimento básico em inglês e espanhol. É desejável que o(a) \ncandidato(a) tenha experiência em trabalhos de monitoramento com comunidades tradicionais \npesqueiras. \n \nAtividades Previstas: \n1) Apoiar as atividades de monitoramento da biodiversidade no âmbito do Programa Monitora e outros \nmonitoramentos executados pela APA Delta do Parnaíba, incluindo participação em atividades de \ncampo para obtenção de dados, elaboração de planilha, análise de dados e elaboração de relatórios \ntécnicos; \n2) Aprimorar metodologias, sistemas e critérios relacionados ao monitoramento das populações e \ncomunidades nas áreas selecionadas para o monitoramento da biodiversidade;\n\n[Página 13]\n3) Atualizar as bases de dados do sistema de informações técnico-científicas do programa de \nMonitoramento; \n4) Analisar os dados obtidos no monitoramento para subsidiar a tomada de decisão para manejo e gestão \nda UC; \n5) Propor medidas para facilitar a análise de dados e apresentação dos resultados de monitoramento \npara a sociedade, como, por exemplo, a automação de planilhas; \n6) Apoiar a implementação dos planos de recuperação de espécies ameaçadas e outros instrumentos \nsemelhantes, incluindo realização de reuniões com comunidades locais; \n7) Participar de reuniões, workshops e atividades externas; \n8) Participar da elaboração de produtos científicos e técnicos; \n9) Participar das atividades referentes ao levantamento de materiais, equipamentos e manutenções \nnecessárias para o apoio a pesquisa e o monitoramento na UC; \n10) Planejamento de manutenção e aquisição de equipamentos correlatos ao monitoramento e pesquisa; \n11) Elaboração de relatórios, material de divulgação (relatórios, releases, apresentações), artigos \ncientíficos e outros documentos t\n...[truncado para limite de contexto JSON]"
+}

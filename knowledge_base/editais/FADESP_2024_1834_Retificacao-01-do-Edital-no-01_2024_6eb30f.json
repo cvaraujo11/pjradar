@@ -1,0 +1,436 @@
+{
+  "id": 1834,
+  "entity": "FADESP",
+  "year": "2024",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "INDEFINIDO",
+  "status_window": "HISTORICO_2024",
+  "score": 19.5,
+  "title": "Retificação 01 do Edital nº 01_2024",
+  "filename": "Retificacao-01-do-Edital-no-01_2024_6eb30f.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FADESP/2024/Retificacao-01-do-Edital-no-01_2024_6eb30f.pdf",
+  "source_url": "https://portalfadesp.org.br/wp-content/uploads/2024/07/Retificacao-01-do-Edital-no-01_2024.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:33",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 6150.0,
+    "max_value_formatted": "R$ 6.150,00",
+    "all_values_mentioned": [
+      "R$ 6.150,00",
+      "R$ 3.206,39",
+      "R$ 3.000,00",
+      "R$ 2.118,00",
+      "R$ 2.100,00",
+      "R$ 1.500,00",
+      "R$ 1.412,00"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "2024",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "[Página 1]\nESTADO DO PARÁ \nMUNICÍPIO DE CAPANEMA \nPREFEITURA MUNICIPAL DE CAPANEMA \nRETIFICAÇÃO 01 DO EDITAL Nº 01/2024 DO CONCURSO PÚBLICO DA PREFEITURA \nMUNICIPAL DE CAPANEMA \nANEXO II – CONTEÚDOS PROGRAMÁTICOS \n \nPROFESSOR EM ATIVIDADE DE DOCÊNCIA (PAD) - CONHECIMENTOS ESPECÍFICOS (15 \nquestões) \n \nONDE SE LÊ: \n1. Atribuições Docentes na escola básica na LDB, BNCC e políticas educacionais oficiais ; 2. A \ndocência e o processo de inclusão dos alunos com deficiência; 3. A atuação do docente no \nAtendimento Educacional Especializado na escola ; 4. Abordagens Teóricas da prática docente na \nEducação: Tradicionalista, Comportamental, Humanista, Cognitivista, Histórico crítica, Libertadora e \nLibertária; 5. Princípios da gestão escolar democrática;5. As condições de trabalho docente da \neducação básica; 6. Documento curricular do Estado do Pará (educação infantil, ensino \nfundamental e ensino médio); 7. A prática docente no contexto da sala de aula frente às reformas \ncurriculares; 8. A prática docente no contexto da sala de aula frente às novas tecnologias. 9. \nProcessos avaliativos no cotidiano escolar: instrumentos, estratégias, conselho de classe; 10. \nCoordenação pedagógica e fo",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "1. Atribuições Docentes na escola básica na LDB, BNCC e políticas educacionais oficiais ; 2. A"
+        ],
+        [
+          "docência e o processo de inclusão dos alunos com deficiência; 3. A atuação do docente no"
+        ],
+        [
+          "Atendimento Educacional Especializado na escola ; 4. Abordagens Teóricas da prática docente na"
+        ],
+        [
+          "Educação: Tradicionalista, Comportamental, Humanista, Cognitivista, Histórico crítica, Libertadora e"
+        ],
+        [
+          "Libertária; 5. Princípios da gestão escolar democrática;5. As condições de trabalho docente da"
+        ],
+        [
+          "educação básica; 6. Documento curricular do Estado do Pará (educação infantil, ensino"
+        ],
+        [
+          "fundamental e ensino médio); 7. A prática docente no contexto da sala de aula frente às reformas"
+        ],
+        [
+          "curriculares; 8. A prática docente no contexto da sala de aula frente às novas tecnologias. 9."
+        ],
+        [
+          "Processos avaliativos no cotidiano escolar: instrumentos, estratégias, conselho de classe; 10."
+        ],
+        [
+          "Coordenação pedagógica e formação docente; 11. A Gestão Compartilhada na Escola; 12."
+        ],
+        [
+          "Princípios da gestão escolar democrática; 13. Projetos de trabalho, interdisciplinaridade e"
+        ],
+        [
+          "transdisciplinaridade."
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "1. Atribuições do Coordenador Pedagógico na escola básica na LDB, BNCC e políticas"
+        ],
+        [
+          "educacionais oficiais ; 2. O Coordenador Pedagógico e a inclusão dos alunos com deficiência;"
+        ],
+        [
+          "3.Atendimento Educacional na escola ; 4. Abordagens Teóricas da Educação: Tradicionalista,"
+        ],
+        [
+          "Comportamental, Humanista, Cognitivista, Histórico crítica, Libertadora e Libertária; 5. Princípiosda"
+        ],
+        [
+          "gestão escolar democrática;5. Sistema de Avaliação da Educação Básica e produção de"
+        ],
+        [
+          "indicadores; 6. Coordenação pedagógica e formação docente; Documento curricular do Estado do"
+        ],
+        [
+          "Pará (educação infantil, ensino fundamental e ensino médio); 7. Financiamento da educação"
+        ],
+        [
+          "básica (FUNDEB); 8. Desafios da gestão escolar na escola pública."
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "rows": [
+        [
+          "PROFESSOR EM ATIVIDADE DE COORDENAÇÃO E PLANEJAMENTO - CONHECIMENTOS"
+        ],
+        [
+          "ESPECÍFICOS (15 questões)"
+        ],
+        [
+          "1. Atribuições do Coordenador Pedagógico; 2. O Coordenador Pedagógico e a inclusão dos alunos"
+        ],
+        [
+          "com necessidades especiais; 3. Tecnologia Assistiva e Atendimento Educacional Especializado; 4."
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Currículo e Cultura; 5. Processos Educacionais: o lugar do orientador pedagógico no contexto"
+        ],
+        [
+          "escolar; 5. Projetos de intervenção no cotidiano escolar; 6. Gestão escolar e trabalho integrado; 7."
+        ],
+        [
+          "Diferença e diversidade na escola; 8. Sistema de Avaliação da Educação Básica e produção de"
+        ],
+        [
+          "indicadores; 9. Processos avaliativos no cotidiano escolar: instrumentos, estratégias, conselho de"
+        ],
+        [
+          "classe; 10. Coordenação pedagógica e formação docente; 11. A Gestão Compartilhada na Escola;"
+        ],
+        [
+          "12. Princípios da gestão escolar democrática; 13. Projetos de trabalho, interdisciplinaridade e"
+        ],
+        [
+          "transdisciplinaridade."
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "CARGO: AGENTE DE FISCALIZAÇÃO DE OBRAS",
+          ""
+        ],
+        [
+          "PRÉ-REQUISITOS: Certificado de Conclusão de Ensino Médio expedido por Instituição",
+          ""
+        ],
+        [
+          "educacional reconhecida pelo MEC / Aptidão física e psicológica para o exercício do cargo,",
+          ""
+        ],
+        [
+          "atestadas pelo Município.",
+          ""
+        ],
+        [
+          "SALÁRIO BASE: 1.412,00",
+          ""
+        ],
+        [
+          "JORNADA DE TRABALHO: 44h",
+          ""
+        ],
+        [
+          "ATRIBUIÇÕES: Fiscalização geral quanto à aplicação das leis municipais, quanto a execução das",
+          ""
+        ],
+        [
+          "obras realizadas no Município, bem como a regularização do patrimônio público municipal.",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "CARGO: AGENTE DE FISCALIZAÇÃO DE TRÂNSITO",
+          ""
+        ],
+        [
+          "PRÉ-REQUISITOS: Certificado de Conclusão de Ensino Médio expedido por Instituição",
+          ""
+        ],
+        [
+          "educacional reconhecida pelo MEC / Carteira Nacional Habilitação A/B ou A/C ou A/E / Aptidão",
+          ""
+        ],
+        [
+          "física e psicológica para o exercício do cargo, atestadas pelo Município.",
+          ""
+        ],
+        [
+          "SALÁRIO BASE: 1.500,00",
+          ""
+        ],
+        [
+          "JORNADA DE TRABALHO: 44h",
+          ""
+        ],
+        [
+          "ATRIBUIÇÕES: Desenvolver ações de fiscalização, controle e orientação do trânsito no município;",
+          ""
+        ],
+        [
+          "autuar motoristas que cometam infrações no trânsito, em observação as leis do Código Brasileiro",
+          ""
+        ],
+        [
+          "de Trânsito e normas regulamentares municipais; desenvolver demais ações inerentes ao cargo.",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "CARGO: GUARDA CIVIL MUNICIPAL",
+          ""
+        ],
+        [
+          "PRÉ-REQUISITOS: Certificado de Conclusão de Ensino Médio expedido por Instituição",
+          ""
+        ],
+        [
+          "educacional reconhecida pelo MEC, Aptidão física e psicológica para o exercício do cargo,",
+          ""
+        ],
+        [
+          "atestadas pelo Município, Curso de Formação Específica.",
+          ""
+        ],
+        [
+          "SALÁRIO BASE: 1.500,00",
+          ""
+        ],
+        [
+          "JORNADA DE TRABALHO: 44h",
+          ""
+        ],
+        [
+          "ATRIBUIÇÕES: Executar tarefas relacionadas à segurança, defesa e conservação do pstrimônio",
+          ""
+        ],
+        [
+          "público municipal; atendimento e orientação da população e demais atividades previstas na",
+          ""
+        ],
+        [
+          "legislação vigente.",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "CARGO: FISCAL AMBIENTAL"
+        ],
+        [
+          "PRÉ-REQUISITOS: Certificado de Conclusão de Ensino Médio expedido por Instituição"
+        ],
+        [
+          "educacional reconhecida pelo MEC / Aptidão física e psicológica para o exercício do cargo,"
+        ],
+        [
+          "atestadas pelo Município."
+        ],
+        [
+          "SALÁRIO BASE: 1.412,00"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "JORNADA DE TRABALHO: 44h",
+          ""
+        ],
+        [
+          "ATRIBUIÇÕES: Realizar fiscalização ambiental, atuando em equipe interdisciplinar, visando",
+          ""
+        ],
+        [
+          "garantir o cumprimento da legislação vigente; informar e atender ao público, orientando sobre a",
+          ""
+        ],
+        [
+          "legislação do meio ambiente; participar de ações e campanhas voltadas para educação ambiental;",
+          ""
+        ],
+        [
+          "desenvolver demais ações inerentes ao cargo.",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "CARGO: FISCAL DE RECEITAS MUNICIPAIS",
+          ""
+        ],
+        [
+          "PRÉ-REQUISITOS: Certificado de Conclusão de Ensino Médio expedido por Instituição",
+          ""
+        ],
+        [
+          "educacional reconhecida pelo MEC / Aptidão física e psicológica para o exercício do cargo,",
+          ""
+        ],
+        [
+          "atestadas pelo Município.",
+          ""
+        ],
+        [
+          "SALÁRIO BASE: 1.412,00",
+          ""
+        ],
+        [
+          "JORNADA DE TRABALHO: 44h",
+          ""
+        ],
+        [
+          "ATRIBUIÇÕES: Fiscalização geral quanto a aplicação da lei municipal tributária quanto aos tributos",
+          ""
+        ],
+        [
+          "municipais.",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "CARGO: SECRETÁRIO ESCOLAR",
+          ""
+        ],
+        [
+          "PRÉ-REQUISITOS: Certificado de Conclusão Ensino Médio expedido por instituição de ensino",
+          ""
+        ],
+        [
+          "reconhecida pelo MEC.",
+          ""
+        ],
+        [
+          "SALÁRIO BASE: 2.118,00",
+          ""
+        ],
+        [
+          "JORNADA DE TRABALHO: 30h.",
+          ""
+        ],
+        [
+          "ATRIBUIÇÕES: Indicar aos gestores (diretores) decisões a serem adotadas; receber a",
+          ""
+        ],
+        [
+          "comunidade; analisar os documentos dos alunos e averiguar se há irregularidades; estabelecer",
+          ""
+        ],
+        [
+          "ação conjunta com a orientação pedagógica e demais setores.",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "CARGO: TOPÓGRAFO",
+          ""
+        ],
+        [
+          "PRÉ-REQUISITOS: Certificado de Conclusão de Ensino Médio expedido por instituição de ensino",
+          ""
+        ],
+        [
+          "reconhecida pelo MEC/Curso Técnico de Topografia.",
+          ""
+        ],
+        [
+          "SALÁRIO BASE: 1.412,00",
+          ""
+        ],
+        [
+          "JORNADA DE TRABALHO: 44h.",
+          ""
+        ],
+        [
+          "ATRIBUIÇÕES: Responsável por realizar os levantamentos topográficos de obras diversas,",
+          ""
+        ],
+        [
+          "determinando as localizações dos elementos visando marcar as referências de níveis. Um",
+          ""
+        ],
+        [
+          "Topógrafo atua com serviços de medição, elaboração e atualização periódica de mapas, plantas e",
+          ""
+        ],
+        [
+          "desenhos.",
+          ""
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nESTADO DO PARÁ \nMUNICÍPIO DE CAPANEMA \nPREFEITURA MUNICIPAL DE CAPANEMA \nRETIFICAÇÃO 01 DO EDITAL Nº 01/2024 DO CONCURSO PÚBLICO DA PREFEITURA \nMUNICIPAL DE CAPANEMA \nANEXO II – CONTEÚDOS PROGRAMÁTICOS \n \nPROFESSOR EM ATIVIDADE DE DOCÊNCIA (PAD) - CONHECIMENTOS ESPECÍFICOS (15 \nquestões) \n \nONDE SE LÊ: \n1. Atribuições Docentes na escola básica na LDB, BNCC e políticas educacionais oficiais ; 2. A \ndocência e o processo de inclusão dos alunos com deficiência; 3. A atuação do docente no \nAtendimento Educacional Especializado na escola ; 4. Abordagens Teóricas da prática docente na \nEducação: Tradicionalista, Comportamental, Humanista, Cognitivista, Histórico crítica, Libertadora e \nLibertária; 5. Princípios da gestão escolar democrática;5. As condições de trabalho docente da \neducação básica; 6. Documento curricular do Estado do Pará (educação infantil, ensino \nfundamental e ensino médio); 7. A prática docente no contexto da sala de aula frente às reformas \ncurriculares; 8. A prática docente no contexto da sala de aula frente às novas tecnologias. 9. \nProcessos avaliativos no cotidiano escolar: instrumentos, estratégias, conselho de classe; 10. \nCoordenação pedagógica e formação docente; 11. A Gestão Compartilhada na Escola; 12. \nPrincípios da gestão escolar democrática; 13. Projetos de trabalho, interdisciplinaridade e \ntransdisciplinaridade. \n \nLEIA-SE: \n1. Atribuições Docentes na escola básica na LDB, BNCC e políticas educacionais oficiais ; 2. A \ndocência e o processo de inclusão dos alunos com deficiência; 3. A atuação do docente no \nAtendimento Educacional Especializado na escola ; 4. Abordagens Teóricas da prática docente na \nEducação: Tradicionalista, Comportamental, Humanista, Cognitivista, Histórico crítica, Libertadora e \nLibertária; 5. Princípios da gestão escolar democrática; 6. As condições de trabalho docente da \neducação básica; 7. Documento curricular do Estado do Pará (educação infantil, ensino \nfundamental e ensino médio); 8. A prática docente no contexto da sala de aula frente às reformas \ncurriculares; 9. A prática docente no contexto da sala de aula frente às novas tecnologias. \n \nPROFESSOR EM ATIVIDADE DE COORDENAÇÃO E PLANEJAMENTO (PAC)- \nCONHECIMENTOS ESPECÍFICOS (15 questões) \n \nONDE SE LÊ: \n1. Atribuições do Coordenador Pedagógico na escola básica na LDB, BNCC e políticas \neducacionais oficiais ; 2. O Coordenador Pedagógico e a inclusão dos alunos com deficiência; \n3.Atendimento Educacional na escola ; 4. Abordagens Teóricas da Educação: Tradicionalista, \nComportamental, Humanista, Cognitivista, Histórico crítica, Libertadora e Libertária; 5. Princípiosda \ngestão escolar democrática;5. Sistema de Avaliação da Educação Básica e produção de \nindicadores; 6. Coordenação pedagógica e formação docente; Documento curricular do Estado do \nPará (educação infantil, ensino fundamental e ensino médio); 7. Financiamento da educação \nbásica (FUNDEB); 8. Desafios da gestão escolar na escola pública. \n \nPROFESSOR EM ATIVIDADE DE COORDENAÇÃO E PLANEJAMENTO - CONHECIMENTOS \nESPECÍFICOS (15 questões) \n1. Atribuições do Coordenador Pedagógico; 2. O Coordenador Pedagógico e a inclusão dos alunos \ncom necessidades especiais; 3. Tecnologia Assistiva e Atendimento Educacional Especializado; 4.\n\n[Página 2]\nCurrículo e Cultura; 5. Processos Educacionais: o lugar do orientador pedagógico no contexto \nescolar; 5. Projetos de intervenção no cotidiano escolar; 6. Gestão escolar e trabalho integrado; 7. \nDiferença e diversidade na escola; 8. Sistema de Avaliação da Educação Básica e produção de \nindicadores; 9. Processos avaliativos no cotidiano escolar: instrumentos, estratégias, conselho de \nclasse; 10. Coordenação pedagógica e formação docente; 11. A Gestão Compartilhada na Escola; \n12. Princípios da gestão escolar democrática; 13. Projetos de trabalho, interdisciplinaridade e \ntransdisciplinaridade. \n \nLEIA-SE: \n1. Atribuições do Coordenador Pedagógico na escola básica na LDB, BNCC e políticas \neducacionais oficiais ; 2. O Coordenador Pedagógico e a inclusão dos alunos com deficiência; 3. \nAtendimento Educacional na escola ; 4. Abordagens Teóricas da Educação: Tradicionalista, \nComportamental, Humanista, Cognitivista, Histórico crítica, Libertadora e Libertária; 5. Princípiosda \ngestão escolar democrática; 5. Sistema de Avaliação da Educação Básica e produção de \nindicadores; 6. Coordenação pedagógica e formação docente; Documento curricular do Estado do \nPará (educação infantil, ensino fundamental e ensino médio); 7. Financiamento da educação \nbásica (FUNDEB); 8. Desafios da gestão escolar na escola pública. \n \n \nANEXO IV – PRÉ-REQUISITOS, SALÁRIO BASE, JORNADA DE TRABALHO E ATRIBUIÇÕES \n \nONDE SE LÊ: \nCARGO: AGENTE DE FISCALIZAÇÃO DE OBRAS \nPRÉ-REQUISITOS: Certificado de Conclusão de Ensino Médio expedido por Instituição \neducacional reconhecida pelo MEC / Aptidão física e psicológica para o exercício do cargo, \natestadas pelo Município. \nSALÁRIO BASE: 1.412,00 \nJORNADA DE TRABALHO: 44h \nATRIBUIÇÕES: Fiscalização geral quanto à aplicação das leis municipais, quanto a execução das \nobras realizadas no Município, bem como a regularização do patrimônio público municipal. \n \nCARGO: AGENTE DE FISCALIZAÇÃO DE TRÂNSITO \nPRÉ-REQUISITOS: Certificado de Conclusão de Ensino Médio expedido por Instituição \neducacional reconhecida pelo MEC / Carteira Nacional Habilitação A/B ou A/C ou A/E / Aptidão \nfísica e psicológica para o exercício do cargo, atestadas pelo Município. \nSALÁRIO BASE: 1.500,00 \nJORNADA DE TRABALHO: 44h \nATRIBUIÇÕES: Desenvolver ações de fiscalização, controle e orientação do trânsito no município; \nautuar motoristas que cometam infrações no trânsito, em observação as leis do Código Brasileiro \nde Trânsito e normas regulamentares municipais; desenvolver demais ações inerentes ao cargo. \n \nCARGO: GUARDA CIVIL MUNICIPAL \nPRÉ-REQUISITOS: Certificado de Conclusão de Ensino Médio expedido por Instituição \neducacional reconhecida pelo MEC, Aptidão física e psicológica para o exercício do cargo, \natestadas pelo Município, Curso de Formação Específica. \nSALÁRIO BASE: 1.500,00 \nJORNADA DE TRABALHO: 44h \nATRIBUIÇÕES: Executar tarefas relacionadas à segurança, defesa e conservação do pstrimônio \npúblico municipal; atendimento e orientação da população e demais atividades previstas na \nlegislação vigente. \n \nCARGO: FISCAL AMBIENTAL \nPRÉ-REQUISITOS: Certificado de Conclusão de Ensino Médio expedido por Instituição \neducacional reconhecida pelo MEC / Aptidão física e psicológica para o exercício do cargo, \natestadas pelo Município. \nSALÁRIO BASE: 1.412,00\n\n[Página 3]\nJORNADA DE TRABALHO: 44h \nATRIBUIÇÕES: Realizar fiscalização ambiental, atuando em equipe interdisciplinar, visando \ngarantir o cumprimento da legislação vigente; informar e atender ao público, orientando sobre a \nlegislação do meio ambiente; participar de ações e campanhas voltadas para educação ambiental; \ndesenvolver demais ações inerentes ao cargo. \n \nCARGO: FISCAL DE RECEITAS MUNICIPAIS \nPRÉ-REQUISITOS: Certificado de Conclusão de Ensino Médio expedido por Instituição \neducacional reconhecida pelo MEC / Aptidão física e psicológica para o exercício do cargo, \natestadas pelo Município. \nSALÁRIO BASE: 1.412,00 \nJORNADA DE TRABALHO: 44h \nATRIBUIÇÕES: Fiscalização geral quanto a aplicação da lei municipal tributária quanto aos tributos \nmunicipais. \n \nCARGO: SECRETÁRIO ESCOLAR \nPRÉ-REQUISITOS: Certificado de Conclusão Ensino Médio expedido por instituição de ensino \nreconhecida pelo MEC. \nSALÁRIO BASE: 2.118,00 \nJORNADA DE TRABALHO: 30h. \nATRIBUIÇÕES: Indicar aos gestores (diretores) decisões a serem adotadas; receber a \ncomunidade; analisar os documentos dos alunos e averiguar se há irregularidades; estabelecer \nação conjunta com a orientação pedagógica e demais setores. \n \nCARGO: TOPÓGRAFO \nPRÉ-REQUISITOS: Certificado de Conclusão de Ensino Médio expedido por instituição de ensino \nreconhecida pelo MEC/Curso Técnico de Topografia. \nSALÁRIO BASE: 1.412,00 \nJORNADA DE TRABALHO: 44h. \nATRIBUIÇÕES: Responsável por realizar os levantamentos topográficos de obras diversas, \ndeterminando as localizações dos elementos visando marcar as referências de níveis. Um \nTopógrafo atua com serviços de medição, elaboração e atualização periódica de mapas, plantas e \ndesenhos. \n \nCARGO: ANALISTA DE SISTEMAS \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Análise e \nDesenvolvimento de Sistemas, expedido por instituição de ensino reconhecida pelo MEC. \nSALÁRIO BASE: 2.100,00 \nJORNADA DE TRABALHO: 44h. \nATRIBUIÇÕES: Desenvolver, implementar, prestar suporte e manutenção em sistemas de \ninformação, assegurando o atendimento às necessidades de usuários no tocante à solução de \nproblemas na área de informática. \n \nCARGO: ASSISTENTE SOCIAL \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Serviço Social, \nexpedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de classe. \nSALÁRIO BASE:2.100,00 \nJORNADA DE TRABALHO: 44h. \nATRIBUIÇÕES: Planejar, executar, coordenar e avaliar planos, programas e projetos sociais em \ndiferentes áreas de atuação; programar e administrar os serviços sociais assegurados \ninstitucionalmente na administração municipal; desenvolver demais ações inerentes à área. \n \nCARGO: ENFERMEIRO \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Enfermagem, \nexpedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de classe.\n\n[Página 4]\nSALÁRIO BASE: 2.100,00 \nJORNADA DE TRABALHO: 44h. \nATRIBUIÇÕES: Coordenar e auditar equipes e serviços de enfermagem; planejar, executar, \ncoordenar e avaliar campanhas de saúde; executar procedimentos técnicos de maior complexidade \nem acompanhamento a pacientes; desenvolver demais ações inerentes à área. \n \nCARGO: ENGENHEIRO AGRÔNOMO \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Engenharia \nAgronômica, expedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de \nclasse. \nSALÁRIO BASE: 2.100,00 \nJORNADA DE TRABALHO: 44h. \nATRIBUIÇÕES: Coordenar equipe; repassar orientação técnica; realizar coleta de dados, estudos \ne planejamento; elaborar projetos técnicos, econômicos, financeiros; realizar vistoria, perícia, \navaliação e monitoramento;elaborar laudo e parecer técnico; realizar auditoria, padronização, \nmensuração e controle de qualidade; efetivar inspeção fitosanitária; realizar regulagem e \nmanutenção de equipamentos agrícolas; desenvolver demais ações inerentes à área. \n \nCARGO: ENGENHEIRO AMBIENTAL \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Engenharia \nAmbiental, expedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de \nclasse. \nSALÁRIO BASE: 2.100,00 \nJORNADA DE TRABALHO: 44h. \nATRIBUIÇÕES: Coordenar equipe; repassar orientação técnica; realizar coleta de dados, estudos \ne planejamento; elaborar projetos técnicos, econômicos, financeiros; realizar vistoria, perícia, \navaliação e monitoramento; elaborar laudo e parecer técnico; realizar auditoria, padronização, \nmensuração e controle de qualidade; efetivar inspeções, realizar administração, gestão e \nordenamento ambientais; realizar monitoramento e mitigação de impactos ambientais; desenvolver \ndemais ações inerentes à área. \n \nCARGO: ENGENHEIRO CIVIL \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Engenharia Civil, \nexpedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de classe, e \ncomprovação de qualificação em Orçamento e AUTO CAD. \nSALÁRIO BASE: 2.100,00 \nJORNADA DE TRABALHO: 44h \nATRIBUIÇÕES: Planejar e coordenar projetos de obras e estruturas em geral; planejar e coordenar \no desenvolvimento de projetos urbanos de interesse da administração municipal; desenvolver \norçamentos, inclusive planilhas; ter domínio de AUTO CAD; desenvolver demais atividades \ninerentes a área. \n \nCARGO: FARMACÊUTICO/BIOQUÍMICO \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Farmácia e \nBioquímica, expedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de \nclasse. \nSALÁRIO BASE: 2.100,00 \nJORNADA DE TRABALHO: 44h. \nATRIBUIÇÕES: \nRealizar \ntarefas \nespecíficas \nde \ndesenvolvimento, \nprodução, \ncontrole, \narmazenamento, distribuição e transporte de produtos da área afarmacêutica; realizaar análises \nclínicas; participar da elaboração, coordenação e implementação de políticas de medicamentos; \ndesenvolver demais ações inerentes à área.\n\n[Página 5]\nCARGO: FISIOTERAPEUTA \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Fisioterapia, \nexpedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de classe. \nSALÁRIO BASE: 2.100,00 \nJORNADA DE TRABALHO: 44h. \nATRIBUIÇÕES: Realizar procedimentos com pacientes portadores de doenças que geram \nsequelas físicas, utilizando técnicas e recursos diversos com vistas à reeducação muscular e a \nrecuperação da função dos órgãos afetados; desenvolver demais ações inerentes à área. \nCARGO: FONOAUDIÓLOGO \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Fonoaudiologia, \nexpedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de classe. \nSALÁRIO BASE: 2.100,00 \nJORNADA DE TRABALHO: 44h. \nATRIBUIÇÕES: Diagnosticar problemas relacionados à comunicação oral, empregando técnicas \nespecíficas de avaliação e tratamento, visando o aperfeiçoamento e reabilitação da fala; \ndesenvolver demais ações inerentes à área. \n \nCARGO: MÉDICO (CLÍNICO GERAL) \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Medicina, \nexpedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de classe. \nSALÁRIO BASE: 6.150,00 \nJORNADA DE TRABALHO: 44h. \nATRIBUIÇÕES: Realizar consultas e atendimentos médicos; implementar ações para promoção da \nsaúde; coordenar programas e serviços em saúde, efetuar perícias, auditorias e sindicâncias \nmédicas; elaborar documentos e desenvolver demais ações inerentes à área \n \nCARGO: ODONTÓLOGO \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Odontologia, \nexpedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de classe. \nSALÁRIO BASE: 2.100,00 \nJORNADA DE TRABALHO: 44h. \nATRIBUIÇÕES: Atender, diagnosticar, planejar e executar tratamento odontológico; realizar ações \ne campanhas preventivas; realizar auditorias e perícias odontológicas; administrar ambientes e \ncondições de trabalho; desenvolver demais ações inerentes à área \n \nCARGO: PSICÓLOGO \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Psicologia, \nexpedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de classe. \nSALÁRIO BASE: 2.100,00 \nJORNADA DE TRABALHO: 44h. \nATRIBUIÇÕES: Realizar estudos, pesquisas e avaliações sobre aspectos comportamentais de \nindivíduos e grupos; diagnosticar e avaliar distúrbios emocionais, mentais, comportamentais e de \nadaptação social de indivíduos e grupos; proceder a atendimentos psicológicos e emitir laudos; \ndesenvolver demais ações inerentes à área \n \nCARGO: TERAPEUTA OCUPACIONAL \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Terapia \nOcupacional, expedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de \nclasse. \nSALÁRIO BASE: 2.100,00 \nJORNADA DE TRABALHO: 44h. \nATRIBUIÇÕES: Prestar atendimento de Terapia Ocupacional com vistas ao tratamento, \ndesenvolvimento ereabilitação dos pacientes; desenvolver ações que favoreçam a integração social \ne independência dos pacientes; desenvolver programas de prevenção, promoção de saúde e \nqualidade de vida; desenvolver demais ações inerentes à área.\n\n[Página 6]\nCARGO: PROFESSOR EM ATIVIDADE DE DOCÊNCIA (PAD) \nPRÉ-REQUISITOS: Formação em Curso Superior de Licenciatura Plena em Pedagogia, em \ninstituição de ensino reconhecida pelo MEC. \nSALÁRIO BASE: 3.000,00 \nJORNADA DE TRABALHO: 20h \nATRIBUIÇÕES: Educação infantil, Educação Especial, 1ª a 5º ano do Ensino Fundamental. \n \nCARGO: PROFESSOR DE EDUCAÇÃO FÍSICA (PEF) \nPRÉ-REQUISITOS: Curso Superior de Licenciatura Plena em Educação Física, em instituição de \nensino reconhecida pelo MEC + experiência mínima de 02(dois) anos comprovada. \nSALÁRIO BASE: 3.000,00 \nJORNADA DE TRABALHO: 20h \nATRIBUIÇÕES: Educação infantil, Educação Especial, 1ª a 5º ano do Ensino Fundamental. \n \nCARGO: PROFESSOR DE LÍNGUA INGLESA (PLI) \nPRÉ-REQUISITOS: Curso Superior de Licenciatura Plena em Inglês ou Licenciatura Plena em \nLetras e habilitação em Língua Inglesa em nível de Graduação ou Pós-Graduação, em instituição \nde ensino reconhecida pelo MEC+ experiência mínima de 02(dois) anos comprovada. \nSALÁRIO BASE: 3.000,00 \nJORNADA DE TRABALHO: 20h \nATRIBUIÇÕES: Educação infantil, Educação Especial, 1ª a 5º ano do Ensino Fundamental. \n \nCARGO: PROFESSOR EM ATIVIDADE DE COORDENAÇÃO E PLANEJAMENTO (PAC) \nPRÉ-REQUISITOS: Curso Superior de Graduação Plena em Pedagogia e Pós-Graduação em \nadministração escolar, planejamento, supervisão e orientação educacional, bem como \nassessoramento técnico e avaliação de ensino e pesquisa, em instituição de ensino reconhecida \npelo MEC + experiência mínima de 02(dois) anos comprovada. \nSALÁRIO BASE: 3.206,39 \nJORNADA DE TRABALHO: 20h \nATRIBUIÇÕES: Atividades pedagógicas em Unidades de Ensino fundamental, médio, ou \nEducação Infantil ou em nível de Sistema de Ensino. \n \nLEIA-SE: \n \nCARGO: AGENTE DE FISCALIZAÇÃO DE OBRAS \nPRÉ-REQUISITOS: Certificado de Conclusão de Ensino Médio expedido por Instituição \neducacional reconhecida pelo MEC / Aptidão física e psicológica para o exercício do cargo, \natestadas pelo Município. \nSALÁRIO BASE: R$ 1.412,00 \nJORNADA DE TRABALHO: Até 40h \nATRIBUIÇÕES: Fiscalização geral quanto à aplicação das leis municipais, quanto a execução das \nobras realizadas no Município, bem como a regularização do patrimônio público municipal. \n \nCARGO: AGENTE DE FISCALIZAÇÃO DE TRÂNSITO \nPRÉ-REQUISITOS: Certificado de Conclusão de Ensino Médio expedido por Instituição \neducacional reconhecida pelo MEC / Carteira Nacional Habilitação A/B ou A/C ou A/E / Aptidão \nfísica e psicológica para o exercício do cargo, atestadas pelo Município. \nSALÁRIO BASE: R$ 1.500,00 \nJORNADA DE TRABALHO: Até 40h \nATRIBUIÇÕES: Desenvolver ações de fiscalização, controle e orientação do trânsito no município; \nautuar motoristas que cometam infrações no trânsito, em observação as leis do Código Brasileiro \nde Trânsito e normas regulamentares municipais; desenvolver demais ações inerentes ao cargo.\n\n[Página 7]\nCARGO: GUARDA CIVIL MUNICIPAL \nPRÉ-REQUISITOS: Certificado de Conclusão de Ensino Médio expedido por Instituição \neducacional reconhecida pelo MEC, Aptidão física e psicológica para o exercício do cargo, \natestadas pelo Município, Curso de Formação Específica. \nSALÁRIO BASE: R$ 1.500,00 \nJORNADA DE TRABALHO: Até 40h \nATRIBUIÇÕES: Executar tarefas relacionadas à segurança, defesa e conservação do patrimônio \npúblico municipal; atendimento e orientação da população e demais atividades previstas na \nlegislação vigente. \n \nCARGO: FISCAL AMBIENTAL \nPRÉ-REQUISITOS: Certificado de Conclusão de Ensino Médio expedido por Instituição \neducacional reconhecida pelo MEC / Aptidão física e psicológica para o exercício do cargo, \natestadas pelo Município. \nSALÁRIO BASE: R$ 1.412,00 \nJORNADA DE TRABALHO: Até 40h \nATRIBUIÇÕES: Realizar fiscalização ambiental, atuando em equipe interdisciplinar, visando \ngarantir o cumprimento da legislação vigente; informar e atender ao público, orientando sobre a \nlegislação do meio ambiente; participar de ações e campanhas voltadas para educação ambiental; \ndesenvolver demais ações inerentes ao cargo. \n \nCARGO: FISCAL DE RECEITAS MUNICIPAIS \nPRÉ-REQUISITOS: Certificado de Conclusão de Ensino Médio expedido por Instituição \neducacional reconhecida pelo MEC / Aptidão física e psicológica para o exercício do cargo, \natestadas pelo Município. \nSALÁRIO BASE: R$ 1.412,00 \nJORNADA DE TRABALHO: Até 40h \nATRIBUIÇÕES: Fiscalização geral quanto a aplicação da lei municipal tributária quanto aos tributos \nmunicipais. \n \nCARGO: SECRETÁRIO ESCOLAR \nPRÉ-REQUISITOS: Certificado de Conclusão Ensino Médio expedido por instituição de ensino \nreconhecida pelo MEC. \nSALÁRIO BASE: R$ 2.118,00 \nJORNADA DE TRABALHO: 30h. \nATRIBUIÇÕES: Indicar aos gestores (diretores) decisões a serem adotadas; receber a \ncomunidade; analisar os documentos dos alunos e averiguar se há irregularidades; estabelecer \nação conjunta com a orientação pedagógica e demais setores. \n \nCARGO: TOPÓGRAFO \nPRÉ-REQUISITOS: Certificado de Conclusão de Ensino Médio expedido por instituição de ensino \nreconhecida pelo MEC/Curso Técnico de Topografia. \nSALÁRIO BASE: R$ 1.412,00 \nJORNADA DE TRABALHO: Até 40h \nATRIBUIÇÕES: Responsável por realizar os levantamentos topográficos de obras diversas, \ndeterminando as localizações dos elementos visando marcar as referências de níveis. Um \nTopógrafo atua com serviços de medição, elaboração e atualização periódica de mapas, plantas e \ndesenhos. \nCARGO: ANALISTA DE SISTEMAS \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Análise e \nDesenvolvimento de Sistemas, expedido por instituição de ensino reconhecida pelo MEC. \nSALÁRIO BASE: R$ 2.100,00 \nJORNADA DE TRABALHO: Até 40h\n\n[Página 8]\nATRIBUIÇÕES: Desenvolver, implementar, prestar suporte e manutenção em sistemas de \ninformação, assegurando o atendimento às necessidades de usuários no tocante à solução de \nproblemas na área de informática. \n \nCARGO: ASSISTENTE SOCIAL \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Serviço Social, \nexpedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de classe. \nSALÁRIO BASE: R$ 2.100,00 \nJORNADA DE TRABALHO: 30h. \nATRIBUIÇÕES: Planejar, executar, coordenar e avaliar planos, programas e projetos sociais em \ndiferentes áreas de atuação; programar e administrar os serviços sociais assegurados \ninstitucionalmente na administração municipal; desenvolver demais ações inerentes à área. \n \nCARGO: ENFERMEIRO \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Enfermagem, \nexpedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de classe. \nSALÁRIO BASE: R$ 2.100,00 + Complemento Federal Conforme Lei nº 14.434, de 4 de agosto \nde 2022. \nJORNADA DE TRABALHO: Até 40h \nATRIBUIÇÕES: Coordenar e auditar equipes e serviços de enfermagem; planejar, executar, \ncoordenar e avaliar campanhas de saúde; executar procedimentos técnicos de maior complexidade \nem acompanhamento a pacientes; desenvolver demais ações inerentes à área. \n \nCARGO: ENGENHEIRO AGRÔNOMO \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Engenharia \nAgronômica, expedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de \nclasse. \nSALÁRIO BASE: R$ 2.100,00 \nJORNADA DE TRABALHO: Até 40h \nATRIBUIÇÕES: Coordenar equipe; repassar orientação técnica; realizar coleta de dados, estudos \ne planejamento; elaborar projetos técnicos, econômicos, financeiros; realizar vistoria, perícia, \navaliação e monitoramento; elaborar laudo e parecer técnico; realizar auditoria, padronização, \nmensuração e controle de qualidade; efetivar inspeção fitossanitária; realizar regulagem e \nmanutenção de equipamentos agrícolas; desenvolver demais ações inerentes à área. \n \nCARGO: ENGENHEIRO AMBIENTAL \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Engenharia \nAmbiental, expedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de \nclasse. \nSALÁRIO BASE: R$ 2.100,00 \nJORNADA DE TRABALHO: Até 40h \nATRIBUIÇÕES: Coordenar equipe; repassar orientação técnica; realizar coleta de dados, estudos \ne planejamento; elaborar projetos técnicos, econômicos, financeiros; realizar vistoria, perícia, \navaliação e monitoramento; elaborar laudo e parecer técnico; realizar auditoria, padronização, \nmensuração e controle de qualidade; efetivar inspeções, realizar administração, gestão e \nordenamento ambientais; realizar monitoramento e mitigação de impactos ambientais; desenvolver \ndemais ações inerentes à área. \n \nCARGO: ENGENHEIRO CIVIL \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Engenharia Civil, \nexpedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de classe, e \ncomprovação de qualificação em Orçamento e AUTO CAD. \nSALÁRIO BASE: R$ 2.100,00 \nJORNADA DE TRABALHO: Até 40h\n\n[Página 9]\nATRIBUIÇÕES: Planejar e coordenar projetos de obras e estruturas em geral; planejar e coordenar \no desenvolvimento de projetos urbanos de interesse da administração municipal; desenvolver \norçamentos, inclusive planilhas; ter domínio de AUTO CAD; desenvolver demais atividades \ninerentes a área. \n \nCARGO: FARMACÊUTICO/BIOQUÍMICO \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Farmácia e \nBioquímica, expedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de \nclasse. \nSALÁRIO BASE: R$ 2.100,00 \nJORNADA DE TRABALHO: Até 40h \nATRIBUIÇÕES: \nRealizar \ntarefas \nespecíficas \nde \ndesenvolvimento, \nprodução, \ncontrole, \narmazenamento, distribuição e transporte de produtos da área farmacêutica; realizar análises \nclínicas; participar da elaboração, coordenação e implementação de políticas de medicamentos; \ndesenvolver demais ações inerentes à área. \n \nCARGO: FISIOTERAPEUTA \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Fisioterapia, \nexpedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de classe. \nSALÁRIO BASE: R$ 2.100,00 \nJORNADA DE TRABALHO: Até 30h. \nATRIBUIÇÕES: Realizar procedimentos com pacientes portadores de doenças que geram \nsequelas físicas, utilizando técnicas e recursos diversos com vistas à reeducação muscular e a \nrecuperação da função dos órgãos afetados; desenvolver demais ações inerentes à área. \n \nCARGO: FONOAUDIÓLOGO \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Fonoaudiologia, \nexpedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de classe. \nSALÁRIO BASE: R$ 2.100,00 \nJORNADA DE TRABALHO: Até 40h \nATRIBUIÇÕES: Diagnosticar problemas relacionados à comunicação oral, empregando técnicas \nespecíficas de avaliação e tratamento, visando o aperfeiçoamento e reabilitação da fala; \ndesenvolver demais ações inerentes à área. \n \nCARGO: MÉDICO (CLÍNICO GERAL) \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Medicina, \nexpedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de classe. \nSALÁRIO BASE: R$ 6.150,00 \nJORNADA DE TRABALHO: Até 40h \nATRIBUIÇÕES: Realizar consultas e atendimentos médicos; implementar ações para promoção da \nsaúde; coordenar programas e serviços em saúde, efetuar perícias, auditorias e sindicâncias \nmédicas; elaborar documentos e desenvolver demais ações inerentes à área \n \nCARGO: ODONTÓLOGO \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Odontologia, \nexpedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de classe. \nSALÁRIO BASE: R$ 2.100,00 \nJORNADA DE TRABALHO: Até 40h \nATRIBUIÇÕES: Atender, diagnosticar, planejar e executar tratamento odontológico; realizar ações \ne campanhas preventivas; realizar auditorias e perícias odontológicas; administrar ambientes e \ncondições de trabalho; desenvolver demais ações inerentes à área \n \nCARGO: PSICÓLOGO \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Psicologia, \nexpedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de classe.\n\n[Página 10]\nSALÁRIO BASE: R$ 2.100,00 \nJORNADA DE TRABALHO: Até 40h \nATRIBUIÇÕES: Realizar estudos, pesquisas e avaliações sobre aspectos comportamentais de \nindivíduos e grupos; diagnosticar e avaliar distúrbios emocionais, mentais, comportamentais e de \nadaptação social de indivíduos e grupos; proceder a atendimentos psicológicos e emitir laudos; \ndesenvolver demais ações inerentes à área \n \nCARGO: TERAPEUTA OCUPACIONAL \nPRÉ-REQUISITOS: Diploma de curso de graduação de ENSINO SUPERIOR em Terapia \nOcupacional, expedido por instituição de ensino reconhecida pelo MEC, com registro no órgão de \nclasse. \nSALÁRIO BASE: R$ 2.100,00 \nJORNADA DE TRABALHO: Até 40h \nATRIBUIÇÕES: Prestar atendimento de Terapia Ocupacional com vistas ao tratamento, \ndesenvolvimento e reabilitação dos pacientes; desenvolver ações que favoreçam a integração \nsocial e independência dos pacientes; desenvolver programas de prevenção, promoção de saúde e \nqualidade de vida; desenvolver demais ações inerentes à área. \n \nCARGO: PROFESSOR EM ATIVIDADE DE DOCÊNCIA (PAD) \nPRÉ-REQUISITOS: Formação em Curso Superior de Licenciatura Plena em Pedagogia, em \ninstituição de ensino reconhecida pelo MEC + experiência mínima de 02 (dois) anos \ncomprovada. \nSALÁRIO BASE: R$ 3.000,00 \nJORNADA DE TRABALHO: 20h \nATRIBUIÇÕES: Educação infantil, Educação Especial, 1ª a 5º ano do Ensino Fundamental. \n \nCARGO: PROFESSOR DE EDUCAÇÃO FÍSICA (PEF) \nPRÉ-REQUISITOS: Curso Superior de Licenciatura Plena em Educação Física, em instituição de \nensino reconhecida pelo MEC + experiência mínima de 02 (dois) anos comprovada. \nSALÁRIO BASE: R$ 3.000,00 \nJORNADA DE TRABALHO: 20h \nATRIBUIÇÕES: Educação infantil, Educação Especial, 1ª a 5º ano do Ensino Fundamental. \n \nCARGO: PROFESSOR DE LÍNGUA INGLESA (PLI) \nPRÉ-REQUISITOS: Curso Superior de Licenciatura Plena em Inglês ou Licenciatura Plena em \nLetras e habilitação em Língua Inglesa em nível de Graduação ou Pós-Graduação, em instituição \nde ensino reconhecida pelo MEC+ experiência mínima de 02 (dois) anos comprovada. \nSALÁRIO BASE: R$ 3.000,00 \nJORNADA DE TRABALHO: 20h \nATRIBUIÇÕES: Educação infantil, Educação Especial, 1ª a 5º ano do Ensino Fundamental. \n \nCARGO: PROFESSOR EM ATIVIDADE DE COORDENAÇÃO E PLANEJAMENTO (PAC) \nPRÉ-REQUISITOS: Curso Superior de Graduação Plena em Pedagogia e Pós-Graduação em \nadministração escolar, planejamento, supervisão e orientação educacional, bem como \nassessoramento técnico e avaliação de ensino e pesquisa, em instituição de ensino reconhecida \npelo MEC + experiência mínima de 02 (dois) anos comprovada. \nSALÁRIO BASE: R$ 3.206,39 \nJORNADA DE TRABALHO: 20h \nATRIBUIÇÕES: Atividades pedagógicas em Unidades de Ensino fundamental, médio, ou \nEducação Infantil ou em nível de Sistema de Ensino. \n \nCapanema (PA), 24 de julho de 2024. \n \nFRANCISCO FERREIRA FREITAS NETO \nPrefeito Municipal de Capanema"
+}

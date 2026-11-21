@@ -1,0 +1,277 @@
+{
+  "id": 3422,
+  "entity": "FEST",
+  "year": "2025",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PF_BOLSA_DTI",
+  "status_window": "HISTORICO_2025",
+  "score": 86.7,
+  "title": "Anexo_II_Planos_de_trabalho.pdf",
+  "filename": "Anexo_II_Planos_de_trabalho.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FEST/2025/Anexo_II_Planos_de_trabalho.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:13",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 156000.0,
+    "max_value_formatted": "R$ 156.000,00",
+    "all_values_mentioned": [
+      "R$ 156.000,00",
+      "R$ 48.750,00",
+      "R$ 30.000,00",
+      "R$ 10.400,00",
+      "R$ 3.250,00",
+      "R$ 2.000,00"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "2025",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "1. OBJETIVO \nO objetivo da bolsa é subsidiar o processo de criação de unidades de conservação junto à Coordenação \nde Criação de Unidades de Conservação (ICMBio/COCUC). As",
+    "escopo_e_entregaveis": "metodologias e processos participativos que envolvam as \ncomunidades locais no desenvolvimento e criação das unidades de conservação; \n• \nAuxiliar na aplicação de protocolos de consulta com povos e comunidades tradicionais (consulta \nprévia livre e informada, garantindo que a consulta respeite os direitos e formas de organização \ndos povos tradicionais; \n• \nAuxiliar na consolidação, organização e análise de dados secundários e primários para a elaboração \nde estudos técnicos com uma linguagem acessível a diferentes públicos; \n• \nProduzir relatórios que resumam as informações de forma clara e objetiva; \n• \nAuxiliar na construção de resumos executivos preliminares, intermediários e finais para \napresentação e publicização, contendo os principais achados e recomendações sobre a criação das \nunidades de conservação; \n• \nAuxiliar na realização de visitas de campo complementares para coletar informações que possam \nser relevantes durante as consultas públicas, como percepções sobre uso do solo e impactos \nambientais. \n \n4. PRODUTOS \n• \nRelatórios de Visitas de campo; \n• \nPartes de estudos ambientais a serem definidas pelos pontos focais das propostas; \n• \nLevantamento de informações para os resumos executivos; \n• \nSíntese de Estudos; \n• \nSistematização de dados e informações em planilhas eletrônicas;\n\n[Página 11]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \nProjeto GEF Terrestre \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \n• \nMemórias de Reuniões.",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "NÍVEL BOLSA: Desenvolvimento Tecnológico em TICs-DTC A",
+          "VAGA: 306-DTC- A-COCUC",
+          "VALOR MENSAL DA BOLSA: R$ 10.400,00",
+          "VALOR TOTAL DA BOLSA: R$ 156.000,00",
+          "PRAZO DA BOLSA: 15 meses"
+        ],
+        [
+          "PROJETO DE PESQUISA ASSOCIADO: Modernização da Gestão Ambiental em Unidades de Conservação Federais: Integrando Capacitação, Tecnologia e Informação. Subprojeto 4.1.11. Elaboração ",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1. OBJETIVO",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "O objetivo da bolsa é subsidiar o processo de criação de unidades de conservação junto à Coordenação de Criação de Unidades de Conservação (ICMBio/COCUC). As atividades previstas e",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2. JUSTIFICATIVA",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "O Instituto Chico Mendes de Conservação da Biodiversidade - Instituto Chico Mendes, tem dentre as suas finalidades executar ações de proposição de unidades de conservação com algun",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Ambiente (MMA), tendo como Agência implementadora o Banco Interamericano de Desenvolvimento – BID e como agência executora o Fundo Brasileiro para a Biodiversidade – FUNBIO. O obje"
+        ],
+        [
+          "3. ATIVIDADES"
+        ],
+        [
+          "• Coletar e organizar dados espaciais relevantes para a criação das UCs, incluindo imagens de satélite, mapas topográficos, dados de uso e ocupação do solo, informações sobre hidro"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "• Delimitar a área da unidade de conservação, utilizando dados geoespaciais, Sistemas de Informações Geográficas (SIG), imagens de satélite, e dados de campo para mapear as frontei"
+        ],
+        [
+          "4. PRODUTOS"
+        ],
+        [
+          "• Relatórios de Visitas de campo; • Relatórios Técnicos e relatórios de geoprocessamento; • Mapas e análises espaciais das UCs abrangidas no presente plano de trabalho; • Banco de "
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "• Modelagem espacial e análise de risco; • Materiais de apoio à mobilização e negociação com stakeholders; • Sistematização de dados e informações em planilhas eletrônicas; • Memór"
+        ],
+        [
+          "5. QUALIFICAÇÃO REQUERIDA"
+        ],
+        [
+          "Superior em Geografia, Engenharia Cartográfica, Ciências Ambientais ou áreas afins. É necessário que o(a) candidato(a) tenha experiência em práticas de geoprocessamento, sensoriame"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "NÍVEL BOLSA: Apoio Técnico Científico - I",
+          "VAGA: 307-ATC I- COCUC",
+          "VALOR MENSAL DA BOLSA: R$ 2.000,00",
+          "VALOR TOTAL DA BOLSA: R$ 30.000,00",
+          "PRAZO DA BOLSA: 15 meses"
+        ],
+        [
+          "PROJETO DE PESQUISA ASSOCIADO: Modernização da Gestão Ambiental em Unidades de Conservação Federais: Integrando Capacitação, Tecnologia e Informação. Subprojeto 4.1.11. Elaboração ",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1. OBJETIVO",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "O objetivo da bolsa é subsidiar o processo de criação de unidades de conservação junto à Coordenação de Criação de Unidades de Conservação (ICMBio/COCUC). As atividades previstas e",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2. JUSTIFICATIVA",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "O Instituto Chico Mendes de Conservação da Biodiversidade - Instituto Chico Mendes, tem dentre as suas finalidades executar ações de proposição de unidades de conservação com algun",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "rows": [
+        [
+          "O Projeto GEF Terrestre - Estratégias de conservação, restauração e manejo para a biodiversidade da Caatinga, Pampa e Pantanal é um projeto do governo brasileiro, coordenado pelo M"
+        ],
+        [
+          "3. ATIVIDADES"
+        ],
+        [
+          "• Auxiliar a equipe na organização, análise e compilação de dados e informações necessárias para a elaboração de relatórios e estudos; • Realizar pesquisas básicas de apoio à equip"
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "rows": [
+        [
+          "• Auxiliar na criação de síntese de estudos, resumos executivos preliminares, intermediários e finais para apresentação e publicização, contendo os principais achados e recomendaçõ"
+        ],
+        [
+          "4. PRODUTOS"
+        ],
+        [
+          "• Relatórios de visitas de campo ou outras atividades realizadas; • Resumos de estudos para criação, a serem definidos pelos pontos focais das propostas objeto deste plano de traba"
+        ],
+        [
+          "5. QUALIFICAÇÃO REQUERIDA"
+        ],
+        [
+          "Graduação em andamento em Ciências Ambientais, Biologia, Ecologia, Geografia, Ciências Sociais ou áreas afins. É necessário que o(a) candidato(a) tenha conhecimento básico em legis"
+        ]
+      ]
+    },
+    {
+      "page": 8,
+      "rows": [
+        [
+          "NÍVEL BOLSA: Apoio Científico – D",
+          "VAGA: 305-AC-D- COCUC",
+          "VALOR MENSAL DA BOLSA: R$ 3.250,00",
+          "VALOR TOTAL DA BOLSA: R$ 48.750,00",
+          "PRAZO DA BOLSA: 15 meses"
+        ],
+        [
+          "PROJETO DE PESQUISA ASSOCIADO: Modernização da Gestão Ambiental em Unidades de Conservação Federais: Integrando Capacitação, Tecnologia e Informação. Subprojeto 4.1.11. Elaboração ",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1. OBJETIVO",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "O objetivo da bolsa é subsidiar o processo de criação de unidades de conservação junto à Coordenação de Criação de Unidades de Conservação (ICMBio/COCUC). As atividades previstas e",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2. JUSTIFICATIVA",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "O Instituto Chico Mendes de Conservação da Biodiversidade - Instituto Chico Mendes, tem dentre as suas finalidades executar ações de proposição de unidades de conservação com algun",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 10,
+      "rows": [
+        [
+          "3. ATIVIDADES"
+        ],
+        [
+          "• Auxiliar no levantamento de informações sobre uso e ocupação do solo, situação fundiária, dados socioeconômicos e culturais, incluindo análise da população residente (posseiros, "
+        ],
+        [
+          "4. PRODUTOS"
+        ],
+        [
+          "• Relatórios de Visitas de campo; • Partes de estudos ambientais a serem definidas pelos pontos focais das propostas; • Levantamento de informações para os resumos executivos; • Sí"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \nProjeto GEF Terrestre \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \nPLANO DE TRABALHO – BOLSISTA \n \nNÍVEL BOLSA: \nDesenvolvimento \nTecnológico em TICs-DTC A \nVAGA: \n306-DTC-\nA-COCUC \nVALOR MENSAL \nDA BOLSA: \nR$ 10.400,00 \nVALOR TOTAL \nDA BOLSA: \nR$ 156.000,00 \nPRAZO DA BOLSA: \n \n15 meses \nPROJETO DE PESQUISA ASSOCIADO: Modernização da Gestão Ambiental em Unidades de Conservação \nFederais: Integrando Capacitação, Tecnologia e Informação. Subprojeto 4.1.11. Elaboração de \npropostas de criação de unidades de conservação. \n1. OBJETIVO \nO objetivo da bolsa é subsidiar o processo de criação de unidades de conservação junto à Coordenação \nde Criação de Unidades de Conservação (ICMBio/COCUC). As atividades previstas estão relacionadas à \nrealização de análises de dados geoespaciais e mapeamentos necessários para embasar propostas a \ncriação das seguintes Unidades de conservação nos biomas Pantanal, Caatinga e Pampa: FLONA Açu \n(ampliação); MONA Piató; REVIS Soldadinho do Araripe; PARNA Serra da Capivara (ampliação); REVIS \nCorredor das Onças; Arara Azul de Lear (categoria não definida); RESEX Brejos da Barra; PARNA Dunas \ndo Médio São Francisco; Carnaúba (categoria não definida); Serra do comissário (categoria não \ndefinida); PARNA Ubajara (ampliação); APA Nascentes do Pampa ; PARNA Pau Ferro; PARNA Dunas \nMoveis de Cidreira; Pampa-Quaraí (categoria não definida); REVIS Delta do Salobra; PARNA Serra da \nBodoquena (ampliação); Fecho dos Morros – Amonguijá (categoria não definida) e Baixos do \nParaguaizinho (categoria não definida). \n2. JUSTIFICATIVA \nO Instituto Chico Mendes de Conservação da Biodiversidade - Instituto Chico Mendes, tem dentre as \nsuas finalidades executar ações de proposição de unidades de conservação com alguns compromissos \ninternacionais, notadamente o Quadro Global de Biodiversidade Kunming-Montreal (GBF, na sigla em \ninglês), de 2022, no qual os países signatários devem proteger pelo menos 30% de suas áreas \nterrestres, seus ambientes aquáticos continentais e da sua zona costeiro-marinha até 2030. Como \npolítica interna, o governo brasileiro definiu diretrizes e planos que priorizam a criação e a ampliação \nde Unidades de Conservação. O ICMBio trabalha um conjunto de propostas de criação de unidades de \nconservação que foram priorizadas na \"Oficina de Trabalho: Critérios e Priorização para a Criação de \nUnidades de Conservação Federal\" realizada no início de 2024 a qual elencou um conjunto de \npropostas de criação/ampliação de unidades de conservação federais para os períodos de 2024 a 2030. \nForam priorizadas cerca de 60 propostas de criação para o biênio 2025/2026, sendo 19 delas dos \nbiomas Pantanal, Caatinga e Pampa. \nO Projeto GEF Terrestre - Estratégias de conservação, restauração e manejo para a biodiversidade da \nCaatinga, Pampa e Pantanal é um projeto do governo brasileiro, coordenado pelo Ministério do Meio\n\n[Página 2]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \nProjeto GEF Terrestre \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \nAmbiente (MMA), tendo como Agência implementadora o Banco Interamericano de Desenvolvimento \n– BID e como agência executora o Fundo Brasileiro para a Biodiversidade – FUNBIO. O objetivo geral \ndo Projeto GEF-Terrestre é aumentar a conservação na Caatinga, Pampa e Pantanal por meio da \nexpansão do Sistema Nacional de Unidades de Conservação (SNUC) e da integração com outras \nestratégias de conservação: os Planos de Ação Nacionais para espécies ameaçadas de extinção e a \nrecuperação de áreas degradadas, contribuindo assim para aumentar a viabilidade populacional de \nespécies ameaçadas, evitar a emissão de carbono e aumentar a área de vegetação nativa sob práticas \nde manejo sustentável nos biomas Caatinga, Pampa e Pantanal. Para o pleno alcance deste objetivo, o \nprojeto será desenvolvido e implementado através de cinco componentes: (1) Criação de Unidades de \nConservação; (2) Fortalecimento da gestão de Unidades de Conservação e manejo do fogo; (3) \nRecuperação de áreas degradadas; (4) Avaliação do risco de extinção da fauna e da flora; e (5) \nIntegração com comunidades locais. \nA DIMAN atua, dentro do Componente 1 do Projeto GEF Terrestre, com ações de criação de novas \nUnidades de Conservação, no qual o produto 1.1 se refere à processos de criação/ampliação com \nanálises, consultas e documentos, e a atividade se dá por meio da realização de estudos para \ncriação/alteração de limites. \nDentro deste contexto, faz-se necessária a contratação de um bolsista de apoio técnico – científico 1 \npara auxiliar, no âmbito dos estudos ambientais, nas etapas analíticas e consultiva do processo de \ncriação das unidades de conservação: FLONA Açu (ampliação); MONA Piató; REVIS Soldadinho do \nAraripe; PARNA Serra da Capivara (ampliação); REVIS Corredor das Onças; Arara Azul de Lear (categoria \nnão definida); RESEX Brejos da Barra; PARNA Dunas do Médio São Francisco; Carnaúba (categoria não \ndefinida); Serra do comissário (categoria não definida); PARNA Ubajara (ampliação); APA Nascentes do \nPampa ; PARNA Pau Ferro; PARNA Dunas Moveis de Cidreira; Pampa-Quaraí (categoria não definida); \nREVIS Delta do Salobra; PARNA Serra da Bodoquena (ampliação); Fecho dos Morros – Amonguijá \n(categoria não definida) e Baixos do Paraguaizinho (categoria não definida), conforme disposto na \nPortaria Conjunta ICMBio/MMA Nº 1.145, de 02 de setembro de 2024. \n3. ATIVIDADES \n• \nColetar e organizar dados espaciais relevantes para a criação das UCs, incluindo imagens de \nsatélite, mapas topográficos, dados de uso e ocupação do solo, informações sobre hidrografia, \nvegetação, áreas de risco, e infraestrutura existente (estradas, assentamentos, etc.); \n• \nManter os mapas atualizados e precisos, incorporando informações novas que possam surgir \ndurante o processo de criação das UCs; \n• \nConduzir visitas de campo para validar e complementar os dados secundários, garantindo uma \ncompreensão mais precisa das condições socioambientais; \n• \nIdentificar áreas de interesse e pontos críticos que necessitam de atenção especial durante o \nplanejamento das unidades de conservação;\n\n[Página 3]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \nProjeto GEF Terrestre \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \n• \nDelimitar a área da unidade de conservação, utilizando dados geoespaciais, Sistemas de \nInformações Geográficas (SIG), imagens de satélite, e dados de campo para mapear as fronteiras \npropostas das UCs de acordo com critérios ambientais e legais; \n• \nIdentificar sobreposições do polígono proposto com outras áreas de interesse, como glebas \npúblicas, florestas públicas, terras indígenas, assentamentos, áreas quilombolas, áreas de \nconservação existentes ou propriedades privadas; \n• \nIdentificar e mapear as diferentes formas de uso do solo nas áreas envolvidas (agricultura, \npecuária, áreas urbanas, atividades ilegais, etc.) e como elas interagem com a área proposta para \na UC; \n• \nIdentificar as áreas mais vulneráveis a atividades de degradação, como desmatamento, pesca \npredatória e garimpo ilegal, utilizando técnicas de geoprocessamento, ajudando a entender a \ndinâmica territorial e os desafios das UCs; \n• \nCriar mapas detalhados das características ambientais da área proposta, como vegetação nativa, \náreas de proteção de biodiversidade, bacias hidrográficas, habitats de espécies ameaçadas e \necossistemas sensíveis (rios, nascentes, florestas, áreas úmidas, etc.); \n• \nUtilizar dados espaciais para avaliar riscos ambientais na região, como áreas suscetíveis à \ndesertificação, erosão do solo, ou fatores climáticos que possam afetar a UC no futuro; \n• \nProduzir mapas detalhados e temáticos que ajudem na visualização de informações-chave, como \ndelimitação da UC, impactos ambientais, usuários do território e infraestrutura existente; \n• \nElaborar relatórios que integrem os dados espaciais coletados, apresentando uma análise \ndetalhada do território, com base em mapas, gráficos e dados estatísticos, para subsidiar as \ndecisões relacionadas à criação da UC; \n• \nIdentificar áreas de conflito, sobreposição ou interesse especial, utilizando dados geoespaciais, que \nprecisem ser discutidas durante as consultas públicas, garantindo que as comunidades locais e \noutros stakeholders possam fornecer contribuições informadas sobre a criação da UC; \n• \nCom base em dados geoespaciais, auxiliar no planejamento de corredores ecológicos, ajudando a \nconectar áreas fragmentadas de habitat e promovendo a continuidade dos ecossistemas; \n• \nAuxiliar a comunicar informações complexas de forma visual para diferentes stakeholders, como \ngovernos, ONGs, e comunidades locais, garantindo que os dados geoespaciais sejam \ncompreendidos de maneira acessível; \n• \nPreparar mapas e visualizações que possam ser usados em consultas públicas, garantindo que \ntodos os envolvidos possam compreender os dados sobre o território de forma clara. \n4. PRODUTOS \n• \nRelatórios de Visitas de campo; \n• \nRelatórios Técnicos e relatórios de geoprocessamento; \n• \nMapas e análises espaciais das UCs abrangidas no presente plano de trabalho; \n• \nBanco de dados geoespaciais contendo informações das UCs abrangidas no presente plano de \ntrabalho \n• \nAnálises de sobreposição de limites territoriais; \n• \nAnálise de uso e ocupação do solo;\n\n[Página 4]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \nProjeto GEF Terrestre \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \n• \nModelagem espacial e análise de risco; \n• \nMateriais de apoio à mobilização e negociação com stakeholders; \n• \nSistematização de dados e informações em planilhas eletrônicas; \n• \nMemórias de Reuniões. \n5. QUALIFICAÇÃO REQUERIDA \nSuperior em Geografia, Engenharia Cartográfica, Ciências Ambientais ou áreas afins. É necessário que \no(a) candidato(a) tenha experiência em práticas de geoprocessamento, sensoriamento remoto e \nanálise ambiental e habilidade de sintetizar informações complexas em relatórios e estudos técnicos, \nutilizando linguagem clara e acessível. É necessária a disponibilidade para viagens, proficiência em SIG \n(ArcGIS, QGIS), sensoriamento remoto, modelagem espacial, análise de dados ambientais e produção \nde mapas temáticos. Adicionalmente, é necessária capacidade de trabalhar colaborativamente em \nequipes multidisciplinares, prontidão para lidar com mudanças de última hora e com a dinâmica de \nambientes de trabalho que exigem adaptação constante, bem como habilidade de gerenciamento de \nprazos.\n\n[Página 5]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \nProjeto GEF Terrestre \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \nPLANO DE TRABALHO – BOLSISTA \n \nNÍVEL BOLSA: \n \nApoio Técnico \nCientífico - I \nVAGA: \n \n307-ATC I-\nCOCUC \nVALOR MENSAL \nDA BOLSA: \nR$ 2.000,00 \nVALOR TOTAL \nDA BOLSA: \nR$ 30.000,00 \nPRAZO DA BOLSA: \n \n15 meses \nPROJETO DE PESQUISA ASSOCIADO: Modernização da Gestão Ambiental em Unidades de Conservação \nFederais: Integrando Capacitação, Tecnologia e Informação. Subprojeto 4.1.11. Elaboração de \npropostas de criação de unidades de conservação. \n1. OBJETIVO \nO objetivo da bolsa é subsidiar o processo de criação de unidades de conservação junto à Coordenação \nde Criação de Unidades de Conservação (ICMBio/COCUC). As atividades previstas estão relacionadas \nao apoio para a realização de estudos técnicos necessários para embasar propostas a criação das \nseguintes Unidades de conservação nos biomas Pantanal, Caatinga e Pampa: FLONA Açu (ampliação); \nMONA Piató; REVIS Soldadinho do Araripe; PARNA Serra da Capivara (ampliação); REVIS Corredor das \nOnças; Arara Azul de Lear (categoria não definida); RESEX Brejos da Barra; PARNA Dunas do Médio São \nFrancisco; Carnaúba (categoria não definida); Serra do comissário (categoria não definida); PARNA \nUbajara (ampliação); APA Nascentes do Pampa ; PARNA Pau Ferro; PARNA Dunas Moveis de Cidreira; \nPampa-Quaraí (categoria não definida); REVIS Delta do Salobra; PARNA Serra da Bodoquena \n(ampliação); Fecho dos Morros – Amonguijá (categoria não definida) e Baixos do Paraguaizinho \n(categoria não definida). \n \n2. JUSTIFICATIVA \nO Instituto Chico Mendes de Conservação da Biodiversidade - Instituto Chico Mendes, tem dentre as \nsuas finalidades executar ações de proposição de unidades de conservação com alguns compromissos \ninternacionais, notadamente o Quadro Global de Biodiversidade Kunming-Montreal (GBF, na sigla em \ninglês), de 2022, no qual os países signatários devem proteger pelo menos 30% de suas áreas \nterrestres, seus ambientes aquáticos continentais e da sua zona costeiro-marinha até 2030. Como \npolítica interna, o governo brasileiro definiu diretrizes e planos que priorizam a criação e a ampliação \nde Unidades de Conservação. O ICMBio trabalha um conjunto de propostas de criação de unidades de \nconservação que foram priorizadas na \"Oficina de Trabalho: Critérios e Priorização para a Criação de \nUnidades de Conservação Federal\" realizada no início de 2024 a qual elencou um conjunto de \npropostas de criação/ampliação de unidades de conservação federais para os períodos de 2024 a 2030. \nForam priorizadas cerca de 60 propostas de criação para o biênio 2025/2026, sendo 19 delas dos \nbiomas Pantanal, Caatinga e Pampa.\n\n[Página 6]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \nProjeto GEF Terrestre \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \nO Projeto GEF Terrestre - Estratégias de conservação, restauração e manejo para a biodiversidade da \nCaatinga, Pampa e Pantanal é um projeto do governo brasileiro, coordenado pelo Ministério do Meio \nAmbiente (MMA), tendo como Agência implementadora o Banco Interamericano de Desenvolvimento \n– BID e como agência executora o Fundo Brasileiro para a Biodiversidade – FUNBIO. O objetivo geral \ndo Projeto GEF-Terrestre é aumentar a conservação na Caatinga, Pampa e Pantanal por meio da \nexpansão do Sistema Nacional de Unidades de Conservação (SNUC) e da integração com outras \nestratégias de conservação: os Planos de Ação Nacionais para espécies ameaçadas de extinção e a \nrecuperação de áreas degradadas, contribuindo assim para aumentar a viabilidade populacional de \nespécies ameaçadas, evitar a emissão de carbono e aumentar a área de vegetação nativa sob práticas \nde manejo sustentável nos biomas Caatinga, Pampa e Pantanal. Para o pleno alcance deste objetivo, o \nprojeto será desenvolvido e implementado através de cinco componentes: (1) Criação de Unidades de \nConservação; (2) Fortalecimento da gestão de Unidades de Conservação e manejo do fogo; (3) \nRecuperação de áreas degradadas; (4) Avaliação do risco de extinção da fauna e da flora; e (5) \nIntegração com comunidades locais. \n \nA DIMAN atua, dentro do Componente 1 do Projeto GEF Terrestre, com ações de criação de novas \nUnidades de Conservação, no qual o produto 1.1 se refere à processos de criação/ampliação com \nanálises, consultas e documentos, e a atividade se dá por meio da realização de estudos para \ncriação/alteração de limites. \n \nDentro deste contexto, faz-se necessária a contratação de um bolsista de apoio técnico – científico 1 \npara auxiliar, no âmbito dos estudos ambientais, nas etapas analíticas e consultiva do processo de \ncriação das unidades de conservação: FLONA Açu (ampliação); MONA Piató; REVIS Soldadinho do \nAraripe; PARNA Serra da Capivara (ampliação); REVIS Corredor das Onças; Arara Azul de Lear (categoria \nnão definida); RESEX Brejos da Barra; PARNA Dunas do Médio São Francisco; Carnaúba (categoria não \ndefinida); Serra do comissário (categoria não definida); PARNA Ubajara (ampliação); APA Nascentes do \nPampa ; PARNA Pau Ferro; PARNA Dunas Moveis de Cidreira; Pampa-Quaraí (categoria não definida); \nREVIS Delta do Salobra; PARNA Serra da Bodoquena (ampliação); Fecho dos Morros – Amonguijá \n(categoria não definida) e Baixos do Paraguaizinho (categoria não definida), conforme disposto na \nPortaria Conjunta ICMBio/MMA Nº 1.145, de 02 de setembro de 2024. \n \n3. ATIVIDADES \n• \nAuxiliar a equipe na organização, análise e compilação de dados e informações necessárias para a \nelaboração de relatórios e estudos; \n• \nRealizar pesquisas básicas de apoio à equipe sobre legislações e políticas de conservação; \n• \nOrganizar e manter arquivos e bancos de dados acerca dos estudos socioambientais relacionados \naos processos de criação de Unidades de Conservação nos biomas Pampa, Caatinga e Pantanal; \n• \nAuxiliar na produção de relatórios que resumam as informações de forma clara e objetiva;\n\n[Página 7]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \nProjeto GEF Terrestre \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \n• \nAuxiliar na criação de síntese de estudos, resumos executivos preliminares, intermediários e finais \npara apresentação e publicização, contendo os principais achados e recomendações sobre a \ncriação das unidades de conservação; \n• \nApoiar na realização de visitas de campo para coletar informações que possam ser relevantes para \na elaboração dos estudos técnicos; \n• \nFacilitar a comunicação entre a equipee as comunidades locais; \n• \nRedigir relatórios que resumam as atividades realizadas e as próximas etapas da pesquisa; \n• \nPreparar documentos de apresentação para reuniões acerca dos estudos técnicos. \n \n4. PRODUTOS \n• \nRelatórios de visitas de campo ou outras atividades realizadas; \n• \nResumos de estudos para criação, a serem definidos pelos pontos focais das propostas objeto \ndeste plano de trabalho \n• \nE-mails e outras formas de comunicação; \n• \nSíntese de estudos para criação; \n• \nSistematização de dados e informações em planilhas eletrônicas; \n• \nMemórias de reuniões. \n5. QUALIFICAÇÃO REQUERIDA \nGraduação em andamento em Ciências Ambientais, Biologia, Ecologia, Geografia, Ciências Sociais ou \náreas afins. É necessário que o(a) candidato(a) tenha conhecimento básico em legislações e políticas \nambientais e de conservação, bem como capacidade de realizar pesquisas básicas sobre temas \nsocioambientais. Adicionalmente, é necessária habilidade de sintetizar informações complexas em \nrelatórios e resumos, utilizando linguagem clara e acessível. É necessária a disponibilidade para \nviagens, habilidades para trabalhar com bancos de dados, revisão de textos, planilha eletrônica. Por \nfim, é necessária capacidade de trabalhar colaborativamente em equipes multidisciplinares, prontidão \npara lidar com mudanças de última hora e com a dinâmica de ambientes de trabalho que exigem \nadaptação constante, bem como habilidade de gerenciamento de prazos e atividades sob pressão.\n\n[Página 8]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \nProjeto GEF Terrestre \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \nPLANO DE TRABALHO – BOLSISTA \n \nNÍVEL BOLSA: \n \nApoio Científico – D \nVAGA: \n \n305-AC-D-\nCOCUC \nVALOR MENSAL \nDA BOLSA: \nR$ 3.250,00 \nVALOR TOTAL \nDA BOLSA: \nR$ 48.750,00 \nPRAZO DA BOLSA: \n \n15 meses \nPROJETO DE PESQUISA ASSOCIADO: Modernização da Gestão Ambiental em Unidades de \nConservação Federais: Integrando Capacitação, Tecnologia e Informação. Subprojeto 4.1.11. \nElaboração de propostas de criação de unidades de conservação. \n1. OBJETIVO \nO objetivo da bolsa é subsidiar o processo de criação de unidades de conservação junto à Coordenação \nde Criação de Unidades de Conservação (ICMBio/COCUC). As atividades previstas estão relacionadas \nao apoio para a realização de estudos técnicos necessários para embasar propostas a criação das \nseguintes Unidades de conservação nos biomas Pantanal, Caatinga e Pampa: FLONA Açu (ampliação); \nMONA Piató; REVIS Soldadinho do Araripe; PARNA Serra da Capivara (ampliação); REVIS Corredor das \nOnças; Arara Azul de Lear (categoria não definida); RESEX Brejos da Barra; PARNA Dunas do Médio São \nFrancisco; Carnaúba (categoria não definida); Serra do comissário (categoria não definida); PARNA \nUbajara (ampliação); APA Nascentes do Pampa ; PARNA Pau Ferro; PARNA Dunas Moveis de Cidreira; \nPampa-Quaraí (categoria não definida); REVIS Delta do Salobra; PARNA Serra da Bodoquena \n(ampliação); Fecho dos Morros – Amonguijá (categoria não definida) e Baixos do Paraguaizinho \n(categoria não definida). \n \n2. JUSTIFICATIVA \nO Instituto Chico Mendes de Conservação da Biodiversidade - Instituto Chico Mendes, tem \ndentre as suas finalidades executar ações de proposição de unidades de conservação com \nalguns compromissos internacionais, notadamente o Quadro Global de Biodiversidade \nKunming-Montreal (GBF, na sigla em inglês), de 2022, no qual os países signatários devem \nproteger pelo menos 30% de suas áreas terrestres, seus ambientes aquáticos continentais e \nda sua zona costeiro-marinha até 2030. Como política interna, o governo brasileiro definiu \ndiretrizes e planos que priorizam a criação e a ampliação de Unidades de Conservação. O \nICMBio trabalha um conjunto de propostas de criação de unidades de conservação que foram \npriorizadas na \"Oficina de Trabalho: Critérios e Priorização para a Criação de Unidades de \nConservação Federal\" realizada no início de 2024 a qual elencou um conjunto de propostas de \ncriação/ampliação de unidades de conservação federais para os períodos de 2024 a 2030.\n\n[Página 9]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \nProjeto GEF Terrestre \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \nForam priorizadas cerca de 60 propostas de criação para o biênio 2025/2026, sendo 19 delas \ndos biomas Pantanal, Caatinga e Pampa. \nO Projeto GEF Terrestre - Estratégias de conservação, restauração e manejo para a \nbiodiversidade da Caatinga, Pampa e Pantanal é um projeto do governo brasileiro, coordenado \npelo Ministério do Meio Ambiente (MMA), tendo como Agência implementadora o Banco \nInteramericano de Desenvolvimento – BID e como agência executora o Fundo Brasileiro para \na Biodiversidade – FUNBIO. O objetivo geral do Projeto GEF-Terrestre é aumentar a \nconservação na Caatinga, Pampa e Pantanal por meio da expansão do Sistema Nacional de \nUnidades de Conservação (SNUC) e da integração com outras estratégias de conservação: os \nPlanos de Ação Nacionais para espécies ameaçadas de extinção e a recuperação de áreas \ndegradadas, contribuindo assim para aumentar a viabilidade populacional de espécies \nameaçadas, evitar a emissão de carbono e aumentar a área de vegetação nativa sob práticas \nde manejo sustentável nos biomas Caatinga, Pampa e Pantanal. Para o pleno alcance deste \nobjetivo, o projeto será desenvolvido e implementado através de cinco componentes: (1) \nCriação de Unidades de Conservação; (2) Fortalecimento da gestão de Unidades de \nConservação e manejo do fogo; (3) Recuperação de áreas degradadas; (4) Avaliação do risco \nde extinção da fauna e da flora; e (5) Integração com comunidades locais. \nA DIMAN atua, dentro do Componente 1 do Projeto GEF Terrestre, com ações de criação de \nnovas Unidades de Conservação, no qual o produto 1.1 se refere à processos de \ncriação/ampliação com análises, consultas e documentos, e a atividade se dá por meio da \nrealização de estudos para criação/alteração de limites. \nDentro deste contexto, faz-se necessária a contratação de um bolsista de apoio técnico – \ncientífico 1 para auxiliar, no âmbito dos estudos ambientais, nas etapas analíticas e consultiva \ndo processo de criação das unidades de conservação: FLONA Açu (ampliação); MONA Piató; \nREVIS Soldadinho do Araripe; PARNA Serra da Capivara (ampliação); REVIS Corredor das \nOnças; Arara Azul de Lear (categoria não definida); RESEX Brejos da Barra; PARNA Dunas do \nMédio São Francisco; Carnaúba (categoria não definida); Serra do comissário (categoria não \ndefinida); PARNA Ubajara (ampliação); APA Nascentes do Pampa ; PARNA Pau Ferro; PARNA \nDunas Moveis de Cidreira; Pampa-Quaraí (categoria não definida); REVIS Delta do Salobra; \nPARNA Serra da Bodoquena (ampliação); Fecho dos Morros – Amonguijá (categoria não \ndefinida) e Baixos do Paraguaizinho (categoria não definida), conforme disposto na Portaria \nConjunta ICMBio/MMA Nº 1.145, de 02 de setembro de 2024.\n\n[Página 10]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \nProjeto GEF Terrestre \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \n3. ATIVIDADES \n• \nAuxiliar no levantamento de informações sobre uso e ocupação do solo, situação fundiária, dados \nsocioeconômicos e culturais, incluindo análise da população residente (posseiros, grileiros, \nmoradores de assentamento, comunidades tradicionais) e seus usos do território; \n• \nAuxiliar na identificação de áreas sob pressão, avaliando a pressão de desmatamento, pesca \nindustrial, e outras atividades de risco; \n• \nAuxiliar na identificação de ameaças diretas às populações, como violência, expulsões, ou outras \nformas de pressão; \n• \nAuxiliar nas análises de impacto econômico da criação da UC, identificando as implicações \neconômicas para as comunidades e regiões envolvidas, propondo mitigação de impactos negativos \ne considerando alternativas de geração de renda que promovam a conservação e o fortalecimento \nde uma economia verde e de base comunitária; \n• \nAuxiliar no levantamento e/ou proposição de soluções que permitam a coexistência de práticas \ntradicionais com as necessidades de conservação da UC; \n• \nApoiar visitas de campo para validar e complementar os dados secundários, garantindo uma \ncompreensão mais precisa das condições socioeconômicas e culturais; \n• \nAuxiliar na identificação de áreas de interesse e pontos críticos que necessitam de atenção especial \ndurante o planejamento das unidades de conservação; \n• \nAuxiliar na criação e implementação de metodologias e processos participativos que envolvam as \ncomunidades locais no desenvolvimento e criação das unidades de conservação; \n• \nAuxiliar na aplicação de protocolos de consulta com povos e comunidades tradicionais (consulta \nprévia livre e informada, garantindo que a consulta respeite os direitos e formas de organização \ndos povos tradicionais; \n• \nAuxiliar na consolidação, organização e análise de dados secundários e primários para a elaboração \nde estudos técnicos com uma linguagem acessível a diferentes públicos; \n• \nProduzir relatórios que resumam as informações de forma clara e objetiva; \n• \nAuxiliar na construção de resumos executivos preliminares, intermediários e finais para \napresentação e publicização, contendo os principais achados e recomendações sobre a criação das \nunidades de conservação; \n• \nAuxiliar na realização de visitas de campo complementares para coletar informações que possam \nser relevantes durante as consultas públicas, como percepções sobre uso do solo e impactos \nambientais. \n \n4. PRODUTOS \n• \nRelatórios de Visitas de campo; \n• \nPartes de estudos ambientais a serem definidas pelos pontos focais das propostas; \n• \nLevantamento de informações para os resumos executivos; \n• \nSíntese de Estudos; \n• \nSistematização de dados e informações em planilhas eletrônicas;\n\n[Página 11]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \nProjeto GEF Terrestre \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \n• \nMemórias de Reuniões. \n5. QUALIFICAÇÃO REQUERIDA \nGraduação em Ciências Ambientais, Geografia, Sociologia, Antropologia, Economia, Engenharia \nFlorestal, Gestão Ambiental ou áreas afins. É necessário que o(a) candidato(a) tenha experiência em \ntrabalho de campo relacionado a levantamentos socioeconômicos e culturais e habilidade de sintetizar \ninformações complexas em relatórios e estudos técnicos, utilizando linguagem clara e acessível. É \nnecessária a disponibilidade para viagens, conhecimento em análises espaciais (ArcGis, QGIS), bancos \nde dados socioeconômicos, revisão de textos, planilha eletrônica. Adicionalmente, é necessária \ncapacidade de trabalhar colaborativamente em equipes multidisciplinares, prontidão para lidar com \nmudanças de última hora e com a dinâmica de ambientes de trabalho que exigem adaptação \nconstante, bem como habilidade de gerenciamento de prazos e atividades sob pressão.\n\n[Página 12]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \nProjeto GEF Terrestre \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \nPLANO DE TRABALHO – BOLSISTA \n \nNÍVEL BOLSA: \n \nApoio Científico – D \nVAGA: \n \n304-AC-D-\nCOCUC \nVALOR MENSAL \nDA BOLSA: \nR$ 3.250,00 \nVALOR TOTAL \nDA BOLSA: \nR$ 48.750,00 \nPRAZO DA BOLSA: \n \n15 meses \nPROJETO DE PESQUISA ASSOCIADO: Modernização da Gestão Ambiental em Unidades de \nConservação Federais: Integrando Capacitação, Tecnologia e Informação. Subprojeto 4.1.11. \nElaboração de propostas de criação de unidades de conservação. \n1. OBJETIVO \nO objetivo da bolsa é subsidiar o processo de criação de unidades de conservação junto à Coordenação \nde Criação de Unidades de Conservação (ICMBio/COCUC). As atividades previstas estão relacionadas \nao apoio para a realização de estudos técnicos necessários para embasar propostas a criação das \nseguintes Unidades de conservação nos biomas Pantanal, Caatinga e Pampa: FLONA Açu (ampliação); \nMONA Piató; REVIS Soldadinho do Araripe; PARNA Serra da Capivara (ampliação); REVIS Corredor das \nOnças; Arara Azul de Lear (categoria não definida); RESEX Brejos da Barra; PARNA Dunas do Médio São \nFrancisco; Carnaúba (categoria não definida); Serra do comissário (categoria não definida); PARNA \nUbajara (ampliação); APA Nascentes do Pampa ; PARNA Pau Ferro; PARNA Dunas Moveis de Cidreira; \nPampa-Quaraí (categoria não definida); REVIS Delta do Salobra; PARNA Serra da Bodoquena \n(ampliação); Fecho dos Morros – Amonguijá (categoria não definida) e Baixos do Paraguaizinho \n(categoria não definida). \n \n2. JUSTIFICATIVA \nO Instituto Chico Mendes de Conservação da Biodiversidade - Instituto Chico Mendes, tem \ndentre as suas finalidades executar ações de proposição de unidades de conservação com \nalguns compromissos internacionais, notadamente o Quadro Global de Biodiversidade \nKunming-Montreal (GBF, na sigla em inglês), de 2022, no qual os países signatários devem \nproteger pelo menos 30% de suas áreas terrestres, seus ambientes aquáticos continentais e \nda sua zona costeiro-marinha até 2030. Como política interna, o governo brasileiro definiu \ndiretrizes e planos que priorizam a criação e a ampliação de Unidades de Conservação. O \nICMBio trabalha um conjunto de propostas de criação de unidades de conservação que foram \npriorizadas na \"Oficina de Trabalho: Critérios e Priorização para a Criação de Unidades de \nConservação Federal\" realizada no início de 2024 a qual elencou um conjunto de propostas de \ncriação/ampliação de unidades de conservação federais para os períodos de 2024 a 2030.\n\n[Página 13]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \nProjeto GEF Terrestre \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \nForam priorizadas cerca de 60 propostas de criação para o biênio 2025/2026, sendo 19 delas \ndos biomas Pantanal, Caatinga e Pampa. \nO Projeto GEF Terrestre - Estratégias de conservação, restauração e manejo para a \nbiodiversidade da Caatinga, Pampa e Pantanal é um projeto do governo brasileiro, coordenado \npelo Ministério do Meio Ambiente (MMA), tendo como Agência implementadora o Banco \nInteramericano de Desenvolvimento – BID e como agência executora o Fundo Brasileiro para \na Biodiversidade – FUNBIO. O objetivo geral do Projeto GEF-Terrestre é aumentar a \nconservação na Caatinga, Pampa e Pantanal por meio da expansão do Sistema Nacional de \nUnidades de Conservação (SNUC) e da integração com outras estratégias de conservação: os \nPlanos de Ação Nacionais para espécies ameaçadas de extinção e a recuperação de áreas \ndegradadas, contribuindo assim para aumentar a viabilidade populacional de espécies \nameaçadas, evitar a emissão de carbono e aumentar a área de vegetação nativa sob práticas \nde manejo sustentável nos biomas Caatinga, Pampa e Pantanal. Para o pleno alcance deste \nobjetivo, o projeto será desenvolvido e implementado através de cinco componentes: (1) \nCriação de Unidades de Conservação; (2) Fortalecimento da gestão de Unidades de \nConservação e manejo do fogo; (3) Recuperação de áreas degradadas; (4) Avaliação do risco \nde extinção da fauna e da flora; e (5) Integração com comunidades locais. \nA DIMAN atua, dentro do Componente 1 do Projeto GEF Terrestre, com ações de criação de \nnovas Unidades de Conservação, no qual o produto 1.1 se refere à processos de \ncriação/ampliação com análises, consultas e documentos, e a atividade se dá por meio da \nrealização de estudos para criação/alteração de limites. \nDentro deste contexto, faz-se necessária a contratação de um bolsista de apoio técnico – \ncientífico 1 para auxiliar, no âmbito dos estudos ambientais, nas etapas analíticas e consultiva \ndo processo de criação das unidades de conservação: FLONA Açu (ampliação); MONA Piató; \nREVIS Soldadinho do Araripe; PARNA Serra da Capivara (ampliação); REVIS Corredor das \nOnças; Arara Azul de Lear (categoria não definida); RESEX Brejos da Barra; PARNA Dunas do \nMédio São Francisco; Carnaúba (categoria não definida); Serra do comissário (categoria não \ndefinida); PARNA Ubajara (ampliação); APA Nascentes do Pampa ; PARNA Pau Ferro; PARNA \nDunas Moveis de Cidreira; Pampa-Quaraí (categoria não definida); REVIS Delta do Salobra; \nPARNA Serra da Bodoquena (ampliação); Fecho dos Morros – Amonguijá (categoria não \ndefinida) e Baixos do Paraguaizinho (categoria não definida), conforme disposto na Portaria \nConjunta ICMBio/MMA Nº 1.145, de 02 de setembro de 2024.\n\n[Página 14]\nMINISTÉRIO DO MEIO AMBIENTE \nINSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE \n \nProjeto GEF Terrestre \n \n \n \n \n \n \nSERVIÇO PÚBLICO FEDERAL \n3. ATIVIDADES \n• \nAuxiliar na coleta e compilação de dados secundários sobre características físicas e ambientais do \nterritório; \n• \nAuxiliar no mapeamento de diferentes tipos de habitats e suas condições ambientais; \n• \nAuxiliar na avaliação da qualidade da água, solo e ar da área analisada, a partir de dados \nsecundários; \n• \nAuxiliar na identificação e classificação dos serviços ecossistêmicos presentes na região; \n• \nApoiar atividadesem campo para validar e complementar os dados secundários, garantindo uma \ncompreensão mais precisa das condições físicas e ambientais; \n• \nAuxiliar na identificação de áreas de interesse e pontos críticos que necessitam de atenção especial \ndurante o planejamento de criação das unidades de conservação; \n• \nAuxiliar na organização e análise dos dados secundários e primários para a elaboração de estudos \ntécnicos com uma linguagem acessível a diferentes públicos; \n• \nAuxiliar na produção de relatórios que resumam as informações de forma clara e objetiva; \n• \nAuxiliar na criação de síntese de estudos, resumos executivos preliminares, intermediários e finais \npara apresentação e publicização, contendo os principais achados e recomendações sobre a \ncriação das unidades de conservação; \n• \nApoiar na realização de visitas de campo\n...[truncado para limite de contexto JSON]"
+}

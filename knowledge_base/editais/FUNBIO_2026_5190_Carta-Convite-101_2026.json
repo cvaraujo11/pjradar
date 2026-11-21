@@ -1,0 +1,422 @@
+{
+  "id": 5190,
+  "entity": "FUNBIO",
+  "year": "2026",
+  "axis": "AMBIENTAL_CAATINGA",
+  "modality": "PJ",
+  "status_window": "RECENTE_2026",
+  "score": 66.9,
+  "title": "Carta-Convite-101_2026.zip",
+  "filename": "Carta-Convite-101_2026.zip",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNBIO/2026/Carta-Convite-101_2026.zip",
+  "source_url": "",
+  "parser_engine": "zip+pymupdf+docx+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:53",
+  "contained_files": [
+    "_Carta Convite 101_2026.pdf",
+    "Anexo I - Especificação 2025.1028.00105-9.pdf",
+    "Anexo I.1 Plano de Manejo PARNA Furna Feia.pdf",
+    "Anexo I.2 - Instrução Normativa ICMBio.pdf",
+    "Anexo I.3 - Roteiro Metodológico ICMBio.pdf",
+    "Anexo I-4 - Link com os Projetos.docx",
+    "Anexo II - Modelo da qualificação da proponente.docx",
+    "Anexo III - Modelo da qualificação da equipe técnica.docx",
+    "Anexo IV - Ficha de Cadastro.docx",
+    "Anexo V - Termo de compromisso_subcontratação.docx"
+  ],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "31/07/2026",
+    "all_dates_mentioned": [
+      "13/08/2026",
+      "23/07/2026",
+      "28/07/2026",
+      "31/07/2026"
+    ]
+  },
+  "sections": {
+    "objeto": "1. OBJETO \n \nO presente convite tem o objetivo a contratação de empresa especializada em confecção e \ninstalação de infraestrutura de apoio à visitação no Parque Nacional de Furna Feia, mais \nespecificamente da FASE 1 – TRECHOS 3 e 4 na caverna Furna Feia, localizada no município de \nBaraúna – RN. A infraestrutura será constituída por passarelas e escadas de aço INOX AISI 304 \ninternamente à caverna e de madeira para áreas de entrada. \nAs passarelas e escadas terão seus apoios sobre rochas existentes, através de chumbadores \nmecânicos. Para as regiões onde o afloramento de rocha não seja alcançado será executado \napoios em blocos e bases de concreto armado moldado in-loco.\n\n[Página 2]\npág. 2 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro/RJ CEP: 2",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "habilitação, falta no todo ou parte de seu conteúdo \nou registro de irregularidades nas Certidões que impeçam a participação do proponente neste \nprocesso poderá acarretar na desclassificação da proposta para esta Tomada de Preço Ampla. \nOs proponentes que não inserirem seus documentos exclusivamente em campos próprios \nda Plataforma, terão suas propostas desclassificadas. \n \n7.1. Documentação Jurídica: \n \n• Contrato Social/Estatuto vigente; \n• Ata de eleição dos representantes legais; \n• Cópia da identidade, CPF e comprovante de residência dos representantes legais; \n• Prova de inscrição no CNPJ (que deve comprovar atuação no ramo do objeto desta Carta \nConvite); \n• Prova de Regularidade Fiscal perante à Secretaria da Receita Federal e a Procuradoria Geral da \nFazenda Nacional; \n• Prova de Regularidade Fiscal perante o município de sua sede; \n• Certidão de falências e recuperação judicial emitida pelo TJ do estado sede da empresa; \n• Certificado de regularidade perante o FGTS; \n• Certidão Negativa de Débitos Trabalhistas – CNDT; \n• Balanço Patrimonial completo dos 03 (três) últimos anos; \n• Demonstração do Resultado do Exercício do último exercício social, já exigíveis e apresentados \nna forma da lei, na falta deste, comprovação de capital social integralizado de pelo menos 10% \n(dez por cento) do valor total do fornecimento, devendo estar assinado pelo Contador e/ou \nrepresentante legal da Entidade – Validade anual; \n• Declaração assinada pelo representante legal da empresa/instituição, de que os profissionais \nindicados em suas propostas, se comprometem com a execução dos serviços até o final do \nmesmo. Em caso de necessidade de substituição por motivos de força maior, durante o período \nde execução do contrato, a empresa / instituição se compromete a propor a substituição por \noutro profissional com qualificação igual ou superior ao substituído.",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Documento",
+          "Anexo"
+        ],
+        [
+          "Especificação Técnica nº 2025.1028.00105-9",
+          "Anexo I"
+        ],
+        [
+          "Plano de Manejo PARNA Furna Feia",
+          "Anexo I-1"
+        ],
+        [
+          "Instrução Normativa ICMBio",
+          "Anexo I-2"
+        ],
+        [
+          "Roteiro Metodológico ICMBio",
+          "Anexo I-3"
+        ],
+        [
+          "Link com os Projetos",
+          "Anexo I-4"
+        ],
+        [
+          "Modelo da qualificação da proponente",
+          "Anexo II"
+        ],
+        [
+          "Modelo da qualificação da equipe técnica",
+          "Anexo III"
+        ],
+        [
+          "Ficha de Cadastro",
+          "Anexo IV"
+        ],
+        [
+          "Termo de compromisso_subcontratação",
+          "Anexo V"
+        ]
+      ],
+      "inner_file": "_Carta Convite 101_2026.pdf"
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "Data da visita técnica: 28/07/2026"
+        ],
+        [
+          "Horário: 07h15min"
+        ],
+        [
+          "Endereço (local da visita): Caverna da Furna Feia (Baraúna/RN), localizada no interior do"
+        ],
+        [
+          "Parque Nacional da Furna Feia."
+        ],
+        [
+          "Ponto de encontro (endereço/referência): sede administrativa do NGI ICMBio Mossoró (Av."
+        ],
+        [
+          "Dr. Almir De Almeida Castro, 400 - Centro, Mossoró - RN, 59600-010)"
+        ],
+        [
+          "Link de localização do endereço do ponto de encontro:"
+        ],
+        [
+          "https://maps.app.goo.gl/N6mGZ9epYHPde7qK8"
+        ]
+      ],
+      "inner_file": "_Carta Convite 101_2026.pdf"
+    },
+    {
+      "inner_file": "Anexo IV - Ficha de Cadastro.docx",
+      "rows": [
+        [
+          "Dados Gerais"
+        ],
+        [
+          "Nome/Razão Social:"
+        ],
+        [
+          "Atividade:"
+        ],
+        [
+          "CNPJ/CPF:"
+        ],
+        [
+          "Insc. Municipal:",
+          "",
+          "Insc. Estadual:"
+        ],
+        [
+          "Endereço: Bairro: Município:",
+          ""
+        ],
+        [
+          "CEP:",
+          "",
+          "Estado:",
+          ""
+        ],
+        [
+          "Telefone:",
+          "Fax:"
+        ],
+        [
+          "Email:",
+          "Website"
+        ],
+        [
+          "Contato:"
+        ],
+        [
+          "Representante Legal"
+        ],
+        [
+          "Nome:",
+          ""
+        ],
+        [
+          "Identidade:",
+          "",
+          "CPF:",
+          ""
+        ],
+        [
+          "Cargo:",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Dados Bancários"
+        ],
+        [
+          "Banco:",
+          "",
+          "Cód. do Banco:",
+          ""
+        ],
+        [
+          "Nome da Agência:",
+          "",
+          "Cód. Da Agência:",
+          ""
+        ],
+        [
+          "Endereço:",
+          ""
+        ],
+        [
+          "Cidade:",
+          "",
+          "Estado:",
+          ""
+        ],
+        [
+          "Nº da conta:",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo IV - Ficha de Cadastro.docx",
+      "rows": [
+        [
+          "Imposto",
+          "Aliquota",
+          "Código da Receita"
+        ],
+        [
+          "IRRF",
+          "",
+          ""
+        ],
+        [
+          "CSLL",
+          "",
+          ""
+        ],
+        [
+          "Cofins",
+          "",
+          ""
+        ],
+        [
+          "PIS",
+          "",
+          ""
+        ],
+        [
+          "INSS",
+          "",
+          ""
+        ],
+        [
+          "ISS",
+          "",
+          ""
+        ],
+        [
+          "Pis/Cofins/Csll (CSRF)",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo V - Termo de compromisso_subcontratação.docx",
+      "rows": [
+        [
+          "#",
+          "Empresa a ser subcontratada",
+          "CNPJ/ CPF",
+          "Atividade a ser subcontratada",
+          "% do valor da proposta a ser subcontratado",
+          "Item ou produto relacionado"
+        ],
+        [
+          "1",
+          "XXX",
+          "XX",
+          "XXX",
+          "X%",
+          "XXX"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo II - Modelo da qualificação da proponente.docx",
+      "rows": [
+        [
+          "Período do Serviço/Contrato (data de início – mês e ano - e data final – mês e ano)",
+          "Nome do serviço/contrato/Projeto e breve descrição",
+          "Nome e telefone do contato para verificação da informação",
+          "Nome do contratante",
+          "Região de atuação",
+          "Principais Produtos Entregues"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo II - Modelo da qualificação da proponente.docx",
+      "rows": [
+        [
+          "Período do Serviço/Contrato (data de início e data final)",
+          "Nome do serviço/contrato/Projeto e breve descrição",
+          "Nome e telefone do contato para verificação da informação",
+          "Nome do contratante",
+          "Região de atuação",
+          "Principais Produtos Entregues"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo II - Modelo da qualificação da proponente.docx",
+      "rows": [
+        [
+          "Período do Serviço/Contrato (data de início e data final)",
+          "Nome do serviço/contrato/Projeto e breve descrição",
+          "Nome e telefone do contato para verificação da informação",
+          "Nome do contratante",
+          "Região de atuação",
+          "Principais Produtos Entregues"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo III - Modelo da qualificação da equipe técnica.docx",
+      "rows": [
+        [
+          "Cargo",
+          ""
+        ],
+        [
+          "Nome",
+          ""
+        ],
+        [
+          "Data de Nascimento",
+          ""
+        ],
+        [
+          "Endereço residencial",
+          ""
+        ],
+        [
+          "Telefone fixo com DDD",
+          ""
+        ],
+        [
+          "Celular com DDD",
+          ""
+        ],
+        [
+          "E-mails",
+          ""
+        ],
+        [
+          "nº cédula identidade, órgão expedidor e data de expedição",
+          ""
+        ],
+        [
+          "CPF",
+          ""
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo III - Modelo da qualificação da equipe técnica.docx",
+      "rows": [
+        [
+          "Instituição",
+          ""
+        ],
+        [
+          "Nome do curso",
+          ""
+        ],
+        [
+          "Título (informando a linha de atuação de monografia, especialização, mestrado ou doutorado)",
+          ""
+        ],
+        [
+          "Data de graduação",
+          ""
+        ],
+        [
+          "(acrescente linhas em acordo à sua formação)",
+          ""
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo III - Modelo da qualificação da equipe técnica.docx",
+      "rows": [
+        [
+          "Nome do Projeto / Contrato / Serviço: Período: início (mês/ano) / fim (mês /ano) Cliente: Breve descrição objetiva do projeto / contrato / serviço: Atividades realizadas: Produtos entregues: Contato com telefone para verificação:"
+        ],
+        [
+          "(acrescente linhas em acordo à sua experiência)"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo III - Modelo da qualificação da equipe técnica.docx",
+      "rows": [
+        [
+          "Nome do Projeto / Contrato / Serviço: Período: início (mês/ano) / fim (mês /ano) Cliente: Breve descrição objetiva do projeto / contrato / serviço: Atividades realizadas: Produtos entregues: Contato com telefone para verificação:"
+        ],
+        [
+          "(acrescente linhas em acordo à sua experiência)"
+        ]
+      ]
+    },
+    {
+      "inner_file": "Anexo III - Modelo da qualificação da equipe técnica.docx",
+      "rows": [
+        [
+          "(acrescente linhas se necessário)"
+        ]
+      ]
+    }
+  ],
+  "full_text": "=== ARQUIVO INTERNO: _Carta Convite 101_2026.pdf ===\n[Página 1]\npág. 1 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro/RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte, Qd 04 – Pétala A – Sl 401 - Ed. Centro Empresarial Varig Brasília – DF CEP: 70.714-900 \n \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \nCarta-Convite nº 101/2026 \nRio de Janeiro, 03 de julho de 2026 \nReferência: GEF Terrestre \nAssunto: Contratação de serviços pessoa jurídica especializada para a confecção e instalação de \nestruturas de apoio à visitação na Caverna Furna Feia do Parque Nacional da Furna Feia \nlocalizada no município de Baraúna/RN, no âmbito do Projeto GEF Terrestre. \n \nPrezados Senhores, \n \nO Parque Nacional da Furna Feia – PARNA Furna Feia, é uma unidade de conservação federal \ncriada em 2012, com o objetivo de preservar a biodiversidade associada ao Bioma Caatinga e o \ncomplexo espeleológico da Furna Feia, composto por mais de 200 cavernas. Esse Parque possui \npouca infraestrutura para a gestão, não dispondo de sede própria no interior da unidade de \nconservação. A estruturação e inauguração da caverna Furna Nova, primeiro atrativo turístico \ndestinado ao uso público geral no PARNA da Furna Feia, ocorreu somente em 2025 e, desde \nentão, a caverna Furna Nova recebeu mais de 2000 visitantes em seus primeiros 8 meses de \nabertura. \nO PARNA Furna Feia é uma das unidades de conservação beneficiadas com os recursos do \nPrograma GEF Terrestre, e a confecção e instalação das estruturas de apoio à visitação na \nCaverna da Furna Feia é uma das atividades previstas para POA 2023-2027. \nO Projeto Estratégias de conservação, restauração e manejo para a biodiversidade da \nCaatinga, Pampa e Pantanal - GEF Terrestre é coordenado pelo Ministério do Meio Ambiente \n(MMA), e tem o Fundo Brasileiro para a Biodiversidade (FUNBIO) como agência executora. \nO Funbio - Fundo Brasileiro para a Biodiversidade é a instituição responsável pela gestão dos \nrecursos financeiros do GEF Terrestre e realiza as aquisições e contratações para as Unidades \nde Conservação (UCs). \nNesse contexto, o Funbio convida empresas interessadas a apresentarem suas propostas \npara prestação de serviços conforme a seguir. \n \n1. OBJETO \n \nO presente convite tem o objetivo a contratação de empresa especializada em confecção e \ninstalação de infraestrutura de apoio à visitação no Parque Nacional de Furna Feia, mais \nespecificamente da FASE 1 – TRECHOS 3 e 4 na caverna Furna Feia, localizada no município de \nBaraúna – RN. A infraestrutura será constituída por passarelas e escadas de aço INOX AISI 304 \ninternamente à caverna e de madeira para áreas de entrada. \nAs passarelas e escadas terão seus apoios sobre rochas existentes, através de chumbadores \nmecânicos. Para as regiões onde o afloramento de rocha não seja alcançado será executado \napoios em blocos e bases de concreto armado moldado in-loco.\n\n[Página 2]\npág. 2 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro/RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte, Qd 04 – Pétala A – Sl 401 - Ed. Centro Empresarial Varig Brasília – DF CEP: 70.714-900 \n \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \n2. DOCUMENTAÇÃO QUE DISPONIBILIZAMOS \n \nDocumento \nAnexo \nEspecificação Técnica nº 2025.1028.00105-9 \nAnexo I \nPlano de Manejo PARNA Furna Feia \nAnexo I-1 \nInstrução Normativa ICMBio \nAnexo I-2 \nRoteiro Metodológico ICMBio \nAnexo I-3 \nLink com os Projetos \nAnexo I-4 \nModelo da qualificação da proponente \nAnexo II \nModelo da qualificação da equipe técnica \nAnexo III \nFicha de Cadastro \nAnexo IV \nTermo de compromisso_subcontratação \nAnexo V \n \nNa Plataforma de Compras do Funbio este documento e os anexos relacionados acima estarão \ndisponíveis dentro da linha do item, no campo “Anexos do item da cotação”. \n \n3. FORMA DE APRESENTAÇÃO DA PROPOSTA \n \n \nA proposta e os seus documentos de habilitação técnica deverão ser entregues \nexclusivamente em meio eletrônico na plataforma de compras do Funbio, no endereço \neletrônico: https://compras.cerebro.org.br/Default.aspx. \n \n3.1. Por empresas NÃO cadastradas na Plataforma de Compras do Funbio \n \n \nA empresa que desejar participar do processo e ainda não for cadastrada na Plataforma de \nCompras deverá, primeiramente, cadastrar-se, clicando em “Cadastre-se no Sistema” ou \natravés do link: \nhttps://compras.cerebro.org.br/Empresa/CadastroExterno/ApresentacaoCadastro \n \nAo cadastrar a empresa interessada na plataforma, o participante deverá incluir os \ndocumentos Contrato Social e Cartão CNPJ no campo próprio da Plataforma em seu cadastro, \nidentificado como “DOCUMENTOS”. Os carregamentos/uploads dos arquivos são feitos no \ncampo “Associar documentos”. A empresa também deve se cadastrar na categoria de produtos \nidentificada como “INSTALAÇÕES E INFRA - OBRAS E MANUTENÇÃO”. \n \nApós realizar o cadastro, encaminhar e-mail para tatiane.rodrigues@funbio.org.br, com \ncópia para obras@funbio.org.br informando a realização do mesmo para que haja a \nhomologação e direcionamento para a contratação referente ao objeto deste Convite.\n\n[Página 3]\npág. 3 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro/RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte, Qd 04 – Pétala A – Sl 401 - Ed. Centro Empresarial Varig Brasília – DF CEP: 70.714-900 \n \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \n3.2. Por empresas cadastradas na Plataforma de Compras do Funbio \n \n \nCaso a empresa já esteja cadastrada na Plataforma de Compras, a mesma terá acesso à \nnegociação imediatamente após publicação no portal. Caso isto não ocorra, basta atualizar as \ninformações cadastrando a categoria de produtos identificada como “INSTALAÇÕES E INFRA - \nOBRAS E MANUTENÇÃO”. Após realizar esta atualização de cadastro é necessário encaminhar \ne-mail para o endereço tatiane.rodrigues@funbio.org.br, com cópia para obras@funbio.org.br \npara que o Funbio possa fazer seu direcionamento e acesso à negociação referente ao objeto \ndesta Carta-Convite. \n \nNOTA IMPORTANTE: A exigência dos documentos jurídicos será feita apenas ao fornecedor que \napresentar a Proposta com o Menor Preço Global para a contratação. \n \n3.3. Identificação da Negociação na Plataforma de Compras \n \n \nA contratação deste serviço estará identificada na Plataforma de Compras conforme abaixo: \nProcesso: 0124-05/26 Contratação de Serviço PJ - Confecção e instalação de estruturas de \napoio à visitação na Caverna Furna Feia do Parque Nacional da Furna Feia/RN - GEF Terrestre. \n \nNOTA IMPORTANTE: Favor inserir no campo “Observação” da proposta na plataforma de \ncompras o seguinte texto: “Contratação de pessoa jurídica especializada para a confecção e \ninstalação de estruturas de apoio a visitação na Caverna Furna Feia no interior do PARNA \nFurna Feia.” \n \nOs proponentes terão login de identificação e senhas de acesso exclusivos. \nSugerimos que o acesso seja realizado através dos navegadores Google Chrome ou Edge. \n \nA negociação na plataforma será do tipo fechada, ou seja, propostas financeiras, prazos de \nentrega, condições e demais anexos informados pelos proponentes permanecerão inacessíveis \npara a contratante até o ato de abertura de propostas. \n \nO valor total da proposta deve ser apresentado em reais (R$) e incluir os custos com equipe, \nencargos sociais, EPIs, veículos, combustível, hospedagem, deslocamentos, viagens, \nalimentação, materiais, ferramentas e equipamentos de campo, equipamentos de escritório, \nmateriais de uso e consumo, instalações, benefícios, despesas indiretas, inclusive custos com \nseguros de vida e acidentário e emissão das Anotações de Responsabilidades Técnicas (ART’s) \njunto ao CREA com o nome da empresa contratada e do engenheiro responsável, além de \ndemais impostos e taxas, dentre outros. \n \nPropostas enviadas por e-mail, entregues em envelopes físicos ou fora do prazo para \napresentação serão desclassificadas.\n\n[Página 4]\npág. 4 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro/RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte, Qd 04 – Pétala A – Sl 401 - Ed. Centro Empresarial Varig Brasília – DF CEP: 70.714-900 \n \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \n4. VISITA TÉCNICA OBRIGATÓRIA \n \nUma visita técnica será realizada no dia 28/07/2026, sendo obrigatória a presença das \nempresas participantes para esclarecimentos gerais sobre o serviço, reconhecimento do local e \nlogística, dentre outros. \n \nData da visita técnica: 28/07/2026 \nHorário: 07h15min \nEndereço (local da visita): Caverna da Furna Feia (Baraúna/RN), localizada no interior do \nParque Nacional da Furna Feia. \nPonto de encontro (endereço/referência): sede administrativa do NGI ICMBio Mossoró (Av. \nDr. Almir De Almeida Castro, 400 - Centro, Mossoró - RN, 59600-010) \nLink de localização do endereço do ponto de encontro: \nhttps://maps.app.goo.gl/N6mGZ9epYHPde7qK8 \nObservações: \n• No interior do Parque Nacional da Furna Feia as estradas são de chão batido, então, se \npossível, recomendamos que realizem a visita técnica em veículos 4x4, pois existem áreas com \nburacos e também, a depender das chuvas nos dias que antecedem as visitas, existe a \npossibilidade de atolamento. \n• Sobre as vestimentas, indicamos o uso de calçado com solado antiderrapante, de calça \ncomprida e blusas de manga comprida, bem como levar mochila com recipiente com água \npotável, repelente e protetor solar. As equipes também devem utilizar capacetes \n(preferencialmente sem aba, com três pontos de fixação e fivela que assegure o fechamento) \ncom lanternas, que serão fornecidos pelo parque mediante o aviso prévio da quantidade de \npessoas que participarão da visita. \n• A visita é obrigatória nesta data e horário. \n \nFavor enviar confirmação de presença na visita até a data de 23/07/2026 para os e-mails: \ntatiane.rodrigues@funbio.org.br, com cópia para obras@funbio.org.br. \n \nTodas as despesas e deslocamentos necessários à realização da visita estarão a cargo das \nempresas. \n \n5. PRAZO PARA APRESENTAÇÃO DA PROPOSTA \n \n5.1. Do limite para apresentação de propostas: 13/08/2026 – às 18h (horário de Brasília). \n5.2. De validade da proposta: 75 (setenta e cinco) dias. \n5.3. As propostas e documentações dos participantes manter-se-ão invioladas no portal eletrônico \naté que a Comissão de Avaliação de Proposta realize a reunião de abertura das mesmas.\n\n[Página 5]\npág. 5 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro/RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte, Qd 04 – Pétala A – Sl 401 - Ed. Centro Empresarial Varig Brasília – DF CEP: 70.714-900 \n \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \nO FUNBIO reserva-se o direito de prorrogar o prazo para apresentação das propostas, a \nqualquer tempo antes da conclusão do processo, sempre que tal medida se fizer necessária, \nconforme previsto em seus procedimentos internos. \nEventual prorrogação será devidamente comunicada a todos os participantes por meio dos \ncanais oficiais do processo, não implicando em qualquer prejuízo à isonomia, transparência ou \ncondições de participação. \n \nNOTA IMPORTANTE: O acolhimento de propostas dos participantes será interrompido \nconforme data e horário do item 5.1. \n \n6. PEDIDOS DE ESCLARECIMENTOS COMPLEMENTARES \n \n6.1. Os pedidos de esclarecimentos referentes à esta solicitação poderão ser enviados até \n31/07/2026 \npara \nos \ne-mails \ntatiane.rodrigues@funbio.org.br, \ncom \ncópia \npara \nobras@funbio.org.br \n \n6.2. O Funbio prestará os esclarecimentos em até 05 (cinco) dias úteis, disponibilizando-os no \nendereço eletrônico www.funbio.org.br, sem identificar sua origem, cabendo aos potenciais \nproponentes acessá-lo para obtê-los. \n \n \n7. DOCUMENTOS DE QUALIFICAÇÃO DA PROPOSTA COM O MENOR PREÇO GLOBAL \n \nOs documentos de qualificação jurídica seguintes deverão ser submetidos na plataforma de \ncompras apenas pelo proponente que apresentar a Proposta com o Menor Preço Global para \nContratação, o qual será informado após análise das propostas. \nCaso os documentos de qualificação não sejam apresentados conforme prazo estabelecido \nno Item 8, o proponente será desclassificado e o Funbio seguirá para análise e validação dos \ndocumentos da 2ª colocada e assim sucessivamente até que esgote a viabilidade de \nclassificação. \nOs documentos de qualificação seguintes serão solicitados via plataforma de compras à \nempresa que apresentar o Menor Preço Global, em conformidade com o Item 11 desta Carta- \nconvite. O fornecedor deverá acessar seu cadastro e incluir as documentações. \nOs documentos deverão ser submetidos na plataforma de compras pela empresa vencedora, \napós solicitado, em até 03 (três) dias úteis, em conformidade com o Item 7.1 desta Carta \nConvite.\n\n[Página 6]\npág. 6 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro/RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte, Qd 04 – Pétala A – Sl 401 - Ed. Centro Empresarial Varig Brasília – DF CEP: 70.714-900 \n \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \nNOTA IMPORTANTE: Em caso da ausência de algum documento de qualificação, deverá ser \nencaminhada justificativa que será submetida à Assessoria Jurídica do Funbio para parecer, pois \na não apresentação da documentação de habilitação, falta no todo ou parte de seu conteúdo \nou registro de irregularidades nas Certidões que impeçam a participação do proponente neste \nprocesso poderá acarretar na desclassificação da proposta para esta Tomada de Preço Ampla. \nOs proponentes que não inserirem seus documentos exclusivamente em campos próprios \nda Plataforma, terão suas propostas desclassificadas. \n \n7.1. Documentação Jurídica: \n \n• Contrato Social/Estatuto vigente; \n• Ata de eleição dos representantes legais; \n• Cópia da identidade, CPF e comprovante de residência dos representantes legais; \n• Prova de inscrição no CNPJ (que deve comprovar atuação no ramo do objeto desta Carta \nConvite); \n• Prova de Regularidade Fiscal perante à Secretaria da Receita Federal e a Procuradoria Geral da \nFazenda Nacional; \n• Prova de Regularidade Fiscal perante o município de sua sede; \n• Certidão de falências e recuperação judicial emitida pelo TJ do estado sede da empresa; \n• Certificado de regularidade perante o FGTS; \n• Certidão Negativa de Débitos Trabalhistas – CNDT; \n• Balanço Patrimonial completo dos 03 (três) últimos anos; \n• Demonstração do Resultado do Exercício do último exercício social, já exigíveis e apresentados \nna forma da lei, na falta deste, comprovação de capital social integralizado de pelo menos 10% \n(dez por cento) do valor total do fornecimento, devendo estar assinado pelo Contador e/ou \nrepresentante legal da Entidade – Validade anual; \n• Declaração assinada pelo representante legal da empresa/instituição, de que os profissionais \nindicados em suas propostas, se comprometem com a execução dos serviços até o final do \nmesmo. Em caso de necessidade de substituição por motivos de força maior, durante o período \nde execução do contrato, a empresa / instituição se compromete a propor a substituição por \noutro profissional com qualificação igual ou superior ao substituído. \n \n \n8. PRAZO PARA APRESENTAÇÃO DOS DOCUMENTOS DE QUALIFICAÇÃO \n \nApós definição da proposta com o Menor Preço Global, os Documentos de Qualificação \njurídica informados no Item 7.1 deverão ser submetidos pelo participante através da plataforma \nde compras, no campo próprio do cadastro de sua empresa, identificado como\n\n[Página 7]\npág. 7 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro/RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte, Qd 04 – Pétala A – Sl 401 - Ed. Centro Empresarial Varig Brasília – DF CEP: 70.714-900 \n \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \n“DOCUMENTOS”. Os carregamentos/uploads dos arquivos deverão ser feitos no campo \n“Associar documentos”. \nO Funbio solicitará através da plataforma de compras e liberará o acesso ao vencedor para \nque realize a inclusão dos Documentos de Qualificação. \nA inclusão deverá ser feita pelo participante em até 03 (três) dias úteis, após solicitação do \nFunbio. \nNOTA IMPORTANTE: Em caso da ausência de algum documento de qualificação, deverá ser \nencaminhada justificativa que será submetida à Assessoria Jurídica do Funbio para parecer, pois \na não apresentação da documentação de habilitação, falta no todo ou parte de seu conteúdo \nou registro de irregularidades nas Certidões que impeçam a participação do proponente neste \nprocesso poderá acarretar na desclassificação da proposta para esta Tomada de Preço Ampla. \n \nOs proponentes que não inserirem seus documentos exclusivamente em campos próprios \nda Plataforma, terão suas propostas desclassificadas. \n \n9. CONTEÚDO DA PROPOSTA: \n \nO conteúdo da proposta deverá ser anexado dentro do item, no campo “Anexo(s) da \nproposta”. \n \nObs.: Não há limite para o número de arquivos a serem anexados, desde que cada um deles \nesteja limitado ao tamanho máximo de 50mb. Também não há restrição de tipo de arquivo. \n \nO conteúdo da proposta deverá seguir o roteiro abaixo: \n \na) Carta de apresentação da proposta assinada pelo representante legal da empresa, endereçada \nao Funbio, referenciando à Carta Convite nº 101/2026. A carta de apresentação deve descrever: \n(i) \no objeto da Proposta com o de acordo específico para a totalidade do escopo e obrigações de \nfornecimento, de acordo com descrito nos anexos e neste convite; \n(ii) \no valor total, incluindo todos e quaisquer impostos e taxas; \n(iii) \nprazo de validade da proposta 75 (setenta e cinco) dias, a contar da data de inserção na \nplataforma de compras. \n \nb) Experiência e habilitação técnica do proponente \n \nA empresa deverá apresentar os seguintes requisitos no envio da proposta: \n• \nComprovante de registro da empresa junto ao CREA ou CAU quitado para o ano vigente;\n\n[Página 8]\npág. 8 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro/RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte, Qd 04 – Pétala A – Sl 401 - Ed. Centro Empresarial Varig Brasília – DF CEP: 70.714-900 \n \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \n• \nComprovante de registro do profissional, que será designado como responsável técnico \nvinculado à empresa, junto ao CREA ou CAU quitado para o ano vigente; \n• \nCertidão de Acervo Técnico do responsável técnico; \n• \nPortfolio/currículo, conforme Anexo II; \n• \nComprovação da capacidade técnica da empresa, conforme item 7.1 do Anexo I. \n• \nFicha de cadastro, Anexo IV. \n \nc) Experiência e habilitação técnica da equipe técnica \n \nA pessoa jurídica interessada na execução dos serviços especificados para esta contratação \ndeverá possuir e comprovar experiência conforme previsões no item 7.1 do Anexo I. \nAs qualificações da equipe técnica devem ser comprovadas com os devidos documentos \ncorrespondentes e preenchidas conforme Anexo III. \nA CONTRATADA deverá apresentar na proposta técnica a relação de atividades que estarão \nsob responsabilidade dos profissionais da sua equipe. \nA experiência dos profissionais deverá ser comprovada por meio de Atestados de Capacidade \nTécnica (declaração, contrato ou certidão), fornecido por pessoas jurídicas de direito público e \nprivado, declarando ter prestado serviços compatíveis e pertinentes com o objeto de seleção, e \ndeve seguir as especificações do item 7.4 do Anexo I. \n \nd) Detalhamento do valor da proposta e Cronograma de execução físico-financeiro: Apresentar \nproposição do detalhamento do valor da proposta de acordo com os prazos do item 5 do Anexo \nI e apresentado de forma detalhada; \n \ne) Atestado de Comparecimento à Visita Técnica assinado; \n \nf) Declaração de inexistência de qualquer fato impeditivo a sua participação nesta seleção. \n \ng) Termo de compromisso quanto à subcontratação: Havendo necessidade de subcontratação, \nestas deverão constar no contrato e somente poderão ser realizadas mediante prévia \nautorização do Funbio. Informar conforme Anexo V; \n \nNOTA: Os proponentes que não encaminharem a documentação acima juntamente com a \nproposta, terão suas propostas desclassificadas. \n \n10. PREÇO \n \nO valor da proposta deve ser apresentado em reais (R$) e nele deverão estar inclusos todos \nos custos necessários à execução do serviço, tais como: equipe, encargos sociais, EPIs, veículos, \ncombustível, hospedagem, deslocamentos, viagens, alimentação, materiais, ferramentas e\n\n[Página 9]\npág. 9 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro/RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte, Qd 04 – Pétala A – Sl 401 - Ed. Centro Empresarial Varig Brasília – DF CEP: 70.714-900 \n \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \nequipamentos de campo, equipamentos de escritório, materiais de uso e consumo, instalações, \nbenefícios, despesas indiretas, inclusive custos com seguros de vida e acidentário e emissão e \ncustos das anotações de responsabilidades técnicas junto ao CREA com o nome da empresa \ncontratada e do engenheiro responsável, além de impostos, taxas, dentre outros. \nO proponente arcará com todos os custos associados com a preparação e apresentação da \nsua proposta. \n \n11. AVALIAÇÃO DAS PROPOSTAS \n \nA proposta selecionada será aquela que apresentar o Menor Preço Global. \nSomente serão consideradas as propostas que atenderem a todas as condições contidas \nnesta Carta Convite. \nTodo e qualquer custo relacionado à elaboração e envio da proposta é de responsabilidade \ndo proponente. \nCaso ocorra a desclassificação da proposta considerada o Menor Preço Global, o Funbio \nseguirá com solicitação e análise da documentação da 2ª colocada e assim sucessivamente até \nque se esgote o número de propostas recebidas e possibilidade de conclusão da negociação. \nO Funbio não está obrigado a aceitar qualquer proposta apresentada e se reserva o direito \nde cancelar o processo de seleção a qualquer momento anterior à assinatura do Contrato, sem \nincorrer em quaisquer responsabilidades perante à proponente. \n \n12. PROTESTO \n \nEste processo seguirá os Procedimentos Operacionais de Regras e Contratações do Funbio. \nQuando concluído o processo, o Funbio informará o vencedor em seu site. \n \nConforme procedimentos de aquisições e contratações FUNBIO, este processo é passível \nde protesto. Dessa forma, após publicação do resultado referente a esta Carta Convite no site \ndo FUNBIO, aos proponentes que apresentaram propostas que desejarem encaminhar um \nprotesto sobre o resultado final do processo, solicitamos encaminhar um e-mail para \nprotesto.compras@funbio.org.br no prazo de até 07 dias úteis da publicação, com o assunto \n“Protesto – Carta Convite nº 101/2026”. Os protestos serão analisados pelo FUNBIO e \nrespondidos em até 15 dias úteis. \n \nO nosso canal de protesto não tem caráter de recurso, mas sim o objetivo de acolher as \nponderações de nossos proponentes para um processo constante de aprimoramento. Toda e \nqualquer sugestão feita por nossos proponentes são bem-vindas para subsidiar possíveis\n\n[Página 10]\npág. 10 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro/RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte, Qd 04 – Pétala A – Sl 401 - Ed. Centro Empresarial Varig Brasília – DF CEP: 70.714-900 \n \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \nmelhorias contínuas em processos futuros, bem como não serão alvo de quaisquer retaliações \nàqueles que nos encaminharem tais objeções. \n \nEstando à disposição para quaisquer esclarecimentos e aguardamos seu contato, o mais \nbreve possível. \n \n13. CONTRATO \n \nO contrato será firmado com o Fundo Brasileiro para a Biodiversidade. \n \nO valor de contratação tem limite pré-aprovado não divulgado aos proponentes. \n \n14. FORMALIZAÇÃO DE CONTRATO ENTRE AS PARTES \n \nPrimeiramente será declarado o vencedor na plataforma de compras, observando a \nconformidade da proposta do participante ao item 7 e 11 desta Carta Convite. \nQuando concluído o Processo o Funbio informará o vencedor em seu site. \nA formalização da contratação junto ao vencedor ocorrerá por instrumento contratual \nentre as partes enviado digitalmente pela Assessoria Jurídica do Funbio através da ferramenta \nAdobe. \n \n15. DA GARANTIA DA OBRA \n \nA empresa a ser contratada deve, de acordo com o artigo 618 do Novo Código Civil \nBrasileiro, dar garantia da referida obra civil por período de 5 (cinco) anos a contar da data de \nentrega e aceite da obra. \n \n16. PAGAMENTO \n \n O pagamento será realizado em até 10 (dez) dias úteis a partir do recebimento no Funbio \ndo Termo de Recebimento e Aceite – TRA correspondente à etapa dos serviços realizados no \nmês, acompanhado da planilha de medição, atestada pelo Responsável Técnico e com \napresentação do documento de cobrança (nota fiscal). \n \n17. ORIENTAÇÕES FISCAIS \n \nPara fins de emissão de Nota Fiscal, a CONTRATADA deverá observar a legislação tributária \naplicável aos serviços de construção civil, em especial o disposto na Lei Complementar nº \n116/2003, segundo a qual o Imposto Sobre Serviços (ISS) é devido no município onde a obra ou \no serviço estiver sendo efetivamente executado.\n\n[Página 11]\npág. 11 de 11 \nFundo Brasileiro para a Biodiversidade \nRio de Janeiro: Rua das Palmeiras, 72 - Botafogo - Rio de Janeiro/RJ CEP: 22.270-070 \nBrasília: SCN – Setor Comercial Norte, Qd 04 – Pétala A – Sl 401 - Ed. Centro Empresarial Varig Brasília – DF CEP: 70.714-900 \n \nTel: (55 21) 2123-5300 funbio@funbio.org.br www.funbio.org.br \n \nA responsabilidade pela correta apuração, recolhimento e atendimento às obrigações \nfiscais e acessórias cabíveis será integralmente da CONTRATADA, não cabendo à CONTRATANTE \nqualquer ônus adicional decorrente de eventual divergência de entendimento tributário. \n \n18. LOCAL DE COBRANÇA E FATURAMENTO \n \nFundo Brasileiro para a Biodiversidade – Funbio \nRua das Palmeiras, nº 72 - Botafogo - Rio de Janeiro/RJ - CEP: 22.270-070 \nCNPJ: 03.537.443/0001-04 \nInscrição Municipal: 02.737.388 \n \nEstando à disposição para quaisquer esclarecimentos e aguardamos seu contato, o mais \nbreve possível. \nAtenciosamente, \n \nTatiane Tito Rodrigues \nUO Compras \nTelefone: (21) 2123-5378 \n- - - - - - - - - - FIM DO DOCUMENTO - - - - - - - - - -\n\n=== ARQUIVO INTERNO: Anexo I - Especificação 2025.1028.00105-9.pdf ===\n[Página 1]\n1 \n \nANEXO I - ESPECIFICAÇÃO TÉCNICA 2025.1028.00105-9 \n \n \nCONTRATAÇÃO DE PESSOA JURÍDICA PARA A PRESTAÇÃO DE SERVIÇOS \nESPECIALIZADOS PARA CONFECÇÃO E INSTALAÇÃO DE ESTRUTURAS DE \nAPOIO À VISITAÇÃO NA CAVERNA FURNA FEIA, PARQUE NACIONAL DA \nFURNA FEIA-RN / ICMBIO \n \n1. \nINTRODUÇÃO \n \nO Projeto Estratégias de conservação, restauração e manejo para a biodiversidade da \nCaatinga, Pampa e Pantanal - GEF Terrestre é coordenado pelo Ministério do Meio \nAmbiente (MMA), e tem o Fundo Brasileiro para a Biodiversidade (FUNBIO) como \nagência executora. \nO Funbio - Fundo Brasileiro para a Biodiversidade atua desde 1995 em todo o território \nnacional, como instituição gestora dos recursos financeiros do Projeto, é responsável \npela aquisição de bens, contratação de serviços e consultoria. \nO Parque Nacional da Furna Feia – PARNA Furna Feia, é uma unidade de conservação \nfederal criada em 2012, com o objetivo de preservar a biodiversidade associada ao \nBioma Caatinga e o complexo espeleológico da Furna Feia, composto por mais de 200 \ncavernas. Esse Parque possui pouca infraestrutura para a gestão, não dispondo de sede \nprópria no interior da unidade de conservação. A estruturação e inauguração da caverna \nFurna Nova, primeiro atrativo turístico destinado ao uso público geral no PARNA da \nFurna Feia, ocorreu somente em 2025 e, desde então, a caverna Furna Nova recebeu \nmais de 2000 visitantes em seus primeiros 8 meses de abertura. \nDiante do exposto, visando o cumprimento dos objetivos de criação do PARNA da Furna \nFeia e da crescente demanda pela abertura de novos atrativos no Parque, faz-se \nnecessária a promoção da estruturação para visitação nas demais cavernas com \npotencial turístico do Parque, além da aquisição de equipamentos operacionais novos. \nApesar disto, o PARNA Furna Feia tem avançado na implementação de seus \ninstrumentos de gestão, tendo um Conselho Consultivo atuante, plano de manejo \npublicado, regularização fundiária em andamento e ações de proteção em execução, \ngraças aos esforços de sua equipe gestora, atualmente composta por três servidores \npúblicos concursados, uma auxiliar administrativa, uma colaboradora cedida pela \nPrefeitura de Mossoró, quinze brigadistas de combate a incêndios florestais, além de \nseis postos de Agente Temporário Ambiental – ATA, divididos entre as áreas temáticas \nde “Apoio à Gestão do Uso Público e de “Apoio à Gestão de UCs”, e dois auxiliares de \nserviços gerais. O município de Mossoró/RN, onde fica a sede administrativa do Parna \nFurna Feia, fica estrategicamente localizado entre as capitais Natal/RN e Fortaleza/CE, \ndistante 281 e 240 Km destas, respectivamente. \nO PARNA Furna Feia é uma das unidades de conservação beneficiadas com os \nrecursos do Programa GEF Terrestre, e a confecção e instalação das estruturas de\n\n[Página 2]\n2 \n \napoio à visitação na Caverna da Furna Feia é uma das atividades previstas para POA \n2023-2027. \nA execução desta obra irá alavancar as atividades de visitação, fornecendo à equipe \ngestora uma infraestrutura de apoio à visitação adequada para que tenhamos segurança \npara os visitantes e possamos garantir uma experiência a contento da expectativa de \nvisitação de uma caverna, contribuindo para o alcance dos objetivos de conservação do \nPARNA Furna Feia. \nA Caverna da Furna Feia está inserida no interior do PARNA Furna Feia, no município \nde Baraúna/RN e em área já pertencente à União. Possui uma extensão de \naproximadamente 800 metros, com três níveis que chegam a 30 metros de \nprofundidade, sendo que as estruturas de visitação estarão restritas ao primeiro nível \nda caverna, conforme previsto no Plano de Manejo do PARNA Furna Feia e nas \norientações disponibilizadas pelo CECAV. Ela apresenta espeleotemas únicos, os \nmaiores travertinos e escorrimentos calcíticos do complexo de cavernas do Parque, as \nformações de estalactites e estalagmites precisam ser preservadas, pois compõem os \natrativos para visitação. A caverna da Furna Feia está a aproximadamente 45 Km de \ndistância da sede do município de Mossoró/RN e aproximadamente 15 km do município \nde Baraúna/RN. Os acessos principais incluem estrada composta por trecho de asfalto \n(aproximadamente 24 Km) da RN-015 e trechos de terra, que são as vicinais de acesso \nao Parque. \n \nFoto 1: Pórtico de entrada da caverna Furna Feia. \nFoto 2: Primeiro salão da caverna Furna Feia \n \nA estrutura de apoio a visitação da caverna irá seguir projetos arquitetônicos \nconceitual, executivo e estrutural já elaborados, que serão disponibilizados pelo \nICMBio à empresa contratada. Os projetos apresentam duas fases e diferentes \ntrechos de confecção e instalação das estruturas, entretanto a presente \nespecificação técnica refere-se somente a confecção e instalação da FASE \n1 - TRECHOS 3 e 4.\n\n[Página 3]\n3 \n \n2. OBJETO \n \nA presente especificação técnica tem por objetivo a contratação de empresa \nespecializada em confecção e instalação de infraestrutura de apoio à visitação no \nParque Nacional de Furna Feia, mais especificamente da FASE 1 – TRECHOS 3 e 4 na \ncaverna Furna Feia, localizada no município de Baraúna – RN. A infraestrutura será \nconstituída por passarelas e escadas de aço INOX AISI 304 internamente à caverna e \nde madeira para áreas de entrada. \nAs passarelas e escadas terão seus apoios sobre rochas existentes, através de \nchumbadores mecânicos. Para as regiões onde o afloramento de rocha não seja \nalcançado será executado apoios em blocos e bases de concreto armado moldado in-\nloco. \n \nO presente documento é organizado da seguinte forma: \n \nARTS: \nART_orcamento_Flavio_R_A_Moura.pdf \nRRT_Projeto-executivo-arquitetonico_Crescente.pdf \nART_projeto-executivo-estrutural_George_Neto.pdf \n \nENTREGA INFRAESTRUTURA FURNA FEIA PRODUTO 3: \nPROJETO_EXECUTIVO_ARQUITETONICO_REVISADO: \nFURNA-FEIA_ARQ_EXEC_20240508_PRANCHA_01.pdf \nFURNA-FEIA_ARQ_EXEC_20240508_PRANCHA_04.pdf \nFURNA-FEIA_ARQ_EXEC_20240508_PRANCHA_05.pdf \n \nPROJETO_EXECUTIVO_ESTRUTURAL_FINAL: \nFFE-EST-PE-005-PAS-R03.pdf \nFFE-EST-PE-006-PAS-R03.pdf \nFFE-EST-PE-007-PAS-R03.pdf \nFFE-EST-PE-008-PAS-R03.pdf \nFFE-EST-PE-009-PAS-R03.pdf \nFFE-EST-PE-010-PAS-R03.pdf\n\n[Página 4]\n4 \n \nFFE-EST-PE-011-PAS-R03.pdf \nFFE-EST-PE-012-PAS-R03.pdf \nORÇAMENTO: \n240508 1221 PLANILHA DE ORCAMENTO FURNA FEIA.pdf \nCADERNO_ENCARGOS: \nCADERNO_GERAL_ENCARGOS_20240507.pdf \nOBS.: Deve-se considerar os projetos, orçamento e cadernos relacionados \nsomente a FASE 1 – TRECHOS 3 e 4, objeto de contratação desta especificação. \n \n3. GENERALIDADES \nAlém das consagradas pelo uso, as seguintes expressões e abreviaturas serão \nutilizadas nestas Especificações: \nFISCALIZAÇÃO - Engenheiro ou preposto credenciado pelo Órgão de Execução. \nPROPONENTES - Empresas participantes do Processo de contratação, objeto destas \nEspecificações. \nCONTRATADA - Empresa responsável pela execução da obra. \nAs PROPONENENTES deverão fazer uma visita técnica ao local da obra antes da \napresentação das propostas, a fim de tomar conhecimento da situação atual das \ninstalações, da extensão dos serviços a serem executados, das dificuldades que \npoderão surgir no decorrer da obra, bem como certificarem-se de todos os detalhes \nconstrutivos necessários à sua perfeita execução. \nApós esta fase, qualquer dúvida poderá ser interpretada apenas pela FISCALIZAÇÃO, \nnão cabendo qualquer recurso ou reclamação, mesmo que isso venha a acarretar \nacréscimo de serviços não previstos nos orçamentos apresentados por ocasião da \ncontratação. \nSe dimensionados abaixo dos valores necessários, tais quantitativos não serão \nconsiderados como justificativa para a não-execução dos serviços previstos em sua \ntotalidade. \nTodos os materiais a empregar na obra deverão estar de acordo com as normas técnicas \npertinentes e satisfazer rigorosamente às condições estipuladas nestas Especificações. \nApós a contratação, deverá a CONTRATADA analisar todos os serviços juntamente \ncom a FISCALIZAÇÃO. \nTodos os materiais constantes dessa especificação e dos projetos e os que, embora não \ntenham sido citados, são necessárias à fixação, instalações e ao perfeito funcionamento \ndos diversos elementos que compõem a obra devem ser considerados nas propostas.\n\n[Página 5]\n5 \n \nSerão utilizadas as seguintes Normas e Especificações Técnicas: \n\n...[truncado para limite de contexto JSON]"
+}

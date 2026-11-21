@@ -1,0 +1,446 @@
+{
+  "id": 5953,
+  "entity": "FUNDEPES",
+  "year": "2026",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "INDEFINIDO",
+  "status_window": "RECENTE_2026",
+  "score": 34.0,
+  "title": "Concurso Público – Instituto Federal de Alagoas – Magistério EBTT – Edital n.03-2026 - Edital 03.2026 Ifal – Retificado Em 08.04.2026",
+  "filename": "Edital_03.2026_IFAL_-_Retificado_em_08.04.2026.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNDEPES/2026/Edital_03.2026_IFAL_-_Retificado_em_08.04.2026.pdf",
+  "source_url": "https://copeve.ufal.br/sistema/anexos/Concurso%20Publico%20-%20Instituto%20Federal%20de%20Alagoas%20-%20Magisterio%20EBTT%20-%20Edital%20n.03-2026/Edital%2003.2026%20IFAL%20-%20Retificado%20em%2008.04.2026.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:06",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 13288.85,
+    "max_value_formatted": "R$ 13.288,85",
+    "all_values_mentioned": [
+      "R$ 13.288,85",
+      "R$ 9.271,29",
+      "R$ 7.417,03",
+      "R$ 7.107,99",
+      "R$ 6.798,94",
+      "R$ 6.180,86",
+      "R$ 4.867,43",
+      "R$ 3.863,04",
+      "R$ 3.399,47",
+      "R$ 3.244,95",
+      "R$ 3.090,43",
+      "R$ 1.777,00",
+      "R$ 1.236,17",
+      "R$ 1.175,00",
+      "R$ 772,61",
+      "R$ 618,08",
+      "R$ 484,90",
+      "R$ 309,04",
+      "R$ 154,52"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "21/11/2025",
+    "all_dates_mentioned": [
+      "02/02/2026",
+      "02/03/2026",
+      "03/02/2026",
+      "04/07/2025",
+      "06/04/2026",
+      "07/04/2026",
+      "08/04/2026",
+      "20/01/2026",
+      "21/11/2025",
+      "27/02/2026",
+      "30/06/2025",
+      "31/12/2025"
+    ]
+  },
+  "sections": {
+    "objeto": "[Página 1]\nConcurso Público para provimento do Instituto Federal de Alagoas – IFAL Edital nº 03/2026 – IFAL \n___________________________________________________________________________________________________________ \n_______________________________________________________________________________________ \nPágina 1 de 91 \nSERVIÇO PÚBLICO FEDERAL \nMinistério da Educação \nINSTITUTO FEDERAL DE ALAGOAS – IFAL \n \nEDITAL Nº 03/2026/IFAL, DE 19 DE JANEIRO DE 2026. \n \nExtrato publicado no DOU, Edição nº 249, seção 03, pág. 78, de 31/12/2025. \nEdital completo publicado no DOU, Edição nº 13, seção 03, pág. 25, de 20/01/2026. \nEdital retificado no DOU, Edição nº 23, seção 03, pág. 22, de 03/02/2026, através do Edital nº 4/IFAL, de 02/02/2026. \nEdital retificado no DOU, Edição nº 40, seção 03, pág. 37, de 02/03/2026, através do Edital nº 20/IFAL, de 27/02/2026. \nEdital retificado no DOU, Edição nº 65, seção 03, pág. 28, de 07/04/2026, através do Edital nº 36/IFAL, de 06/04/2026. \nEdital retificado no DOU, Edição nº 66, seção 03, pág. 42, de 08/04/2026, através do Edital nº 37/IFAL, de 07/04/2026. \n \nCONCURSO PÚBLICO DE PROVAS E DE TÍTULOS PARA PROVIMENTO DE VAGAS E FORMAÇÃO DE CADASTRO DE RESER",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Ampla concorrência (AC)",
+          "",
+          "Pessoas negras",
+          "",
+          "Pessoas com Deficiência (PcD)",
+          "Pessoas Indígenas (PI)",
+          "Pessoas Quilombolas (PQ)",
+          "Total de vagas do Edital"
+        ],
+        [
+          "",
+          "",
+          "(Pretos e Pardos –",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "PP)",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "65%",
+          "25%",
+          "",
+          "",
+          "5%",
+          "3%",
+          "2%",
+          "100%"
+        ],
+        [
+          "33",
+          "13",
+          "",
+          "",
+          "3",
+          "2",
+          "1",
+          "52"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Ampla"
+        ],
+        [
+          "concorrência (AC)"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Pessoas com Deficiência"
+        ],
+        [
+          "(PcD)"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Pessoas Indígenas"
+        ],
+        [
+          "(PI)"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Pessoas Quilombolas"
+        ],
+        [
+          "(PQ)"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Total de vagas do"
+        ],
+        [
+          "Edital"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Oferta/ Código",
+          "Cargo",
+          "Regime de Trabalho",
+          "Área de Atuação",
+          "",
+          "",
+          "",
+          "Total de Vagas",
+          "",
+          "Habilitação Exigida para a Posse"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Disponíveis",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "por Área de",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Atuação",
+          "",
+          ""
+        ],
+        [
+          "1",
+          "Professor EBTT",
+          "20h",
+          "Direito",
+          "",
+          "",
+          "1",
+          "",
+          "",
+          "Graduação¹ em Direito."
+        ],
+        [
+          "2",
+          "",
+          "40h DE²",
+          "Administração",
+          "",
+          "",
+          "1",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "",
+          "",
+          "",
+          "Atendimento",
+          "",
+          "2",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Educacional",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Especializado –",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "AEE",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "4",
+          "",
+          "",
+          "Biologia",
+          "",
+          "",
+          "2",
+          "",
+          "",
+          ""
+        ],
+        [
+          "5",
+          "",
+          "",
+          "Contabilidade",
+          "",
+          "",
+          "1",
+          "",
+          "",
+          "Graduação¹ em Ciências Contábeis; ou em Gestão Financeira."
+        ],
+        [
+          "6",
+          "",
+          "",
+          "Educação Física",
+          "",
+          "",
+          "2",
+          "",
+          "",
+          "Graduação¹ em Educação Física."
+        ],
+        [
+          "7",
+          "",
+          "",
+          "Eletrotécnica",
+          "",
+          "",
+          "1",
+          "",
+          "",
+          ""
+        ],
+        [
+          "8",
+          "",
+          "",
+          "Filosofia",
+          "",
+          "",
+          "2",
+          "",
+          "",
+          ""
+        ],
+        [
+          "9",
+          "",
+          "",
+          "Física",
+          "",
+          "",
+          "2",
+          "",
+          "",
+          ""
+        ],
+        [
+          "10",
+          "",
+          "",
+          "Geografia",
+          "",
+          "",
+          "2",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Oferta/"
+        ],
+        [
+          "Código"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Regime"
+        ],
+        [
+          "de"
+        ],
+        [
+          "Trabalho"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Graduação¹ em Direito."
+        ],
+        [
+          "Graduação"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Graduação¹ em Ciências Contábeis; ou em Gestão Financeira."
+        ],
+        [
+          "Graduação¹"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Graduação¹ em Educação Física."
+        ],
+        [
+          "Graduação"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nConcurso Público para provimento do Instituto Federal de Alagoas – IFAL Edital nº 03/2026 – IFAL \n___________________________________________________________________________________________________________ \n_______________________________________________________________________________________ \nPágina 1 de 91 \nSERVIÇO PÚBLICO FEDERAL \nMinistério da Educação \nINSTITUTO FEDERAL DE ALAGOAS – IFAL \n \nEDITAL Nº 03/2026/IFAL, DE 19 DE JANEIRO DE 2026. \n \nExtrato publicado no DOU, Edição nº 249, seção 03, pág. 78, de 31/12/2025. \nEdital completo publicado no DOU, Edição nº 13, seção 03, pág. 25, de 20/01/2026. \nEdital retificado no DOU, Edição nº 23, seção 03, pág. 22, de 03/02/2026, através do Edital nº 4/IFAL, de 02/02/2026. \nEdital retificado no DOU, Edição nº 40, seção 03, pág. 37, de 02/03/2026, através do Edital nº 20/IFAL, de 27/02/2026. \nEdital retificado no DOU, Edição nº 65, seção 03, pág. 28, de 07/04/2026, através do Edital nº 36/IFAL, de 06/04/2026. \nEdital retificado no DOU, Edição nº 66, seção 03, pág. 42, de 08/04/2026, através do Edital nº 37/IFAL, de 07/04/2026. \n \nCONCURSO PÚBLICO DE PROVAS E DE TÍTULOS PARA PROVIMENTO DE VAGAS E FORMAÇÃO DE CADASTRO DE RESERVA \nNA CARREIRA DE MAGISTÉRIO DE ENSINO BÁSICO, TÉCNICO E TECNOLÓGICO \n \nO REITOR DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE ALAGOAS – IFAL, reconduzido por meio do Decreto \nPresidencial de 13 de junho de 2023, publicado no DOU nº 111, de 14 de junho de 2023, Seção 2, página 1, no uso das atribuições que lhe \nconferem o art. 33 do Regimento Geral do IFAL, aprovado em 5 de setembro de 2018 e alterado pela Resolução nº 168, de 2 de agosto de \n2024, bem como o art. 2º, inciso II, da Portaria nº 43/IFAL, de 15 de agosto de 2023, CONSIDERANDO a Portaria Conjunta MGI/MEC nº \n45/2025, de 30/06/2025, publicada no DOU de 04/07/2025, e a Portaria MEC nº 787, de 18 de novembro de 2025, publicada no DOU de \n21/11/2025, RESOLVE tornar pública a realização de Concurso Público destinado ao provimento de 52 (cinquenta e duas) vagas para o cargo \nde Professor do Ensino Básico, Técnico e Tecnológico – Professor EBTT, nos termos da Lei nº 12.772, de 28 de dezembro de 2012, publicada \nno DOU de 31/12/2012, sob os regimes de trabalho de 20 (vinte) horas semanais ou de 40 (quarenta) horas semanais, sendo este último \nexercido em regime de Dedicação Exclusiva, conforme dispõe a Lei nº 8.112, de 11 de dezembro de 1990, publicada no Diário Oficial da União \nde 12 de dezembro de 1990, com suas alterações posteriores, bem como demais legislações e regulamentações pertinentes, de acordo com \nas condições estabelecidas neste Edital, para atuação nos Campi do Instituto Federal de Alagoas – IFAL. \n \n1. DAS DISPOSIÇÕES PRELIMINARES \n1.1. \nO Concurso Público regido por este Edital será realizado sob a responsabilidade da Fundação Universitária de Desenvolvimento de \nExtensão e Pesquisa – FUNDEPES e da Comissão Permanente de Concurso do IFAL – COMPEC/IFAL. \n1.1.1. Compete à FUNDEPES a responsabilidade pela etapa das Provas Escritas (Objetiva e Dissertativa), bem como a correção das Provas \nObjetivas, por meio do Núcleo Executivo de Processos Seletivos da Universidade Federal de Alagoas – COPEVE/UFAL. \n1.1.2. Compete à COMPEC/IFAL a correção das Questões da Prova Dissertativa; a realização das Provas de Desempenho Didático, das Provas \nde Desempenho Didático e Instrumental; da Prova de Títulos; a condução do Procedimento de Validação da Autodeclaração das/os \ncandidatas/os cotistas aprovadas/os neste certame; e a homologação do Resultado Final do Concurso Público. \n1.2. \nCaberá a Coordenação de Contrato e Admissão de Pessoal do IFAL – CCAP/IFAL realizar todos os procedimentos para a Convocação \ne a Nomeação das/os candidatas/os classificadas/os e aprovadas/os neste certame. \n1.3. \nO Concurso realizar-se-á em 04 (quatro) fases: (a) Provas Escritas (Objetiva e Dissertativa), (b) Prova de Desempenho Didático ou \nProva de Desempenho Didático e Prova Prática, (c) Prova de Títulos, e (d) Procedimento de confirmação complementar à \nautodeclaração para as/os que se autodeclararam negras/as (pretas/pretos, pardas/os, indígenas e quilombolas). \n1.4. \nA/O candidata/o classificada/o será nomeada/o para qualquer Campus do IFAL conforme necessidade institucional. \n1.5. \nO presente Edital está em observância com a Lei Geral de Proteção de Dados (LGPD) – Lei nº 13.709, de 14 de agosto de 2018. A/O \ncandidata/o concorda, no momento da sua inscrição, com a utilização dos seus dados pessoais pela FUNDEPES, pela COPEVE/UFAL e \npela COMPEC/IFAL, durante a vigência do presente Edital e demais fases do Concurso Público, para atender ao objetivo finalístico do \ncertame. \n1.6. \nQualquer candidata/o poderá impugnar o Edital, em petição escrita e fundamentada, dirigida COMPEC/IFAL, a ser entregue e \nprotocolada na sede da FUNDEPES, situada na Avenida Dr. Durval de Gois Monteiro, nº 4789, Santo Amaro, Galeria Mini Mall Avenida \nFL, Maceió – AL, no prazo de até 3 (três) dias úteis, no horário das 8h00 às 12h00 e das 13h00 às 17h00, contados a partir da publicação\n\n[Página 2]\nConcurso Público para provimento do Instituto Federal de Alagoas – IFAL Edital nº 03/2026 – IFAL \n___________________________________________________________________________________________________________ \n_______________________________________________________________________________________ \nPágina 2 de 91 \ndo Edital no Diário Oficial da União (D.O.U.) e da publicação do Edital na íntegra nos endereços eletrônicos da COPEVE/UFAL \n(www.copeve.ufal.br) e da FUNDEPES (www.fundepes.br), sob pena de preclusão. \n1.6.1. A/O impugnante deverá, necessariamente, indicar os subitens que serão objeto de impugnação e sua fundamentação, que serão \njulgados pela COMPEC/IFAL. Na impugnação, a/o candidata/o deverá identificar o seu e-mail, através do qual será encaminhada a \nresposta. \n1.6.2. Serão indeferidos pedidos de impugnação não fundamentados ou que forem apresentados sem a observância do procedimento de \nprotocolo ou fora do prazo estabelecido no subitem 1.6 deste Edital. \n1.6.3. A COMPEC/IFAL, no prazo de até 5 (cinco) dias úteis, deverá apreciar as eventuais impugnações apresentadas. \n1.6.4. O Resultado das impugnações apresentadas serão divulgados nos endereços eletrônicos da FUNDEPES (www.fundepes.br), da \nCOPEVE/UFAL (www.copeve.ufal.br) e/ou da COMPEC/IFAL (http://concurso.ifal.edu.br). \n1.6.5. Não caberá recurso administrativo contra a decisão acerca da impugnação. \n1.7. \nO Edital e as demais informações relativas à execução do Concurso serão divulgados nos endereços eletrônicos da FUNDEPES \n(www.fundepes.br), da COPEVE/UFAL (www.copeve.ufal.br) e/ou da COMPEC/IFAL (http://concurso.ifal.edu.br) \n1.8. \n Os subitens deste Edital poderão sofrer eventuais retificações, atualizações ou acréscimos enquanto não consumada a providência \nou evento que lhes disser respeito, circunstância que será mencionada em avisos a serem publicados no Diário Oficial da União nos \nendereços eletrônicos da FUNDEPES (www.fundepes.br), da COPEVE/UFAL (www.copeve.ufal.br) e/ou da COMPEC/IFAL \n(http://concurso.ifal.edu.br) \n1.9. \nTodos os horários citados neste Edital referem-se ao horário local do estado de Alagoas. \n1.10. \nO cronograma previsto neste Edital discriminado no ANEXO III deste Edital poderá sofrer alterações a qualquer tempo, a critério da \nFUNDEPES, da COPEVE/UFAL e/ou da COMPEC/IFAL, ou diante de eventuais imprevistos, de ordem pública. \n1.11. \nNos termos do art. 207 da Constituição Federal e da Lei 11.892, de 29 de dezembro de 2008, o IFAL possui autonomia administrativa, \nreforçando a validade das regras estabelecidas neste Edital. \n1.12. \nA aceitação em participar deste Concurso Público, regido por este Edital, implica na concordância com todas as regras e condições \nestabelecidas neste Edital. Ao se inscrever, a/o candidata/o declara estar ciente e de acordo com as normas do Edital, incluindo \ncritérios de avaliação, prazos e demais requisitos. \n1.13. \nEventuais dúvidas de candidatas/os deverão ser direcionadas para os canais oficiais abaixo indicados: \na) Etapa de Provas Escritas (Objetiva e Dissertativa): Encaminhamento à FUNDEPES e à COPEVE/UFAL, para o e-mail: \ncandidatos@fundepes.br ou pelos contatos telefônicos (82) 3214-1692 / (82) 3214-1694, das 8h00 às 12h00 e das 13h00 às \n17h00, de segunda à sexta-feira, exceto feriados. \nb) Demais Etapas: Encaminhamento à COMPEC/IFAL, para o e-mail selecao.compec@ifal.edu.br. \n1.14. \nA FUNDEPES, a COPEVE/UFAL e a COMPEC/IFAL não se responsabilizam por informações prestadas por outros meios que não seja o \nendereço de e-mail especificado no subitem 1.13 deste Edital. \n \n2. DO CARGO / DA HABILITAÇÃO EXIGIDA/ DAS VAGAS/ DO REGIME DE TRABALHO \n2.1 \nDo cargo, das áreas de atuação, da habilitação exigida na posse e das vagas existentes são os que constam nos quadros a seguir: \n \nQuadro 1 – Quantitativo de vagas por modalidade de concorrência, no provimento do cargo efetivo de Professor. \nAmpla \nconcorrência (AC) \nPessoas negras \n(Pretos e Pardos – \nPP) \nPessoas com Deficiência \n(PcD) \nPessoas Indígenas \n(PI) \nPessoas Quilombolas \n(PQ) \nTotal de vagas do \nEdital \n65% \n25% \n5% \n3% \n2% \n100% \n33 \n13 \n3 \n2 \n1 \n52\n\n[Página 3]\nConcurso Público para provimento do Instituto Federal de Alagoas – IFAL Edital nº 03/2026 – IFAL \n___________________________________________________________________________________________________________ \n_______________________________________________________________________________________ \nPágina 3 de 91 \nQuadro 2 – Quantitativo de vagas por Área de Atuação. \nOferta/ \nCódigo \nCargo \nRegime \nde \nTrabalho \nÁrea de Atuação \nTotal de Vagas \nDisponíveis \npor Área de \nAtuação \nHabilitação Exigida para a Posse \n1 \nProfessor \nEBTT \n20h \nDireito \n1 \nGraduação¹ em Direito. \n2 \n40h DE² \nAdministração \n1 \nGraduação¹ \nem \nAdministração; \nou \nGraduação¹ \nem \nAdministração Pública; ou Graduação¹ em Gestão Pública; ou \nGraduação¹ em Gestão Comercial; ou Graduação¹ em \nProcessos Gerenciais. \n3 \nAtendimento \nEducacional \nEspecializado –\nAEE \n2 \nGraduação¹ em Educação Especial; ou Graduação¹ em \nLicenciatura em qualquer área de conhecimento, com Pós-\nGraduação³ em Educação Especial, ou em Atendimento \nEducacional Especializado. \n4 \nBiologia \n2 \nGraduação¹ em História Natural; ou Graduação¹ em Ciências \nBiológicas; ou Graduação¹ em Ciências com habilitação em \nBiologia. \n5 \nContabilidade \n1 \nGraduação¹ em Ciências Contábeis; ou em Gestão Financeira. \n6 \nEducação Física \n2 \nGraduação¹ em Educação Física. \n7 \nEletrotécnica \n1 \nGraduação¹ em Eletrotécnica; ou Graduação¹ em Engenharia \nEletrotécnica; ou Graduação¹ em Engenharia Elétrica; ou \nGraduação¹ em Engenharia de Energia; ou Graduação¹ em \nEngenharia \nElétrica-Eletrotécnica; \nou \nGraduação¹ \nem \nSistemas Elétricos; ou Graduação¹ em Eletrotécnica Indústria \nIndustrial. \n8 \nFilosofia \n2 \nGraduação¹ em Filosofia; ou Graduação¹ em Ciências \nHumanas com habilitação em Filosofia. \n9 \nFísica \n2 \nGraduação¹ em Física; ou Graduação¹ em Ciências com \nhabilitação em Física. \n10 \nGeografia \n2 \nGraduação¹ em Geografia; ou Graduação¹ em Ciências \nHumanas com habilitação em Geografia. \n11 \nHidrologia/ \nConstrução Civil \n1 \nGraduação¹ em Engenharia Hídrica; ou Graduação¹ em \nEngenharia Ambiental e Sanitária; ou Graduação¹ em \nEngenharia Civil; ou Graduação¹ em Gestão de Recursos \nHídricos. \n12 \nHistória \n2 \nGraduação¹ em História; ou Graduação¹ em Ciências Humanas \ncom habilitação em História. \n13 \nHotelaria \n1 \nGraduação¹ em Hotelaria; ou Graduação¹ em Gestão \nHoteleira; ou Graduação¹ em Administração Hoteleira. \n14 \nInformática \n6 \nGraduação¹ em Ciência da Computação; ou Graduação¹ em \nSistemas de Informação; ou Graduação¹ em Análise e \nDesenvolvimento de Sistemas; ou Graduação¹ em Tecnologia \nda \nInformação; ou \nGraduação¹ \nem \nEngenharia \nde \nComputação; ou Graduação¹ em Computação; ou Graduação¹ \nem Engenharia de Software; ou Graduação¹ em Rede de \nComputadores; ou Graduação¹ em Segurança da Informação; \nou Graduação¹ em Gestão da Tecnologia da Informação; ou \nGraduação¹ em Informática; ou Graduação¹ em Ciência de \nDados; ou Graduação¹ em Ciência de Dados e Inteligência \nArtificial; ou Graduação¹ em Jogos Digitais; ou Graduação¹ em \nSistemas para Internet; ou Graduação¹ em Bancos de Dados;\n\n[Página 4]\nConcurso Público para provimento do Instituto Federal de Alagoas – IFAL Edital nº 03/2026 – IFAL \n___________________________________________________________________________________________________________ \n_______________________________________________________________________________________ \nPágina 4 de 91 \nOferta/ \nCódigo \nCargo \nRegime \nde \nTrabalho \nÁrea de Atuação \nTotal de Vagas \nDisponíveis \npor Área de \nAtuação \nHabilitação Exigida para a Posse \nou Graduação¹ em Sistemas de Telecomunicações; ou \nGraduação¹ em Redes de Telecomunicações; ou Graduação¹ \nem Segurança Cibernética; ou Graduação¹ em Internet das \nCoisas; ou Graduação¹ em Sistemas Embarcados; ou \nGraduação¹ em Telemática. \n15 \nLibras \n1 \nGraduação¹ em Letras: Libras Letras-Libras; ou Graduação¹ em \nLetras: Libras/Língua Portuguesa. \n16 \nLíngua Espanhola \n2 \nGraduação¹ em Letras: Português/Espanhol; ou Graduação¹ \nem Espanhol. \n17 \nLíngua Inglesa \n2 \nGraduação¹ em Letras: Português/Inglês; ou Graduação¹ em \nInglês. \n18 \nLíngua \nPortuguesa \n2 \nGraduação¹ em Letras: Português; ou Graduação¹ em Letras: \nPortuguês/Espanhol; \nou \nGraduação¹ \nem \nLetras: \nPortuguês/Inglês; \nou \nGraduação¹ \nem \nLetras: \nPortuguês/Francês; \nou \nGraduação¹ \nem \nLetras: \nPortuguês/Alemão; \nou \nGraduação¹ \nem \nLetras: \nPortuguês/outra Língua Estrangeira; ou Graduação¹ em \nLetras: Libras/Língua Portuguesa; ou Graduação¹ em Letras- \nLinguística; ou Graduação¹ em Letras - Estudos Literários. \n19 \nLogística \n1 \nGraduação¹ \nem \nAdministração; \nou \nGraduação¹ \nem \nAdministração Pública; ou Graduação¹ em Logística. \n20 \nMatemática \n4 \nGraduação¹ em Matemática; ou Graduação¹ em Ciências com \nhabilitação em Matemática. \n21 \nMecânica \n1 \nGraduação¹ em Mecânica; ou Graduação¹ em Engenharia \nMecânica; ou Graduação¹ em Engenharia de Automação e \nControle; ou Graduação¹ em Engenharia Mecatrônica; ou \nGraduação¹ em Engenharia de Produção Mecânica; ou \nGraduação¹ \nem \nEngenharia \nIndustrial \nMecânica; ou \nGraduação¹ em Engenharia Metalúrgica; ou Graduação¹ em \nEngenharia de Materiais; ou Graduação¹ em Automação \nIndustrial; ou Graduação¹ em Mecatrônica Industrial; ou \nGraduação¹ em Manutenção Industrial. \n22 \nMedicina \nVeterinária \n1 \nGraduação¹ em Medicina Veterinária. \n23 \nMúsica: \nClarinete \n1 \nGraduação¹ em Música; ou Graduação¹ em Educação Musical; \nou Graduação¹ em Instrumento Musical; ou Graduação¹ em \nEducação Artística, com habilitação em Música; ou \nGraduação¹ em Educação Artística, com habilitação em \nEducação Musical; ou Graduação¹ em Artes, com habilitação \nem Música; ou Graduação¹ em Artes, com habilitação em \nEducação Musical. \n24 \nMúsica: \nSaxofone \n1 \nGraduação¹ em Música; ou Graduação¹ em Educação Musical; \nou Graduação¹ em Instrumento Musical; ou Graduação¹ em \nEducação Artística, com habilitação em Música; ou \nGraduação¹ em Educação Artística, com habilitação em \nEducação Musical; ou Graduação¹ em Artes, com habilitação \nem Música; ou Graduação¹ em Artes, com habilitação em \nEducação Musical. \n25 \nMúsica \n1 \nGraduação¹ em Música; ou Graduação¹ em Educação Musical; \nou Graduação¹ em Instrumento Musical; ou Graduação¹ em \nEducação Artística, com habilitação em Música; ou\n\n[Página 5]\nConcurso Público para provimento do Instituto Federal de Alagoas – IFAL Edital nº 03/2026 – IFAL \n___________________________________________________________________________________________________________ \n_______________________________________________________________________________________ \nPágina 5 de 91 \nOferta/ \nCódigo \nCargo \nRegime \nde \nTrabalho \nÁrea de Atuação \nTotal de Vagas \nDisponíveis \npor Área de \nAtuação \nHabilitação Exigida para a Posse \nGraduação¹ em Educação Artística, com habilitação em \nEducação Musical; ou Graduação¹ em Artes, com habilitação \nem Música; ou Graduação¹ em Artes, com habilitação em \nEducação Musical. \n26 \nMúsica: \nTrombone \n1 \nGraduação¹ em Música; ou Graduação¹ em Educação Musical; \nou Graduação¹ em Instrumento Musical; ou Graduação¹ em \nEducação Artística, com habilitação em Música; ou \nGraduação¹ em Educação Artística, com habilitação em \nEducação Musical; ou Graduação¹ em Artes, com habilitação \nem Música; ou Graduação¹ em Artes, com habilitação em \nEducação Musical. \n27 \nQuímica \n2 \nGraduação¹ em Química; ou Graduação¹ em Ciências com \nhabilitação em Química. \n28 \nSegurança do \nTrabalho \n2 \nGraduação¹ em Segurança do Trabalho; ou Graduação¹ em \nqualquer Engenharia, com Pós-Graduação³ em Engenharia de \nSegurança do Trabalho; ou Graduação¹ em Arquitetura, com \nPós-Graduação³ em Engenharia de Segurança do Trabalho; ou \nGraduação¹ em Arquitetura e Urbanismo, com Pós-\ngraduação³ em Engenharia de Segurança do Trabalho. \n29 \nSistemas \nBiomédicos \n1 \nGraduação¹ em Sistemas Biomédicos. ou Graduação¹ em \nEngenharia Biomédica. \n30 \nSociologia \n2 \nGraduação¹ em Sociologia; ou Graduação¹ em Ciências \nSociais; ou Graduação¹ em Ciências Humanas com habilitação \nem Sociologia. \n31 \nTopografia \n1 \nGraduação¹ em Engenharia Civil; ou Graduação¹ em \nEngenharia de Agrimensura; ou Graduação¹ em Engenharia \nCartográfica; ou Graduação¹ em Engenharia de Agrimensura \ne Cartográfica; ou Graduação¹ em Engenharia Cartográfica e \nde Agrimensura; ou Graduação¹ em Geoprocessamento; ou \nGraduação¹ em Urbanização. \n¹ Entende-se “Graduação” como curso superior de Bacharelado ou de Licenciatura ou de Tecnologia. \n² Entende-se “DE” como regime de Dedicação Exclusiva. \n³ Entende-se “Pós-Graduação” como curso de especialização (lato sensu) ou de mestrado ou doutorado (stricto sensu). \n2.2 \nAs/Os candidatas/os participarão das fases juntamente com concorrentes da mesma modalidade de concorrência (Ampla \nConcorrência, Pessoas Negras, Indígenas, Quilombolas ou Pessoas com Deficiência – PcD), dentro da respectiva área de atuação. \nApós a conclusão de todas as fases, as/os aprovados neste certame passarão a compor cinco Listas Gerais, uma para cada modalidade \nde concorrência, contendo os nomes de todas/os as/os candidatas/os aprovados neste Concurso Público, independentemente da \nárea de atuação, ordenados em ordem decrescente da Nota Final. As/Os candidatas/os listadas/os nessas listas concorrerão às vagas \npara o cargo de Professor EBTT, previstas no subitem 2.1 deste Edital, observada a ordem prevista no quadro constante do Anexo II \ndeste Edital. \n2.3 \nA habilitação exigida para a posse, descrita no subitem 2.1 deste Edital foi definida a partir da necessidade institucional, não sendo \npossível incluir novas Graduações ou/e Pós-Graduações, podendo, excepcionalmente, ser admitida a inclusão de outras graduações \ne/ou pós-graduações, desde que compatíveis com as atribuições do cargo e mediante decisão da Administração, exclusivamente até \no último dia de inscrição do certame, não sendo admitida qualquer inclusão, alteração ou ampliação após esse prazo. \n2.4 \nA aprovação da/o candidata/o no presente Concurso Público gera apenas expectativa de direito à posse, ficando esta condicionada \nà estrita observância da ordem de classificação, da ordem de nomeação e de provimento prevista no quadro constante do ANEXO II \ndeste Edital, bem como ao interesse e à conveniência da Administração do IFAL.\n\n[Página 6]\nConcurso Público para provimento do Instituto Federal de Alagoas – IFAL Edital nº 03/2026 – IFAL \n___________________________________________________________________________________________________________ \n_______________________________________________________________________________________ \nPágina 6 de 91 \n3. DA ATUAÇÃO E DAS ATRIBUIÇÕES GERAIS \n3.1 \nAs atribuições do cargo de Professor EBTT estão dispostas da Lei nº 12.772, de 28 de dezembro de 2012, e demais dispositivos legais. \n3.2 \nAs/Os Professoras/es EBTT deverão atuar em cursos presenciais, podendo atuar em atividades não presencias, conforme as \nnecessidades institucionais, nas modalidades de Ensino Básico (Cursos Técnicos Integrados, Subsequentes e Educação de Jovens, \nAdultos e Idosos – EJAI) e de Graduação (Bacharelado ou Licenciatura ou Tecnologia), de acordo com as necessidades do IFAL, \ndesenvolvendo atividades acadêmicas de Ensino, Inovação, Pesquisa, Extensão e Administrativa, com atendimento prioritário às \ndemandas do Ensino. \n3.3 \nEm função das demandas da Instituição ou insuficiência de carga horária mínima em atividades de ensino, a/o docente poderá ser \ndesignada/o a ministrar, a priori, qualquer componente curricular de sua área de formação. \n3.4 \nO horário de trabalho da/o Professor/a EBTT será cumprido nos turnos diurno e/ou noturno, conforme as necessidades institucionais. \n3.5 \nConforme o art. 13 da Lei nº 9.394, de 20 de dezembro de 1996, as/os Professoras/es EBTT incumbir-se-ão de: \na) Participar da elaboração da proposta pedagógica do IFAL; \nb) Elaborar e cumprir plano de trabalho, segundo a proposta pedagógica do IFAL; \nc) Zelar pela aprendizagem das/os alunas/os; \nd) Estabelecer estratégias de recuperação para as/os alunas/os de menor rendimento; \ne) Ministrar os dias letivos e horas-aula estabelecidos, além de participar integralmente dos períodos dedicados ao planejamento, \nà avaliação e ao desenvolvimento profissional; \nf) Colaborar com as atividades de articulação do IFAL com as famílias e a comunidade. \n3.6 \nA/O Professor/a EBTT, além das atribuições do cargo regidas pela Lei nº 12.772, de 28 de dezembro de 2012, exercerá as atividades \nregulamentadas por normas internas do IFAL e atuará em outras atividades que vierem a ser instituídas pelo Conselho Nacional de \nEducação e Ministério da Educação – MEC. \n \n4. DA REMUNERAÇÃO E DO REGIME DE TRABALHO \n \n4.1 \nO cargo ofertado neste Edital integra o Plano de Carreira e Cargos do Magistério do Ensino Básico, Técnico e Tecnológico (EBTT), \nconforme disposto na Lei nº 12.772, de 28 de dezembro de 2012. \n4.2 \nO regime de trabalho será de 20 (vinte) horas semanais ou de 40 (quarenta) horas semanais, conforme indicado no Quadro 2 do \nsubitem 2.1 do Edital, sendo que o regime de 40 (quarenta) horas será exercido em Dedicação Exclusiva (DE), ficando vedada a \nredução da carga horária durante o período de estágio probatório. \n4.3 \nDe acordo com o art. 10 da Lei nº 12.772, de 28 de dezembro de 2012, o provimento do cargo ocorrerá no primeiro nível da classe \ninicial da Carreira de Magistério do Ensino Básico, Técnico e Tecnológico. \n4.4 \nA estrutura remuneratória dos titulares de cargos integrantes do Plano de Carreira e Cargos de Magistério Federal é composta pelo \nVencimento Básico (VB) e pela Retribuição por Titulação (RT), correspondentes aos regimes de 20 (vinte) horas semanais ou de 40 \n(quarenta) horas semanais, conforme estabelecido nos arts. 16 e 17 da Lei nº 12.772, de 28 de dezembro de 2012, observado o \nquadro a seguir: \nEstrutura Remuneratória \nRegime de \nTrabalho \nTitulação \nClasse/Nível \nVencimento \nBásico (VB) \nRetribuição por \nTitulação (RT) \nTotal Remuneração \n20h \nGraduação \nA1 \nR$ 3.090,43 \n- \nR$ 3.090,43 \nAperfeiçoamento \nA1 \nR$ 3.090,43 \nR$ 154,52 \nR$ 3.244,95 \nEspecialização \nA1 \nR$ 3.090,43 \nR$ 309,04 \nR$ 3.399,47 \nMestrado \nA1 \nR$ 3.090,43 \nR$ 772,61 \nR$ 3.863,04 \nDoutorado \nA1 \nR$ 3.090,43 \nR$ 1.777,00 \nR$ 4.867,43 \n40h DE¹ \nGraduação \nA1 \nR$ 6.180,86 \n- \nR$ 6.180,86 \nAperfeiçoamento \nA1 \nR$ 6.180,86 \nR$ 618,08 \nR$ 6.798,94\n\n[Página 7]\nConcurso Público para provimento do Instituto Federal de Alagoas – IFAL Edital nº 03/2026 – IFAL \n___________________________________________________________________________________________________________ \n_______________________________________________________________________________________ \nPágina 7 de 91 \nEstrutura Remuneratória \nRegime de \nTrabalho \nTitulação \nClasse/Nível \nVencimento \nBásico (VB) \nRetribuição por \nTitulação (RT) \nTotal Remuneração \nEspecialização \nA1 \nR$ 6.180,86 \nR$ 1.236,17 \nR$ 7.417,03 \nMestrado \nA1 \nR$ 6.180,86 \nR$ 3.090,43 \nR$ 9.271,29 \nDoutorado \nA1 \nR$ 6.180,86 \nR$ 7.107,99 \nR$ 13.288,85 \n¹Entende-se “DE” como regime de Dedicação Exclusiva. \n4.5 \nAs remunerações poderão ser acrescidas dos seguintes benefícios, observada a legislação vigente: \na) \nAuxílio-alimentação no valor de até R$ 1.175,00 (Um mil, cento e setenta e cinco reais) para regime de 40 (quarenta) horas \nsemanais, com Dedicação Exclusiva; \nb) \nAuxílio-transporte, conforme o Decreto nº 2.880, de 15 de dezembro de 1998, e a Medida Provisória nº 2.165-36, de 23 de agosto \nde 2001; \nc) \nAssistência pré-escolar, no valor de até R$ 484,90 (quatrocentos e oitenta e quatro reais e noventa centavos) por dependente com \nidade inferior a 6 (seis) anos, conforme Portaria vigente; \nd) \nAuxílio-saúde suplementar, cujo valor dependerá do vencimento básico e faixa etária do servidor, em conformidade com \nregulamentação específica. \n \n5. DAS VAGAS DESTINADAS ÀS PESSOAS COM DEFICIÊNCIA \n5.1 \nFica assegurado à Pessoa com Deficiência (PcD) o direito de inscrever-se, no âmbito da administração pública federal direta e indireta \nem igualdade de oportunidade com as/os demais candidatas/os neste Concurso Público, nos termos do Decreto nº 3.298, de 20 de \ndezembro de 1999, alterado pelo Decreto nº 9.508, de 24 de setembro de 2018, desde que a deficiência declarada seja compatível \ncom as atribuições do cargo. \n5.1.1 Nos termos do Decreto nº 3.298, de 20 de dezembro de 1999, alterado pelo Decreto nº 9.508, de 24 de setembro de 2018, fica \nestabelecido que será reservado às Pessoas com Deficiência (PcD) o percentual mínimo de 5% (cinco por cento) das vagas oferecidas neste \nConcurso Público, observado o limite máximo de 20% (vinte por cento) do total de vagas, conforme o disposto no Decreto nº 9.508, de 24 \nde setembro de 2018. \n5.1.2 Na hipótese de o percentual de reserva de vagas previsto neste Edital resultar em número fracionado, este será arredondado para o \nprimeiro número inteiro subsequente. \n5.1.3 As vagas reservadas às pessoas com deficiência, nos termos deste Edital, poderão ser ocupadas por candidatas/os sem deficiência na \nhipótese de não haver inscrição ou aprovação de candidatas/os com deficiência nas vagas anunciadas, seja neste Edital ou no cadastro \nreserva. \n5.2 \nO percentual indicado no subitem 5.1 deste Edital será aplicado sobre a totalidade das vagas expressamente previstas e também \nsobre aquelas que vierem a surgir durante o prazo de validade deste certame. \n5.3 \nSerão consideradas Pessoas com Deficiência (PcD) aquelas que se enquadrarem: \na) \nno art. 2º da Lei nº 13.146, de 6 de julho de 2015; \nb) \nnas categorias discriminadas no art. 4º do Decreto nº 3.298, de 20 de dezembro de 1999, com as alterações introduzidas pelo \nDecreto 5.296, de 2 de dezembro de 2004; \nc) \nno § 1º do art. 1º da Lei nº 12.764, de 27 de dezembro de 2012 (Transtorno do Espectro Autista); \nd) \nas contempladas pelo enunciado da Súmula nº 377 do Superior Tribunal de Justiça (STJ): \"O portador de visão monocular tem \ndireito de concorrer, em Concurso Público, às vagas reservadas aos deficientes\", observados os dispositivos da Convenção sobre \nos Direitos da Pessoa com Deficiência e seu Protocolo Facultativo, ratificados pelo Decreto nº 6.949, de 25 de agosto de 2009; e \ne) \nas pessoas acometidas por Síndrome de Fibromialgia ou Fadiga Crônica ou por Síndrome Complexa de Dor Regional ou outras \ndoenças correlatas, nos termos da Lei nº 15.176, de 23 de julho de 2025. \n5.4 \nRessalvadas as condições especiais para realização das provas disciplinadas no item 10 deste Edital, com base no art. 2º do Decreto \nnº 9.508, de 24 de setembro de 2018, a pessoa com deficiência participará de presente Concurso Público em igualdade de condições \ncom às/os demais candidatas/os no que diz respeito: \na) \n ao conteúdo das provas;\n\n[Página 8]\nConcurso Público para provimento do Instituto Federal de Alagoas – IFAL Edital nº 03/2026 – IFAL \n___________________________________________________________________________________________________________ \n_______________________________________________________________________________________ \nPágina 8 de 91 \nb) \nà avaliação e aos critérios de aprovação; \nc) \nao horário e ao local de aplicação das provas; e \nd) \nà nota mínima exigida para as/os demais candidatas/os. \n5.5 \nFica assegurada, para a realização e avaliação das Provas, a adequação de critérios à deficiência da/o candidata/o, bem como a \nimplementação de adaptações razoáveis, garantindo igualdade de condições com as/os demais candidatas/os, nos termos do art. 4º \ndo Decreto nº 12.533, de 25 de junho de2025. \n5.6 \nEm conformidade com a legislação vigente, as Pessoas com Deficiência (PcD) que optarem pela reserva de vagas participarão, \nsimultaneamente, da concorrência às vagas destinadas à ampla concorrência e às vagas reservadas à respectiva categoria de cotas. \n5.6.1 \nAs/Os candidatas/os cotistas PcD terão seus nomes incluídos, de forma concomitante, na lista de ampla concorrência e na lista \nespecífica de vagas reservadas às pessoas com deficiência, observando-se, em ambas, a ordem de classificação obtida. \n5.6.2 \nNa hipótese de a/o candidata/o ser eliminada/o ou deixar de se manter classificada/o na lista de ampla concorrência, passando a \nfigurar exclusivamente na lista da respectiva categoria de cota, não será permitida a sua reinclusão na lista de ampla concorrência em \nrazão de eventual pontuação posterior obtida na lista de cotas. \n5.7 \nAs/Os candidatas/os que se autodeclararem PcD e que desejarem participar das vagas destinadas para PcD, deverão fazer a opção \nno ato da inscrição neste Concurso Público. \n5.7.1 \nAté o fim do período de inscrição deste Concurso Público será facultado ao/à candidata/o optar por concorrer ou desistir de concorrer \npelo sistema de reserva de vagas. \n5.7.2 \nA/O candidata/o que não optar, não poderá concorrer para as vagas destinadas para PcD. \n5.8 \nA reserva de vagas às/aos candidatas/os PcD será condicionada, além da autodeclaração, à submissão à perícia médica avaliação de \nsaúde presencial, a ser realizada pelo Subsistema Integrado de Atenção à Saúde do Servidor – SIASS, vinculado ao IFAL, que emitirá \ndecisão terminativa sobre sua qualificação como deficiente, sem possibilidade de recurso. \n5.9 \nAs/Os candidatas/os PcD aprovadas/os em todas as etapas do Certame e que tenham optado por concorrer às vagas reservadas \nserão convocadas/os para os procedimentos de verificação previstos no subitem 5.8 deste Edital, no período estabelecido no \ncronograma constante do ANEXO III deste Edital. \n \nProcedimento de confirmação complementar à autodeclaração para pessoas com Deficiência \n5.10 \nA/O candidata/o com deficiência aprovada/o no Concurso Público, quando convocada/o, deverá submeter-se à perícia médica, a ser \nrealizada pelo Subsistema Integrado de Atenção à Saúde do Servidor – SIASS, vinculado ao IFAL, que verificará sobre sua qualificação \ncomo deficiente ou não, bem como no período de estágio probatório, sobre a incompatibilidade entre as atribuições do cargo e a \ndeficiência apresentada, nos termos do art. 43 do Decreto nº 3.298, de 20 de dezembro de 1999. As pessoas que optarem por \nconcorrer às vagas reservadas às pessoas com deficiência, ainda que tenham obtido nota suficiente para aprovação na ampla \nconcorrência e satisfaçam as condições de habilitação estabelecidas neste Edital, deverão se submeter à avaliação de saúde \npresencial, a ser realizada pelo Subsistema Integrado de Atenção à Saúde do Servidor – SIASS, vinculado ao IFAL, que verificará sobre \nsua qualificação como deficiente, como procedimento de confirmação complementar à autodeclaração. \n5.10.1 A convocação indicará os documentos, o local, a data e o horário de realização do procedimento. \n5.10.2 A/O candidata/o deverá comparecer à perícia médica avaliação de saúde, munida/o de laudo médico original ou cópia autenticada, \nemitido por profissional com Registro de Qualificação de Especialista (RQE) no Conselho Federal de Medicina (CFM), na área da \ndeficiência autodeclarada, contendo o respectivo o CID-10, com data de expedição não superior a 90 (noventa) dias, contados da data \nde avaliação pericial de convocação para nomeação e de exames comprobatórios da deficiência apresentada, que atestem a espécie, \ngrau ou nível da deficiência, com expressa referência ao código correspondente da Classificação Internacional de Doenças – CID – 10, \nconforme especificado no Decreto nº 3.298, de 20 de dezembro de 1999. \n5.10.3 O laudo médico não poderá ser substituído por quaisquer outros relatórios, tais como declarações da Previdência Social, atestados \nde ou boletins de ocorrências médicas, resultados de perícias médicas, dentre outros. \n5.10.4 O laudo médico deverá ser homologado pelo Subsistema Integrado de Atenção à Saúde do Servidor – SIASS, vinculado ao IFAL. \n5.10.4 Em caso de deficiência visual, a/o candidata/o deverá apresentar às/aos avaliadoras/es, laudo do oftalmologista, com CID 10, \ndeclarando a acuidade visual com a melhor correção ou o somatório do campo visual em graus; neste último caso, deverá ser apresentado \nexame de campimetria com menos de 6 (seis) meses de realização. \n5.10.5 Em caso de deficiência auditiva, a/o candidata/o deverá apresentar às/aos avaliadoras/es laudo do otorrinolaringologista, com CID \n10, acompanhando de audiometria tonal e vocal, com data de expedição não superior a 5 (cinco) anos. \n5.10.6 No caso de candidata/o com deficiência intelectual/mental, o laudo médico da/o especialista, além do CID 10, deverá descrever DUAS\n\n[Página 9]\nConcurso Público para provimento do Instituto Federal de Alagoas – IFAL Edital nº 03/2026 – IFAL \n___________________________________________________________________________________________________________ \n_______________________________________________________________________________________ \nPágina 9 de 91 \nou MAIS limitações em habilidades adaptativas nas áreas de: comunicação, habilidades sociais, saúde e segurança, lazer e trabalho, \ncuidado pessoal, utilização de recursos da comunidade, habilidades acadêmicas. \n5.10.7 No caso de candidata/o com transtorno do espectro autista, além do laudo da/o especialista com CID 10, deverá ser apresentado \nrelatório de avaliação neuropsicológica realizada nos últimos 2 (dois) anos. \n5.10.8 No caso de candidata/o com fibromialgia e outras condições especificadas pela Lei nº 15.176, de 23 de julho de 2025, será obrigatória \na apresentação de: (i) laudo médico emitido por especialista em Reumatologia, contendo o respectivo CID-10; e (ii) avaliação \nbiopsicossocial única e integrada, realizada por profissional médico, psicólogo e assistente social, devendo constar em documento único, \ncom indicação expressa das limitações funcionais e do impacto da dor crônica na funcionalidade e na participação social da/o \ncandidata/o. \n5.10.9 Após a apresentação da documentação exigida, a/o candidata/o será submetida/o à\n...[truncado para limite de contexto JSON]"
+}

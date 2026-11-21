@@ -1,0 +1,87 @@
+{
+  "id": 1922,
+  "entity": "FADESP",
+  "year": "2025",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "INDEFINIDO",
+  "status_window": "HISTORICO_2025",
+  "score": 38.9,
+  "title": "RETIFICAÇÂO 01 do EDITAL nº 01_2025_ITV DS",
+  "filename": "RETIFICACAO-01-do-EDITAL-no-01_2025_ITV-DS.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FADESP/2025/RETIFICACAO-01-do-EDITAL-no-01_2025_ITV-DS.pdf",
+  "source_url": "https://portalfadesp.org.br/wp-content/uploads/2025/03/RETIFICACAO-01-do-EDITAL-no-01_2025_ITV-DS.pdf",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:18",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 9320.0,
+    "max_value_formatted": "R$ 9.320,00",
+    "all_values_mentioned": [
+      "R$ 9.320,00"
+    ]
+  },
+  "dates": {
+    "deadline_hint": "2025",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "[Página 1]\nRETIFICAÇÂO 01 do EDITAL nº 01/2025 – ITV DS \n \nONDE SE LÊ: \n \nANEXO III – PERFIS DAS VAGAS \nProjeto: Riscos Hidrológicos e Climáticos \nBOLSA 1 \nModalidade: Pós-Doutorado (PD-BR) \nValor: R$ 9.320,00  \nDuração: 10 meses \nRegime: Híbrido \nVagas: 01 \nSupervisor: Paulo Pontes \nRequisitos Obrigatórios \n(1) Doutorado completo relacionado a Hidrologia ou Hidrogeologia; (2) Leitura de \ninglês avançado; (3) Experiência avançada em geoprocessamento e sensoriamento \nremoto; (4) Conhecimento avançado ou intermediário em estatística e análise \nexploratória de dados; (5) Conhecimento em hidrologia e/ou hidrogeologia \ncomprovado no currículo; (6) Artigos científicos publicados (IF igual ou superior a 1) \nrelacionado ao tema. \nRequisitos Desejáveis \n(1) Experiência em programação; (2) Experiência com modelos hidrológicos ou \nmachine learning; (3) Experiência com aquisição de dados hidrológicos a partir de \nsensoriamento remoto. \nAtividades e responsabilidades \nExemplos (a depender do perfil): \n1) Aquisição e tratamento de dados hidroclimatológicos (in-situ, sensoriamento \nremoto \ne \nmodelagem) \npara \nas \nbacias \nhidrográficas \nestudadas: \nChuva, \nEvapotranspiração, Armazenamento de Água",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Projeto: Riscos Hidrológicos e Climáticos"
+        ],
+        [
+          "BOLSA 1"
+        ],
+        [
+          "Modalidade: Pós-Doutorado (PD-BR) Valor: R$ 9.320,00 Duração: 10 meses Regime: Híbrido Vagas: 01 Supervisor: Paulo Pontes"
+        ],
+        [
+          "Requisitos Obrigatórios (1) Doutorado completo relacionado a Hidrologia ou Hidrogeologia; (2) Leitura de inglês avançado; (3) Experiência avançada em geoprocessamento e sensoriamen"
+        ],
+        [
+          "Requisitos Desejáveis (1) Experiência em programação; (2) Experiência com modelos hidrológicos ou machine learning; (3) Experiência com aquisição de dados hidrológicos a partir de "
+        ],
+        [
+          "Atividades e responsabilidades Exemplos (a depender do perfil): 1) Aquisição e tratamento de dados hidroclimatológicos (in-situ, sensoriamento remoto e modelagem) para as bacias hi"
+        ],
+        [
+          "Atividades e responsabilidades"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Projeto: Riscos Hidrológicos e Climáticos"
+        ],
+        [
+          "BOLSA 1"
+        ],
+        [
+          "Modalidade: Pós-Doutorado (PD-BR) Valor: R$ 9.320,00 Duração: 10 meses Regime: Híbrido Vagas: 01 Supervisor: Paulo Pontes"
+        ],
+        [
+          "Requisitos Obrigatórios (1) Doutorado completo relacionado a Hidrologia ou Hidrogeologia; (2) Leitura de inglês avançado; (3) Experiência avançada em geoprocessamento e sensoriamen"
+        ],
+        [
+          "Requisitos Desejáveis (1) Experiência em programação; (2) Experiência com modelos hidrológicos ou machine learning; (3) Experiência com aquisição de dados hidrológicos a partir de "
+        ],
+        [
+          "Atividades e responsabilidades Exemplos (a depender do perfil): 1) Aquisição e tratamento de dados hidroclimatológicos (in-situ, sensoriamento remoto e modelagem) para as bacias hi"
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\nRETIFICAÇÂO 01 do EDITAL nº 01/2025 – ITV DS \n \nONDE SE LÊ: \n \nANEXO III – PERFIS DAS VAGAS \nProjeto: Riscos Hidrológicos e Climáticos \nBOLSA 1 \nModalidade: Pós-Doutorado (PD-BR) \nValor: R$ 9.320,00  \nDuração: 10 meses \nRegime: Híbrido \nVagas: 01 \nSupervisor: Paulo Pontes \nRequisitos Obrigatórios \n(1) Doutorado completo relacionado a Hidrologia ou Hidrogeologia; (2) Leitura de \ninglês avançado; (3) Experiência avançada em geoprocessamento e sensoriamento \nremoto; (4) Conhecimento avançado ou intermediário em estatística e análise \nexploratória de dados; (5) Conhecimento em hidrologia e/ou hidrogeologia \ncomprovado no currículo; (6) Artigos científicos publicados (IF igual ou superior a 1) \nrelacionado ao tema. \nRequisitos Desejáveis \n(1) Experiência em programação; (2) Experiência com modelos hidrológicos ou \nmachine learning; (3) Experiência com aquisição de dados hidrológicos a partir de \nsensoriamento remoto. \nAtividades e responsabilidades \nExemplos (a depender do perfil): \n1) Aquisição e tratamento de dados hidroclimatológicos (in-situ, sensoriamento \nremoto \ne \nmodelagem) \npara \nas \nbacias \nhidrográficas \nestudadas: \nChuva, \nEvapotranspiração, Armazenamento de Água, Profundidade de lençol freático). 2)\nAvaliar relações entre profundidade de lençol freático, solo e regolitos nas áreas de \ninteresse. 3) Estimar separação de escoamento e recarga nas bacias estudadas. 4)\nPreparação de manuscritos (revistas científicas e congressos). \nAtividades e responsabilidades\n\n[Página 2]\nRealizar trabalho de campo para a captura com redes de neblina em dossel, \nanilhamento e instalação de transmissores satelitais em aves; execução de \nmonitoramento visual e acústico com uso de gravadores remotos em campo; \nresponsabilidades por análises de dados genéticos, acústicos e de composição, \nestrutura e diversidade de comunidades de aves. \n \nLEIA-SE: \n \nANEXO III – PERFIS DAS VAGAS \nProjeto: Riscos Hidrológicos e Climáticos \nBOLSA 1 \nModalidade: Pós-Doutorado (PD-BR) \nValor: R$ 9.320,00  \nDuração: 10 meses \nRegime: Híbrido \nVagas: 01 \nSupervisor: Paulo Pontes \nRequisitos Obrigatórios \n(1) Doutorado completo relacionado a Hidrologia ou Hidrogeologia; (2) Leitura de \ninglês avançado; (3) Experiência avançada em geoprocessamento e sensoriamento \nremoto; (4) Conhecimento avançado ou intermediário em estatística e análise \nexploratória de dados; (5) Conhecimento em hidrologia e/ou hidrogeologia \ncomprovado no currículo; (6) Artigos científicos publicados (IF igual ou superior a 1) \nrelacionado ao tema. \nRequisitos Desejáveis \n(1) Experiência em programação; (2) Experiência com modelos hidrológicos ou \nmachine learning; (3) Experiência com aquisição de dados hidrológicos a partir de \nsensoriamento remoto. \nAtividades e responsabilidades \nExemplos (a depender do perfil): \n1) Aquisição e tratamento de dados hidroclimatológicos (in-situ, sensoriamento \nremoto \ne \nmodelagem) \npara \nas \nbacias \nhidrográficas \nestudadas: \nChuva, \nEvapotranspiração, Armazenamento de Água, Profundidade de lençol freático). 2)\nAvaliar relações entre profundidade de lençol freático, solo e regolitos nas áreas de\n\n[Página 3]\ninteresse. 3) Estimar separação de escoamento e recarga nas bacias estudadas. 4)\nPreparação de manuscritos (revistas científicas e congressos)."
+}

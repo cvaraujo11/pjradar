@@ -1,0 +1,284 @@
+{
+  "id": 5013,
+  "entity": "FUNBIO",
+  "year": "2025",
+  "axis": "HIBRIDO_TI_AMBIENTAL",
+  "modality": "PJ",
+  "status_window": "HISTORICO_2025",
+  "score": 19.0,
+  "title": "TdR_Plano-de-Acao-Climatica-e-Tecnologica.pdf",
+  "filename": "TdR_Plano-de-Acao-Climatica-e-Tecnologica.pdf",
+  "local_path": "/home/eu/Área de trabalho/pjneles/FUNBIO/2025/TdR_Plano-de-Acao-Climatica-e-Tecnologica.pdf",
+  "source_url": "",
+  "parser_engine": "pymupdf+pdfplumber (ready for llamaparse)",
+  "extracted_at": "2026-11-21T14:47:13",
+  "contained_files": [],
+  "financials": {
+    "max_value_brl": 0.0,
+    "max_value_formatted": "",
+    "all_values_mentioned": []
+  },
+  "dates": {
+    "deadline_hint": "2025",
+    "all_dates_mentioned": []
+  },
+  "sections": {
+    "objeto": "do objeto do presente TR compreende os municípios da Região \nMetropolitana de Belém (Ananindeua, Barcarena, Belém, Benevides, Castanhal, Marituba, \nSanta Bárbara do Pará e Santa Izabel do Pará), da Região Metropolitana de Florianópolis \n(Águas Mornas, Antônio Carlos, Biguaçu, Florianópolis, Governador Celso Ramos, Palhoça, \nSanto Amaro da Imperatriz, São José, São Pedro de Alcântara) e da Região Integrada de \nDesenvolvimento da Grande Teresina (Altos, Beneditinos, Coivaras, Curralinhos, Demerval \nLobão, José de Freitas, Lagoa Alegre, Lagoa do Piauí, Miguel Leão, Monsenhor Gil, Nazária, \nPau D'Arco, União, Teresina e Timon). \n \n6. Estratégia de Execução \na) Diretrizes gerais \nOs serviços de consultoria objeto deste Termo de Referência seguirão as orientações da \nDireção Nacional do Projeto, do Ministério da Ciência, Tecnologia e Inovação (MCTI), e da \nEquipe Gestora do Projeto, composta por integrantes do Programa das Nações Unidas para \no Meio Ambiente (PNUMA) e do Fundo Brasileiro para a Biodiversidade (FUNBIO). \n \n11 https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/sirene \n12 https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/sirene/dados-e-ferramentas/sinapse \n13 https://sistema.adaptabrasil.mcti.gov.br/ \n14 https://unfccc.int/sites/default/files/2024-\n11/Brazil_Second%20Nationally%20Determined%20Contribution%20%28NDC%29_November202\n4.pdf \n15 Instituída pela Lei nº 1",
+    "escopo_e_entregaveis": "",
+    "habilitacao_e_qualificacao_tecnica": "",
+    "criterios_avaliacao_e_barema": "",
+    "prazo_vigencia_e_pagamento": "",
+    "apresentacao_proposta": ""
+  },
+  "tables": [
+    {
+      "page": 4,
+      "rows": [
+        [
+          "Ainda que tais iniciativas se implementem com sucesso, os desafios urbanos frente à"
+        ],
+        [
+          "mudança do clima não se limitam apenas à redução de GEE. Municípios têm se tornado"
+        ],
+        [
+          "cada vez mais suscetíveis à ocorrência frequente de eventos climáticos extremos, como"
+        ],
+        [
+          "tempestades, ondas de calor, elevação do nível do mar e intensificação de ciclones tropicais4"
+        ],
+        [
+          "e, portanto, as medidas de adaptação devem andar em paralelo às de mitigação. Em estudo"
+        ],
+        [
+          "recente realizado com 998 cidades de todo o mundo, identificou-se que 72% dos respectivos"
+        ],
+        [
+          "governos locais reconheciam riscos climáticos que ameaçavam recursos essenciais aos"
+        ],
+        [
+          "seus territórios, relacionados ao abastecimento de água (46%), agricultura (43%), gestão de"
+        ],
+        [
+          "resíduos e esgotos (41%), transporte (33%) e eletricidade e gás (32%)5."
+        ],
+        [
+          "Não obstante a perspectiva municipal seja de grande relevância no contexto da mudança do"
+        ],
+        [
+          "clima, é certo que tanto medidas de mitigação quanto de adaptação não devem se limitar às"
+        ],
+        [
+          "fronteiras municipais, uma vez que seu enfrentamento exige uma abordagem integrada."
+        ],
+        [
+          "Neste sentido, entende-se o recorte metropolitano como uma potencialidade para adoção"
+        ],
+        [
+          "de soluções robustas e inovadoras, as quais, por vezes, podem ser inviáveis se"
+        ],
+        [
+          "considerados os recortes estritamente municipais. A partir da ação conjunta dos municípios"
+        ],
+        [
+          "busca-se, portanto, uma abordagem mais eficiente para garantir um futuro sustentável e"
+        ],
+        [
+          "resiliente das regiões metropolitanas e suas populações."
+        ],
+        [
+          "A tecnologia desempenha um papel fundamental em esforços climáticos de mitigação e"
+        ],
+        [
+          "adaptação. O fortalecimento e aceleração de tecnologias é essencial para alcançar as metas"
+        ],
+        [
+          "de mitigação de GEE acordadas no Acordo de Paris6. Portanto, inovação tecnológica é"
+        ],
+        [
+          "fundamental para o desenvolvimento de soluções de mitigação e para a construção de um"
+        ],
+        [
+          "futuro resiliente às mudanças climáticas. Em termos de adaptação, as tecnologias climáticas"
+        ],
+        [
+          "abrangem não apenas materiais e equipamentos, mas também formas diversas de"
+        ],
+        [
+          "conhecimento acumulado ao longo de gerações. As tecnologias para adaptação envolvem,"
+        ],
+        [
+          "portanto, desde métodos tradicionais, as chamadas tecnologias “suaves”, a inovações"
+        ],
+        [
+          "científicas avançadas, conhecidas como tecnologias “duras”7."
+        ]
+      ]
+    },
+    {
+      "page": 8,
+      "rows": [
+        [
+          "1. Realizar avaliações sensíveis ao gênero e elaborar análises de gênero para obter"
+        ],
+        [
+          "informações sobre as diferentes condições sociais, econômicas e políticas que"
+        ],
+        [
+          "mulheres e homens enfrentam em um contexto urbano;"
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "rows": [
+        [
+          "2. Fazer a sensibilização e capacitação, caso necessário, sobre gênero, das equipes de"
+        ],
+        [
+          "trabalho para que tenham uma compreensão adequada sobre equidade de gênero e"
+        ],
+        [
+          "os conceitos de empoderamento das mulheres;"
+        ],
+        [
+          "3. Desenvolver metodologias que considerem a integração de gênero e reunir"
+        ],
+        [
+          "orientações sobre questões de gênero, inclusive por meio da coleta de dados"
+        ],
+        [
+          "desagregados por sexo e do uso de indicadores de gênero;"
+        ],
+        [
+          "4. Promover participação sensível ao gênero, para garantir que as oficinas, comitês,"
+        ],
+        [
+          "estruturas de participação, grupos de trabalho, consultas, tomadas de decisão,"
+        ],
+        [
+          "treinamentos de capacitação etc., envolvam igualmente mulheres e homens, levando"
+        ],
+        [
+          "em consideração suas perspectivas;"
+        ],
+        [
+          "5. Trazer soluções e promover atividades que estejam em conformidade com os critérios"
+        ],
+        [
+          "dos indicadores do Plano de Gênero do Projeto CITinova II e que integrem um ou"
+        ],
+        [
+          "mais dos 16 impulsionadores do conjunto de integração de gênero (material será"
+        ],
+        [
+          "compartilhado posteriormente em reunião);"
+        ],
+        [
+          "6. Documentar em relatório técnico as boas práticas e lições aprendidas na"
+        ],
+        [
+          "implementação das ações da integração da abordagem de gênero."
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "rows": [
+        [
+          "",
+          "Nº",
+          "",
+          "",
+          "Etapa",
+          "",
+          "",
+          "Produtos",
+          ""
+        ],
+        [
+          "1",
+          "",
+          "",
+          "Planejamento das atividades",
+          "",
+          "",
+          "1.a) Plano de trabalho técnico para elaboração dos Planos de Ação Climática e Tecnológica das Regiões Metropolitanas de Belém e Florianópolis e da RIDE da Grande Teresina, contendo",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page": 10,
+      "rows": [
+        [
+          "",
+          "Nº",
+          "",
+          "",
+          "Etapa",
+          "",
+          "",
+          "Produtos",
+          ""
+        ],
+        [
+          "2",
+          "",
+          "",
+          "Comunicação e engajamento",
+          "",
+          "",
+          "2.a) Compilado de materiais de sensibilização e engajamento climático, a serem publicados em redes sociais e demais meios de comunicação potenciais, referentes às Regiões Metropoli",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "",
+          "",
+          "Diagnóstico institucional",
+          "",
+          "",
+          "3.a) Roteiro de entrevista para avaliação da capacidade técnica dos municípios, estados e entes metropolitanos, quando couber. 3.b) Entrevistas com atores-chave mapeados. 3.c) Sist",
+          "",
+          ""
+        ],
+        [
+          "4",
+          "",
+          "",
+          "Diagnóstico físico-territorial, social, econômico e ambiental",
+          "",
+          "",
+          "4.a) Três documentos síntese de caracterização físico- territorial, social, econômica e ambiental das Regiões Metropolitanas de Belém e Florianópolis e da RIDE da Grande Teresina.",
+          "",
+          ""
+        ],
+        [
+          "5",
+          "",
+          "",
+          "Diagnóstico climático",
+          "",
+          "",
+          "5.a) Metodologia do inventário de emissões de gases de efeito estufa adaptado ao Inventário Nacional, e respectivamente do Sistema de Registro Nacional de Emissões (SIRENE). 5.b) T",
+          "",
+          ""
+        ],
+        [
+          "6",
+          "",
+          "",
+          "Processo de cocriação",
+          "",
+          "",
+          "6.a) Mapeamento de atores relevantes no processo de definição de uma visão climática de longo prazo e priorização de ações e tecnologias climáticas nas Regiões Metropolitanas de Be",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "full_text": "[Página 1]\n1 \n \nPROJETO CITinova II \nPromovendo Planejamento Metropolitano Integrado e Investimentos Inovadores em \nTecnologias Urbanas no Brasil \n \n \n \n \n \n \nTERMO DE REFERÊNCIA PARA CONTRATAÇÃO DE CONSULTORIA PESSOA \nJURÍDICA ESPECIALIZADA NA ELABORAÇÃO DE PLANO DE AÇÃO CLIMÁTICA E \nTECNOLÓGICA PARA AS REGIÕES METROPOLITANAS DE BELÉM (PA), \nFLORIANÓPOLIS (SC), E REGIÃO INTEGRADA DE DESENVOLVIMENTO DA GRANDE \nTERESINA (MA-PI). \n \n \nProtocolos: 2024.1220.00013-0, 2024.1220.00029-7, 2024.1220.00047-5, 2024.1220.00048-3, \n2024.1220.00050-5, 2024.1220.00053-0 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n24 de janeiro de 2025, Brasília,\n\n[Página 2]\n2\n\n[Página 3]\n3 \n \n1. Introdução \n1.1. \nContexto do projeto \n1.1. Projeto CITinova II \nO Projeto GEF-7 CITinova II - “Promovendo Planejamento Metropolitano Integrado e Investimentos \nInovadores em Tecnologias Urbanas no Brasil”, com financiamento do Fundo Global para o Meio \nAmbiente (GEF), foi celebrado entre a Agência Brasileira de Cooperação (ABC), o Ministério de \nCiência, Tecnologia e Inovação (MCTI) e o Programa das Nações Unidas para o Meio Ambiente \n(PNUMA). O CITinova II tem como parceiros estratégicos o Ministério das Cidades (MCID) e o \nMinistério do Meio Ambiente e Mudança do Clima (MMA). O projeto tem por objetivo a redução de \nemissão de gases de efeito estufa, o fortalecimento da conservação da biodiversidade e a obtenção \nde cobenefícios econômicos, sociais e ambientais por meio de planejamento urbano integrado. \nO projeto está sendo executado pelo Programa das Nações Unidas para o Meio Ambiente Brasil \n(PNUMA-BR) e pelo Fundo Brasileiro para a Biodiversidade (FUNBIO), sob liderança do Ministério \nde Ciência, Tecnologia e Inovação (MCTI) e supervisão do Programa de Meio Ambiente das Nações \nUnidas (PNUMA) como Agência Implementadora do GEF. \nO Projeto inclui atividades nos níveis nacional e local, em três regiões brasileiras: Região \nMetropolitana de Belém, Região Metropolitana de Florianópolis e Região Integrada de \nDesenvolvimento (RIDE) da Grande Teresina. As atividades estão organizadas em quatro \ncomponentes, quais sejam: \nComponente 1: fortalecimento da governança metropolitana, desenvolvimento de planos \nmetropolitanos integrados e desenvolvimento de sistemas de informações geoespaciais. \nComponente 2: implementação de pilotos para teste de soluções de baixa emissão de carbono e \nde gestão e conservação da biodiversidade. \nComponente 3: fortalecimento de mecanismos de financiamento para o desenvolvimento urbano \nsustentável e capacitação de entes federativos para acesso à financiamento. \nComponente 4: disseminação de conhecimento e capacitação para o planejamento urbano \nsustentável. \n \n \n \n \n2. Justificativa do projeto \nA urbanização é uma tendência global, que se estende de diferentes formas ao longo do \nmundo, contribuindo significativamente para o agravamento de emissões de gases de efeito \nestufa (GEE)1. Somente entre o período de 2010 a 2019, o somatório global das emissões \nantrópicas de GEE, considerados todos os setores de emissão, ultrapassaram qualquer \n \n1 JAMES, N. Urbanization and Its Impact on Environmental Sustainability. Journal of Applied Geographical Studies, v. \n3, n. 1, p. 54–66, 15 jan. 2024.\n\n[Página 4]\n4 \n \nmomento da história humana2. Grande parte das atuais emissões de tais gases propulsores \nàs mudanças climáticas provém do contexto urbano. Em 2020, as emissões urbanas foram \nestimadas em cerca de 67 a 72% da parcela total global. Ainda mais alarmante, as projeções \nindicam que, até 2050, as áreas urbanas devem aumentar suas emissões de GEE em até \n211%, em relação aos padrões de 2015. É fundamental às cidades, portanto, a \nimplementação de estratégias de baixo carbono e redução de emissões de GEE3. \nAinda que tais iniciativas se implementem com sucesso, os desafios urbanos frente à \nmudança do clima não se limitam apenas à redução de GEE. Municípios têm se tornado \ncada vez mais suscetíveis à ocorrência frequente de eventos climáticos extremos, como \ntempestades, ondas de calor, elevação do nível do mar e intensificação de ciclones tropicais4 \ne, portanto, as medidas de adaptação devem andar em paralelo às de mitigação. Em estudo \nrecente realizado com 998 cidades de todo o mundo, identificou-se que 72% dos respectivos \ngovernos locais reconheciam riscos climáticos que ameaçavam recursos essenciais aos \nseus territórios, relacionados ao abastecimento de água (46%), agricultura (43%), gestão de \nresíduos e esgotos (41%), transporte (33%) e eletricidade e gás (32%)5. \nNão obstante a perspectiva municipal seja de grande relevância no contexto da mudança do \nclima, é certo que tanto medidas de mitigação quanto de adaptação não devem se limitar às \nfronteiras municipais, uma vez que seu enfrentamento exige uma abordagem integrada. \nNeste sentido, entende-se o recorte metropolitano como uma potencialidade para adoção \nde soluções robustas e inovadoras, as quais, por vezes, podem ser inviáveis se \nconsiderados os recortes estritamente municipais. A partir da ação conjunta dos municípios \nbusca-se, portanto, uma abordagem mais eficiente para garantir um futuro sustentável e \nresiliente das regiões metropolitanas e suas populações. \nA tecnologia desempenha um papel fundamental em esforços climáticos de mitigação e \nadaptação. O fortalecimento e aceleração de tecnologias é essencial para alcançar as metas \nde mitigação de GEE acordadas no Acordo de Paris6. Portanto, inovação tecnológica é \nfundamental para o desenvolvimento de soluções de mitigação e para a construção de um \nfuturo resiliente às mudanças climáticas. Em termos de adaptação, as tecnologias climáticas \nabrangem não apenas materiais e equipamentos, mas também formas diversas de \nconhecimento acumulado ao longo de gerações. As tecnologias para adaptação envolvem, \nportanto, desde métodos tradicionais, as chamadas tecnologias “suaves”, a inovações \ncientíficas avançadas, conhecidas como tecnologias “duras”7. \n \n2 PATHAK, M. et al. Technical Summary. In: Climate Change 2022: Mitigation of Climate Change. Contribution \nof Working Group III to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change. \nCambridge University Press, Cambridge, UK and New York, NY, USA. doi: 10.1017/9781009157926.002, 2022. \n3 MI, Z. et al. Cities: The core of climate change mitigation. Journal of Cleaner Production, v. 207, p. 582–589, jan. \n2019. \n4 ARIAS, P.A et al. 2021: Technical Summary. In Climate Change 2021: The Physical Science Basis. Contribution \nof Working Group I to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change. Cambridge \nUniversity Press, Cambridge, United Kingdom and New York, NY, USA, pp. 33−144, 2021. \n5 CARBON DISCLOSURE PROJECT (CDP) Protecting People and the Planet Putting people at the heart of city \nclimate action, 2022. \n6 UNFCCC. Technological Innovation for the Paris Agreement - Implementing nationally determined contributions, \nnational adaptation plans and mid-century strategies. Disponível em \n<https://unfccc.int/ttclear/misc_/StaticFiles/gnwoerk_static/brief10/8c3ce94c20144fd5a8b0c06fefff6633/57440a5fa1244f\nd8b8cd13eb4413b4f6.pdf> \n7 UNFCCC. Technologies for adaptation to climate change. Disponível em \n<https://unfccc.int/resource/docs/publications/tech_for_adaptation_06.pdf>\n\n[Página 5]\n5 \n \nPlanos de Ação Tecnológica (TAP) têm sido implementados pelas diferentes partes da \nConvenção-Quadro das Nações Unidas sobre a Mudança do Clima (UNFCCC), incluindo o \nBrasil8, com o objetivo de difundir tecnologias priorizadas que contribuem para o \ndesenvolvimento social, ambiental e econômico do país e para a mitigação e adaptação às \nalterações climáticas9. \nA despeito de estados e municípios terem buscado a implementação de ações climáticas \nplanejadas ao enfrentamento dos desafios climáticos, ainda é inexistente a adoção de planos \nde ação tecnológica para mitigação e adaptação climática no contexto subnacional. Além \ndisso, embora os Planos de Ação Climática tenham, nos últimos tempos, sido \nimplementados no respectivo contexto territorial, a adoção do recorte metropolitano na \nagenda climática é incipiente. \nDiante do desafio de tornar o desenvolvimento urbano e metropolitano de baixo carbono e \ncapaz de se adaptar CITinova II visa contribuir às Regiões Metropolitanas de Belém e de \nFlorianópolis, além da RIDE da Grande Teresina, com a promoção de Planos de Ação \nClimática e Tecnológica. Em alinhamento a outros documentos técnicos do MCTI aos Planos \na serem elaborados, adota-se o conceito de tecnologia em sentido estrito, definido como a \nintegração entre máquinas, dispositivos, ferramentas e o conhecimento necessário para seu \nuso pleno10. \nA partir da elaboração de Planos de Ação Climática e Tecnológica, que apontem ações e \ntecnologias pertinentes ao endereçamento da questão nas Regiões Metropolitanas de \nBelém, de Florianópolis e RIDE da Grande Teresina, a contratação em questão contribui ao \nalcance de marcos internacionais relevantes como a Agenda 2030 e os Objetivos do \nDesenvolvimento Sustentável (ODS), em especial o ODS 11 (Cidades e comunidades \nsustentáveis: tornar as cidades e os assentamentos humanos inclusivos, seguros, resilientes \ne sustentáveis) e ODS 13 (Ação contra a mudança global do clima: tomar medidas urgentes \npara combater a mudança climática e seus impactos). \n \n3. Objeto da Contratação \nO presente Termo de Referência (TR) tem por objeto a contratação de uma consultoria \nespecializada, de pessoa jurídica, para a elaboração de três Planos de Ação Climática e \nTecnológica para as Regiões Metropolitanas de Belém e de Florianópolis, e para a RIDE da \nGrande Teresina. Os instrumentos em questão devem buscar a promoção do \ndesenvolvimento urbano sustentável, de mitigação e adaptação às mudanças climáticas, em \nalinhamento com os compromissos internacionais firmados pelo Brasil no âmbito da \nConvenção-Quadro das Nações Unidas sobre Mudança do Clima (UNFCCC), e de demais \npolíticas e planos pertinentes firmados no contexto nacional e dos respectivos territórios. Os \n \n8 Ministério da Ciência, Tecnologia e Inovações, Programa das Nações Unidas para o Meio Ambiente. Planos de ação \ntecnológica para os setores do sistema energético, agricultura, florestas e outros usos da terra, 2021. \n9 UNFCCC. Technology Action Plans. Projects pipeline. Disponível em <https://unfccc.int/ttclear/projects> \n10 Report on the Technology Needs Assessment for the Implementation of Climate Action Plans in Brazil: Mitigation. \nDisponível em: https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/sirene/publicacoes/tna_brazil/arquivos/pdf/report-on-\nthe-technology-needs-assessment-for-the-implementation-of-climate-action-plans-in-brazil-mitigation.pdf\n\n[Página 6]\n6 \n \nplanos em questão deverão priorizar, de forma integrada, ações e tecnologias de baixa \nemissão e de adaptação climática, que enderecem os desafios dos setores-chave de maior \nemissão de gases de efeito estufa e risco climático. A priorização deverá envolver atores \ndiversos em um processo colaborativo e integrar perspectivas de gênero, transição justa e \njustiça climática. Os resultados devem ser inseridos em Plataformas de Evidências \nClimáticas (SIRENE11, Sinapse12 e AdaptaBrasil)13 operacionalizadas pelo MCTI. \n \n4. Objetivo Geral \nEste TR tem como objetivo desenvolver três Planos de Ação Climática e Tecnológica nas \nRegiões Metropolitanas de Belém e de Florianópolis, e para a RIDE da Grande Teresina, em \nconformidade com a Contribuição Nacionalmente Determinada (NDC) brasileira14, a Política \nNacional sobre Mudança do Clima (PNMC)15, a Estratégia Nacional de Mitigação e \nAdaptação para elaboração de planos subnacionais, o Plano Clima, além de demais marcos \nlegais relevantes aos territórios em questão, promulgados e em processo de promulgação. \n \n5. Área de Abrangência \nA área de abrangência do objeto do presente TR compreende os municípios da Região \nMetropolitana de Belém (Ananindeua, Barcarena, Belém, Benevides, Castanhal, Marituba, \nSanta Bárbara do Pará e Santa Izabel do Pará), da Região Metropolitana de Florianópolis \n(Águas Mornas, Antônio Carlos, Biguaçu, Florianópolis, Governador Celso Ramos, Palhoça, \nSanto Amaro da Imperatriz, São José, São Pedro de Alcântara) e da Região Integrada de \nDesenvolvimento da Grande Teresina (Altos, Beneditinos, Coivaras, Curralinhos, Demerval \nLobão, José de Freitas, Lagoa Alegre, Lagoa do Piauí, Miguel Leão, Monsenhor Gil, Nazária, \nPau D'Arco, União, Teresina e Timon). \n \n6. Estratégia de Execução \na) Diretrizes gerais \nOs serviços de consultoria objeto deste Termo de Referência seguirão as orientações da \nDireção Nacional do Projeto, do Ministério da Ciência, Tecnologia e Inovação (MCTI), e da \nEquipe Gestora do Projeto, composta por integrantes do Programa das Nações Unidas para \no Meio Ambiente (PNUMA) e do Fundo Brasileiro para a Biodiversidade (FUNBIO). \n \n11 https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/sirene \n12 https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/sirene/dados-e-ferramentas/sinapse \n13 https://sistema.adaptabrasil.mcti.gov.br/ \n14 https://unfccc.int/sites/default/files/2024-\n11/Brazil_Second%20Nationally%20Determined%20Contribution%20%28NDC%29_November202\n4.pdf \n15 Instituída pela Lei nº 12.187/2009\n\n[Página 7]\n7 \n \nA construção dos planos ocorrerá de forma individualizada para cada uma das Regiões \nMetropolitanas, no caso de Belém e de Florianópolis, além da Região Integrada de \nDesenvolvimento da Grande Teresina, respeitando particularidades da realidade local, \nsobretudo de marcos legais ambientais e climáticos firmados, assim como os desafios \nrelacionados à participação social de cada uma das regiões. \nOs pontos focais para a implementação das atividades deste TR serão as Coordenadoras \nTécnicas Nacional e das Regiões Metropolitanas de Belém, Florianópolis e a RIDE da \nGrande Teresina, no que se refere à parte técnica, e, no que se refere à gestão do contrato, \nserá a Gerente de Projeto do FUNBIO. \nA concepção técnica dos Planos de Ação Climática e Tecnológica para as Regiões \nMetropolitanas de Belém e de Florianópolis, e para a RIDE da Grande Teresina, deverá se \nbasear em marcos internacionais e nacionais relacionados à mitigação e à adaptação \nclimática, dentre eles, o Acordo de Paris e a Contribuição Nacionalmente Determinada \n(NDC) brasileira, a Política Nacional sobre Mudança do Clima (PNMC)16, as diretrizes para \nelaboração de planos de adaptação à mudança do clima17 e o Plano Clima18, além de demais \nlegislações e diretrizes subnacionais, pertinentes às regiões em questão. \nEm termos metodológicos, os Planos de Ação Climática e Tecnológica deverão ser \nelaborados em conformidade aos guias orientadores já conhecidos para elaboração de \nPlanos de Ação Climática19 e Planos de Ação Tecnológica20, bem como, as contidas em \npublicações nacionais como a Quarta Comunicação do Brasil à UNFCC21 e o AdaptaBrasil22, \nassim como previsto neste TR, em especial na descrição das atividades e etapas a serem \ncumpridas. \nReconhecendo a importância de envolver os diversos atores interessados na definição de \nsoluções eficazes que atendam às necessidades locais, promovendo sua aceitação e \nresponsabilidade compartilhada, a elaboração dos respectivos Planos de Ação Climática e \nTecnológica deverá ocorrer através de um processo colaborativo, de cocriação. O processo \nem questão deverá envolver representantes do setor público, setor privado, terceiro setor, \nacademia e sociedade civil. A metodologia e as ferramentas a serem utilizadas deverão se \nadaptar ao contexto local de cada uma das regiões definidas neste TR, considerando \ncaracterísticas sociais e econômicas dos participantes, como níveis de escolaridade, acesso \nà informação, disponibilidade de participação, inclusive em termos de recursos, bem como \nrelações de poder entre os envolvidos. \nO processo colaborativo deve se estender, sem prejuízo ao alcance de instituições e \ncomunidades diversas, à constituição de Grupos de Trabalho (GT) de apoio, no contexto do \nGrupo Consultivo Local dos territórios, desta segunda fase do Projeto CITinova. Sempre que \n \n16 Instituída pela Lei nº 12.187/2009 \n17 Instituída pela Lei nº 14.904/2024 \n18 https://www.gov.br/mma/pt-br/composicao/smc/plano-clima \n19 The Climate Action Planning Framework. Disponível em: https://resourcecenter.c40.org/climate-action-planning-\nframework-home. \n20 Enhancing Implementation of Technology Needs Assessments Guidance for Preparing a Technology Action Plan. \nDisponível em: \nhttps://unfccc.int/ttclear/misc_/StaticFiles/gnwoerk_static/TEC_column_M/33933c6ccb7744bc8fd643feb0f8032a/82af01\n0d04f14a84b9d24c5379514053.pdf \n21 BRASIL. Ministério da Ciência, Tecnologia e Inovações. Secretaria de Pesquisa e Formação Científica. Quarta \nComunicação Nacional do Brasil à Convenção-Quadro das Nações Unidas sobre Mudança do Clima. Brasília: Ministério \nda Ciência, Tecnologia e Inovações, 2021a. Disponível em: https://repositorio.mctic.gov.br/handle/mctic/4782 \n22 https://sistema.adaptabrasil.mcti.gov.br/.\n\n[Página 8]\n8 \n \npossível, os membros dos GTs deverão participar das atividades de levantamento e \nprocessamento das informações relevantes, além dos momentos de cocriação. Caberá aos \nrespectivos GTs, ainda, acompanhar o processo de elaboração dos Planos de Ação \nClimática e Tecnológica. \nO desenvolvimento das atividades e dos produtos mencionados a seguir deve incorporar \nperspectivas de gênero, conforme estabelecido no Plano de Ação de Gênero do Projeto \nCITinova II. Igualmente, devem ser consideradas questões transversais tangentes à \ntransição justa e justiça climática. Sempre que possível, é recomendável que os dados \ngerados e analisados sejam desagregados por sexo e que as soluções propostas levem em \nconta essas diferenças. Além disso, é crucial assegurar que a promoção de aspectos \nparticipativos e de governança na implementação dos planos de ação seja feita de forma \nequitativa. \nb) Diretrizes de Gênero \nComo parte desta consultoria, deverá ser feita a integração de uma abordagem de gênero \npara garantir que estes Planos de Ação Climática e Tecnológica promovam a equidade de \ngênero, equidade no acesso aos direitos e empoderamento das mulheres, conforme as \ndiretrizes do Objetivo de Desenvolvimento Sustentável 5 das Nações Unidas. Para que as \natividades deste projeto considerem a incorporação da perspectiva de gênero em seu \nplanejamento e realização, é importante ter como base as seguintes diretrizes: \n1. Assegurar que os princípios da equidade de gênero e do empoderamento das \nmulheres fundamentem a formulação, priorização e implementação de atividades e \nações; \n2. Cumprir as disposições sobre equidade de gênero contidas nos acordos \ninternacionais; \n3. Promover a integração da questão de gênero nas atividades de planejamento, \nimplementação e monitoramento para aplicar medidas com uma perspectiva de \ngênero e contribuir para o ODS 5; \n4. Compreender os usos diferenciados da área urbana por gênero em um contexto de \nmudança climática; \n5. Tornar visíveis como as condições estruturais e as situações conjunturais afetam de \nmaneira diferenciada cada gênero para garantir que a intervenção feita não aumente \nas desigualdades e inequidades; \n6. Garantir que haja uma participação equitativa na tomada de decisão sobre a \ndistribuição dos benefícios econômicos, sociais e ambientais da área urbana em um \ncontexto de mudança climática. \nPara que o processo de integração da abordagem de gênero seja executado neste projeto, \nserá de responsabilidade da CONTRATADA: \n1. Realizar avaliações sensíveis ao gênero e elaborar análises de gênero para obter \ninformações sobre as diferentes condições sociais, econômicas e políticas que \nmulheres e homens enfrentam em um contexto urbano;\n\n[Página 9]\n9 \n \n2. Fazer a sensibilização e capacitação, caso necessário, sobre gênero, das equipes de \ntrabalho para que tenham uma compreensão adequada sobre equidade de gênero e \nos conceitos de empoderamento das mulheres; \n3. Desenvolver metodologias que considerem a integração de gênero e reunir \norientações sobre questões de gênero, inclusive por meio da coleta de dados \ndesagregados por sexo e do uso de indicadores de gênero; \n4. Promover participação sensível ao gênero, para garantir que as oficinas, comitês, \nestruturas de participação, grupos de trabalho, consultas, tomadas de decisão, \ntreinamentos de capacitação etc., envolvam igualmente mulheres e homens, levando \nem consideração suas perspectivas; \n5. Trazer soluções e promover atividades que estejam em conformidade com os critérios \ndos indicadores do Plano de Gênero do Projeto CITinova II e que integrem um ou \nmais dos 16 impulsionadores do conjunto de integração de gênero (material será \ncompartilhado posteriormente em reunião); \n6. Documentar em relatório técnico as boas práticas e lições aprendidas na \nimplementação das ações da integração da abordagem de gênero. \n \n7. Atividades Propostas \nAs atividades relativas ao objeto deste TR serão desenvolvidas em 12 (doze) etapas. Ainda \nque estejam descritas na sequência de forma conjunta, as etapas e produtos entregues \ndevem ser individualizados a cada uma das regiões metropolitanas e RIDE da Grande \nTeresina alcançados neste termo de referência. O quadro 1 apresenta um resumo das \nrespectivas etapas e produtos, e o descritivo detalhado encontra-se na página 10 em diante. \nQuadro 1 - Etapas e Produtos \nNº Etapa \nProdutos \n1 \nPlanejamento das \natividades \n1.a) Plano de trabalho técnico para elaboração dos \nPlanos de Ação Climática e Tecnológica das Regiões \nMetropolitanas de Belém e Florianópolis e da RIDE da \nGrande Teresina, contendo, para cada região: sumário \npreliminar, descrição sucinta dos tópicos a serem \ndesenvolvidos, das metodologias e dos dados a serem \nutilizados, complementado pelo cronograma físico-\nfinanceiro detalhado, indicação dos responsáveis e da \nequipe de trabalho envolvida em cada etapa. O plano \ndeve conter uma narrativa que destaque os benefícios \nda redução das emissões de carbono na mitigação das \nmudanças climáticas, melhoria da qualidade de vida e \neficiência \nurbana, \nalém \nde \npromoção \ndo \ndesenvolvimento sustentável. \n1.b) Plano de comunicação e engajamento para \nelaboração dos Planos de Ação Climática e Tecnológica \ndas Regiões Metropolitanas de Belém e Florianópolis e \nda RIDE da Grande Teresina.\n\n[Página 10]\n10 \n \nNº Etapa \nProdutos \n2 \nComunicação e \nengajamento \n2.a) Compilado de materiais de sensibilização e \nengajamento climático, a serem publicados em redes \nsociais e demais meios de comunicação potenciais, \nreferentes às Regiões Metropolitanas de Belém e \nFlorianópolis e à RIDE da Grande Teresina. \n3 \nDiagnóstico institucional \n3.a) Roteiro de entrevista para avaliação da capacidade \ntécnica dos municípios, estados e entes metropolitanos, \nquando couber. \n3.b) Entrevistas com atores-chave mapeados. \n3.c) Sistematização das entrevistas realizadas, com \nhistórico \nde \natores, \nsecretarias \ne \nmunicípios \nconsultados e resultados alcançados. \n3.d) Três documentos síntese com mapeamento das \nestruturas climáticas administrativas e de governança, \niniciativas em andamento e capacidade técnica dos \nmunicípios das Regiões Metropolitanas de Belém e \nFlorianópolis e da RIDE da Grande Teresina. \n4 \nDiagnóstico físico-territorial, \nsocial, \neconômico \ne \nambiental \n4.a) Três documentos síntese de caracterização físico-\nterritorial, social, econômica e ambiental das Regiões \nMetropolitanas de Belém e Florianópolis e da RIDE da \nGrande Teresina. \n5 \nDiagnóstico climático \n5.a) Metodologia do inventário de emissões de gases de \nefeito estufa adaptado ao Inventário Nacional, e \nrespectivamente do Sistema de Registro Nacional de \nEmissões (SIRENE). \n5.b) Três documentos síntese com inventários de gases \nde \nefeito \nestufa, \ntrajetórias \nde \nemissão \ne \ndescarbonização e mapeamento de riscos climáticos \ndas Regiões Metropolitanas de Belém e Florianópolis e \nda RIDE da Grande Teresina. \n6 \nProcesso de cocriação \n6.a) Mapeamento de atores relevantes no processo de \ndefinição de uma visão climática de longo prazo e \npriorização de ações e tecnologias climáticas nas \nRegiões Metropolitanas de Belém e de Florianópolis e \nna RIDE da Grande Teresina. \n6.b) \nRealização \nde \nseminários \nnas \nRegiões \nMetropolitanas de Belém e de Florianópolis e na RIDE \nda Grande Teresina. \n6.c) Condução de oficinas nas Regiões Metropolitanas \nde Belém e de Florianópolis e na RIDE da Grande \nTeresina. \n6.d) Registro e sistematização de resultados dos \nmomentos participativos nas Regiões Metropolitanas de \nBelém e de Florianópolis e na RIDE da Grande \nTeresina.\n\n[Página 11]\n11 \n \nNº Etapa \nProdutos \n7 \nAções e tecnologias de \nmitigação e de adaptação \nclimática \n7.a) Mapeamento, metodologia de classificação e \nranqueamento das ações e tecnologias de mitigação e \nde adaptação climática a serem consideradas para o \nalcance das metas de mitigação e adaptação das \nRegiões Metropolitanas de Belém e de Florianópolis e \nda RIDE da Grande Teresina. \n8 \nPlano de Ação Climática e \nTecnológica \n \n8.a) Plano de Ação Climática e Tecnológica das \nRegiões Metropolitanas de Belém e Florianópolis e da \nRIDE da Grande Teresina consolidado, com definição \nde estruturas de monitoramento e avaliação e diretrizes \ninstitucionais. \n9 \nConsulta pública \n9.a) Sistematização das demandas de alteração \npropostas para os Planos de Ação Climática e \nTecnológica das Regiões Metropolitanas de Belém e de \nFlorianópolis e da RIDE da Grande Teresina. \n9.b) Planos de Ação Climática e Tecnológica das \nRegiões Metropolitanas de Belém e de Florianópolis e \nda RIDE da Grande Teresina revisados. \n9.c) Resumos Executivos dos Planos de Ação Climática \ne Tecnológica das Regiões Metropolitanas de Belém e \nde Florianópolis e da RIDE da Grande Teresina. \n10 \nProposta de minuta \nnormativa do Plano de \nAção Climática e \nTecnológica \n10.a) Proposta de minuta normativa de Planos de Ação \nClimática e Tecnológica para as Regiões Metropolitanas \nde Belém e de Florianópolis e da RIDE da Grande \nTeresina. \n11 \nBanco de dados \ngeoespacial \n11.a) Banco de dados geoespacial, com todos os \narquivos elaborados e/ou utilizados como referência ao \nlongo da elaboração dos Planos de Ação Climática e \nTecnológica das Regiões Metropolitanas de Belém e de \nFlorianópolis e da RIDE da Grande Teresina. \n12 \nLições aprendidas e boas \npráticas \n12.a) Relatório de lições aprendidas e boas práticas \nsobre a elaboração dos Planos de Ação Climática e \nTecnológica das Regiões Metropolitanas de Belém e de \nFlorianópolis e da RIDE da Grande Teresina. \n \nA seguir a descrição detalhada as etapas: \nEtapa 1 – Planejamento das atividades \nAtividades: \n1.1 Elaboração do Plano de trabalho para o desenvolvimento das etapas e atividades \nprevistas.\n\n[Página 12]\n12 \n \nA CONTRATADA deverá apresentar, de forma detalhada e clara, um Plano de Trabalho para \na elaboração dos Planos de Ação Climática e Tecnológica das Regiões Metropolitanas de \nBelém e Florianópolis e da RIDE da Grande Teresina, contendo para cada região: sumário \npreliminar, descrição sucinta dos tópicos a serem desenvolvidos, das metodologias e dos \ndados a serem utilizados, complementado pelo cronograma físico-financeiro detalhado, \nindicação dos responsáveis e da equipe de trabalho envolvida em cada etapa. Além disso, \ndeverá apresentar um sumário preliminar dos Planos de Ação Climática e Tecnológica, com \ndescrição sucinta dos tópicos a serem desenvolvidos, das metodologias e dos dados a \nserem utilizados. O plano deve conter uma narrativa que destaque os benefícios da redução \ndas emissões de carbono na mitigação das mudanças climáticas, melhoria da qualidade de \nvida e eficiência urbana, além de promoção do desenvolvimento sustentável. \n1.2 Elaboração do Plano de comunicação e engajamento para o desenvolvimento das \netapas e atividades previstas. \nCaberá à CONTRATADA a elaboração de um Plano de comunicação e engajamento, com \nobjetivos alinhados com as metas do projeto, como: \na) Garantir o engajamento contínuo e eficaz das partes interessadas; \nb) Facilitar o diálogo entre os diferentes atores envolvidos (setores público e privado/ \nacademia/ terceiro setor/ sociedade civil, a variar); \nc) Identificar o público-alvo do projeto, entre stakeholders regionais, órgãos \ngovernamentais municipais, estaduais e federal, órgãos reguladores, empresas e \nstartups locais, acadêmicos e especialistas, mídia local e grupos da sociedade civil. \nd) Ajustar a linha de comunicação para cada público-alvo, levando em consideração seu \nnível de interesse e influência na atividade; \ne) Conduzir as reuniões e oficinas e manter o engajamento com stakeholders locais; \nf) Documentar e reportar em relatórios técnicos, avaliação da participação e \nengajamento dos stakeholders no desenvolvimento das atividades; \ng) Realizar o registro audiovisual (foto e vídeo) de alta qualidade, incluindo imagens de \ndrone quando necessário, para documentar as etapas de desenvolvimento de \nexecução, como oficinas, reuniões, ações públicas e o que for de interesse, \nestabelecendo uma periodicidade da entrega dos arquivos via nuvem; \nh) Criar materiais de comunicação de acordo com a necessidade de divulgação, \nutilizando a identidade visual do CITinova II como apoio ao material gráfico, na criação \nde convites para workshops/eventos/reuniões impressos ou digitais e apresentações \nexplicativas aos stakeholders. As peças devem ser submetidas à revisão pela Equipe \ndo Projeto; \ni) O Plano de Comunicação deve definir um cronograma detalhado das atividades de \ncomunicação, alinhado com as etapas do projeto e acompanhando o \ndesenvolvimento do projeto, sendo ajustado conforme atualizações; \nj) Estabelecer um calendário com a frequência das reuniões periódicas que deverão ser \nagendadas entre a CONTRATADA e a Equipe do Projeto para definir cronograma das \natividades, entrega de relatórios técnicos, progresso dos registros audiovisuais, peças \ngráficas e atividades de engajamento; \nk) Preparar e divulgar apropriadamente os eventos presenciais e online necessários, \ncomo reuniões, workshops, seminários e rodas de diálogo envolvendo os \nstakeholders;\n\n[Página 13]\n13 \n \nl) Os canais digitais do CITinova II, como site do projeto, redes sociais e e-mails, \npoderão ser utilizados mediante alinhamento com a Assessora de Comunicação da \nEquipe do Projeto; \nm) Durante as atividades, colher informações como lista de presença, com número de \npessoas e organizações presentes e avaliar a qualidade nas interações entre os \nparticipantes, considerando o plano de ação de gênero; \nn) Os relatórios técnicos devem conter atualizações do desenvolvimento do projeto, \nrevisão e validação da solução, resumos das oficinas - incluindo abordagem de \ngênero - feedbacks dos participantes e sugestões de melhorias com base nas \ninterações com a Equipe do Projeto; \no) Documentar nos relatórios técnicos os meios de comunicação utilizados para engajar \no(s) público(s)-alvo e aspectos relacionados a melhorias da comunicação, relatando \nboas práticas e lições aprendidas na implementação das atividades. \np) A divulgação das atividades deste projeto em mídia externa como jornal, rádio e \ntelevisão será de responsabilidade da Equipe do Projeto em alinhamento com a \nconsultoria. É necessário comunicar à Equipe do Projeto em casos de evento ou \ncontato midiático, para que haja a presença de um membro da Equipe do Projeto. \nO produto final do Plano de Ação Climática e Tecnológica deverá ser desenvolvido conforme \nos seguintes padrões: a diagramação deve seguir as normas da ABNT, incluindo estrutura \ndo documento, formatação de referências e detalhes técnicos; a formatação deve estar \nalinhada à identidade visual do CITinova II, utilizando logotipos, cores e tipografia do projeto; \no plano final deve ser entregue em formato digital (PDF). \nProduto 1: \n1.a) Plano de trabalho técnico para elaboração dos Planos de Ação Climática e Tecnológica \ndas Regiões Metropolitanas de Belém e Florianópolis e da RIDE da Grande Teresina, \ncontendo, para cada região: sumário preliminar, descrição sucinta dos tópicos a serem \ndesenvolvidos, das metodologias e dos dados a serem utilizados, complementado pelo \ncronograma físico-financeiro detalhado, indicação dos responsáveis e da equipe de trabalho \nenvolvida em cada etapa. \n1.b) Plano de comunicação e engajamento para elaboração dos Planos de Ação Climática \ne Tecnológica das Regiões Metropolitanas de Belém e Florianópolis e da RIDE da Grande \nTeresina. \n \nEtapa 2 – Comunicação e engajamento \nAtividades: \n2.1 Promoção de campanhas de comunicação e de engajamento social \nA CONTRATADA deverá divulgar a elaboração dos Planos de Ação Climática e Tecnológica \npara as Regiões Metropolitanas de Belém e de Florianópolis, e para a RIDE da Grande \nTeresina, sensibilizar atores relevantes e comunidades locais e tradicionais, quando \npertinente, acerca das mudanças climáticas e engajá-los a participarem dos seminários, \noficinas e consultas públicas previstos. Deverá acompanhar todas as etapas da elaboração \ndos Planos de Ação Climática e Tecnológica e produzir materiais em diferentes formatos\n\n[Página 14]\n14 \n \nvoltados à comunicação. Devem ser buscados formatos de comunicação variados, que \natendam ao público-alvo de cada uma das atividades, o qual deverá ser mapeado \npreviamente. Alguns dos veículos de comunicação virtuais previstos para a divulgação dos \nmateriais são redes sociais e página do projeto CITinova II, dentre outras possíveis. Os \nmateriais serão elaborados em conformidade com a identidade do CITinova II, e sua \nexecução será supervisionada pela Assessoria de Comunicação do Projeto. \nProduto 2: \n2.a) Compilado de materiais de sensibilização e engajamento climático, a serem publicados \nem redes sociais e demais meios de comunicação potenciais, referentes às Regiões \nMetropolitanas de Belém e Florianópolis e da RIDE da Grande Teresina. \n \n \nEtapa 3 – Diagnóstico institucional \nAtividades: \n3.1 Diagnóstico institucional \nA CONTRATADA deverá fornecer um diagnóstico institucional dos territórios que abrangem \neste TR mapeando as estruturas administrativas e de governança dos municípios das \nRegiões Metropolitanas de Belém e de Florianópolis e da RIDE da Grande Teresina, e \nquando pertinente estaduais/metropolitanos, com foco na ação climática. O panorama \ndeverá ser complementado pelo nível de controle e capacidade das estruturas mapeadas de \ninfluenciar diferentes tipos de setores relacionados à mitigação e adaptação climática, como \nenergia, mobilidade, resíduos, recursos hídricos, gestão de desastres e áreas protegidas. \nAlém disso, devem ser identificadas políticas, estratégias, planos, incluindo aqueles \norçamentários, projetos e outras iniciativas, municipais e estaduais/metropolitanas, \nalinhadas à ação climática. \n3.2 Realização de consultas \nDe forma complementar aos levantamentos secundários realizados, a CONTRATADA \ndeverá realizar entrevistas técnicas e estratégicas, com atores relevantes, nas respectivas \nloc\n...[truncado para limite de contexto JSON]"
+}
