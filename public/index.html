@@ -453,6 +453,27 @@
     inpKey.value = lerLocal(chavePorProvedor(selProvider.value));
     inpKey.placeholder = p && !p.exigeChave ? "Não precisa de chave" : p?.configuradoNoServidor ? "Chave do servidor ativa (opcional)" : "Cole sua chave deste provedor";
     inpKey.disabled = Boolean(p && !p.exigeChave);
+    atualizarModelosAoVivo(selProvider.value);
+  }
+
+  // Troca a lista sugerida pelos modelos que a conta enxerga de fato (ListModels / GET /models).
+  async function atualizarModelosAoVivo(id) {
+    const p = state.provedores.find((x) => x.id === id);
+    if (!p) return;
+    const chave = inpKey.disabled ? "" : inpKey.value.trim();
+    if (p.exigeChave && !p.configuradoNoServidor && !chave) return;
+    try {
+      const r = await api(`/api/llm/modelos?provedor=${encodeURIComponent(id)}`, { headers: chave ? { "x-llm-api-key": chave } : {} });
+      if (!r.ao_vivo || !r.items?.length || selProvider.value !== id) return;
+      const atual = selModel.value;
+      const padrao = r.items.includes(p.modeloPadrao) ? p.modeloPadrao : r.items[0];
+      selModel.innerHTML = r.items
+        .map((m) => `<option value="${esc(m)}">${esc(m)}${m === padrao ? " (padrão)" : ""}</option>`)
+        .join("");
+      selModel.value = r.items.includes(atual) ? atual : padrao;
+    } catch (e) {
+      console.warn("lista de modelos ao vivo indisponível", e);
+    }
   }
 
   function preencherProvedores(lista) {

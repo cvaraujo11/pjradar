@@ -1,9 +1,10 @@
 import { describe, expect, it, vi } from "vitest";
 import type { AppEnv } from "../src/env";
-import { montarCorpoGemini, normalizarModeloGemini, provedorGemini } from "../src/llm/gemini";
+import { _limparCacheModelosGemini, montarCorpoGemini, normalizarModeloGemini, ordenarModelosGemini, provedorGemini } from "../src/llm/gemini";
 import { montarCadeia, gerarComFallback, provedorDeepSeek, provedorQwen } from "../src/llm/provedores";
 import { semSegredos } from "../src/llm/tipos";
 import { extrairTextoWorkersAi } from "../src/llm/workers-ai";
+import { numeroLimitado } from "../src/util";
 
 type Chamada = { url: string; init: RequestInit };
 
@@ -90,14 +91,35 @@ describe("Gemini", () => {
     expect(JSON.parse(String(chamadas[0]!.init.body)).contents.map((c: { role: string }) => c.role)).toEqual(["user", "model", "user"]);
   });
 
-  it("em pico de demanda tenta o flash-lite uma vez", async () => {
+  it("modelo indisponível: tenta uma vez o melhor flash que a conta enxerga (ListModels)", async () => {
+    _limparCacheModelosGemini();
     const { buscar, chamadas } = buscarFalso([
-      { status: 503, corpo: { error: { message: "The model is overloaded" } } },
+      { status: 404, corpo: { error: { message: "models/gemini-x is not found" } } },
+      {
+        status: 200,
+        corpo: {
+          models: [
+            { name: "models/gemini-9-pro", supportedGenerationMethods: ["generateContent"] },
+            { name: "models/gemini-9-flash", supportedGenerationMethods: ["generateContent"] },
+            { name: "models/gemini-9-flash-tts", supportedGenerationMethods: ["generateContent"] },
+            { name: "models/text-embedding-9", supportedGenerationMethods: ["embedContent"] },
+          ],
+        },
+      },
       { status: 200, corpo: { candidates: [{ content: { parts: [{ text: "ok" }] } }] } },
     ]);
-    const r = await provedorGemini.gerar(pedido, { env: { GEMINI_API_KEY: "k" } as AppEnv, buscar, timeoutMs: 1000 });
-    expect(r.modelo).toBe("gemini-3.8-flash-lite");
-    expect(chamadas).toHaveLength(2);
+    const r = await provedorGemini.gerar({ ...pedido, modelo: "gemini-x" }, { env: { GEMINI_API_KEY: "k" } as AppEnv, buscar, timeoutMs: 1000 });
+    expect(r.modelo).toBe("gemini-9-flash");
+    expect(chamadas[1]!.url).toContain("/models?pageSize=");
+    expect(chamadas).toHaveLength(3);
+  });
+
+  it("ordena flash antes de pro e filtra modelos que não são de texto", () => {
+    expect(ordenarModelosGemini(["gemini-9-pro", "gemini-9-flash-lite", "gemini-9-flash"])).toEqual([
+      "gemini-9-flash",
+      "gemini-9-flash-lite",
+      "gemini-9-pro",
+    ]);
   });
 
   it("normaliza modelos antigos e o corpo leva systemInstruction", () => {
@@ -146,6 +168,13 @@ describe("roteamento com fallback", () => {
 });
 
 describe("utilitários", () => {
+  it("numeroLimitado usa o padrão quando o parâmetro falta (Number(null) é 0)", () => {
+    expect(numeroLimitado(null, 50, 1, 200)).toBe(50);
+    expect(numeroLimitado("", 50, 1, 200)).toBe(50);
+    expect(numeroLimitado("999", 50, 1, 200)).toBe(200);
+    expect(numeroLimitado("abc", 50, 1, 200)).toBe(50);
+  });
+
   it("semSegredos apaga chaves e tokens", () => {
     const t = semSegredos("erro key=AIzaSyABCDEFGHIJKLMNOP Bearer sk-1234567890abcdef");
     expect(t).not.toMatch(/AIzaSy|sk-1234/);

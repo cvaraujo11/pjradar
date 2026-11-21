@@ -57,6 +57,8 @@ export function semanaIso(data: Date): { ano: number; semana: number } {
 }
 
 export function numeroLimitado(valor: string | null, padrao: number, min: number, max: number): number {
+  // Number(null) e Number("") valem 0, não NaN: sem este teste, "sem limite" virava limit=1.
+  if (valor === null || valor.trim() === "") return padrao;
   const n = Number(valor);
   if (!Number.isFinite(n)) return padrao;
   return Math.min(max, Math.max(min, Math.trunc(n)));

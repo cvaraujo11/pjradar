@@ -96,5 +96,16 @@ export function criarProvedorOpenAiCompativel(cfg: ConfigOpenAiCompativel): Prov
         uso: { entrada: dados.usage?.prompt_tokens, saida: dados.usage?.completion_tokens },
       };
     },
+    async listarModelos(ctx: ContextoLlm): Promise<string[]> {
+      const chave = (ctx.chave || cfg.chaveDoServidor(ctx.env) || "").trim();
+      if (!chave) throw new ErroLlm(`${cfg.nome}: nenhuma chave configurada.`, cfg.id, 401, false, true);
+      const r = await ctx.buscar(`${cfg.baseUrl(ctx.env).replace(/\/+$/, "")}/models`, {
+        headers: { Authorization: `Bearer ${chave}` },
+        signal: AbortSignal.timeout(8000),
+      });
+      if (!r.ok) throw new ErroLlm(`${cfg.nome}: /models respondeu HTTP ${r.status}`, cfg.id, r.status, true, r.status === 401 || r.status === 403);
+      const dados = (await r.json()) as { data?: Array<{ id?: string }> };
+      return (dados.data ?? []).map((m) => m.id ?? "").filter(Boolean);
+    },
   };
 }
