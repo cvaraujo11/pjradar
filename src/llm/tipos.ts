@@ -40,6 +40,8 @@ export interface Provedor {
   /** Precisa de chave (do servidor ou da pessoa) para funcionar? */
   exigeChave: boolean;
   gerar: (pedido: PedidoLlm, ctx: ContextoLlm) => Promise<RespostaLlm>;
+  /** Modelos que a conta enxerga agora, direto da API do provedor. */
+  listarModelos?: (ctx: ContextoLlm) => Promise<string[]>;
 }
 
 /**

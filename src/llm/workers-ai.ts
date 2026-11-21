@@ -48,4 +48,5 @@ export const provedorWorkersAi: Provedor = {
     const uso = (saida as SaidaWorkersAi).usage;
     return { texto, provedor: "workers-ai", modelo, uso: { entrada: uso?.prompt_tokens, saida: uso?.completion_tokens } };
   },
+  listarModelos: async () => MODELOS_WORKERS_AI,
 };

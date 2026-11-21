@@ -6,10 +6,10 @@ import { autenticar, type Identidade } from "./auth";
 import { montarMensagens, montarSistema } from "./chat";
 import { buscarEditais, editaisPorIds, editaisSemelhantes, obterEdital, type EditalRow } from "./editais";
 import type { AppEnv } from "./env";
-import { descreverProvedores, ErroLlmEsgotado, gerarComFallback } from "./llm/provedores";
+import { acharProvedor, descreverProvedores, ErroLlmEsgotado, gerarComFallback } from "./llm/provedores";
 import { PERFIL_PADRAO } from "./perfil";
 import { executarRadar } from "./radar/radar";
-import { ErroHttp, lerJson, numeroLimitado, respostaJson } from "./util";
+import { ErroHttp, fetchLivre, lerJson, numeroLimitado, respostaJson } from "./util";
 
 interface CorpoChat {
   message?: string;
@@ -139,6 +139,19 @@ async function rotearApi(request: Request, env: AppEnv, ctx: ExecutionContext, u
 
   if (caminho === "/api/llm/provedores" && metodo === "GET") {
     return respostaJson({ items: descreverProvedores(env) });
+  }
+
+  if (caminho === "/api/llm/modelos" && metodo === "GET") {
+    const provedor = acharProvedor(url.searchParams.get("provedor") || "");
+    if (!provedor?.listarModelos) throw new ErroHttp(404, "Provedor desconhecido.");
+    const chave = (request.headers.get("x-llm-api-key") || "").trim() || undefined;
+    try {
+      const items = await provedor.listarModelos({ env, chave, buscar: fetchLivre, timeoutMs: 8000 });
+      return respostaJson({ provedor: provedor.id, ao_vivo: true, items });
+    } catch (err) {
+      // Sem chave ou API fora do ar: devolve a lista sugerida para a tela não ficar vazia.
+      return respostaJson({ provedor: provedor.id, ao_vivo: false, items: provedor.modelos, erro: err instanceof Error ? err.message : String(err) });
+    }
   }
 
   if (caminho === "/api/editais" && metodo === "GET") {

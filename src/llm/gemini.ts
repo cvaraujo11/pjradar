@@ -5,7 +5,38 @@
 import type { AppEnv } from "../env";
 import { classificarStatus, ErroLlm, semSegredos, type ContextoLlm, type PedidoLlm, type Provedor, type RespostaLlm } from "./tipos";
 
-const MODELOS_GEMINI = ["gemini-3.8-flash", "gemini-3.8-flash-lite", "gemini-3.8-pro", "gemini-2.5-pro"];
+/** Sugestões iniciais; a lista real vem de ListModels (listarModelosGemini). */
+const MODELOS_GEMINI = ["gemini-3.8-flash", "gemini-3.8-pro", "gemini-2.5-pro"];
+
+const NAO_TEXTO = /tts|image|embedding|aqa|audio|robotics|computer-use|live|native|veo|imagen|learnlm|gemma/i;
+
+/** Ordem de preferência para reserva: flash (rápido) antes de pro. */
+export function ordenarModelosGemini(nomes: string[]): string[] {
+  const peso = (n: string) => (/flash-lite/i.test(n) ? 1 : /flash/i.test(n) ? 0 : /pro/i.test(n) ? 2 : 3);
+  return [...new Set(nomes)].sort((a, b) => peso(a) - peso(b) || b.localeCompare(a, "en", { numeric: true }));
+}
+
+let cacheModelos: { chave: string; nomes: string[]; expiraEm: number } | null = null;
+
+export async function listarModelosGemini(chave: string, ctx: ContextoLlm): Promise<string[]> {
+  const agora = Date.now();
+  const marca = chave.slice(-6);
+  if (cacheModelos && cacheModelos.chave === marca && cacheModelos.expiraEm > agora) return cacheModelos.nomes;
+  const r = await ctx.buscar(`${baseGemini(ctx.env)}/models?pageSize=200`, {
+    headers: { "x-goog-api-key": chave },
+    signal: AbortSignal.timeout(8000),
+  });
+  if (!r.ok) throw new ErroLlm(`Gemini: ListModels respondeu HTTP ${r.status}`, "gemini", r.status, true, r.status === 400 || r.status === 403);
+  const dados = (await r.json()) as { models?: Array<{ name?: string; supportedGenerationMethods?: string[] }> };
+  const nomes = ordenarModelosGemini(
+    (dados.models ?? [])
+      .filter((m) => (m.supportedGenerationMethods ?? []).includes("generateContent"))
+      .map((m) => (m.name ?? "").replace(/^models\//, ""))
+      .filter((n) => /^gemini/i.test(n) && !NAO_TEXTO.test(n))
+  );
+  cacheModelos = { chave: marca, nomes, expiraEm: agora + 60 * 60 * 1000 };
+  return nomes;
+}
 
 const MODELOS_ANTIGOS: Record<string, string> = {
   "gemini-2.5-flash": "gemini-3.8-flash",
@@ -118,11 +149,27 @@ export const provedorGemini: Provedor = {
     try {
       return await chamarUmaVez(pedido, modelo, chave, ctx);
     } catch (err) {
-      // Pico de demanda no modelo escolhido: tenta uma vez o flash-lite, que costuma ter folga.
-      if (err instanceof ErroLlm && err.transitorio && modelo !== "gemini-3.8-flash-lite") {
-        return chamarUmaVez(pedido, "gemini-3.8-flash-lite", chave, ctx);
+      if (!(err instanceof ErroLlm) || !err.transitorio) throw err;
+      // Modelo inexistente ou em pico: tenta uma vez o melhor flash que a conta enxerga de fato.
+      let reserva: string | undefined;
+      try {
+        reserva = (await listarModelosGemini(chave, ctx)).find((m) => m !== modelo && /flash/i.test(m));
+      } catch {
+        throw err;
       }
-      throw err;
+      if (!reserva) throw err;
+      try {
+        return await chamarUmaVez(pedido, reserva, chave, ctx);
+      } catch (err2) {
+        const msg = err2 instanceof Error ? err2.message : String(err2);
+        throw new ErroLlm(`${err.message} | reserva: ${msg}`, "gemini", err.status, true, err.credencial);
+      }
     }
   },
+  listarModelos: (ctx) => listarModelosGemini((ctx.chave || ctx.env.GEMINI_API_KEY || "").trim(), ctx),
 };
+
+/** Só para os testes. */
+export function _limparCacheModelosGemini(): void {
+  cacheModelos = null;
+}
