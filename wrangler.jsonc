@@ -38,6 +38,13 @@
   "triggers": {
     "crons": ["0 11 * * 1"]
   },
+  "routes": [
+    {
+      "pattern": "pjradar.terrasolta.eco.br",
+      "zone_name": "terrasolta.eco.br",
+      "custom_domain": true
+    }
+  ],
   "vars": {
     "GEMINI_MODEL": "gemini-2.5-flash",
     "NEWSLETTER_RECIPIENT": "claudiovinicius.unilab@gmail.com"
