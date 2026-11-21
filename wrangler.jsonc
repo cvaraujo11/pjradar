@@ -1,0 +1,45 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pjradar",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-21",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.1
+    }
+  },
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "pjradar-db",
+      "database_id": "25fc8f87-d3d2-48aa-b823-6bd25adfa2a7"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "KB_BUCKET",
+      "bucket_name": "pjradar-kb"
+    }
+  ],
+  "ai": {
+    "binding": "AI"
+  },
+  "triggers": {
+    "crons": ["0 11 * * 1"]
+  },
+  "vars": {
+    "GEMINI_MODEL": "gemini-2.5-flash",
+    "NEWSLETTER_RECIPIENT": "claudiovinicius.unilab@gmail.com"
+  }
+}

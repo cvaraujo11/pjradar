@@ -1,0 +1,17 @@
+{
+  "name": "pjradar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Radar de Editais, Termos de Referencia e Assistente de Propostas em Cloudflare Workers + D1 + R2 + Gemini",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "types": "wrangler types",
+    "typecheck": "tsc --noEmit",
+    "db:migrate:remote": "wrangler d1 execute pjradar-db --remote --file=migrations/0001_schema.sql"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "wrangler": "^4.166.0"
+  }
+}
