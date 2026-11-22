@@ -66,7 +66,7 @@
     "GEMINI_MODEL": "gemini-3.8-flash",
     "DEEPSEEK_MODEL": "deepseek-flash",
     "QWEN_MODEL": "qwen3.7-plus",
-    "DASHSCOPE_BASE_URL": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+    "DASHSCOPE_BASE_URL": "https://token-plan.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
     // Ordem de fallback quando o provedor escolhido falha (os sem chave são pulados).
     "LLM_ORDEM": "gemini,deepseek,qwen,workers-ai",
     "NEWSLETTER_REMETENTE": "radar@terrasolta.eco.br",
