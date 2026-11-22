@@ -49,7 +49,7 @@ exista um endereço fora do Access.
 |---|---|---|---|
 | Google Gemini | `GEMINI_API_KEY` | `gemini-3.8-flash`, `-flash-lite`, `-pro`, `gemini-2.5-pro` | Em pico (503), tenta o flash-lite uma vez |
 | DeepSeek | `DEEPSEEK_API_KEY` | `deepseek-flash`, `deepseek-v4-pro` | 1M de contexto; raciocínio desligado salvo a caixa "Raciocínio" |
-| Alibaba Qwen | `DASHSCOPE_API_KEY` | `qwen3.7-plus`, `qwen4-max`, `qwen3.8-flash`, `qwen-plus` | Endpoint internacional (Singapura) em `DASHSCOPE_BASE_URL`; a chave precisa ser da mesma região |
+| Alibaba Qwen | `DASHSCOPE_API_KEY` | `qwen3.7-plus`, `qwen4-max`, `qwen4-max-preview`, `qwen3.8-flash`, `qwen-plus` | Endpoint internacional (Singapura) em `DASHSCOPE_BASE_URL`; a chave precisa ser da mesma região |
 | Workers AI | (nenhum) | Llama 3.3 70B, DeepSeek V4 Flash, Qwen 3.8 27B, gpt-oss-120b | Roda na conta Cloudflare; última rede de segurança |
 
 - Ordem do fallback: o provedor escolhido na tela, depois `LLM_ORDEM` (padrão `gemini,deepseek,qwen,workers-ai`),

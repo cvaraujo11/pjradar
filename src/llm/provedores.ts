@@ -46,7 +46,7 @@ export const provedorDeepSeek = criarProvedorOpenAiCompativel({
 export const provedorQwen = criarProvedorOpenAiCompativel({
   id: "qwen",
   nome: "Alibaba Qwen",
-  modelos: ["qwen3.7-plus", "qwen4-max", "qwen3.8-flash", "qwen-plus"],
+  modelos: ["qwen3.7-plus", "qwen4-max", "qwen4-max-preview", "qwen3.8-flash", "qwen-plus"],
   modeloPadrao: (env) => env.QWEN_MODEL || "qwen3.7-plus",
   chaveDoServidor: (env) => env.DASHSCOPE_API_KEY,
   baseUrl: (env) => env.DASHSCOPE_BASE_URL || "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
