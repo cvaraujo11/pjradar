@@ -3,7 +3,17 @@
  * A chave vai no cabeçalho `x-goog-api-key`, nunca na URL (URLs aparecem em logs).
  */
 import type { AppEnv } from "../env";
-import { classificarStatus, ErroLlm, semSegredos, type ContextoLlm, type PedidoLlm, type Provedor, type RespostaLlm } from "./tipos";
+import { lerEventosSse } from "./sse";
+import {
+  classificarStatus,
+  ErroLlm,
+  semSegredos,
+  sinalCombinado,
+  type ContextoLlm,
+  type PedidoLlm,
+  type Provedor,
+  type RespostaLlm,
+} from "./tipos";
 
 /** Sugestões iniciais; a lista real vem de ListModels (listarModelosGemini). */
 const MODELOS_GEMINI = ["gemini-3.8-flash", "gemini-flash-latest", "gemini-pro-latest", "gemini-2.5-pro"];
@@ -34,7 +44,7 @@ export async function listarModelosGemini(chave: string, ctx: ContextoLlm): Prom
   if (cacheModelos && cacheModelos.chave === marca && cacheModelos.expiraEm > agora) return cacheModelos.nomes;
   const r = await ctx.buscar(`${baseGemini(ctx.env)}/models?pageSize=200`, {
     headers: { "x-goog-api-key": chave },
-    signal: AbortSignal.timeout(8000),
+    signal: sinalCombinado(8000, ctx.signal),
   });
   if (!r.ok) throw new ErroLlm(`Gemini: ListModels respondeu HTTP ${r.status}`, "gemini", r.status, true, r.status === 400 || r.status === 403);
   const dados = (await r.json()) as { models?: Array<{ name?: string; supportedGenerationMethods?: string[] }> };
@@ -92,16 +102,44 @@ export function montarCorpoGemini(pedido: PedidoLlm, modelo = "", comThinking = 
   };
 }
 
-async function chamarUmaVez(pedido: PedidoLlm, modelo: string, chave: string, ctx: ContextoLlm): Promise<RespostaLlm> {
-  try {
-    return await chamarComCorpo(pedido, modelo, chave, ctx, true);
-  } catch (err) {
-    // Modelo que não aceita thinkingLevel responde 400 citando o campo: repete sem ele.
-    if (err instanceof ErroLlm && err.status === 400 && /thinking/i.test(err.message)) {
-      return chamarComCorpo(pedido, modelo, chave, ctx, false);
-    }
-    throw err;
+async function requisitarGemini(
+  pedido: PedidoLlm,
+  modelo: string,
+  chave: string,
+  ctx: ContextoLlm,
+  comThinking: boolean,
+  stream: boolean
+): Promise<Response> {
+  const acao = stream ? "streamGenerateContent?alt=sse" : "generateContent";
+  const url = `${baseGemini(ctx.env)}/models/${encodeURIComponent(modelo)}:${acao}`;
+  const headers: Record<string, string> = { "Content-Type": "application/json", "x-goog-api-key": chave };
+  if (ctx.env.CF_AIG_TOKEN && url.startsWith("https://gateway.ai.cloudflare.com/")) {
+    headers["cf-aig-authorization"] = `Bearer ${ctx.env.CF_AIG_TOKEN}`;
   }
+
+  try {
+    return await ctx.buscar(url, {
+      method: "POST",
+      headers,
+      body: JSON.stringify(montarCorpoGemini(pedido, modelo, comThinking)),
+      signal: sinalCombinado(ctx.timeoutMs, ctx.signal),
+    });
+  } catch (err) {
+    throw new ErroLlm(`Gemini: falha de rede ou tempo esgotado (${semSegredos(String(err))}).`, "gemini", 0, true);
+  }
+}
+
+function erroDeRespostaGemini(modelo: string, status: number, dados: RespostaGemini): ErroLlm {
+  const { transitorio, credencial } = classificarStatus(status);
+  // A API do Gemini responde 400 para chave inválida ("API key not valid").
+  const chaveRuim = /api key not valid|api_key_invalid|permission/i.test(dados.error?.message || "");
+  return new ErroLlm(
+    `Gemini (${modelo}): ${semSegredos(dados.error?.message || `HTTP ${status}`)}`,
+    "gemini",
+    status,
+    transitorio || /high demand|overloaded|try again/i.test(dados.error?.message || ""),
+    credencial || chaveRuim
+  );
 }
 
 async function chamarComCorpo(
@@ -111,23 +149,7 @@ async function chamarComCorpo(
   ctx: ContextoLlm,
   comThinking: boolean
 ): Promise<RespostaLlm> {
-  const url = `${baseGemini(ctx.env)}/models/${encodeURIComponent(modelo)}:generateContent`;
-  const headers: Record<string, string> = { "Content-Type": "application/json", "x-goog-api-key": chave };
-  if (ctx.env.CF_AIG_TOKEN && url.startsWith("https://gateway.ai.cloudflare.com/")) {
-    headers["cf-aig-authorization"] = `Bearer ${ctx.env.CF_AIG_TOKEN}`;
-  }
-
-  let resp: Response;
-  try {
-    resp = await ctx.buscar(url, {
-      method: "POST",
-      headers,
-      body: JSON.stringify(montarCorpoGemini(pedido, modelo, comThinking)),
-      signal: AbortSignal.timeout(ctx.timeoutMs),
-    });
-  } catch (err) {
-    throw new ErroLlm(`Gemini: falha de rede ou tempo esgotado (${semSegredos(String(err))}).`, "gemini", 0, true);
-  }
+  const resp = await requisitarGemini(pedido, modelo, chave, ctx, comThinking, false);
 
   let dados: RespostaGemini = {};
   try {
@@ -137,16 +159,7 @@ async function chamarComCorpo(
   }
 
   if (!resp.ok || dados.error) {
-    const { transitorio, credencial } = classificarStatus(resp.status);
-    // A API do Gemini responde 400 para chave inválida ("API key not valid").
-    const chaveRuim = /api key not valid|api_key_invalid|permission/i.test(dados.error?.message || "");
-    throw new ErroLlm(
-      `Gemini (${modelo}): ${semSegredos(dados.error?.message || `HTTP ${resp.status}`)}`,
-      "gemini",
-      resp.status,
-      transitorio || /high demand|overloaded|try again/i.test(dados.error?.message || ""),
-      credencial || chaveRuim
-    );
+    throw erroDeRespostaGemini(modelo, resp.status, dados);
   }
 
   const partes = dados.candidates?.[0]?.content?.parts || [];
@@ -167,6 +180,112 @@ async function chamarComCorpo(
   };
 }
 
+async function chamarStreamComCorpo(
+  pedido: PedidoLlm,
+  modelo: string,
+  chave: string,
+  ctx: ContextoLlm,
+  comThinking: boolean,
+  aoTrecho: (texto: string) => void
+): Promise<RespostaLlm> {
+  const resp = await requisitarGemini(pedido, modelo, chave, ctx, comThinking, true);
+  if (!resp.ok) {
+    let dados: RespostaGemini = {};
+    try {
+      dados = (await resp.json()) as RespostaGemini;
+    } catch {
+      // tratado pelo status
+    }
+    throw erroDeRespostaGemini(modelo, resp.status, dados);
+  }
+  if (!resp.body) {
+    throw new ErroLlm(`Gemini (${modelo}): resposta sem stream.`, "gemini", resp.status, true);
+  }
+
+  const partes: string[] = [];
+  let uso: { entrada?: number; saida?: number } | undefined;
+  let motivo = "";
+
+  for await (const raw of lerEventosSse(resp.body)) {
+    let dados: RespostaGemini;
+    try {
+      dados = JSON.parse(raw) as RespostaGemini;
+    } catch {
+      continue;
+    }
+    if (dados.error) throw erroDeRespostaGemini(modelo, resp.status, dados);
+    if (dados.usageMetadata) {
+      uso = { entrada: dados.usageMetadata.promptTokenCount, saida: dados.usageMetadata.candidatesTokenCount };
+    }
+    motivo = dados.promptFeedback?.blockReason || dados.candidates?.[0]?.finishReason || motivo;
+    for (const p of dados.candidates?.[0]?.content?.parts || []) {
+      if (!p.thought && p.text) {
+        partes.push(p.text);
+        aoTrecho(p.text);
+      }
+    }
+  }
+
+  const texto = partes.join("").trim();
+  if (!texto) {
+    throw new ErroLlm(`Gemini (${modelo}): ${motivo || "resposta vazia"}.`, "gemini", resp.status, true);
+  }
+  return { texto, provedor: "gemini", modelo, uso };
+}
+
+async function executarGemini(
+  pedido: PedidoLlm,
+  ctx: ContextoLlm,
+  aoTrecho?: (texto: string) => void
+): Promise<RespostaLlm> {
+  const chave = (ctx.chave || ctx.env.GEMINI_API_KEY || "").trim();
+  if (!chave) throw new ErroLlm("Gemini: nenhuma chave configurada.", "gemini", 401, false, true);
+  const modelo = normalizarModeloGemini(pedido.modelo || provedorGemini.modeloPadrao(ctx.env));
+
+  let emitiu = false;
+  const emitir = (t: string) => {
+    if (!t || !aoTrecho) return;
+    emitiu = true;
+    aoTrecho(t);
+  };
+
+  const tentarModelo = async (alvo: string): Promise<RespostaLlm> => {
+    const chamar = (comThinking: boolean) =>
+      aoTrecho
+        ? chamarStreamComCorpo(pedido, alvo, chave, ctx, comThinking, emitir)
+        : chamarComCorpo(pedido, alvo, chave, ctx, comThinking);
+    try {
+      return await chamar(true);
+    } catch (err) {
+      // Modelo que não aceita thinkingLevel responde 400 citando o campo: repete sem ele.
+      if (!emitiu && err instanceof ErroLlm && err.status === 400 && /thinking/i.test(err.message)) {
+        return chamar(false);
+      }
+      throw err;
+    }
+  };
+
+  try {
+    return await tentarModelo(modelo);
+  } catch (err) {
+    if (emitiu || ctx.signal?.aborted || !(err instanceof ErroLlm) || !err.transitorio) throw err;
+    // Modelo inexistente ou em pico: tenta uma vez o melhor flash que a conta enxerga de fato.
+    let reserva: string | undefined;
+    try {
+      reserva = (await listarModelosGemini(chave, ctx)).find((m) => m !== modelo && /flash/i.test(m));
+    } catch {
+      throw err;
+    }
+    if (!reserva) throw err;
+    try {
+      return await tentarModelo(reserva);
+    } catch (err2) {
+      const msg = err2 instanceof Error ? err2.message : String(err2);
+      throw new ErroLlm(`${err.message} | reserva: ${msg}`, "gemini", err.status, true, err.credencial);
+    }
+  }
+}
+
 export const provedorGemini: Provedor = {
   id: "gemini",
   nome: "Google Gemini",
@@ -174,31 +293,8 @@ export const provedorGemini: Provedor = {
   modeloPadrao: (env) => normalizarModeloGemini(env.GEMINI_MODEL || "gemini-3.8-flash"),
   exigeChave: true,
   configuradoNoServidor: (env) => Boolean(env.GEMINI_API_KEY),
-  async gerar(pedido, ctx) {
-    const chave = (ctx.chave || ctx.env.GEMINI_API_KEY || "").trim();
-    if (!chave) throw new ErroLlm("Gemini: nenhuma chave configurada.", "gemini", 401, false, true);
-    const modelo = normalizarModeloGemini(pedido.modelo || provedorGemini.modeloPadrao(ctx.env));
-
-    try {
-      return await chamarUmaVez(pedido, modelo, chave, ctx);
-    } catch (err) {
-      if (!(err instanceof ErroLlm) || !err.transitorio) throw err;
-      // Modelo inexistente ou em pico: tenta uma vez o melhor flash que a conta enxerga de fato.
-      let reserva: string | undefined;
-      try {
-        reserva = (await listarModelosGemini(chave, ctx)).find((m) => m !== modelo && /flash/i.test(m));
-      } catch {
-        throw err;
-      }
-      if (!reserva) throw err;
-      try {
-        return await chamarUmaVez(pedido, reserva, chave, ctx);
-      } catch (err2) {
-        const msg = err2 instanceof Error ? err2.message : String(err2);
-        throw new ErroLlm(`${err.message} | reserva: ${msg}`, "gemini", err.status, true, err.credencial);
-      }
-    }
-  },
+  gerar: (pedido, ctx) => executarGemini(pedido, ctx),
+  gerarStream: (pedido, ctx, aoTrecho) => executarGemini(pedido, ctx, aoTrecho),
   listarModelos: (ctx) => listarModelosGemini((ctx.chave || ctx.env.GEMINI_API_KEY || "").trim(), ctx),
 };
 

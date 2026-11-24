@@ -8,7 +8,14 @@
 import type { AppEnv } from "../env";
 import { provedorGemini } from "./gemini";
 import { criarProvedorOpenAiCompativel } from "./openai-compativel";
-import { ErroLlm, semSegredos, type PedidoLlm, type Provedor, type RespostaLlm } from "./tipos";
+import {
+  ErroLlm,
+  semSegredos,
+  type ContextoLlm,
+  type PedidoLlm,
+  type Provedor,
+  type RespostaLlm,
+} from "./tipos";
 import { provedorWorkersAi } from "./workers-ai";
 import { fetchLivre } from "../util";
 
@@ -114,28 +121,79 @@ export function montarCadeia(env: AppEnv, escolha: Escolha): Array<{ provedor: P
   return cadeia;
 }
 
-export async function gerarComFallback(
+export interface OpcoesGeracao {
+  buscar?: typeof fetch;
+  timeoutMs?: number;
+  maxTentativas?: number;
+  signal?: AbortSignal;
+}
+
+export interface OpcoesStream extends OpcoesGeracao {
+  aoTrecho: (texto: string) => void;
+  aoStatus?: (info: { provedor: string; nome: string; modelo?: string; tentativa: number }) => void;
+}
+
+async function executarCadeia(
   env: AppEnv,
   pedido: PedidoLlm,
-  escolha: Escolha = {},
-  opcoes: { buscar?: typeof fetch; timeoutMs?: number; maxTentativas?: number } = {}
+  escolha: Escolha,
+  opcoes: OpcoesGeracao,
+  aoTrecho?: (texto: string) => void,
+  aoStatus?: OpcoesStream["aoStatus"]
 ): Promise<ResultadoRoteado> {
   const cadeia = montarCadeia(env, escolha).slice(0, opcoes.maxTentativas ?? 4);
   const tentativas: Tentativa[] = [];
 
   for (const [i, item] of cadeia.entries()) {
+    if (opcoes.signal?.aborted) break;
+    aoStatus?.({
+      provedor: item.provedor.id,
+      nome: item.provedor.nome,
+      modelo: item.modelo || item.provedor.modeloPadrao(env),
+      tentativa: i + 1,
+    });
+
     const inicio = Date.now();
+    let jaEmitiu = false;
+    const emitir = (t: string) => {
+      if (!t || !aoTrecho) return;
+      jaEmitiu = true;
+      aoTrecho(t);
+    };
+
+    const ctx: ContextoLlm = {
+      env,
+      chave: item.chave,
+      buscar: opcoes.buscar ?? fetchLivre,
+      timeoutMs: opcoes.timeoutMs ?? 90_000,
+      signal: opcoes.signal,
+    };
+
     try {
-      const resposta = await item.provedor.gerar(
-        { ...pedido, modelo: item.modelo },
-        { env, chave: item.chave, buscar: opcoes.buscar ?? fetchLivre, timeoutMs: opcoes.timeoutMs ?? 90_000 }
-      );
+      let resposta: RespostaLlm;
+      if (aoTrecho) {
+        if (item.provedor.gerarStream) {
+          resposta = await item.provedor.gerarStream({ ...pedido, modelo: item.modelo }, ctx, emitir);
+        } else {
+          resposta = await item.provedor.gerar({ ...pedido, modelo: item.modelo }, ctx);
+          emitir(resposta.texto);
+        }
+      } else {
+        resposta = await item.provedor.gerar({ ...pedido, modelo: item.modelo }, ctx);
+      }
       tentativas.push({ provedor: item.provedor.id, modelo: resposta.modelo, ok: true, ms: Date.now() - inicio });
       return { ...resposta, tentativas };
     } catch (err) {
       const msg = semSegredos(err instanceof Error ? err.message : String(err));
       tentativas.push({ provedor: item.provedor.id, modelo: item.modelo, ok: false, erro: msg, ms: Date.now() - inicio });
       console.warn(JSON.stringify({ message: "llm_tentativa_falhou", provedor: item.provedor.id, erro: msg }));
+
+      if (opcoes.signal?.aborted) {
+        throw new ErroLlmEsgotado("Geração interrompida.", tentativas, 499);
+      }
+      if (jaEmitiu) {
+        throw new ErroLlmEsgotado(`Stream interrompido após resposta parcial (${item.provedor.nome}): ${msg}`, tentativas, 502);
+      }
 
       // Chave digitada pela pessoa e recusada: avisar em vez de gastar a chave do servidor em silêncio.
       const ehEscolhaComChaveDaPessoa = i === 0 && Boolean(item.chave);
@@ -145,6 +203,9 @@ export async function gerarComFallback(
     }
   }
 
+  if (opcoes.signal?.aborted) {
+    throw new ErroLlmEsgotado("Geração interrompida.", tentativas, 499);
+  }
   throw new ErroLlmEsgotado(
     cadeia.length === 0
       ? "Nenhum provedor de LLM disponível. Configure uma chave ou o binding AI."
@@ -152,6 +213,24 @@ export async function gerarComFallback(
     tentativas,
     502
   );
+}
+
+export async function gerarComFallback(
+  env: AppEnv,
+  pedido: PedidoLlm,
+  escolha: Escolha = {},
+  opcoes: OpcoesGeracao = {}
+): Promise<ResultadoRoteado> {
+  return executarCadeia(env, pedido, escolha, opcoes);
+}
+
+export async function gerarStreamComFallback(
+  env: AppEnv,
+  pedido: PedidoLlm,
+  escolha: Escolha = {},
+  opcoes: OpcoesStream
+): Promise<ResultadoRoteado> {
+  return executarCadeia(env, pedido, escolha, opcoes, opcoes.aoTrecho, opcoes.aoStatus);
 }
 
 export class ErroLlmEsgotado extends Error {

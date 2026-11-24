@@ -1,4 +1,5 @@
 /** Consultas de editais no D1 (busca FTS5 e semelhantes). */
+import { ETAPAS_FUNIL, tabelaFunilAusente } from "./pipeline";
 
 export interface EditalRow {
   id: number;
@@ -21,14 +22,31 @@ export interface EditalRow {
   tables_json: string;
   full_text: string;
   updated_at: string;
+  pipeline_stage?: string;
+  pipeline_priority?: number;
+  pipeline_deadline?: string;
+  pipeline_notes?: string;
+  pipeline_updated_at?: string;
 }
 
 const COLUNAS_RESUMO = `e.id, e.entity, e.year, e.axis, e.modality, e.status_window, e.score,
   e.title, e.filename, e.source_url, e.r2_key, e.max_value_brl,
   e.max_value_str, e.deadline_hint, substr(e.objeto, 1, 320) AS objeto, e.updated_at`;
 
+const COLUNAS_PIPELINE = `COALESCE(p.stage, 'triagem') AS pipeline_stage,
+  COALESCE(p.priority, 2) AS pipeline_priority,
+  COALESCE(p.deadline_date, '') AS pipeline_deadline,
+  COALESCE(p.notes, '') AS pipeline_notes,
+  COALESCE(p.updated_at, '') AS pipeline_updated_at`;
+
+const COLUNAS_PIPELINE_PADRAO = `'triagem' AS pipeline_stage,
+  2 AS pipeline_priority,
+  '' AS pipeline_deadline,
+  '' AS pipeline_notes,
+  '' AS pipeline_updated_at`;
+
 /** Ordem de prioridade das janelas: novidades do radar e itens com prazo aberto primeiro. */
-const ORDEM_JANELA = `CASE e.status_window
+export const ORDEM_JANELA = `CASE e.status_window
   WHEN 'NOVO_RADAR' THEN 0
   WHEN 'ABERTO_OU_PRAZO_NOV_DEZ_2026' THEN 1
   WHEN 'RECENTE_2026' THEN 2
@@ -72,11 +90,12 @@ export interface FiltrosBusca {
   year?: string;
   entity?: string;
   status_window?: string;
+  stage?: string;
   limit: number;
   offset: number;
 }
 
-export async function buscarEditais(db: D1Database, f: FiltrosBusca) {
+async function executarBusca(db: D1Database, f: FiltrosBusca, comPipeline: boolean) {
   const condicoes: string[] = [];
   const valores: Array<string | number> = [];
   const filtros: Array<[keyof FiltrosBusca, string]> = [
@@ -94,25 +113,64 @@ export async function buscarEditais(db: D1Database, f: FiltrosBusca) {
     }
   }
 
+  if (comPipeline && typeof f.stage === "string" && f.stage) {
+    if (f.stage === "ativos") {
+      condicoes.push("p.stage IN ('analisando', 'proposta', 'enviada')");
+    } else if (f.stage === "triagem") {
+      condicoes.push("(p.stage IS NULL OR p.stage = 'triagem')");
+    } else if ((ETAPAS_FUNIL as readonly string[]).includes(f.stage)) {
+      condicoes.push("p.stage = ?");
+      valores.push(f.stage);
+    }
+  }
+
+  const colunas = `${COLUNAS_RESUMO}, ${comPipeline ? COLUNAS_PIPELINE : COLUNAS_PIPELINE_PADRAO}`;
+  const joinPipeline = comPipeline ? " LEFT JOIN pipeline p ON p.edital_id = e.id" : "";
   const fts = f.q ? consultaFts(f.q) : "";
   if (fts) {
-    const sql = `SELECT ${COLUNAS_RESUMO}
-      FROM editais_fts JOIN editais e ON e.id = editais_fts.edital_id
+    const sql = `SELECT ${colunas}
+      FROM editais_fts JOIN editais e ON e.id = editais_fts.edital_id${joinPipeline}
       WHERE editais_fts MATCH ?${condicoes.length ? ` AND ${condicoes.join(" AND ")}` : ""}
       ORDER BY ${ORDEM_JANELA}, bm25(editais_fts), e.score DESC
       LIMIT ? OFFSET ?`;
     return (await db.prepare(sql).bind(fts, ...valores, f.limit, f.offset).all()).results ?? [];
   }
-  const sql = `SELECT ${COLUNAS_RESUMO}
-    FROM editais e
+  const sql = `SELECT ${colunas}
+    FROM editais e${joinPipeline}
     ${condicoes.length ? `WHERE ${condicoes.join(" AND ")}` : ""}
     ORDER BY ${ORDEM_JANELA}, e.year DESC, e.score DESC, e.updated_at DESC
     LIMIT ? OFFSET ?`;
   return (await db.prepare(sql).bind(...valores, f.limit, f.offset).all()).results ?? [];
 }
 
+export async function buscarEditais(db: D1Database, f: FiltrosBusca) {
+  try {
+    return await executarBusca(db, f, true);
+  } catch (err) {
+    if (!tabelaFunilAusente(err)) throw err;
+    if (f.stage && f.stage !== "triagem") return [];
+    return executarBusca(db, f, false);
+  }
+}
+
 export async function obterEdital(db: D1Database, id: number): Promise<EditalRow | null> {
-  return db.prepare("SELECT * FROM editais WHERE id = ?").bind(id).first<EditalRow>();
+  try {
+    return await db
+      .prepare(`SELECT e.*, ${COLUNAS_PIPELINE} FROM editais e LEFT JOIN pipeline p ON p.edital_id = e.id WHERE e.id = ?`)
+      .bind(id)
+      .first<EditalRow>();
+  } catch (err) {
+    if (!tabelaFunilAusente(err)) throw err;
+    return db
+      .prepare(`SELECT e.*, ${COLUNAS_PIPELINE_PADRAO} FROM editais e WHERE e.id = ?`)
+      .bind(id)
+      .first<EditalRow>();
+  }
+}
+
+export async function listarEntidades(db: D1Database): Promise<string[]> {
+  const r = await db.prepare("SELECT DISTINCT entity FROM editais ORDER BY entity ASC").all<{ entity: string }>();
+  return (r.results ?? []).map((row) => row.entity).filter(Boolean);
 }
 
 export async function editaisSemelhantes(db: D1Database, alvo: EditalRow, limite = 5): Promise<EditalRow[]> {

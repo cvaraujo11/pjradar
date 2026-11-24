@@ -28,6 +28,7 @@ export interface ContextoLlm {
   chave?: string;
   buscar: typeof fetch;
   timeoutMs: number;
+  signal?: AbortSignal;
 }
 
 export interface Provedor {
@@ -40,8 +41,14 @@ export interface Provedor {
   /** Precisa de chave (do servidor ou da pessoa) para funcionar? */
   exigeChave: boolean;
   gerar: (pedido: PedidoLlm, ctx: ContextoLlm) => Promise<RespostaLlm>;
+  gerarStream?: (pedido: PedidoLlm, ctx: ContextoLlm, aoTrecho: (texto: string) => void) => Promise<RespostaLlm>;
   /** Modelos que a conta enxerga agora, direto da API do provedor. */
   listarModelos?: (ctx: ContextoLlm) => Promise<string[]>;
+}
+
+export function sinalCombinado(timeoutMs: number, externo?: AbortSignal): AbortSignal {
+  const timeout = AbortSignal.timeout(timeoutMs);
+  return externo ? AbortSignal.any([timeout, externo]) : timeout;
 }
 
 /**

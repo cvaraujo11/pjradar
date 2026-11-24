@@ -10,8 +10,9 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "verificar": "tsc --noEmit && vitest run",
-    "db:local:init": "wrangler d1 execute pjradar-db --local --file=migrations/0001_schema.sql && wrangler d1 execute pjradar-db --local --file=migrations/0002_seed_kb.sql && wrangler d1 execute pjradar-db --local --file=migrations/0003_robustez.sql",
-    "db:remote:0003": "wrangler d1 execute pjradar-db --remote --file=migrations/0003_robustez.sql"
+    "db:local:init": "wrangler d1 execute pjradar-db --local --file=migrations/0001_schema.sql && wrangler d1 execute pjradar-db --local --file=migrations/0002_seed_kb.sql && wrangler d1 execute pjradar-db --local --file=migrations/0003_robustez.sql && wrangler d1 execute pjradar-db --local --file=migrations/0004_funil.sql",
+    "db:remote:0003": "wrangler d1 execute pjradar-db --remote --file=migrations/0003_robustez.sql",
+    "db:remote:0004": "wrangler d1 execute pjradar-db --remote --file=migrations/0004_funil.sql"
   },
   "devDependencies": {
     "typescript": "^5.7.3",

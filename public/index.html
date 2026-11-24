@@ -4,829 +4,359 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>PJRadar — Inteligência de Editais &amp; Gerador de Propostas</title>
-<style>
-  :root {
-    --bg: #f5f7fa;
-    --surface: #ffffff;
-    --border: #d0d7de;
-    --text: #1f2328;
-    --muted: #59636e;
-    --accent: #0f766e;
-    --accent-dark: #0d5e58;
-    --blue: #1d4ed8;
-    --blue-soft: #dbeafe;
-    --purple: #6d28d9;
-    --purple-soft: #ede9fe;
-    --green: #15803d;
-    --green-soft: #dcfce7;
-    --amber: #b45309;
-    --amber-soft: #fef3c7;
-    --red: #b91c1c;
-    --red-soft: #fee2e2;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.45;
-  }
-  .wrap { max-width: 1380px; margin: 0 auto; padding: 16px 18px 40px; }
-  header {
-    background: linear-gradient(135deg, #0f172a 0%, #0f766e 100%);
-    color: #fff;
-    border-radius: 14px;
-    padding: 18px 22px;
-    margin-bottom: 14px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 14px;
-  }
-  header h1 { margin: 0 0 4px; font-size: 1.35rem; }
-  header .sub { font-size: 0.86rem; color: #cbd5e1; margin: 0; }
-  .key-box {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    align-items: center;
-    background: rgba(255,255,255,0.1);
-    padding: 8px 12px;
-    border-radius: 10px;
-  }
-  .key-box input, .key-box select {
-    padding: 6px 9px;
-    border-radius: 6px;
-    border: 1px solid rgba(255,255,255,0.3);
-    background: rgba(15,23,42,0.65);
-    color: #fff;
-    font-size: 0.82rem;
-  }
-  .key-box input::placeholder { color: #94a3b8; }
-  .status-strip {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-bottom: 14px;
-    font-size: 0.82rem;
-    color: var(--muted);
-  }
-  .pill {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    padding: 4px 12px;
-    font-weight: 600;
-  }
-  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
-  .tab-btn {
-    border: 1px solid var(--border);
-    background: var(--surface);
-    color: var(--text);
-    padding: 9px 15px;
-    border-radius: 999px;
-    font-weight: 600;
-    font-size: 0.87rem;
-    cursor: pointer;
-  }
-  .tab-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
-  .grid-chat {
-    display: grid;
-    grid-template-columns: 380px 1fr;
-    gap: 14px;
-    align-items: start;
-  }
-  @media (max-width: 980px) { .grid-chat { grid-template-columns: 1fr; } }
-  .panel {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 14px;
-  }
-  .panel h2, .panel h3 { margin: 0 0 10px; font-size: 1rem; }
-  input[type="text"], input[type="search"], select, textarea {
-    width: 100%;
-    padding: 8px 10px;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    font-family: inherit;
-    font-size: 0.86rem;
-    background: #fff;
-    color: var(--text);
-  }
-  .btn {
-    padding: 8px 13px;
-    border-radius: 8px;
-    border: 1px solid var(--border);
-    background: #f1f5f9;
-    color: var(--text);
-    font-weight: 600;
-    font-size: 0.83rem;
-    cursor: pointer;
-  }
-  .btn:hover { background: #e2e8f0; }
-  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
-  .btn-primary:hover { background: var(--accent-dark); }
-  .btn:disabled { opacity: 0.55; cursor: not-allowed; }
-  .edital-list {
-    max-height: 360px;
-    overflow-y: auto;
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    margin-top: 8px;
-  }
-  .edital-item {
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 8px 10px;
-    cursor: pointer;
-    font-size: 0.83rem;
-    transition: border-color 0.12s;
-  }
-  .edital-item:hover { border-color: var(--accent); }
-  .edital-item.selected { border-color: var(--accent); background: #f0fdfa; }
-  .badge {
-    display: inline-block;
-    padding: 2px 7px;
-    border-radius: 5px;
-    font-size: 0.72rem;
-    font-weight: 700;
-    margin-right: 4px;
-  }
-  .b-ent { background: #e2e8f0; color: #0f172a; }
-  .b-hib { background: var(--purple-soft); color: var(--purple); }
-  .b-ti { background: var(--blue-soft); color: var(--blue); }
-  .b-env { background: var(--green-soft); color: var(--green); }
-  .b-pj { background: #fef08a; color: #854d0e; }
-  .b-val { background: var(--amber-soft); color: var(--amber); }
-  .b-open { background: var(--red-soft); color: var(--red); }
-  .quick-prompts { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
-  .chat-output {
-    min-height: 320px;
-    max-height: 540px;
-    overflow-y: auto;
-    background: #f8fafc;
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 14px;
-    margin-bottom: 10px;
-    font-size: 0.9rem;
-    white-space: pre-wrap;
-  }
-  .similar-box {
-    margin-top: 12px;
-    padding-top: 10px;
-    border-top: 1px solid var(--border);
-  }
-  .sim-check {
-    display: flex;
-    align-items: flex-start;
-    gap: 8px;
-    padding: 6px;
-    border-radius: 6px;
-    background: #f8fafc;
-    margin-bottom: 6px;
-    font-size: 0.8rem;
-  }
-  .filters-row {
-    display: grid;
-    grid-template-columns: 2fr 1fr 1fr 0.8fr auto;
-    gap: 8px;
-    margin-bottom: 12px;
-  }
-  @media (max-width: 850px) { .filters-row { grid-template-columns: 1fr 1fr; } }
-  .kb-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-  @media (max-width: 980px) { .kb-grid { grid-template-columns: 1fr; } }
-  pre.json-box {
-    background: #0f172a;
-    color: #e2e8f0;
-    padding: 12px;
-    border-radius: 8px;
-    overflow: auto;
-    max-height: 460px;
-    font-size: 0.78rem;
-  }
-  table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 0.8rem; }
-  th, td { border: 1px solid var(--border); padding: 6px 8px; text-align: left; }
-  th { background: #f1f5f9; }
-  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-  .turno { margin-bottom: 12px; }
-  .turno .quem { font-size: 0.74rem; font-weight: 700; color: var(--muted); text-transform: uppercase; margin-bottom: 2px; }
-  .turno.user .corpo { background: #e0f2fe; border-radius: 8px; padding: 8px 10px; }
-  .turno.assistant .corpo { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; }
-  .turno.erro .corpo { background: var(--red-soft); color: var(--red); border-radius: 8px; padding: 8px 10px; }
-</style>
+<link rel="stylesheet" href="/css/app.css" />
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <div>
-      <h1>PJRadar — Assistente de Editais &amp; Propostas</h1>
-      <p class="sub">Base .json no D1/R2 · Busca FTS5 de editais semelhantes · Gemini, DeepSeek, Qwen e Workers AI · Radar semanal automático</p>
+<div class="app-shell" id="appShell">
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <aside class="sidebar" id="sidebar" aria-label="Navegação principal">
+    <div class="brand">
+      <div class="brand-mark">PJ</div>
+      <div>
+        <div class="brand-name">PJRadar</div>
+        <div class="brand-sub">Terra Solta · Editais &amp; TdRs</div>
+      </div>
     </div>
-    <div class="key-box">
-      <label class="sr" for="llmProvider">Provedor</label>
-      <select id="llmProvider" style="width:170px;" title="Provedor de LLM"></select>
-      <label class="sr" for="llmModel">Modelo</label>
-      <select id="llmModel" style="width:200px;" title="Modelo"></select>
-      <label class="sr" for="llmKey">Chave própria</label>
-      <input id="llmKey" type="password" autocomplete="off" placeholder="Chave própria (opcional)" style="width:190px;" />
-      <label style="font-size:0.78rem; color:#e2e8f0; display:flex; gap:4px; align-items:center;" title="Raciocínio estendido (Gemini, DeepSeek e Qwen): mais lento, melhor para propostas longas">
-        <input type="checkbox" id="llmThinking" /> Raciocínio
-      </label>
-      <button class="btn" id="btnSaveKey" style="padding:6px 10px;">Salvar</button>
-      <button class="btn" id="btnToken" style="padding:6px 10px;" title="Token de acesso da API (quando não estiver usando o Cloudflare Access)">Token</button>
+
+    <nav class="nav-list">
+      <button type="button" class="nav-item active" data-view="funil">
+        <span class="nav-label">Funil Kanban</span>
+        <span class="nav-count" id="navCountFunil">0</span>
+      </button>
+      <button type="button" class="nav-item" data-view="chat">
+        <span class="nav-label">Chat &amp; Propostas</span>
+      </button>
+      <button type="button" class="nav-item" data-view="kb">
+        <span class="nav-label">Base de Editais</span>
+        <span class="nav-count" id="navCountKb">0</span>
+      </button>
+      <button type="button" class="nav-item" data-view="newsletter">
+        <span class="nav-label">Radar Semanal</span>
+      </button>
+      <button type="button" class="nav-item" data-view="proposals">
+        <span class="nav-label">Propostas Salvas</span>
+        <span class="nav-count" id="navCountProposals">0</span>
+      </button>
+    </nav>
+
+    <div class="sidebar-footer" id="sidebarStatus">
+      <div class="status-line">Conectando à API...</div>
     </div>
-  </header>
+  </aside>
 
-  <div class="status-strip" id="statusStrip">
-    <span class="pill">Conectando à API Cloudflare...</span>
-  </div>
-
-  <div class="tabs">
-    <button class="tab-btn active" data-tab="chat">1. Chat &amp; Gerador de Propostas</button>
-    <button class="tab-btn" data-tab="kb">2. Base .json Estruturada (D1/R2)</button>
-    <button class="tab-btn" data-tab="newsletter">3. Newsletter Semanal (Cron)</button>
-    <button class="tab-btn" data-tab="proposals">4. Propostas Salvas</button>
-  </div>
-
-  <!-- ABA 1: CHAT & GERADOR -->
-  <section id="tab-chat">
-    <div class="grid-chat">
-      <div class="panel">
-        <h3>1. Selecione o Edital-Alvo</h3>
-        <input id="chatSearch" type="search" placeholder="Buscar no D1 (ex: carnauba, etl, funbio, agroindustria)..." />
-        <div class="edital-list" id="chatEditalList"></div>
-
-        <div class="similar-box" id="similarBox" style="display:none;">
-          <h3>Editais Semelhantes (.json no contexto)</h3>
-          <div id="similarList"></div>
+  <div class="main-col">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button type="button" class="btn btn-icon mobile-only" id="btnMenuMobile" aria-label="Abrir menu">☰</button>
+        <div>
+          <h1 class="view-title" id="viewTitle">Funil de Oportunidades</h1>
+          <p class="view-sub" id="viewSub">Triagem, análise e envio de propostas</p>
         </div>
       </div>
 
-      <div class="panel">
-        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
-          <h2 id="selectedTitle">Selecione um edital à esquerda ou pergunte livremente</h2>
-          <span id="modelBadge" class="badge b-ent">Aguardando envio</span>
+      <div class="topbar-controls">
+        <label class="sr" for="llmProvider">Provedor de LLM</label>
+        <select id="llmProvider" title="Provedor de LLM"></select>
+        <label class="sr" for="llmModel">Modelo</label>
+        <select id="llmModel" title="Modelo de LLM"></select>
+        <label class="toggle-pill" title="Raciocínio estendido (Gemini, DeepSeek e Qwen): mais lento, ideal para propostas complexas">
+          <input type="checkbox" id="llmThinking" />
+          <span>Raciocínio</span>
+        </label>
+        <button type="button" class="btn btn-ghost" id="btnSettings" title="Chaves de API e token de acesso">Configurações</button>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <!-- VISÃO 1: FUNIL KANBAN -->
+      <section class="view-pane active" id="view-funil">
+        <div id="funilMigrationAlert" class="alert-banner" style="display:none;"></div>
+
+        <div class="kpi-grid" id="funilKpis">
+          <div class="kpi-card"><div class="kpi-label">Editais na Base</div><div class="kpi-val">—</div></div>
+          <div class="kpi-card"><div class="kpi-label">Em Andamento</div><div class="kpi-val">—</div></div>
+          <div class="kpi-card"><div class="kpi-label">Valor Mapeado</div><div class="kpi-val">—</div></div>
+          <div class="kpi-card"><div class="kpi-label">Propostas Salvas</div><div class="kpi-val">—</div></div>
         </div>
-        <div id="selectedMeta" style="font-size:0.82rem; color:var(--muted); margin-bottom:8px;"></div>
 
-        <div class="quick-prompts">
-          <button class="btn" data-prompt="Com base no edital-alvo, nos editais semelhantes e no meu portfólio (Mosaico, APDA Framework, Terra Solta, PIBIC/ICMBio), redija uma PROPOSTA TÉCNICA PJ completa com metodologia, plano de entregas, cronograma e justificativa de aderência.">Gerar Proposta Técnica PJ</button>
-          <button class="btn" data-prompt="Extraia um checklist objetivo de HABILITAÇÃO JURÍDICA, FISCAL, ATESTADOS DE CAPACIDADE TÉCNICA e critérios de pontuação/barema deste edital, apontando riscos ou lacunas para minha PJ.">Checklist Habilitação &amp; Riscos</button>
-          <button class="btn" data-prompt="Compare o escopo e os valores dos editais semelhantes fornecidos e proponha uma estimativa de orçamento (por produto/hora) e estratégia de precificação competitiva.">Estimar Orçamento com Similares</button>
-          <button class="btn" data-prompt="Adapte meus projetos (Mosaico, APDA Framework, Terra Solta, PIBIC Raso da Catarina e curso e-SUS APS UFMG) para um Plano de Trabalho e carta de apresentação sob medida para este edital.">Carta + Plano de Trabalho</button>
-        </div>
-
-        <div class="chat-output" id="chatOutput" aria-live="polite">Selecione um edital à esquerda para carregar o .json completo e os editais semelhantes do D1, escolha o provedor no topo e clique em um dos botões rápidos acima. A conversa mantém o histórico até você clicar em "Nova conversa".</div>
-
-        <textarea id="chatInput" rows="3" placeholder="Escreva seu pedido para gerar proposta, adaptar entregas, revisar requisitos ou comparar editais..."></textarea>
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-top:8px; flex-wrap:wrap; gap:8px;">
-          <label style="font-size:0.82rem; cursor:pointer;">
-            <input type="checkbox" id="chkSaveProposal" checked /> Salvar resposta na aba "Propostas Salvas" (D1)
+        <div class="toolbar-card">
+          <input id="funilSearch" type="search" placeholder="Filtrar no funil (FTS5: caatinga, etl, funbio...) [atalho /]" />
+          <select id="funilAxis" aria-label="Eixo">
+            <option value="">Todos os eixos</option>
+            <option value="HIBRIDO_TI_AMBIENTAL">Híbrido TI + Ambiental</option>
+            <option value="TI_DADOS">TI &amp; Dados</option>
+            <option value="AMBIENTAL_CAATINGA">Ambiental &amp; Caatinga</option>
+          </select>
+          <select id="funilMod" aria-label="Modalidade">
+            <option value="">Todas modalidades</option>
+            <option value="PJ">PJ</option>
+            <option value="PF_BOLSA_DTI">Bolsa DTI</option>
+            <option value="PF_CONSULTORIA">Consultoria PF</option>
+          </select>
+          <select id="funilEntity" aria-label="Entidade">
+            <option value="">Todas entidades</option>
+          </select>
+          <label class="check-inline">
+            <input type="checkbox" id="chkShowArchived" />
+            <span>Arquivadas</span>
           </label>
-          <div style="display:flex; gap:8px;">
-            <button class="btn" id="btnNewChat">Nova conversa</button>
-            <button class="btn" id="btnCopyReply">Copiar Markdown</button>
-            <button class="btn btn-primary" id="btnSendChat">Enviar ao Assistente</button>
+          <button type="button" class="btn" id="btnFunilRefresh">Atualizar</button>
+        </div>
+
+        <div class="kanban-board" id="kanbanBoard"></div>
+      </section>
+
+      <!-- VISÃO 2: CHAT & GERADOR DE PROPOSTAS -->
+      <section class="view-pane" id="view-chat">
+        <div class="grid-chat">
+          <aside class="panel chat-sidebar">
+            <div class="panel-head">
+              <h2>1. Edital-Alvo</h2>
+            </div>
+            <input id="chatSearch" type="search" placeholder="Buscar no D1 (carnauba, etl, funbio...) [/]" />
+            <div class="edital-list" id="chatEditalList"></div>
+
+            <div class="similar-box" id="similarBox" style="display:none;">
+              <h3>Semelhantes no contexto</h3>
+              <div id="similarList"></div>
+            </div>
+          </aside>
+
+          <div class="panel chat-main">
+            <div class="chat-target-bar">
+              <div class="chat-target-info">
+                <h2 id="selectedTitle">Selecione um edital à esquerda ou pergunte livremente</h2>
+                <div id="selectedMeta" class="meta-line"></div>
+              </div>
+              <div class="chat-target-actions">
+                <span id="modelBadge" class="badge b-ent">Pronto</span>
+                <button type="button" class="btn btn-sm" id="btnOpenSelectedDrawer" style="display:none;">Ver Edital &amp; Funil</button>
+              </div>
+            </div>
+
+            <div class="quick-prompts">
+              <button type="button" class="btn btn-chip" data-prompt="Com base no edital-alvo, nos editais semelhantes e no meu portfólio (Mosaico, APDA Framework, Terra Solta, PIBIC/ICMBio), redija uma PROPOSTA TÉCNICA PJ completa com metodologia, plano de entregas, cronograma e justificativa de aderência.">Gerar Proposta Técnica PJ</button>
+              <button type="button" class="btn btn-chip" data-prompt="Extraia um checklist objetivo de HABILITAÇÃO JURÍDICA, FISCAL, ATESTADOS DE CAPACIDADE TÉCNICA e critérios de pontuação/barema deste edital, apontando riscos ou lacunas para minha PJ.">Checklist Habilitação &amp; Riscos</button>
+              <button type="button" class="btn btn-chip" data-prompt="Compare o escopo e os valores dos editais semelhantes fornecidos e proponha uma estimativa de orçamento (por produto/hora) e estratégia de precificação competitiva.">Estimar Orçamento</button>
+              <button type="button" class="btn btn-chip" data-prompt="Adapte meus projetos (Mosaico, APDA Framework, Terra Solta, PIBIC Raso da Catarina e curso e-SUS APS UFMG) para um Plano de Trabalho e carta de apresentação sob medida para este edital.">Carta + Plano de Trabalho</button>
+            </div>
+
+            <div class="chat-output" id="chatOutput" aria-live="polite">
+              <div class="chat-empty">
+                Selecione um edital à esquerda para carregar o contexto estruturado e os similares do D1, ou escreva seu pedido abaixo. A resposta aparece em tempo real com formatação Markdown.
+              </div>
+            </div>
+
+            <div class="chat-composer">
+              <textarea id="chatInput" rows="3" placeholder="Peça uma proposta, revisão de requisitos, cronograma ou comparação de editais... (Ctrl+Enter envia)"></textarea>
+              <div class="composer-bar">
+                <label class="check-inline">
+                  <input type="checkbox" id="chkSaveProposal" checked />
+                  <span>Salvar em "Propostas Salvas" (D1)</span>
+                </label>
+                <div class="btn-group">
+                  <button type="button" class="btn" id="btnNewChat">Nova conversa</button>
+                  <button type="button" class="btn btn-danger" id="btnStopChat" style="display:none;">Parar geração</button>
+                  <button type="button" class="btn btn-primary" id="btnSendChat">Enviar ao Assistente</button>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
+      </section>
 
-  <!-- ABA 2: BASE JSON -->
-  <section id="tab-kb" style="display:none;">
-    <div class="panel">
-      <div class="filters-row">
-        <input id="kbSearch" type="search" placeholder="Busca FTS5 no conteúdo dos editais (ex: caatinga, postgresql, geoprocessamento)..." />
-        <select id="kbAxis">
-          <option value="">Todos os eixos</option>
-          <option value="HIBRIDO_TI_AMBIENTAL">Híbrido TI + Ambiental</option>
-          <option value="TI_DADOS">TI &amp; Dados</option>
-          <option value="AMBIENTAL_CAATINGA">Ambiental &amp; Caatinga</option>
-        </select>
-        <select id="kbMod">
-          <option value="">Todas modalidades</option>
-          <option value="PJ">PJ</option>
-          <option value="PF_BOLSA_DTI">Bolsa DTI</option>
-          <option value="PF_CONSULTORIA">Consultoria PF</option>
-        </select>
-        <select id="kbYear">
-          <option value="">Todos anos</option>
-          <option value="2026">2026</option>
-          <option value="2025">2025</option>
-          <option value="2024">2024</option>
-        </select>
-        <button class="btn btn-primary" id="btnKbSearch">Buscar no D1</button>
-      </div>
-      <div class="kb-grid">
-        <div>
-          <div id="kbCount" style="font-size:0.82rem; color:var(--muted); margin-bottom:6px;"></div>
-          <div class="edital-list" id="kbList" style="max-height:520px;"></div>
-        </div>
-        <div id="kbDetail" style="border-left:1px solid var(--border); padding-left:14px;">
-          <p style="color:var(--muted);">Clique em um edital para ver seções extraídas, tabelas e baixar o <code>.json</code>.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+      <!-- VISÃO 3: BASE DE EDITAIS -->
+      <section class="view-pane" id="view-kb">
+        <div class="panel">
+          <div class="filters-grid">
+            <input id="kbSearch" type="search" placeholder="Busca FTS5 (ex: caatinga, postgresql, geoprocessamento) [/]" />
+            <select id="kbAxis" aria-label="Eixo">
+              <option value="">Todos os eixos</option>
+              <option value="HIBRIDO_TI_AMBIENTAL">Híbrido TI + Ambiental</option>
+              <option value="TI_DADOS">TI &amp; Dados</option>
+              <option value="AMBIENTAL_CAATINGA">Ambiental &amp; Caatinga</option>
+            </select>
+            <select id="kbMod" aria-label="Modalidade">
+              <option value="">Todas modalidades</option>
+              <option value="PJ">PJ</option>
+              <option value="PF_BOLSA_DTI">Bolsa DTI</option>
+              <option value="PF_CONSULTORIA">Consultoria PF</option>
+            </select>
+            <select id="kbYear" aria-label="Ano">
+              <option value="">Todos anos</option>
+              <option value="2026">2026</option>
+              <option value="2025">2025</option>
+              <option value="2024">2024</option>
+            </select>
+            <select id="kbEntity" aria-label="Entidade">
+              <option value="">Todas entidades</option>
+            </select>
+            <select id="kbStage" aria-label="Etapa no funil">
+              <option value="">Todas etapas</option>
+              <option value="ativos">Em andamento (Análise/Proposta/Enviada)</option>
+              <option value="triagem">Triagem / Radar</option>
+              <option value="analisando">Em Análise</option>
+              <option value="proposta">Em Proposta</option>
+              <option value="enviada">Enviada</option>
+              <option value="arquivada">Arquivada</option>
+            </select>
+            <button type="button" class="btn btn-primary" id="btnKbSearch">Buscar</button>
+          </div>
 
-  <!-- ABA 3: NEWSLETTER SEMANAL -->
-  <section id="tab-newsletter" style="display:none;">
-    <div class="panel">
-      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px;">
-        <div>
-          <h2 style="margin:0;">Radar &amp; Newsletter Semanal</h2>
-          <p style="margin:2px 0 0; font-size:0.84rem; color:var(--muted);">Agendamento automático: toda segunda-feira às 08h BRT (Cron <code>0 11 * * 1</code>) + execução manual</p>
+          <div class="kb-grid">
+            <div>
+              <div id="kbCount" class="meta-line" style="margin-bottom:8px;"></div>
+              <div class="edital-list kb-list" id="kbList"></div>
+            </div>
+            <div id="kbDetail" class="kb-detail">
+              <p class="muted-text">Clique em um edital para ver seções extraídas, tabelas, alterar etapa no funil ou baixar o <code>.json</code>.</p>
+            </div>
+          </div>
         </div>
-        <button class="btn btn-primary" id="btnRunRadar">Executar Varredura Semanal Agora</button>
-      </div>
-      <div id="newsletterList"></div>
-    </div>
-  </section>
+      </section>
 
-  <!-- ABA 4: PROPOSTAS SALVAS -->
-  <section id="tab-proposals" style="display:none;">
-    <div class="panel">
-      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-        <h2 style="margin:0;">Histórico de Propostas Geradas (D1)</h2>
-        <button class="btn" id="btnRefreshProposals">Atualizar</button>
-      </div>
-      <div id="proposalsList"></div>
-    </div>
-  </section>
+      <!-- VISÃO 4: RADAR SEMANAL -->
+      <section class="view-pane" id="view-newsletter">
+        <div class="panel">
+          <div class="section-header">
+            <div>
+              <h2>Radar &amp; Boletim Semanal</h2>
+              <p class="meta-line">Agendamento automático toda segunda-feira às 08h BRT (Cron <code>0 11 * * 1</code>) + execução manual</p>
+            </div>
+            <button type="button" class="btn btn-primary" id="btnRunRadar">Executar Varredura Agora</button>
+          </div>
+          <div id="newsletterList"></div>
+        </div>
+      </section>
+
+      <!-- VISÃO 5: PROPOSTAS SALVAS -->
+      <section class="view-pane" id="view-proposals">
+        <div class="proposals-shell">
+          <aside class="panel proposals-nav">
+            <div class="panel-head">
+              <h2>Propostas (<span id="proposalsCount">0</span>)</h2>
+              <button type="button" class="btn btn-sm" id="btnRefreshProposals">Atualizar</button>
+            </div>
+            <div class="edital-list proposals-list" id="proposalsListNav"></div>
+          </aside>
+          <div class="panel proposal-detail" id="proposalDetail">
+            <p class="muted-text">Selecione uma proposta à esquerda para visualizar, editar ou exportar em Markdown, Word (.doc) ou PDF.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
 </div>
 
-<script>
-(function() {
-  // Preferências ficam só neste navegador. Chaves próprias são opcionais: com Access ou token,
-  // o servidor usa as chaves configuradas como segredo do Worker.
-  const PREF = "pjradar_prefs_v2";
-  const TOKEN = "pjradar_api_token";
-  const chavePorProvedor = (p) => `pjradar_key_${p}`;
+<!-- DRAWER LATERAL DO EDITAL -->
+<div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+<aside class="drawer" id="editalDrawer" aria-hidden="true" aria-labelledby="drawerTitle">
+  <div class="drawer-header">
+    <div>
+      <div id="drawerBadges" class="badges-row"></div>
+      <h2 id="drawerTitle">Detalhes do Edital</h2>
+      <div id="drawerMeta" class="meta-line"></div>
+    </div>
+    <button type="button" class="btn btn-icon" id="btnDrawerClose" aria-label="Fechar painel">✕</button>
+  </div>
 
-  const selProvider = document.getElementById("llmProvider");
-  const selModel = document.getElementById("llmModel");
-  const inpKey = document.getElementById("llmKey");
-  const chkThinking = document.getElementById("llmThinking");
+  <div class="drawer-actions">
+    <button type="button" class="btn btn-primary btn-sm" id="btnDrawerChat">Abrir no Chat de Propostas</button>
+    <button type="button" class="btn btn-sm" id="btnDrawerJson">Baixar .json</button>
+  </div>
 
-  function lerLocal(k, padrao = "") {
-    try { return localStorage.getItem(k) ?? padrao; } catch { return padrao; }
-  }
-  function gravarLocal(k, v) {
-    try { if (v) localStorage.setItem(k, v); else localStorage.removeItem(k); } catch { /* modo privado */ }
-  }
-  // Migra a chave Gemini da versão anterior.
-  const antiga = lerLocal("pjradar_gemini_api_key");
-  if (antiga && !lerLocal(chavePorProvedor("gemini"))) gravarLocal(chavePorProvedor("gemini"), antiga);
-
-  let prefs = {};
-  try { prefs = JSON.parse(lerLocal(PREF, "{}")); } catch { prefs = {}; }
-
-  let state = {
-    provedores: [],
-    editais: [],
-    selectedEdital: null,
-    similarIds: new Set(),
-    historico: [],
-    lastReply: "",
-  };
-
-  function esc(s) {
-    return String(s ?? "")
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;")
-      .replace(/'/g, "&#39;");
-  }
-
-  function axisBadge(ax) {
-    if (ax === "HIBRIDO_TI_AMBIENTAL") return '<span class="badge b-hib">Híbrido</span>';
-    if (ax === "TI_DADOS") return '<span class="badge b-ti">TI/Dados</span>';
-    return '<span class="badge b-env">Ambiental</span>';
-  }
-
-  function janelaBadge(w) {
-    if (w === "NOVO_RADAR") return '<span class="badge b-open">Novo no radar</span>';
-    if (w === "ABERTO_OU_PRAZO_NOV_DEZ_2026") return '<span class="badge b-open">Prazo aberto</span>';
-    return "";
-  }
-
-  function cabecalhos(extra = {}) {
-    const h = { ...extra };
-    const t = lerLocal(TOKEN);
-    if (t) h.Authorization = `Bearer ${t}`;
-    return h;
-  }
-
-  async function api(path, opts = {}) {
-    const r = await fetch(path, { ...opts, headers: cabecalhos(opts.headers || {}) });
-    let data = {};
-    try { data = await r.json(); } catch { /* sem corpo */ }
-    if (r.status === 401 || r.status === 503) {
-      const e = new Error((data.error || `HTTP ${r.status}`) + " Use o botão \"Token\" ou entre pelo Cloudflare Access.");
-      e.status = r.status;
-      throw e;
-    }
-    if (!r.ok) {
-      const e = new Error(data.error || `HTTP ${r.status}`);
-      e.data = data;
-      throw e;
-    }
-    return data;
-  }
-  const apiGet = (p) => api(p);
-
-  // ---- Provedores ----
-  function preencherModelos() {
-    const p = state.provedores.find((x) => x.id === selProvider.value);
-    selModel.innerHTML = (p?.modelos || [])
-      .map((m) => `<option value="${esc(m)}">${esc(m)}${m === p.modeloPadrao ? " (padrão)" : ""}</option>`)
-      .join("");
-    const salvo = prefs.modelos?.[selProvider.value];
-    selModel.value = salvo && p?.modelos.includes(salvo) ? salvo : p?.modeloPadrao || "";
-    inpKey.value = lerLocal(chavePorProvedor(selProvider.value));
-    inpKey.placeholder = p && !p.exigeChave ? "Não precisa de chave" : p?.configuradoNoServidor ? "Chave do servidor ativa (opcional)" : "Cole sua chave deste provedor";
-    inpKey.disabled = Boolean(p && !p.exigeChave);
-    atualizarModelosAoVivo(selProvider.value);
-  }
-
-  // Troca a lista sugerida pelos modelos que a conta enxerga de fato (ListModels / GET /models).
-  async function atualizarModelosAoVivo(id) {
-    const p = state.provedores.find((x) => x.id === id);
-    if (!p) return;
-    const chave = inpKey.disabled ? "" : inpKey.value.trim();
-    if (p.exigeChave && !p.configuradoNoServidor && !chave) return;
-    try {
-      const r = await api(`/api/llm/modelos?provedor=${encodeURIComponent(id)}`, { headers: chave ? { "x-llm-api-key": chave } : {} });
-      if (!r.ao_vivo || !r.items?.length || selProvider.value !== id) return;
-      const atual = selModel.value;
-      const padrao = r.items.includes(p.modeloPadrao) ? p.modeloPadrao : r.items[0];
-      selModel.innerHTML = r.items
-        .map((m) => `<option value="${esc(m)}">${esc(m)}${m === padrao ? " (padrão)" : ""}</option>`)
-        .join("");
-      selModel.value = r.items.includes(atual) ? atual : padrao;
-    } catch (e) {
-      console.warn("lista de modelos ao vivo indisponível", e);
-    }
-  }
-
-  function preencherProvedores(lista) {
-    state.provedores = lista;
-    selProvider.innerHTML = lista
-      .map((p) => {
-        const marca = !p.exigeChave ? " · sem chave" : p.configuradoNoServidor ? " · servidor" : "";
-        return `<option value="${esc(p.id)}">${esc(p.nome)}${marca}</option>`;
-      })
-      .join("");
-    const prefer = prefs.provedor && lista.some((p) => p.id === prefs.provedor)
-      ? prefs.provedor
-      : (lista.find((p) => p.configuradoNoServidor && p.exigeChave) || lista[0])?.id;
-    selProvider.value = prefer || "";
-    preencherModelos();
-  }
-
-  selProvider.addEventListener("change", preencherModelos);
-  chkThinking.checked = Boolean(prefs.raciocinio);
-
-  document.getElementById("btnSaveKey").addEventListener("click", () => {
-    prefs.provedor = selProvider.value;
-    prefs.modelos = { ...(prefs.modelos || {}), [selProvider.value]: selModel.value };
-    prefs.raciocinio = chkThinking.checked;
-    gravarLocal(PREF, JSON.stringify(prefs));
-    gravarLocal(chavePorProvedor(selProvider.value), inpKey.value.trim());
-    alert("Preferências salvas neste navegador.");
-  });
-
-  document.getElementById("btnToken").addEventListener("click", () => {
-    const atual = lerLocal(TOKEN);
-    const novo = prompt("Token de acesso da API (PJRADAR_API_TOKEN). Deixe vazio para apagar.", atual ? "••••••" : "");
-    if (novo === null || novo === "••••••") return;
-    gravarLocal(TOKEN, novo.trim());
-    iniciar();
-  });
-
-  async function loadStatus() {
-    const strip = document.getElementById("statusStrip");
-    try {
-      const h = await apiGet("/api/status");
-      preencherProvedores(h.provedores || []);
-      const ativos = (h.provedores || []).filter((p) => p.configuradoNoServidor).map((p) => p.nome);
-      const quem = h.identidade?.tipo === "access" ? h.identidade.email : h.identidade?.tipo;
-      strip.innerHTML = `
-        <span class="pill">D1 Editais: ${Number(h.d1_editais_count) || 0}</span>
-        <span class="pill">R2: ${h.r2_index_present ? "índice sincronizado" : "ativo"}</span>
-        <span class="pill">LLM no servidor: ${esc(ativos.join(", ") || "nenhum")}</span>
-        <span class="pill">Último radar: ${h.last_newsletter ? esc(h.last_newsletter.week_label) : "nenhum"}</span>
-        <span class="pill">Acesso: ${esc(quem || "")}</span>
-      `;
-      return true;
-    } catch (e) {
-      strip.innerHTML = `<span class="pill" style="color:var(--red);">${esc(e.message)}</span>`;
-      return false;
-    }
-  }
-
-  // ---- Chat ----
-  async function loadChatEditais(q = "") {
-    const res = await apiGet(`/api/editais?limit=80&q=${encodeURIComponent(q)}`);
-    state.editais = res.items || [];
-    const el = document.getElementById("chatEditalList");
-    el.innerHTML = state.editais.map(it => `
-      <div class="edital-item ${state.selectedEdital?.id === it.id ? "selected" : ""}" data-eid="${Number(it.id)}" tabindex="0" role="button">
-        <div>
-          <span class="badge b-ent">${esc(it.entity)}</span>
-          <span class="badge b-ent">${esc(it.year)}</span>
-          ${axisBadge(it.axis)}
-          <span class="badge b-pj">${esc(it.modality)}</span>
-          ${janelaBadge(it.status_window)}
-          ${it.max_value_str ? `<span class="badge b-val">${esc(it.max_value_str)}</span>` : ""}
+  <form class="pipeline-form" id="drawerPipelineForm">
+    <h3>Acompanhamento no Funil</h3>
+    <div class="pipeline-fields">
+      <label>
+        <span>Etapa</span>
+        <select id="drawerStage">
+          <option value="triagem">Triagem / Radar</option>
+          <option value="analisando">Em Análise</option>
+          <option value="proposta">Em Proposta</option>
+          <option value="enviada">Enviada</option>
+          <option value="arquivada">Arquivada</option>
+        </select>
+      </label>
+      <label>
+        <span>Prioridade</span>
+        <select id="drawerPriority">
+          <option value="1">1 · Alta</option>
+          <option value="2">2 · Média</option>
+          <option value="3">3 · Baixa</option>
+        </select>
+      </label>
+      <label>
+        <span>Prazo-alvo</span>
+        <div class="deadline-row">
+          <input type="date" id="drawerDeadline" />
+          <button type="button" class="btn btn-sm" id="btnDrawerSuggestDeadline" style="display:none;">Usar data</button>
         </div>
-        <div style="font-weight:600; margin-top:4px;">${esc(it.title)}</div>
+      </label>
+    </div>
+    <label class="notes-label">
+      <span>Notas / Próximos passos / Pendências</span>
+      <textarea id="drawerNotes" rows="3" placeholder="Ex: conferir atestado do Mosaico, pedir certidão, enviar até 18h..."></textarea>
+    </label>
+    <div class="pipeline-form-foot">
+      <button type="submit" class="btn btn-primary btn-sm" id="btnDrawerSavePipeline">Salvar Acompanhamento</button>
+    </div>
+  </form>
+
+  <div class="drawer-body" id="drawerBody"></div>
+</aside>
+
+<!-- MODAL DE CONFIGURAÇÕES -->
+<dialog class="modal" id="settingsModal" aria-labelledby="settingsTitle">
+  <div class="modal-head">
+    <h2 id="settingsTitle">Configurações de IA &amp; Acesso</h2>
+    <button type="button" class="btn btn-icon" id="btnCloseSettings" aria-label="Fechar">✕</button>
+  </div>
+  <div class="modal-body">
+    <div class="settings-section">
+      <h3>Chave própria de LLM (opcional)</h3>
+      <p class="meta-line" id="settingsProviderLabel">Provedor selecionado no topo</p>
+      <div class="input-row">
+        <input id="llmKey" type="password" autocomplete="off" placeholder="Cole sua chave deste provedor" />
+        <button type="button" class="btn btn-sm" id="btnToggleKey">Mostrar</button>
       </div>
-    `).join("") || "<p style='color:var(--muted)'>Nenhum edital encontrado.</p>";
+      <p class="meta-line">Salva apenas no navegador (<code>localStorage</code>). Se o servidor tiver chave configurada e você deixar vazio, a chave do servidor será usada.</p>
+      <button type="button" class="btn btn-primary" id="btnSaveSettings">Salvar preferências e chave</button>
+    </div>
 
-    el.querySelectorAll("[data-eid]").forEach(node => {
-      const abrir = () => selectChatEdital(Number(node.dataset.eid));
-      node.addEventListener("click", abrir);
-      node.addEventListener("keydown", (ev) => { if (ev.key === "Enter") abrir(); });
-    });
-  }
+    <hr class="divider" />
 
-  function novaConversa() {
-    state.historico = [];
-    state.lastReply = "";
-    renderConversa();
-  }
-
-  function renderConversa(pendente) {
-    const out = document.getElementById("chatOutput");
-    const turnos = state.historico.map((t) => `
-      <div class="turno ${t.erro ? "erro" : t.role}">
-        <div class="quem">${t.role === "user" ? "Você" : t.erro ? "Erro" : esc(t.modelo || "Assistente")}</div>
-        <div class="corpo">${esc(t.content)}</div>
-      </div>`);
-    if (pendente) turnos.push(`<div class="turno assistant"><div class="quem">Assistente</div><div class="corpo">${esc(pendente)}</div></div>`);
-    out.innerHTML = turnos.join("") || "Nenhuma mensagem ainda.";
-    out.scrollTop = out.scrollHeight;
-  }
-
-  async function selectChatEdital(id) {
-    const data = await apiGet(`/api/editais/${id}`);
-    if (state.selectedEdital?.id !== data.edital.id) novaConversa();
-    state.selectedEdital = data.edital;
-    state.similarIds = new Set((data.similar || []).map(s => s.id));
-
-    document.getElementById("selectedTitle").textContent = `[${data.edital.entity} · ${data.edital.year}] ${data.edital.title}`;
-    document.getElementById("selectedMeta").innerHTML =
-      `Eixo: <strong>${esc(data.edital.axis)}</strong> | Modalidade: <strong>${esc(data.edital.modality)}</strong>` +
-      (data.edital.max_value_str ? ` | Valor: <strong>${esc(data.edital.max_value_str)}</strong>` : "") +
-      (data.edital.deadline_hint ? ` | Prazo/Data: <strong>${esc(data.edital.deadline_hint)}</strong>` : "") +
-      (data.edital.source_url ? ` | <a href="${esc(data.edital.source_url)}" target="_blank" rel="noopener noreferrer">fonte original</a>` : "");
-
-    const simBox = document.getElementById("similarBox");
-    const simList = document.getElementById("similarList");
-    if (data.similar && data.similar.length) {
-      simBox.style.display = "block";
-      simList.innerHTML = data.similar.map(s => `
-        <label class="sim-check">
-          <input type="checkbox" class="sim-chk" value="${Number(s.id)}" checked />
-          <div>
-            <strong>[${esc(s.entity)} · ${esc(s.year)}]</strong> ${esc(s.title)}
-            ${s.max_value_str ? `<span class="badge b-val">${esc(s.max_value_str)}</span>` : ""}
-          </div>
-        </label>
-      `).join("");
-      simList.querySelectorAll(".sim-chk").forEach(chk => {
-        chk.addEventListener("change", () => {
-          const sid = Number(chk.value);
-          if (chk.checked) state.similarIds.add(sid); else state.similarIds.delete(sid);
-        });
-      });
-    } else {
-      simBox.style.display = "none";
-    }
-    loadChatEditais(document.getElementById("chatSearch").value);
-  }
-
-  async function sendChat(customMsg) {
-    const input = document.getElementById("chatInput");
-    const msg = (customMsg || input.value).trim();
-    if (!msg) return;
-    if (!customMsg) input.value = "";
-
-    const btn = document.getElementById("btnSendChat");
-    const badge = document.getElementById("modelBadge");
-    btn.disabled = true;
-    const historicoAnterior = state.historico.filter((t) => !t.erro).map(({ role, content }) => ({ role, content }));
-    state.historico.push({ role: "user", content: msg });
-    renderConversa("Gerando resposta com o contexto dos .json no D1...");
-
-    const chave = inpKey.disabled ? "" : inpKey.value.trim();
-    try {
-      const data = await api("/api/chat", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", ...(chave ? { "x-llm-api-key": chave } : {}) },
-        body: JSON.stringify({
-          message: msg,
-          historico: historicoAnterior,
-          targetEditalId: state.selectedEdital ? state.selectedEdital.id : null,
-          similarEditalIds: Array.from(state.similarIds),
-          provedor: selProvider.value,
-          modelo: selModel.value,
-          raciocinio: chkThinking.checked,
-          saveAsProposal: document.getElementById("chkSaveProposal").checked,
-        }),
-      });
-      state.lastReply = data.reply;
-      state.historico.push({ role: "assistant", content: data.reply, modelo: data.modelUsed });
-      const desvio = (data.tentativas || []).filter((t) => !t.ok);
-      badge.textContent = `${data.modelUsed}${desvio.length ? ` (após ${desvio.length} falha(s))` : ""}${data.proposalId ? " · Salvo #" + data.proposalId : ""}`;
-      badge.title = (data.tentativas || []).map((t) => `${t.provedor}: ${t.ok ? "ok" : t.erro} (${t.ms} ms)`).join("\n");
-    } catch (e) {
-      const detalhes = (e.data?.tentativas || []).map((t) => `- ${t.provedor}: ${t.erro}`).join("\n");
-      state.historico.push({ role: "assistant", erro: true, content: e.message + (detalhes ? "\n" + detalhes : "") });
-    } finally {
-      renderConversa();
-      btn.disabled = false;
-    }
-  }
-
-  document.querySelectorAll(".quick-prompts [data-prompt]").forEach(b => {
-    b.addEventListener("click", () => sendChat(b.dataset.prompt));
-  });
-  document.getElementById("btnSendChat").addEventListener("click", () => sendChat());
-  document.getElementById("chatInput").addEventListener("keydown", (ev) => {
-    if (ev.key === "Enter" && (ev.ctrlKey || ev.metaKey)) sendChat();
-  });
-  document.getElementById("btnNewChat").addEventListener("click", novaConversa);
-  document.getElementById("btnCopyReply").addEventListener("click", () => {
-    if (state.lastReply) navigator.clipboard.writeText(state.lastReply);
-  });
-
-  let searchTimer = null;
-  document.getElementById("chatSearch").addEventListener("input", e => {
-    clearTimeout(searchTimer);
-    searchTimer = setTimeout(() => loadChatEditais(e.target.value), 250);
-  });
-
-  // ---- Base JSON ----
-  async function loadKb() {
-    const q = document.getElementById("kbSearch").value.trim();
-    const axis = document.getElementById("kbAxis").value;
-    const mod = document.getElementById("kbMod").value;
-    const year = document.getElementById("kbYear").value;
-    const params = new URLSearchParams({ limit: "100", q, axis, modality: mod, year });
-    const res = await apiGet("/api/editais?" + params.toString());
-    const items = res.items || [];
-    document.getElementById("kbCount").textContent = `${items.length} editais estruturados retornados do D1`;
-    const listEl = document.getElementById("kbList");
-    listEl.innerHTML = items.map(it => `
-      <div class="edital-item" data-kbid="${Number(it.id)}" tabindex="0" role="button">
-        <div>
-          <span class="badge b-ent">${esc(it.entity)} ${esc(it.year)}</span>
-          ${axisBadge(it.axis)}
-          <span class="badge b-pj">${esc(it.modality)}</span>
-          ${janelaBadge(it.status_window)}
-          ${it.max_value_str ? `<span class="badge b-val">${esc(it.max_value_str)}</span>` : ""}
-        </div>
-        <div style="font-weight:600; margin-top:4px;">${esc(it.title)}</div>
+    <div class="settings-section">
+      <h3>Token de Acesso da API</h3>
+      <p class="meta-line">Necessário apenas quando não estiver autenticado via Cloudflare Access (<code>PJRADAR_API_TOKEN</code>).</p>
+      <input id="apiTokenInput" type="password" autocomplete="off" placeholder="Cole o token Bearer" />
+      <div class="btn-group" style="margin-top:8px;">
+        <button type="button" class="btn btn-primary btn-sm" id="btnSaveToken">Salvar token e reconectar</button>
+        <button type="button" class="btn btn-sm" id="btnClearToken">Limpar token</button>
       </div>
-    `).join("");
+      <p class="meta-line" id="settingsStatusText" style="margin-top:8px;"></p>
+    </div>
+  </div>
+</dialog>
 
-    listEl.querySelectorAll("[data-kbid]").forEach(n => {
-      n.addEventListener("click", async () => {
-        const d = await apiGet(`/api/editais/${n.dataset.kbid}`);
-        const ed = d.edital;
-        const det = document.getElementById("kbDetail");
-        det.innerHTML = `
-          <h3>[${esc(ed.entity)} · ${esc(ed.year)}] ${esc(ed.title)}</h3>
-          <p style="font-size:0.83rem;"><strong>Arquivo:</strong> <code>${esc(ed.filename)}</code> · <strong>Valor:</strong> ${esc(ed.max_value_str || "N/I")} · <strong>Prazo:</strong> ${esc(ed.deadline_hint || "N/I")}
-          ${ed.source_url ? ` · <a href="${esc(ed.source_url)}" target="_blank" rel="noopener noreferrer">fonte original</a>` : ""}</p>
-          <div style="display:flex; gap:8px; margin-bottom:10px;">
-            <button class="btn btn-primary" id="btnDlJson">Baixar .json</button>
-            <button class="btn" id="btnSendToChat">Abrir no Chat de Propostas</button>
-          </div>
-          <h4>Objeto Extraído</h4>
-          <p style="font-size:0.84rem; background:#f8fafc; padding:8px; border-radius:6px;">${esc(ed.objeto || "Não extraído")}</p>
-          <h4>Habilitação &amp; Qualificação</h4>
-          <p style="font-size:0.84rem; background:#f8fafc; padding:8px; border-radius:6px;">${esc(ed.habilitacao || "Não extraído")}</p>
-          <h4>Critérios / Barema</h4>
-          <p style="font-size:0.84rem; background:#f8fafc; padding:8px; border-radius:6px;">${esc(ed.criterios || "Não extraído")}</p>
-          <h4>JSON Completo (prévia)</h4>
-          <pre class="json-box">${esc(JSON.stringify(ed, null, 2).slice(0, 8000))}</pre>
-        `;
-        document.getElementById("btnDlJson").addEventListener("click", () => {
-          const blob = new Blob([JSON.stringify(ed, null, 2)], { type: "application/json" });
-          const a = document.createElement("a");
-          a.href = URL.createObjectURL(blob);
-          a.download = `${ed.entity}_${ed.year}_${ed.id}.json`;
-          a.click();
-        });
-        document.getElementById("btnSendToChat").addEventListener("click", () => {
-          document.querySelector('.tab-btn[data-tab="chat"]').click();
-          selectChatEdital(ed.id);
-        });
-      });
-    });
-  }
-  document.getElementById("btnKbSearch").addEventListener("click", loadKb);
+<!-- MODAL DE CONFIRMAÇÃO -->
+<dialog class="modal modal-sm" id="confirmModal" aria-labelledby="confirmTitle">
+  <div class="modal-head">
+    <h2 id="confirmTitle">Confirmar ação</h2>
+  </div>
+  <div class="modal-body">
+    <p id="confirmBody"></p>
+    <div class="modal-actions">
+      <button type="button" class="btn" id="confirmCancel">Cancelar</button>
+      <button type="button" class="btn btn-primary" id="confirmOk">Confirmar</button>
+    </div>
+  </div>
+</dialog>
 
-  // ---- Newsletter ----
-  async function loadNewsletters() {
-    const res = await apiGet("/api/newsletter");
-    const items = res.items || [];
-    document.getElementById("newsletterList").innerHTML = items.map(nl => {
-      let fontes = [];
-      try { fontes = JSON.parse(nl.sources_json || "[]"); } catch { fontes = []; }
-      const fontesHtml = fontes.length
-        ? `<div style="margin-bottom:6px;">${fontes.map((f) => `<span class="badge ${f.ok ? "b-env" : "b-open"}" title="${esc(f.erro || `${f.itens} itens em ${f.ms} ms`)}">${esc(f.entidade)} ${f.ok ? "✓" : "✗"}</span>`).join("")}</div>`
-        : "";
-      return `
-      <div class="panel" style="margin-bottom:12px; background:#f8fafc;">
-        <div style="display:flex; justify-content:space-between; margin-bottom:6px; flex-wrap:wrap; gap:6px;">
-          <strong>Edição: ${esc(nl.week_label)}</strong>
-          <span class="badge b-ent">Novidades: ${Number(nl.new_count) || 0} · ${esc((nl.created_at || "").slice(0, 16))}</span>
-        </div>
-        ${fontesHtml}
-        <div style="white-space:pre-wrap; font-size:0.86rem;">${esc(nl.digest_markdown)}</div>
-      </div>`;
-    }).join("") || "<p>Nenhuma edição gerada ainda.</p>";
-  }
+<div class="toast-container" id="toastContainer" aria-live="polite"></div>
+<div id="printRoot" aria-hidden="true"></div>
 
-  document.getElementById("btnRunRadar").addEventListener("click", async () => {
-    const btn = document.getElementById("btnRunRadar");
-    btn.disabled = true;
-    btn.textContent = "Varrendo portais...";
-    try {
-      const d = await api("/api/newsletter/run", { method: "POST" });
-      await loadNewsletters();
-      await loadStatus();
-      alert(`Varredura concluída: ${d.relevantes} relevantes, ${d.inseridos} inéditos adicionados, ${d.fontesComFalha} fonte(s) com falha${d.emailEnviado ? ", boletim enviado por e-mail" : ""}.`);
-    } catch (e) {
-      alert("Erro: " + e.message);
-    } finally {
-      btn.disabled = false;
-      btn.textContent = "Executar Varredura Semanal Agora";
-    }
-  });
-
-  // ---- Propostas ----
-  async function loadProposals() {
-    const res = await apiGet("/api/proposals");
-    const items = res.items || [];
-    const el = document.getElementById("proposalsList");
-    el.innerHTML = items.map(p => `
-      <div class="panel" style="margin-bottom:12px;">
-        <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:6px;">
-          <strong>#${Number(p.id)} — ${esc(p.title)}</strong>
-          <span>
-            <span class="badge b-ent">${esc(p.model_used)} · ${esc((p.created_at || "").slice(0, 16))}${p.tokens_out ? ` · ${Number(p.tokens_in) || 0}/${Number(p.tokens_out)} tokens` : ""}</span>
-            <button class="btn" data-copiar="${Number(p.id)}" style="padding:3px 8px;">Copiar</button>
-            <button class="btn" data-apagar="${Number(p.id)}" style="padding:3px 8px;">Apagar</button>
-          </span>
-        </div>
-        <div style="white-space:pre-wrap; font-size:0.85rem; background:#f8fafc; padding:10px; border-radius:8px; max-height:320px; overflow:auto;">${esc(p.proposal_markdown)}</div>
-      </div>
-    `).join("") || "<p style='color:var(--muted)'>Nenhuma proposta salva ainda.</p>";
-    el.querySelectorAll("[data-copiar]").forEach((b) => b.addEventListener("click", () => {
-      const p = items.find((x) => x.id === Number(b.dataset.copiar));
-      if (p) navigator.clipboard.writeText(p.proposal_markdown);
-    }));
-    el.querySelectorAll("[data-apagar]").forEach((b) => b.addEventListener("click", async () => {
-      if (!confirm(`Apagar a proposta #${b.dataset.apagar}?`)) return;
-      await api(`/api/proposals/${b.dataset.apagar}`, { method: "DELETE" });
-      loadProposals();
-    }));
-  }
-  document.getElementById("btnRefreshProposals").addEventListener("click", loadProposals);
-
-  // ---- Abas ----
-  document.querySelectorAll(".tab-btn").forEach(btn => {
-    btn.addEventListener("click", () => {
-      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
-      btn.classList.add("active");
-      const target = btn.dataset.tab;
-      ["chat", "kb", "newsletter", "proposals"].forEach(t => {
-        document.getElementById("tab-" + t).style.display = t === target ? "block" : "none";
-      });
-      const erro = (e) => console.error(e);
-      if (target === "kb") loadKb().catch(erro);
-      if (target === "newsletter") loadNewsletters().catch(erro);
-      if (target === "proposals") loadProposals().catch(erro);
-    });
-  });
-
-  async function iniciar() {
-    if (await loadStatus()) loadChatEditais().catch((e) => console.error(e));
-  }
-  iniciar();
-})();
-</script>
+<script type="module" src="/js/app.js"></script>
 </body>
 </html>

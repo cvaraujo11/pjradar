@@ -74,7 +74,8 @@ As migrações são aplicadas com `wrangler d1 execute --file` (o banco remoto n
 **Não rode `wrangler d1 migrations apply` no remoto**: a `0002_seed_kb.sql` apaga e recria a tabela `editais`.
 
 ```bash
-npm run db:remote:0003      # só a migração nova, uma vez
+npm run db:remote:0003      # migração 0003 (uma vez)
+npm run db:remote:0004      # migração 0004 do funil Kanban (uma vez)
 ```
 
 ### Desenvolvimento local
@@ -90,7 +91,7 @@ npm run verificar                # tipos + testes
 ### Ordem do deploy desta versão
 
 1. Configurar o acesso (Access ou `PJRADAR_API_TOKEN`), **antes** do deploy, senão a API responde 503.
-2. `npm run db:remote:0003`
+2. `npm run db:remote:0003` e `npm run db:remote:0004`
 3. `npm run deploy`
 4. Opcional: `wrangler secret put DEEPSEEK_API_KEY` / `DASHSCOPE_API_KEY`.
 
